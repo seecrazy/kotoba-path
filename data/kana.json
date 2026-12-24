@@ -1,0 +1,5705 @@
+{
+  "version": 1,
+  "scripts": [
+    {
+      "id": "hiragana",
+      "name": "平假名",
+      "items": [
+        {
+          "id": "h-001",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "あ行",
+          "kana": "あ",
+          "romaji": "a",
+          "example": {
+            "word": "あめ",
+            "reading": "あめ",
+            "zh": "雨"
+          },
+          "audio": "/audio/kana/h-001.mp3",
+          "stroke": {
+            "codepoints": [
+              "03042"
+            ],
+            "note": "按笔顺图逐笔书写「あ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-002",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "あ行",
+          "kana": "い",
+          "romaji": "i",
+          "example": {
+            "word": "いぬ",
+            "reading": "いぬ",
+            "zh": "狗"
+          },
+          "audio": "/audio/kana/h-002.mp3",
+          "stroke": {
+            "codepoints": [
+              "03044"
+            ],
+            "note": "按笔顺图逐笔书写「い」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-003",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "あ行",
+          "kana": "う",
+          "romaji": "u",
+          "example": {
+            "word": "うみ",
+            "reading": "うみ",
+            "zh": "海"
+          },
+          "audio": "/audio/kana/h-003.mp3",
+          "stroke": {
+            "codepoints": [
+              "03046"
+            ],
+            "note": "按笔顺图逐笔书写「う」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-004",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "あ行",
+          "kana": "え",
+          "romaji": "e",
+          "example": {
+            "word": "えき",
+            "reading": "えき",
+            "zh": "车站"
+          },
+          "audio": "/audio/kana/h-004.mp3",
+          "stroke": {
+            "codepoints": [
+              "03048"
+            ],
+            "note": "按笔顺图逐笔书写「え」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-005",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "あ行",
+          "kana": "お",
+          "romaji": "o",
+          "example": {
+            "word": "おかし",
+            "reading": "おかし",
+            "zh": "点心"
+          },
+          "audio": "/audio/kana/h-005.mp3",
+          "stroke": {
+            "codepoints": [
+              "0304a"
+            ],
+            "note": "按笔顺图逐笔书写「お」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-006",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "か行",
+          "kana": "か",
+          "romaji": "ka",
+          "example": {
+            "word": "かさ",
+            "reading": "かさ",
+            "zh": "伞"
+          },
+          "audio": "/audio/kana/h-006.mp3",
+          "stroke": {
+            "codepoints": [
+              "0304b"
+            ],
+            "note": "按笔顺图逐笔书写「か」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-007",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "か行",
+          "kana": "き",
+          "romaji": "ki",
+          "example": {
+            "word": "きのこ",
+            "reading": "きのこ",
+            "zh": "蘑菇"
+          },
+          "audio": "/audio/kana/h-007.mp3",
+          "stroke": {
+            "codepoints": [
+              "0304d"
+            ],
+            "note": "按笔顺图逐笔书写「き」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-008",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "か行",
+          "kana": "く",
+          "romaji": "ku",
+          "example": {
+            "word": "くるま",
+            "reading": "くるま",
+            "zh": "汽车"
+          },
+          "audio": "/audio/kana/h-008.mp3",
+          "stroke": {
+            "codepoints": [
+              "0304f"
+            ],
+            "note": "按笔顺图逐笔书写「く」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-009",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "か行",
+          "kana": "け",
+          "romaji": "ke",
+          "example": {
+            "word": "けしき",
+            "reading": "けしき",
+            "zh": "景色"
+          },
+          "audio": "/audio/kana/h-009.mp3",
+          "stroke": {
+            "codepoints": [
+              "03051"
+            ],
+            "note": "按笔顺图逐笔书写「け」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-010",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "か行",
+          "kana": "こ",
+          "romaji": "ko",
+          "example": {
+            "word": "こども",
+            "reading": "こども",
+            "zh": "孩子"
+          },
+          "audio": "/audio/kana/h-010.mp3",
+          "stroke": {
+            "codepoints": [
+              "03053"
+            ],
+            "note": "按笔顺图逐笔书写「こ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-011",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "さ行",
+          "kana": "さ",
+          "romaji": "sa",
+          "example": {
+            "word": "さかな",
+            "reading": "さかな",
+            "zh": "鱼"
+          },
+          "audio": "/audio/kana/h-011.mp3",
+          "stroke": {
+            "codepoints": [
+              "03055"
+            ],
+            "note": "按笔顺图逐笔书写「さ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-012",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "さ行",
+          "kana": "し",
+          "romaji": "shi",
+          "example": {
+            "word": "しごと",
+            "reading": "しごと",
+            "zh": "工作"
+          },
+          "audio": "/audio/kana/h-012.mp3",
+          "stroke": {
+            "codepoints": [
+              "03057"
+            ],
+            "note": "按笔顺图逐笔书写「し」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-013",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "さ行",
+          "kana": "す",
+          "romaji": "su",
+          "example": {
+            "word": "すいか",
+            "reading": "すいか",
+            "zh": "西瓜"
+          },
+          "audio": "/audio/kana/h-013.mp3",
+          "stroke": {
+            "codepoints": [
+              "03059"
+            ],
+            "note": "按笔顺图逐笔书写「す」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-014",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "さ行",
+          "kana": "せ",
+          "romaji": "se",
+          "example": {
+            "word": "せんせい",
+            "reading": "せんせい",
+            "zh": "老师"
+          },
+          "audio": "/audio/kana/h-014.mp3",
+          "stroke": {
+            "codepoints": [
+              "0305b"
+            ],
+            "note": "按笔顺图逐笔书写「せ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-015",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "さ行",
+          "kana": "そ",
+          "romaji": "so",
+          "example": {
+            "word": "そら",
+            "reading": "そら",
+            "zh": "天空"
+          },
+          "audio": "/audio/kana/h-015.mp3",
+          "stroke": {
+            "codepoints": [
+              "0305d"
+            ],
+            "note": "按笔顺图逐笔书写「そ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-016",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "た行",
+          "kana": "た",
+          "romaji": "ta",
+          "example": {
+            "word": "たまご",
+            "reading": "たまご",
+            "zh": "鸡蛋"
+          },
+          "audio": "/audio/kana/h-016.mp3",
+          "stroke": {
+            "codepoints": [
+              "0305f"
+            ],
+            "note": "按笔顺图逐笔书写「た」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-017",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "た行",
+          "kana": "ち",
+          "romaji": "chi",
+          "example": {
+            "word": "ちず",
+            "reading": "ちず",
+            "zh": "地图"
+          },
+          "audio": "/audio/kana/h-017.mp3",
+          "stroke": {
+            "codepoints": [
+              "03061"
+            ],
+            "note": "按笔顺图逐笔书写「ち」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-018",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "た行",
+          "kana": "つ",
+          "romaji": "tsu",
+          "example": {
+            "word": "つくえ",
+            "reading": "つくえ",
+            "zh": "书桌"
+          },
+          "audio": "/audio/kana/h-018.mp3",
+          "stroke": {
+            "codepoints": [
+              "03064"
+            ],
+            "note": "按笔顺图逐笔书写「つ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-019",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "た行",
+          "kana": "て",
+          "romaji": "te",
+          "example": {
+            "word": "てがみ",
+            "reading": "てがみ",
+            "zh": "信"
+          },
+          "audio": "/audio/kana/h-019.mp3",
+          "stroke": {
+            "codepoints": [
+              "03066"
+            ],
+            "note": "按笔顺图逐笔书写「て」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-020",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "た行",
+          "kana": "と",
+          "romaji": "to",
+          "example": {
+            "word": "とけい",
+            "reading": "とけい",
+            "zh": "钟表"
+          },
+          "audio": "/audio/kana/h-020.mp3",
+          "stroke": {
+            "codepoints": [
+              "03068"
+            ],
+            "note": "按笔顺图逐笔书写「と」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-021",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "な行",
+          "kana": "な",
+          "romaji": "na",
+          "example": {
+            "word": "なつ",
+            "reading": "なつ",
+            "zh": "夏天"
+          },
+          "audio": "/audio/kana/h-021.mp3",
+          "stroke": {
+            "codepoints": [
+              "0306a"
+            ],
+            "note": "按笔顺图逐笔书写「な」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-022",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "な行",
+          "kana": "に",
+          "romaji": "ni",
+          "example": {
+            "word": "にく",
+            "reading": "にく",
+            "zh": "肉"
+          },
+          "audio": "/audio/kana/h-022.mp3",
+          "stroke": {
+            "codepoints": [
+              "0306b"
+            ],
+            "note": "按笔顺图逐笔书写「に」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-023",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "な行",
+          "kana": "ぬ",
+          "romaji": "nu",
+          "example": {
+            "word": "ぬいぐるみ",
+            "reading": "ぬいぐるみ",
+            "zh": "毛绒玩具"
+          },
+          "audio": "/audio/kana/h-023.mp3",
+          "stroke": {
+            "codepoints": [
+              "0306c"
+            ],
+            "note": "按笔顺图逐笔书写「ぬ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-024",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "な行",
+          "kana": "ね",
+          "romaji": "ne",
+          "example": {
+            "word": "ねこ",
+            "reading": "ねこ",
+            "zh": "猫"
+          },
+          "audio": "/audio/kana/h-024.mp3",
+          "stroke": {
+            "codepoints": [
+              "0306d"
+            ],
+            "note": "按笔顺图逐笔书写「ね」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-025",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "な行",
+          "kana": "の",
+          "romaji": "no",
+          "example": {
+            "word": "のみもの",
+            "reading": "のみもの",
+            "zh": "饮料"
+          },
+          "audio": "/audio/kana/h-025.mp3",
+          "stroke": {
+            "codepoints": [
+              "0306e"
+            ],
+            "note": "按笔顺图逐笔书写「の」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-026",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "は行",
+          "kana": "は",
+          "romaji": "ha",
+          "example": {
+            "word": "はな",
+            "reading": "はな",
+            "zh": "花"
+          },
+          "audio": "/audio/kana/h-026.mp3",
+          "stroke": {
+            "codepoints": [
+              "0306f"
+            ],
+            "note": "按笔顺图逐笔书写「は」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-027",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "は行",
+          "kana": "ひ",
+          "romaji": "hi",
+          "example": {
+            "word": "ひこうき",
+            "reading": "ひこうき",
+            "zh": "飞机"
+          },
+          "audio": "/audio/kana/h-027.mp3",
+          "stroke": {
+            "codepoints": [
+              "03072"
+            ],
+            "note": "按笔顺图逐笔书写「ひ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-028",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "は行",
+          "kana": "ふ",
+          "romaji": "fu",
+          "example": {
+            "word": "ふゆ",
+            "reading": "ふゆ",
+            "zh": "冬天"
+          },
+          "audio": "/audio/kana/h-028.mp3",
+          "stroke": {
+            "codepoints": [
+              "03075"
+            ],
+            "note": "按笔顺图逐笔书写「ふ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-029",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "は行",
+          "kana": "へ",
+          "romaji": "he",
+          "example": {
+            "word": "へび",
+            "reading": "へび",
+            "zh": "蛇"
+          },
+          "audio": "/audio/kana/h-029.mp3",
+          "stroke": {
+            "codepoints": [
+              "03078"
+            ],
+            "note": "按笔顺图逐笔书写「へ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-030",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "は行",
+          "kana": "ほ",
+          "romaji": "ho",
+          "example": {
+            "word": "ほん",
+            "reading": "ほん",
+            "zh": "书"
+          },
+          "audio": "/audio/kana/h-030.mp3",
+          "stroke": {
+            "codepoints": [
+              "0307b"
+            ],
+            "note": "按笔顺图逐笔书写「ほ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-031",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "ま行",
+          "kana": "ま",
+          "romaji": "ma",
+          "example": {
+            "word": "まど",
+            "reading": "まど",
+            "zh": "窗户"
+          },
+          "audio": "/audio/kana/h-031.mp3",
+          "stroke": {
+            "codepoints": [
+              "0307e"
+            ],
+            "note": "按笔顺图逐笔书写「ま」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-032",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "ま行",
+          "kana": "み",
+          "romaji": "mi",
+          "example": {
+            "word": "みず",
+            "reading": "みず",
+            "zh": "水"
+          },
+          "audio": "/audio/kana/h-032.mp3",
+          "stroke": {
+            "codepoints": [
+              "0307f"
+            ],
+            "note": "按笔顺图逐笔书写「み」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-033",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "ま行",
+          "kana": "む",
+          "romaji": "mu",
+          "example": {
+            "word": "むし",
+            "reading": "むし",
+            "zh": "虫子"
+          },
+          "audio": "/audio/kana/h-033.mp3",
+          "stroke": {
+            "codepoints": [
+              "03080"
+            ],
+            "note": "按笔顺图逐笔书写「む」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-034",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "ま行",
+          "kana": "め",
+          "romaji": "me",
+          "example": {
+            "word": "めがね",
+            "reading": "めがね",
+            "zh": "眼镜"
+          },
+          "audio": "/audio/kana/h-034.mp3",
+          "stroke": {
+            "codepoints": [
+              "03081"
+            ],
+            "note": "按笔顺图逐笔书写「め」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-035",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "ま行",
+          "kana": "も",
+          "romaji": "mo",
+          "example": {
+            "word": "もり",
+            "reading": "もり",
+            "zh": "森林"
+          },
+          "audio": "/audio/kana/h-035.mp3",
+          "stroke": {
+            "codepoints": [
+              "03082"
+            ],
+            "note": "按笔顺图逐笔书写「も」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-036",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "や行",
+          "kana": "や",
+          "romaji": "ya",
+          "example": {
+            "word": "やま",
+            "reading": "やま",
+            "zh": "山"
+          },
+          "audio": "/audio/kana/h-036.mp3",
+          "stroke": {
+            "codepoints": [
+              "03084"
+            ],
+            "note": "按笔顺图逐笔书写「や」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-037",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "や行",
+          "kana": "ゆ",
+          "romaji": "yu",
+          "example": {
+            "word": "ゆき",
+            "reading": "ゆき",
+            "zh": "雪"
+          },
+          "audio": "/audio/kana/h-037.mp3",
+          "stroke": {
+            "codepoints": [
+              "03086"
+            ],
+            "note": "按笔顺图逐笔书写「ゆ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-038",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "や行",
+          "kana": "よ",
+          "romaji": "yo",
+          "example": {
+            "word": "よる",
+            "reading": "よる",
+            "zh": "夜晚"
+          },
+          "audio": "/audio/kana/h-038.mp3",
+          "stroke": {
+            "codepoints": [
+              "03088"
+            ],
+            "note": "按笔顺图逐笔书写「よ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-039",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "ら行",
+          "kana": "ら",
+          "romaji": "ra",
+          "example": {
+            "word": "らいねん",
+            "reading": "らいねん",
+            "zh": "明年"
+          },
+          "audio": "/audio/kana/h-039.mp3",
+          "stroke": {
+            "codepoints": [
+              "03089"
+            ],
+            "note": "按笔顺图逐笔书写「ら」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-040",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "ら行",
+          "kana": "り",
+          "romaji": "ri",
+          "example": {
+            "word": "りんご",
+            "reading": "りんご",
+            "zh": "苹果"
+          },
+          "audio": "/audio/kana/h-040.mp3",
+          "stroke": {
+            "codepoints": [
+              "0308a"
+            ],
+            "note": "按笔顺图逐笔书写「り」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-041",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "ら行",
+          "kana": "る",
+          "romaji": "ru",
+          "example": {
+            "word": "るす",
+            "reading": "るす",
+            "zh": "不在家"
+          },
+          "audio": "/audio/kana/h-041.mp3",
+          "stroke": {
+            "codepoints": [
+              "0308b"
+            ],
+            "note": "按笔顺图逐笔书写「る」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-042",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "ら行",
+          "kana": "れ",
+          "romaji": "re",
+          "example": {
+            "word": "れいぞうこ",
+            "reading": "れいぞうこ",
+            "zh": "冰箱"
+          },
+          "audio": "/audio/kana/h-042.mp3",
+          "stroke": {
+            "codepoints": [
+              "0308c"
+            ],
+            "note": "按笔顺图逐笔书写「れ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-043",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "ら行",
+          "kana": "ろ",
+          "romaji": "ro",
+          "example": {
+            "word": "ろく",
+            "reading": "ろく",
+            "zh": "六"
+          },
+          "audio": "/audio/kana/h-043.mp3",
+          "stroke": {
+            "codepoints": [
+              "0308d"
+            ],
+            "note": "按笔顺图逐笔书写「ろ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-044",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "わ行",
+          "kana": "わ",
+          "romaji": "wa",
+          "example": {
+            "word": "わに",
+            "reading": "わに",
+            "zh": "鳄鱼"
+          },
+          "audio": "/audio/kana/h-044.mp3",
+          "stroke": {
+            "codepoints": [
+              "0308f"
+            ],
+            "note": "按笔顺图逐笔书写「わ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "h-045",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "わ行",
+          "kana": "を",
+          "romaji": "wo",
+          "example": {
+            "word": "ほんをよむ",
+            "reading": "ほんをよむ",
+            "zh": "读书（「を」作助词）"
+          },
+          "audio": "/audio/kana/h-045.mp3",
+          "stroke": {
+            "codepoints": [
+              "03092"
+            ],
+            "note": "按笔顺图逐笔书写「を」；现代日语中主要用作助词，读音与「お／オ」相同。"
+          }
+        },
+        {
+          "id": "h-046",
+          "script": "hiragana",
+          "group": "seion",
+          "row": "ん",
+          "kana": "ん",
+          "romaji": "n",
+          "example": {
+            "word": "ほん",
+            "reading": "ほん",
+            "zh": "书（词尾拨音）"
+          },
+          "audio": "/audio/kana/h-046.mp3",
+          "stroke": {
+            "codepoints": [
+              "03093"
+            ],
+            "note": "按笔顺图逐笔书写「ん」；这是唯一的拨音，不能单独位于词首，发音时长约一拍。"
+          }
+        },
+        {
+          "id": "h-047",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "が行",
+          "kana": "が",
+          "romaji": "ga",
+          "example": {
+            "word": "がっこう",
+            "reading": "がっこう",
+            "zh": "学校"
+          },
+          "audio": "/audio/kana/h-047.mp3",
+          "stroke": {
+            "codepoints": [
+              "0304c"
+            ],
+            "note": "按笔顺图逐笔书写「が」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-048",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "が行",
+          "kana": "ぎ",
+          "romaji": "gi",
+          "example": {
+            "word": "ぎんこう",
+            "reading": "ぎんこう",
+            "zh": "银行"
+          },
+          "audio": "/audio/kana/h-048.mp3",
+          "stroke": {
+            "codepoints": [
+              "0304e"
+            ],
+            "note": "按笔顺图逐笔书写「ぎ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-049",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "が行",
+          "kana": "ぐ",
+          "romaji": "gu",
+          "example": {
+            "word": "ぐんぐん",
+            "reading": "ぐんぐん",
+            "zh": "飞快地"
+          },
+          "audio": "/audio/kana/h-049.mp3",
+          "stroke": {
+            "codepoints": [
+              "03050"
+            ],
+            "note": "按笔顺图逐笔书写「ぐ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-050",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "が行",
+          "kana": "げ",
+          "romaji": "ge",
+          "example": {
+            "word": "げんき",
+            "reading": "げんき",
+            "zh": "精神"
+          },
+          "audio": "/audio/kana/h-050.mp3",
+          "stroke": {
+            "codepoints": [
+              "03052"
+            ],
+            "note": "按笔顺图逐笔书写「げ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-051",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "が行",
+          "kana": "ご",
+          "romaji": "go",
+          "example": {
+            "word": "ごはん",
+            "reading": "ごはん",
+            "zh": "米饭"
+          },
+          "audio": "/audio/kana/h-051.mp3",
+          "stroke": {
+            "codepoints": [
+              "03054"
+            ],
+            "note": "按笔顺图逐笔书写「ご」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-052",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "ざ行",
+          "kana": "ざ",
+          "romaji": "za",
+          "example": {
+            "word": "ざっし",
+            "reading": "ざっし",
+            "zh": "杂志"
+          },
+          "audio": "/audio/kana/h-052.mp3",
+          "stroke": {
+            "codepoints": [
+              "03056"
+            ],
+            "note": "按笔顺图逐笔书写「ざ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-053",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "ざ行",
+          "kana": "じ",
+          "romaji": "ji",
+          "example": {
+            "word": "じかん",
+            "reading": "じかん",
+            "zh": "时间"
+          },
+          "audio": "/audio/kana/h-053.mp3",
+          "stroke": {
+            "codepoints": [
+              "03058"
+            ],
+            "note": "按笔顺图逐笔书写「じ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-054",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "ざ行",
+          "kana": "ず",
+          "romaji": "zu",
+          "example": {
+            "word": "ずっと",
+            "reading": "ずっと",
+            "zh": "一直"
+          },
+          "audio": "/audio/kana/h-054.mp3",
+          "stroke": {
+            "codepoints": [
+              "0305a"
+            ],
+            "note": "按笔顺图逐笔书写「ず」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-055",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "ざ行",
+          "kana": "ぜ",
+          "romaji": "ze",
+          "example": {
+            "word": "ぜんぶ",
+            "reading": "ぜんぶ",
+            "zh": "全部"
+          },
+          "audio": "/audio/kana/h-055.mp3",
+          "stroke": {
+            "codepoints": [
+              "0305c"
+            ],
+            "note": "按笔顺图逐笔书写「ぜ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-056",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "ざ行",
+          "kana": "ぞ",
+          "romaji": "zo",
+          "example": {
+            "word": "ぞう",
+            "reading": "ぞう",
+            "zh": "大象"
+          },
+          "audio": "/audio/kana/h-056.mp3",
+          "stroke": {
+            "codepoints": [
+              "0305e"
+            ],
+            "note": "按笔顺图逐笔书写「ぞ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-057",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "だ行",
+          "kana": "だ",
+          "romaji": "da",
+          "example": {
+            "word": "だいがく",
+            "reading": "だいがく",
+            "zh": "大学"
+          },
+          "audio": "/audio/kana/h-057.mp3",
+          "stroke": {
+            "codepoints": [
+              "03060"
+            ],
+            "note": "按笔顺图逐笔书写「だ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-058",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "だ行",
+          "kana": "ぢ",
+          "romaji": "ji",
+          "example": {
+            "word": "はなぢ",
+            "reading": "はなぢ",
+            "zh": "鼻血"
+          },
+          "audio": "/audio/kana/h-058.mp3",
+          "stroke": {
+            "codepoints": [
+              "03062"
+            ],
+            "note": "按笔顺图逐笔书写「ぢ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-059",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "だ行",
+          "kana": "づ",
+          "romaji": "zu",
+          "example": {
+            "word": "つづく",
+            "reading": "つづく",
+            "zh": "继续"
+          },
+          "audio": "/audio/kana/h-059.mp3",
+          "stroke": {
+            "codepoints": [
+              "03065"
+            ],
+            "note": "按笔顺图逐笔书写「づ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-060",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "だ行",
+          "kana": "で",
+          "romaji": "de",
+          "example": {
+            "word": "でんしゃ",
+            "reading": "でんしゃ",
+            "zh": "电车"
+          },
+          "audio": "/audio/kana/h-060.mp3",
+          "stroke": {
+            "codepoints": [
+              "03067"
+            ],
+            "note": "按笔顺图逐笔书写「で」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-061",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "だ行",
+          "kana": "ど",
+          "romaji": "do",
+          "example": {
+            "word": "どきどき",
+            "reading": "どきどき",
+            "zh": "心怦怦跳"
+          },
+          "audio": "/audio/kana/h-061.mp3",
+          "stroke": {
+            "codepoints": [
+              "03069"
+            ],
+            "note": "按笔顺图逐笔书写「ど」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-062",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "ば行",
+          "kana": "ば",
+          "romaji": "ba",
+          "example": {
+            "word": "ばら",
+            "reading": "ばら",
+            "zh": "玫瑰"
+          },
+          "audio": "/audio/kana/h-062.mp3",
+          "stroke": {
+            "codepoints": [
+              "03070"
+            ],
+            "note": "按笔顺图逐笔书写「ば」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-063",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "ば行",
+          "kana": "び",
+          "romaji": "bi",
+          "example": {
+            "word": "びょういん",
+            "reading": "びょういん",
+            "zh": "医院"
+          },
+          "audio": "/audio/kana/h-063.mp3",
+          "stroke": {
+            "codepoints": [
+              "03073"
+            ],
+            "note": "按笔顺图逐笔书写「び」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-064",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "ば行",
+          "kana": "ぶ",
+          "romaji": "bu",
+          "example": {
+            "word": "ぶた",
+            "reading": "ぶた",
+            "zh": "猪"
+          },
+          "audio": "/audio/kana/h-064.mp3",
+          "stroke": {
+            "codepoints": [
+              "03076"
+            ],
+            "note": "按笔顺图逐笔书写「ぶ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-065",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "ば行",
+          "kana": "べ",
+          "romaji": "be",
+          "example": {
+            "word": "べんとう",
+            "reading": "べんとう",
+            "zh": "便当"
+          },
+          "audio": "/audio/kana/h-065.mp3",
+          "stroke": {
+            "codepoints": [
+              "03079"
+            ],
+            "note": "按笔顺图逐笔书写「べ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-066",
+          "script": "hiragana",
+          "group": "dakuon",
+          "row": "ば行",
+          "kana": "ぼ",
+          "romaji": "bo",
+          "example": {
+            "word": "ぼうし",
+            "reading": "ぼうし",
+            "zh": "帽子"
+          },
+          "audio": "/audio/kana/h-066.mp3",
+          "stroke": {
+            "codepoints": [
+              "0307c"
+            ],
+            "note": "按笔顺图逐笔书写「ぼ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "h-067",
+          "script": "hiragana",
+          "group": "handakuon",
+          "row": "ぱ行",
+          "kana": "ぱ",
+          "romaji": "pa",
+          "example": {
+            "word": "ぱんだ",
+            "reading": "ぱんだ",
+            "zh": "熊猫"
+          },
+          "audio": "/audio/kana/h-067.mp3",
+          "stroke": {
+            "codepoints": [
+              "03071"
+            ],
+            "note": "按笔顺图逐笔书写「ぱ」；右上角的半浊点「゜」最后添加，注意与浊音区分。"
+          }
+        },
+        {
+          "id": "h-068",
+          "script": "hiragana",
+          "group": "handakuon",
+          "row": "ぱ行",
+          "kana": "ぴ",
+          "romaji": "pi",
+          "example": {
+            "word": "ぴかぴか",
+            "reading": "ぴかぴか",
+            "zh": "闪闪发光"
+          },
+          "audio": "/audio/kana/h-068.mp3",
+          "stroke": {
+            "codepoints": [
+              "03074"
+            ],
+            "note": "按笔顺图逐笔书写「ぴ」；右上角的半浊点「゜」最后添加，注意与浊音区分。"
+          }
+        },
+        {
+          "id": "h-069",
+          "script": "hiragana",
+          "group": "handakuon",
+          "row": "ぱ行",
+          "kana": "ぷ",
+          "romaji": "pu",
+          "example": {
+            "word": "ぷりん",
+            "reading": "ぷりん",
+            "zh": "布丁"
+          },
+          "audio": "/audio/kana/h-069.mp3",
+          "stroke": {
+            "codepoints": [
+              "03077"
+            ],
+            "note": "按笔顺图逐笔书写「ぷ」；右上角的半浊点「゜」最后添加，注意与浊音区分。"
+          }
+        },
+        {
+          "id": "h-070",
+          "script": "hiragana",
+          "group": "handakuon",
+          "row": "ぱ行",
+          "kana": "ぺ",
+          "romaji": "pe",
+          "example": {
+            "word": "ぺらぺら",
+            "reading": "ぺらぺら",
+            "zh": "流利"
+          },
+          "audio": "/audio/kana/h-070.mp3",
+          "stroke": {
+            "codepoints": [
+              "0307a"
+            ],
+            "note": "按笔顺图逐笔书写「ぺ」；右上角的半浊点「゜」最后添加，注意与浊音区分。"
+          }
+        },
+        {
+          "id": "h-071",
+          "script": "hiragana",
+          "group": "handakuon",
+          "row": "ぱ行",
+          "kana": "ぽ",
+          "romaji": "po",
+          "example": {
+            "word": "ぽかぽか",
+            "reading": "ぽかぽか",
+            "zh": "暖洋洋"
+          },
+          "audio": "/audio/kana/h-071.mp3",
+          "stroke": {
+            "codepoints": [
+              "0307d"
+            ],
+            "note": "按笔顺图逐笔书写「ぽ」；右上角的半浊点「゜」最后添加，注意与浊音区分。"
+          }
+        },
+        {
+          "id": "h-072",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "きゃ行",
+          "kana": "きゃ",
+          "romaji": "kya",
+          "example": {
+            "word": "きゃく",
+            "reading": "きゃく",
+            "zh": "客人"
+          },
+          "audio": "/audio/kana/h-072.mp3",
+          "stroke": {
+            "codepoints": [
+              "0304d",
+              "03083"
+            ],
+            "note": "由「き」与较小的「ゃ」组成；小假名写在右下方，约占一格的三分之二，注意与「きや」区分。"
+          }
+        },
+        {
+          "id": "h-073",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "きゅ行",
+          "kana": "きゅ",
+          "romaji": "kyu",
+          "example": {
+            "word": "きゅう",
+            "reading": "きゅう",
+            "zh": "九"
+          },
+          "audio": "/audio/kana/h-073.mp3",
+          "stroke": {
+            "codepoints": [
+              "0304d",
+              "03085"
+            ],
+            "note": "由「き」与较小的「ゅ」组成；小假名写在右下方，约占一格的三分之二，注意与「きゆ」区分。"
+          }
+        },
+        {
+          "id": "h-074",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "きょ行",
+          "kana": "きょ",
+          "romaji": "kyo",
+          "example": {
+            "word": "きょう",
+            "reading": "きょう",
+            "zh": "今天"
+          },
+          "audio": "/audio/kana/h-074.mp3",
+          "stroke": {
+            "codepoints": [
+              "0304d",
+              "03087"
+            ],
+            "note": "由「き」与较小的「ょ」组成；小假名写在右下方，约占一格的三分之二，注意与「きよ」区分。"
+          }
+        },
+        {
+          "id": "h-075",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "しゃ行",
+          "kana": "しゃ",
+          "romaji": "sha",
+          "example": {
+            "word": "しゃしん",
+            "reading": "しゃしん",
+            "zh": "照片"
+          },
+          "audio": "/audio/kana/h-075.mp3",
+          "stroke": {
+            "codepoints": [
+              "03057",
+              "03083"
+            ],
+            "note": "由「し」与较小的「ゃ」组成；小假名写在右下方，约占一格的三分之二，注意与「しや」区分。"
+          }
+        },
+        {
+          "id": "h-076",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "しゅ行",
+          "kana": "しゅ",
+          "romaji": "shu",
+          "example": {
+            "word": "しゅくだい",
+            "reading": "しゅくだい",
+            "zh": "作业"
+          },
+          "audio": "/audio/kana/h-076.mp3",
+          "stroke": {
+            "codepoints": [
+              "03057",
+              "03085"
+            ],
+            "note": "由「し」与较小的「ゅ」组成；小假名写在右下方，约占一格的三分之二，注意与「しゆ」区分。"
+          }
+        },
+        {
+          "id": "h-077",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "しょ行",
+          "kana": "しょ",
+          "romaji": "sho",
+          "example": {
+            "word": "しょくじ",
+            "reading": "しょくじ",
+            "zh": "用餐"
+          },
+          "audio": "/audio/kana/h-077.mp3",
+          "stroke": {
+            "codepoints": [
+              "03057",
+              "03087"
+            ],
+            "note": "由「し」与较小的「ょ」组成；小假名写在右下方，约占一格的三分之二，注意与「しよ」区分。"
+          }
+        },
+        {
+          "id": "h-078",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "ちゃ行",
+          "kana": "ちゃ",
+          "romaji": "cha",
+          "example": {
+            "word": "おちゃ",
+            "reading": "おちゃ",
+            "zh": "茶"
+          },
+          "audio": "/audio/kana/h-078.mp3",
+          "stroke": {
+            "codepoints": [
+              "03061",
+              "03083"
+            ],
+            "note": "由「ち」与较小的「ゃ」组成；小假名写在右下方，约占一格的三分之二，注意与「ちや」区分。"
+          }
+        },
+        {
+          "id": "h-079",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "ちゅ行",
+          "kana": "ちゅ",
+          "romaji": "chu",
+          "example": {
+            "word": "ちゅうごく",
+            "reading": "ちゅうごく",
+            "zh": "中国"
+          },
+          "audio": "/audio/kana/h-079.mp3",
+          "stroke": {
+            "codepoints": [
+              "03061",
+              "03085"
+            ],
+            "note": "由「ち」与较小的「ゅ」组成；小假名写在右下方，约占一格的三分之二，注意与「ちゆ」区分。"
+          }
+        },
+        {
+          "id": "h-080",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "ちょ行",
+          "kana": "ちょ",
+          "romaji": "cho",
+          "example": {
+            "word": "ちょきん",
+            "reading": "ちょきん",
+            "zh": "储蓄"
+          },
+          "audio": "/audio/kana/h-080.mp3",
+          "stroke": {
+            "codepoints": [
+              "03061",
+              "03087"
+            ],
+            "note": "由「ち」与较小的「ょ」组成；小假名写在右下方，约占一格的三分之二，注意与「ちよ」区分。"
+          }
+        },
+        {
+          "id": "h-081",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "にゃ行",
+          "kana": "にゃ",
+          "romaji": "nya",
+          "example": {
+            "word": "にゃんこ",
+            "reading": "にゃんこ",
+            "zh": "猫咪（口语）"
+          },
+          "audio": "/audio/kana/h-081.mp3",
+          "stroke": {
+            "codepoints": [
+              "0306b",
+              "03083"
+            ],
+            "note": "由「に」与较小的「ゃ」组成；小假名写在右下方，约占一格的三分之二，注意与「にや」区分。"
+          }
+        },
+        {
+          "id": "h-082",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "にゅ行",
+          "kana": "にゅ",
+          "romaji": "nyu",
+          "example": {
+            "word": "にゅうがく",
+            "reading": "にゅうがく",
+            "zh": "入学"
+          },
+          "audio": "/audio/kana/h-082.mp3",
+          "stroke": {
+            "codepoints": [
+              "0306b",
+              "03085"
+            ],
+            "note": "由「に」与较小的「ゅ」组成；小假名写在右下方，约占一格的三分之二，注意与「にゆ」区分。"
+          }
+        },
+        {
+          "id": "h-083",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "にょ行",
+          "kana": "にょ",
+          "romaji": "nyo",
+          "example": {
+            "word": "にょろにょろ",
+            "reading": "にょろにょろ",
+            "zh": "蜿蜒地"
+          },
+          "audio": "/audio/kana/h-083.mp3",
+          "stroke": {
+            "codepoints": [
+              "0306b",
+              "03087"
+            ],
+            "note": "由「に」与较小的「ょ」组成；小假名写在右下方，约占一格的三分之二，注意与「によ」区分。"
+          }
+        },
+        {
+          "id": "h-084",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "ひゃ行",
+          "kana": "ひゃ",
+          "romaji": "hya",
+          "example": {
+            "word": "ひゃく",
+            "reading": "ひゃく",
+            "zh": "百"
+          },
+          "audio": "/audio/kana/h-084.mp3",
+          "stroke": {
+            "codepoints": [
+              "03072",
+              "03083"
+            ],
+            "note": "由「ひ」与较小的「ゃ」组成；小假名写在右下方，约占一格的三分之二，注意与「ひや」区分。"
+          }
+        },
+        {
+          "id": "h-085",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "ひゅ行",
+          "kana": "ひゅ",
+          "romaji": "hyu",
+          "example": {
+            "word": "ひゅうひゅう",
+            "reading": "ひゅうひゅう",
+            "zh": "呼呼的风声"
+          },
+          "audio": "/audio/kana/h-085.mp3",
+          "stroke": {
+            "codepoints": [
+              "03072",
+              "03085"
+            ],
+            "note": "由「ひ」与较小的「ゅ」组成；小假名写在右下方，约占一格的三分之二，注意与「ひゆ」区分。"
+          }
+        },
+        {
+          "id": "h-086",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "ひょ行",
+          "kana": "ひょ",
+          "romaji": "hyo",
+          "example": {
+            "word": "ひょうし",
+            "reading": "ひょうし",
+            "zh": "节拍"
+          },
+          "audio": "/audio/kana/h-086.mp3",
+          "stroke": {
+            "codepoints": [
+              "03072",
+              "03087"
+            ],
+            "note": "由「ひ」与较小的「ょ」组成；小假名写在右下方，约占一格的三分之二，注意与「ひよ」区分。"
+          }
+        },
+        {
+          "id": "h-087",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "みゃ行",
+          "kana": "みゃ",
+          "romaji": "mya",
+          "example": {
+            "word": "みゃく",
+            "reading": "みゃく",
+            "zh": "脉搏"
+          },
+          "audio": "/audio/kana/h-087.mp3",
+          "stroke": {
+            "codepoints": [
+              "0307f",
+              "03083"
+            ],
+            "note": "由「み」与较小的「ゃ」组成；小假名写在右下方，约占一格的三分之二，注意与「みや」区分。"
+          }
+        },
+        {
+          "id": "h-088",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "みゅ行",
+          "kana": "みゅ",
+          "romaji": "myu",
+          "example": {
+            "word": "みゅーじっく",
+            "reading": "みゅーじっく",
+            "zh": "音乐（借词）"
+          },
+          "audio": "/audio/kana/h-088.mp3",
+          "stroke": {
+            "codepoints": [
+              "0307f",
+              "03085"
+            ],
+            "note": "由「み」与较小的「ゅ」组成；小假名写在右下方，约占一格的三分之二，注意与「みゆ」区分。"
+          }
+        },
+        {
+          "id": "h-089",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "みょ行",
+          "kana": "みょ",
+          "romaji": "myo",
+          "example": {
+            "word": "みょうじ",
+            "reading": "みょうじ",
+            "zh": "姓氏"
+          },
+          "audio": "/audio/kana/h-089.mp3",
+          "stroke": {
+            "codepoints": [
+              "0307f",
+              "03087"
+            ],
+            "note": "由「み」与较小的「ょ」组成；小假名写在右下方，约占一格的三分之二，注意与「みよ」区分。"
+          }
+        },
+        {
+          "id": "h-090",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "りゃ行",
+          "kana": "りゃ",
+          "romaji": "rya",
+          "example": {
+            "word": "りゃく",
+            "reading": "りゃく",
+            "zh": "简略"
+          },
+          "audio": "/audio/kana/h-090.mp3",
+          "stroke": {
+            "codepoints": [
+              "0308a",
+              "03083"
+            ],
+            "note": "由「り」与较小的「ゃ」组成；小假名写在右下方，约占一格的三分之二，注意与「りや」区分。"
+          }
+        },
+        {
+          "id": "h-091",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "りゅ行",
+          "kana": "りゅ",
+          "romaji": "ryu",
+          "example": {
+            "word": "りゅう",
+            "reading": "りゅう",
+            "zh": "龙"
+          },
+          "audio": "/audio/kana/h-091.mp3",
+          "stroke": {
+            "codepoints": [
+              "0308a",
+              "03085"
+            ],
+            "note": "由「り」与较小的「ゅ」组成；小假名写在右下方，约占一格的三分之二，注意与「りゆ」区分。"
+          }
+        },
+        {
+          "id": "h-092",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "りょ行",
+          "kana": "りょ",
+          "romaji": "ryo",
+          "example": {
+            "word": "りょこう",
+            "reading": "りょこう",
+            "zh": "旅行"
+          },
+          "audio": "/audio/kana/h-092.mp3",
+          "stroke": {
+            "codepoints": [
+              "0308a",
+              "03087"
+            ],
+            "note": "由「り」与较小的「ょ」组成；小假名写在右下方，约占一格的三分之二，注意与「りよ」区分。"
+          }
+        },
+        {
+          "id": "h-093",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "ぎゃ行",
+          "kana": "ぎゃ",
+          "romaji": "gya",
+          "example": {
+            "word": "ぎゃく",
+            "reading": "ぎゃく",
+            "zh": "相反"
+          },
+          "audio": "/audio/kana/h-093.mp3",
+          "stroke": {
+            "codepoints": [
+              "0304e",
+              "03083"
+            ],
+            "note": "由「ぎ」与较小的「ゃ」组成；小假名写在右下方，约占一格的三分之二，注意与「ぎや」区分。"
+          }
+        },
+        {
+          "id": "h-094",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "ぎゅ行",
+          "kana": "ぎゅ",
+          "romaji": "gyu",
+          "example": {
+            "word": "ぎゅうにゅう",
+            "reading": "ぎゅうにゅう",
+            "zh": "牛奶"
+          },
+          "audio": "/audio/kana/h-094.mp3",
+          "stroke": {
+            "codepoints": [
+              "0304e",
+              "03085"
+            ],
+            "note": "由「ぎ」与较小的「ゅ」组成；小假名写在右下方，约占一格的三分之二，注意与「ぎゆ」区分。"
+          }
+        },
+        {
+          "id": "h-095",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "ぎょ行",
+          "kana": "ぎょ",
+          "romaji": "gyo",
+          "example": {
+            "word": "ぎょせん",
+            "reading": "ぎょせん",
+            "zh": "渔船"
+          },
+          "audio": "/audio/kana/h-095.mp3",
+          "stroke": {
+            "codepoints": [
+              "0304e",
+              "03087"
+            ],
+            "note": "由「ぎ」与较小的「ょ」组成；小假名写在右下方，约占一格的三分之二，注意与「ぎよ」区分。"
+          }
+        },
+        {
+          "id": "h-096",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "じゃ行",
+          "kana": "じゃ",
+          "romaji": "ja",
+          "example": {
+            "word": "じゃま",
+            "reading": "じゃま",
+            "zh": "妨碍"
+          },
+          "audio": "/audio/kana/h-096.mp3",
+          "stroke": {
+            "codepoints": [
+              "03058",
+              "03083"
+            ],
+            "note": "由「じ」与较小的「ゃ」组成；小假名写在右下方，约占一格的三分之二，注意与「じや」区分。"
+          }
+        },
+        {
+          "id": "h-097",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "じゅ行",
+          "kana": "じゅ",
+          "romaji": "ju",
+          "example": {
+            "word": "じゅぎょう",
+            "reading": "じゅぎょう",
+            "zh": "上课"
+          },
+          "audio": "/audio/kana/h-097.mp3",
+          "stroke": {
+            "codepoints": [
+              "03058",
+              "03085"
+            ],
+            "note": "由「じ」与较小的「ゅ」组成；小假名写在右下方，约占一格的三分之二，注意与「じゆ」区分。"
+          }
+        },
+        {
+          "id": "h-098",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "じょ行",
+          "kana": "じょ",
+          "romaji": "jo",
+          "example": {
+            "word": "じょせい",
+            "reading": "じょせい",
+            "zh": "女性"
+          },
+          "audio": "/audio/kana/h-098.mp3",
+          "stroke": {
+            "codepoints": [
+              "03058",
+              "03087"
+            ],
+            "note": "由「じ」与较小的「ょ」组成；小假名写在右下方，约占一格的三分之二，注意与「じよ」区分。"
+          }
+        },
+        {
+          "id": "h-099",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "びゃ行",
+          "kana": "びゃ",
+          "romaji": "bya",
+          "example": {
+            "word": "さんびゃく",
+            "reading": "さんびゃく",
+            "zh": "三百"
+          },
+          "audio": "/audio/kana/h-099.mp3",
+          "stroke": {
+            "codepoints": [
+              "03073",
+              "03083"
+            ],
+            "note": "由「び」与较小的「ゃ」组成；小假名写在右下方，约占一格的三分之二，注意与「びや」区分。"
+          }
+        },
+        {
+          "id": "h-100",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "びゅ行",
+          "kana": "びゅ",
+          "romaji": "byu",
+          "example": {
+            "word": "びゅっふぇ",
+            "reading": "びゅっふぇ",
+            "zh": "自助餐（借词）"
+          },
+          "audio": "/audio/kana/h-100.mp3",
+          "stroke": {
+            "codepoints": [
+              "03073",
+              "03085"
+            ],
+            "note": "由「び」与较小的「ゅ」组成；小假名写在右下方，约占一格的三分之二，注意与「びゆ」区分。"
+          }
+        },
+        {
+          "id": "h-101",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "びょ行",
+          "kana": "びょ",
+          "romaji": "byo",
+          "example": {
+            "word": "びょういん",
+            "reading": "びょういん",
+            "zh": "医院"
+          },
+          "audio": "/audio/kana/h-101.mp3",
+          "stroke": {
+            "codepoints": [
+              "03073",
+              "03087"
+            ],
+            "note": "由「び」与较小的「ょ」组成；小假名写在右下方，约占一格的三分之二，注意与「びよ」区分。"
+          }
+        },
+        {
+          "id": "h-102",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "ぴゃ行",
+          "kana": "ぴゃ",
+          "romaji": "pya",
+          "example": {
+            "word": "さんぴゃく",
+            "reading": "さんぴゃく",
+            "zh": "三百（强调表记）"
+          },
+          "audio": "/audio/kana/h-102.mp3",
+          "stroke": {
+            "codepoints": [
+              "03074",
+              "03083"
+            ],
+            "note": "由「ぴ」与较小的「ゃ」组成；小假名写在右下方，约占一格的三分之二，注意与「ぴや」区分。"
+          }
+        },
+        {
+          "id": "h-103",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "ぴゅ行",
+          "kana": "ぴゅ",
+          "romaji": "pyu",
+          "example": {
+            "word": "ぴゅあ",
+            "reading": "ぴゅあ",
+            "zh": "纯净（借词）"
+          },
+          "audio": "/audio/kana/h-103.mp3",
+          "stroke": {
+            "codepoints": [
+              "03074",
+              "03085"
+            ],
+            "note": "由「ぴ」与较小的「ゅ」组成；小假名写在右下方，约占一格的三分之二，注意与「ぴゆ」区分。"
+          }
+        },
+        {
+          "id": "h-104",
+          "script": "hiragana",
+          "group": "yoon",
+          "row": "ぴょ行",
+          "kana": "ぴょ",
+          "romaji": "pyo",
+          "example": {
+            "word": "ぴょんぴょん",
+            "reading": "ぴょんぴょん",
+            "zh": "蹦蹦跳跳"
+          },
+          "audio": "/audio/kana/h-104.mp3",
+          "stroke": {
+            "codepoints": [
+              "03074",
+              "03087"
+            ],
+            "note": "由「ぴ」与较小的「ょ」组成；小假名写在右下方，约占一格的三分之二，注意与「ぴよ」区分。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "katakana",
+      "name": "片假名",
+      "items": [
+        {
+          "id": "k-001",
+          "script": "katakana",
+          "group": "seion",
+          "row": "あ行",
+          "kana": "ア",
+          "romaji": "a",
+          "example": {
+            "word": "アイス",
+            "reading": "アイス",
+            "zh": "冰淇淋"
+          },
+          "audio": "/audio/kana/k-001.mp3",
+          "stroke": {
+            "codepoints": [
+              "030a2"
+            ],
+            "note": "按笔顺图逐笔书写「ア」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-002",
+          "script": "katakana",
+          "group": "seion",
+          "row": "あ行",
+          "kana": "イ",
+          "romaji": "i",
+          "example": {
+            "word": "イタリア",
+            "reading": "イタリア",
+            "zh": "意大利"
+          },
+          "audio": "/audio/kana/k-002.mp3",
+          "stroke": {
+            "codepoints": [
+              "030a4"
+            ],
+            "note": "按笔顺图逐笔书写「イ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-003",
+          "script": "katakana",
+          "group": "seion",
+          "row": "あ行",
+          "kana": "ウ",
+          "romaji": "u",
+          "example": {
+            "word": "ウール",
+            "reading": "ウール",
+            "zh": "羊毛"
+          },
+          "audio": "/audio/kana/k-003.mp3",
+          "stroke": {
+            "codepoints": [
+              "030a6"
+            ],
+            "note": "按笔顺图逐笔书写「ウ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-004",
+          "script": "katakana",
+          "group": "seion",
+          "row": "あ行",
+          "kana": "エ",
+          "romaji": "e",
+          "example": {
+            "word": "エレベーター",
+            "reading": "エレベーター",
+            "zh": "电梯"
+          },
+          "audio": "/audio/kana/k-004.mp3",
+          "stroke": {
+            "codepoints": [
+              "030a8"
+            ],
+            "note": "按笔顺图逐笔书写「エ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-005",
+          "script": "katakana",
+          "group": "seion",
+          "row": "あ行",
+          "kana": "オ",
+          "romaji": "o",
+          "example": {
+            "word": "オレンジ",
+            "reading": "オレンジ",
+            "zh": "橙子"
+          },
+          "audio": "/audio/kana/k-005.mp3",
+          "stroke": {
+            "codepoints": [
+              "030aa"
+            ],
+            "note": "按笔顺图逐笔书写「オ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-006",
+          "script": "katakana",
+          "group": "seion",
+          "row": "か行",
+          "kana": "カ",
+          "romaji": "ka",
+          "example": {
+            "word": "カメラ",
+            "reading": "カメラ",
+            "zh": "相机"
+          },
+          "audio": "/audio/kana/k-006.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ab"
+            ],
+            "note": "按笔顺图逐笔书写「カ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-007",
+          "script": "katakana",
+          "group": "seion",
+          "row": "か行",
+          "kana": "キ",
+          "romaji": "ki",
+          "example": {
+            "word": "キロ",
+            "reading": "キロ",
+            "zh": "公里"
+          },
+          "audio": "/audio/kana/k-007.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ad"
+            ],
+            "note": "按笔顺图逐笔书写「キ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-008",
+          "script": "katakana",
+          "group": "seion",
+          "row": "か行",
+          "kana": "ク",
+          "romaji": "ku",
+          "example": {
+            "word": "クラス",
+            "reading": "クラス",
+            "zh": "班级"
+          },
+          "audio": "/audio/kana/k-008.mp3",
+          "stroke": {
+            "codepoints": [
+              "030af"
+            ],
+            "note": "按笔顺图逐笔书写「ク」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-009",
+          "script": "katakana",
+          "group": "seion",
+          "row": "か行",
+          "kana": "ケ",
+          "romaji": "ke",
+          "example": {
+            "word": "ケーキ",
+            "reading": "ケーキ",
+            "zh": "蛋糕"
+          },
+          "audio": "/audio/kana/k-009.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b1"
+            ],
+            "note": "按笔顺图逐笔书写「ケ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-010",
+          "script": "katakana",
+          "group": "seion",
+          "row": "か行",
+          "kana": "コ",
+          "romaji": "ko",
+          "example": {
+            "word": "コート",
+            "reading": "コート",
+            "zh": "大衣"
+          },
+          "audio": "/audio/kana/k-010.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b3"
+            ],
+            "note": "按笔顺图逐笔书写「コ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-011",
+          "script": "katakana",
+          "group": "seion",
+          "row": "さ行",
+          "kana": "サ",
+          "romaji": "sa",
+          "example": {
+            "word": "サラダ",
+            "reading": "サラダ",
+            "zh": "沙拉"
+          },
+          "audio": "/audio/kana/k-011.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b5"
+            ],
+            "note": "按笔顺图逐笔书写「サ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-012",
+          "script": "katakana",
+          "group": "seion",
+          "row": "さ行",
+          "kana": "シ",
+          "romaji": "shi",
+          "example": {
+            "word": "シャツ",
+            "reading": "シャツ",
+            "zh": "衬衫"
+          },
+          "audio": "/audio/kana/k-012.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b7"
+            ],
+            "note": "按笔顺图逐笔书写「シ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-013",
+          "script": "katakana",
+          "group": "seion",
+          "row": "さ行",
+          "kana": "ス",
+          "romaji": "su",
+          "example": {
+            "word": "スープ",
+            "reading": "スープ",
+            "zh": "汤"
+          },
+          "audio": "/audio/kana/k-013.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b9"
+            ],
+            "note": "按笔顺图逐笔书写「ス」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-014",
+          "script": "katakana",
+          "group": "seion",
+          "row": "さ行",
+          "kana": "セ",
+          "romaji": "se",
+          "example": {
+            "word": "セーター",
+            "reading": "セーター",
+            "zh": "毛衣"
+          },
+          "audio": "/audio/kana/k-014.mp3",
+          "stroke": {
+            "codepoints": [
+              "030bb"
+            ],
+            "note": "按笔顺图逐笔书写「セ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-015",
+          "script": "katakana",
+          "group": "seion",
+          "row": "さ行",
+          "kana": "ソ",
+          "romaji": "so",
+          "example": {
+            "word": "ソファ",
+            "reading": "ソファ",
+            "zh": "沙发"
+          },
+          "audio": "/audio/kana/k-015.mp3",
+          "stroke": {
+            "codepoints": [
+              "030bd"
+            ],
+            "note": "按笔顺图逐笔书写「ソ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-016",
+          "script": "katakana",
+          "group": "seion",
+          "row": "た行",
+          "kana": "タ",
+          "romaji": "ta",
+          "example": {
+            "word": "タクシー",
+            "reading": "タクシー",
+            "zh": "出租车"
+          },
+          "audio": "/audio/kana/k-016.mp3",
+          "stroke": {
+            "codepoints": [
+              "030bf"
+            ],
+            "note": "按笔顺图逐笔书写「タ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-017",
+          "script": "katakana",
+          "group": "seion",
+          "row": "た行",
+          "kana": "チ",
+          "romaji": "chi",
+          "example": {
+            "word": "チーム",
+            "reading": "チーム",
+            "zh": "团队"
+          },
+          "audio": "/audio/kana/k-017.mp3",
+          "stroke": {
+            "codepoints": [
+              "030c1"
+            ],
+            "note": "按笔顺图逐笔书写「チ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-018",
+          "script": "katakana",
+          "group": "seion",
+          "row": "た行",
+          "kana": "ツ",
+          "romaji": "tsu",
+          "example": {
+            "word": "ツアー",
+            "reading": "ツアー",
+            "zh": "旅行团"
+          },
+          "audio": "/audio/kana/k-018.mp3",
+          "stroke": {
+            "codepoints": [
+              "030c4"
+            ],
+            "note": "按笔顺图逐笔书写「ツ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-019",
+          "script": "katakana",
+          "group": "seion",
+          "row": "た行",
+          "kana": "テ",
+          "romaji": "te",
+          "example": {
+            "word": "テレビ",
+            "reading": "テレビ",
+            "zh": "电视"
+          },
+          "audio": "/audio/kana/k-019.mp3",
+          "stroke": {
+            "codepoints": [
+              "030c6"
+            ],
+            "note": "按笔顺图逐笔书写「テ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-020",
+          "script": "katakana",
+          "group": "seion",
+          "row": "た行",
+          "kana": "ト",
+          "romaji": "to",
+          "example": {
+            "word": "トイレ",
+            "reading": "トイレ",
+            "zh": "厕所"
+          },
+          "audio": "/audio/kana/k-020.mp3",
+          "stroke": {
+            "codepoints": [
+              "030c8"
+            ],
+            "note": "按笔顺图逐笔书写「ト」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-021",
+          "script": "katakana",
+          "group": "seion",
+          "row": "な行",
+          "kana": "ナ",
+          "romaji": "na",
+          "example": {
+            "word": "ナイフ",
+            "reading": "ナイフ",
+            "zh": "刀"
+          },
+          "audio": "/audio/kana/k-021.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ca"
+            ],
+            "note": "按笔顺图逐笔书写「ナ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-022",
+          "script": "katakana",
+          "group": "seion",
+          "row": "な行",
+          "kana": "ニ",
+          "romaji": "ni",
+          "example": {
+            "word": "ニュース",
+            "reading": "ニュース",
+            "zh": "新闻"
+          },
+          "audio": "/audio/kana/k-022.mp3",
+          "stroke": {
+            "codepoints": [
+              "030cb"
+            ],
+            "note": "按笔顺图逐笔书写「ニ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-023",
+          "script": "katakana",
+          "group": "seion",
+          "row": "な行",
+          "kana": "ヌ",
+          "romaji": "nu",
+          "example": {
+            "word": "ヌードル",
+            "reading": "ヌードル",
+            "zh": "面条"
+          },
+          "audio": "/audio/kana/k-023.mp3",
+          "stroke": {
+            "codepoints": [
+              "030cc"
+            ],
+            "note": "按笔顺图逐笔书写「ヌ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-024",
+          "script": "katakana",
+          "group": "seion",
+          "row": "な行",
+          "kana": "ネ",
+          "romaji": "ne",
+          "example": {
+            "word": "ネクタイ",
+            "reading": "ネクタイ",
+            "zh": "领带"
+          },
+          "audio": "/audio/kana/k-024.mp3",
+          "stroke": {
+            "codepoints": [
+              "030cd"
+            ],
+            "note": "按笔顺图逐笔书写「ネ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-025",
+          "script": "katakana",
+          "group": "seion",
+          "row": "な行",
+          "kana": "ノ",
+          "romaji": "no",
+          "example": {
+            "word": "ノート",
+            "reading": "ノート",
+            "zh": "笔记本"
+          },
+          "audio": "/audio/kana/k-025.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ce"
+            ],
+            "note": "按笔顺图逐笔书写「ノ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-026",
+          "script": "katakana",
+          "group": "seion",
+          "row": "は行",
+          "kana": "ハ",
+          "romaji": "ha",
+          "example": {
+            "word": "ハンバーガー",
+            "reading": "ハンバーガー",
+            "zh": "汉堡包"
+          },
+          "audio": "/audio/kana/k-026.mp3",
+          "stroke": {
+            "codepoints": [
+              "030cf"
+            ],
+            "note": "按笔顺图逐笔书写「ハ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-027",
+          "script": "katakana",
+          "group": "seion",
+          "row": "は行",
+          "kana": "ヒ",
+          "romaji": "hi",
+          "example": {
+            "word": "ヒーター",
+            "reading": "ヒーター",
+            "zh": "暖气"
+          },
+          "audio": "/audio/kana/k-027.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d2"
+            ],
+            "note": "按笔顺图逐笔书写「ヒ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-028",
+          "script": "katakana",
+          "group": "seion",
+          "row": "は行",
+          "kana": "フ",
+          "romaji": "fu",
+          "example": {
+            "word": "フォーク",
+            "reading": "フォーク",
+            "zh": "叉子"
+          },
+          "audio": "/audio/kana/k-028.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d5"
+            ],
+            "note": "按笔顺图逐笔书写「フ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-029",
+          "script": "katakana",
+          "group": "seion",
+          "row": "は行",
+          "kana": "ヘ",
+          "romaji": "he",
+          "example": {
+            "word": "ヘリコプター",
+            "reading": "ヘリコプター",
+            "zh": "直升机"
+          },
+          "audio": "/audio/kana/k-029.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d8"
+            ],
+            "note": "按笔顺图逐笔书写「ヘ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-030",
+          "script": "katakana",
+          "group": "seion",
+          "row": "は行",
+          "kana": "ホ",
+          "romaji": "ho",
+          "example": {
+            "word": "ホテル",
+            "reading": "ホテル",
+            "zh": "酒店"
+          },
+          "audio": "/audio/kana/k-030.mp3",
+          "stroke": {
+            "codepoints": [
+              "030db"
+            ],
+            "note": "按笔顺图逐笔书写「ホ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-031",
+          "script": "katakana",
+          "group": "seion",
+          "row": "ま行",
+          "kana": "マ",
+          "romaji": "ma",
+          "example": {
+            "word": "マンション",
+            "reading": "マンション",
+            "zh": "公寓"
+          },
+          "audio": "/audio/kana/k-031.mp3",
+          "stroke": {
+            "codepoints": [
+              "030de"
+            ],
+            "note": "按笔顺图逐笔书写「マ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-032",
+          "script": "katakana",
+          "group": "seion",
+          "row": "ま行",
+          "kana": "ミ",
+          "romaji": "mi",
+          "example": {
+            "word": "ミルク",
+            "reading": "ミルク",
+            "zh": "牛奶"
+          },
+          "audio": "/audio/kana/k-032.mp3",
+          "stroke": {
+            "codepoints": [
+              "030df"
+            ],
+            "note": "按笔顺图逐笔书写「ミ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-033",
+          "script": "katakana",
+          "group": "seion",
+          "row": "ま行",
+          "kana": "ム",
+          "romaji": "mu",
+          "example": {
+            "word": "ムービー",
+            "reading": "ムービー",
+            "zh": "电影"
+          },
+          "audio": "/audio/kana/k-033.mp3",
+          "stroke": {
+            "codepoints": [
+              "030e0"
+            ],
+            "note": "按笔顺图逐笔书写「ム」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-034",
+          "script": "katakana",
+          "group": "seion",
+          "row": "ま行",
+          "kana": "メ",
+          "romaji": "me",
+          "example": {
+            "word": "メニュー",
+            "reading": "メニュー",
+            "zh": "菜单"
+          },
+          "audio": "/audio/kana/k-034.mp3",
+          "stroke": {
+            "codepoints": [
+              "030e1"
+            ],
+            "note": "按笔顺图逐笔书写「メ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-035",
+          "script": "katakana",
+          "group": "seion",
+          "row": "ま行",
+          "kana": "モ",
+          "romaji": "mo",
+          "example": {
+            "word": "モデル",
+            "reading": "モデル",
+            "zh": "模特"
+          },
+          "audio": "/audio/kana/k-035.mp3",
+          "stroke": {
+            "codepoints": [
+              "030e2"
+            ],
+            "note": "按笔顺图逐笔书写「モ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-036",
+          "script": "katakana",
+          "group": "seion",
+          "row": "や行",
+          "kana": "ヤ",
+          "romaji": "ya",
+          "example": {
+            "word": "ヤード",
+            "reading": "ヤード",
+            "zh": "码"
+          },
+          "audio": "/audio/kana/k-036.mp3",
+          "stroke": {
+            "codepoints": [
+              "030e4"
+            ],
+            "note": "按笔顺图逐笔书写「ヤ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-037",
+          "script": "katakana",
+          "group": "seion",
+          "row": "や行",
+          "kana": "ユ",
+          "romaji": "yu",
+          "example": {
+            "word": "ユーモア",
+            "reading": "ユーモア",
+            "zh": "幽默"
+          },
+          "audio": "/audio/kana/k-037.mp3",
+          "stroke": {
+            "codepoints": [
+              "030e6"
+            ],
+            "note": "按笔顺图逐笔书写「ユ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-038",
+          "script": "katakana",
+          "group": "seion",
+          "row": "や行",
+          "kana": "ヨ",
+          "romaji": "yo",
+          "example": {
+            "word": "ヨーグルト",
+            "reading": "ヨーグルト",
+            "zh": "酸奶"
+          },
+          "audio": "/audio/kana/k-038.mp3",
+          "stroke": {
+            "codepoints": [
+              "030e8"
+            ],
+            "note": "按笔顺图逐笔书写「ヨ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-039",
+          "script": "katakana",
+          "group": "seion",
+          "row": "ら行",
+          "kana": "ラ",
+          "romaji": "ra",
+          "example": {
+            "word": "ラジオ",
+            "reading": "ラジオ",
+            "zh": "收音机"
+          },
+          "audio": "/audio/kana/k-039.mp3",
+          "stroke": {
+            "codepoints": [
+              "030e9"
+            ],
+            "note": "按笔顺图逐笔书写「ラ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-040",
+          "script": "katakana",
+          "group": "seion",
+          "row": "ら行",
+          "kana": "リ",
+          "romaji": "ri",
+          "example": {
+            "word": "リスト",
+            "reading": "リスト",
+            "zh": "名单"
+          },
+          "audio": "/audio/kana/k-040.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ea"
+            ],
+            "note": "按笔顺图逐笔书写「リ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-041",
+          "script": "katakana",
+          "group": "seion",
+          "row": "ら行",
+          "kana": "ル",
+          "romaji": "ru",
+          "example": {
+            "word": "ルール",
+            "reading": "ルール",
+            "zh": "规则"
+          },
+          "audio": "/audio/kana/k-041.mp3",
+          "stroke": {
+            "codepoints": [
+              "030eb"
+            ],
+            "note": "按笔顺图逐笔书写「ル」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-042",
+          "script": "katakana",
+          "group": "seion",
+          "row": "ら行",
+          "kana": "レ",
+          "romaji": "re",
+          "example": {
+            "word": "レストラン",
+            "reading": "レストラン",
+            "zh": "餐厅"
+          },
+          "audio": "/audio/kana/k-042.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ec"
+            ],
+            "note": "按笔顺图逐笔书写「レ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-043",
+          "script": "katakana",
+          "group": "seion",
+          "row": "ら行",
+          "kana": "ロ",
+          "romaji": "ro",
+          "example": {
+            "word": "ロボット",
+            "reading": "ロボット",
+            "zh": "机器人"
+          },
+          "audio": "/audio/kana/k-043.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ed"
+            ],
+            "note": "按笔顺图逐笔书写「ロ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-044",
+          "script": "katakana",
+          "group": "seion",
+          "row": "わ行",
+          "kana": "ワ",
+          "romaji": "wa",
+          "example": {
+            "word": "ワイン",
+            "reading": "ワイン",
+            "zh": "葡萄酒"
+          },
+          "audio": "/audio/kana/k-044.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ef"
+            ],
+            "note": "按笔顺图逐笔书写「ワ」，注意起笔位置、弧度与收笔方向，并在四线格中保持大小均衡。"
+          }
+        },
+        {
+          "id": "k-045",
+          "script": "katakana",
+          "group": "seion",
+          "row": "わ行",
+          "kana": "ヲ",
+          "romaji": "wo",
+          "example": {
+            "word": "ヲタク",
+            "reading": "おたく",
+            "zh": "御宅族（「ヲ」的罕见表记）"
+          },
+          "audio": "/audio/kana/k-045.mp3",
+          "stroke": {
+            "codepoints": [
+              "030f2"
+            ],
+            "note": "按笔顺图逐笔书写「ヲ」；现代日语中主要用作助词，读音与「お／オ」相同。"
+          }
+        },
+        {
+          "id": "k-046",
+          "script": "katakana",
+          "group": "seion",
+          "row": "ん",
+          "kana": "ン",
+          "romaji": "n",
+          "example": {
+            "word": "パン",
+            "reading": "パン",
+            "zh": "面包（词尾拨音）"
+          },
+          "audio": "/audio/kana/k-046.mp3",
+          "stroke": {
+            "codepoints": [
+              "030f3"
+            ],
+            "note": "按笔顺图逐笔书写「ン」；这是唯一的拨音，不能单独位于词首，发音时长约一拍。"
+          }
+        },
+        {
+          "id": "k-047",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "が行",
+          "kana": "ガ",
+          "romaji": "ga",
+          "example": {
+            "word": "ガス",
+            "reading": "ガス",
+            "zh": "燃气"
+          },
+          "audio": "/audio/kana/k-047.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ac"
+            ],
+            "note": "按笔顺图逐笔书写「ガ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-048",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "が行",
+          "kana": "ギ",
+          "romaji": "gi",
+          "example": {
+            "word": "ギター",
+            "reading": "ギター",
+            "zh": "吉他"
+          },
+          "audio": "/audio/kana/k-048.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ae"
+            ],
+            "note": "按笔顺图逐笔书写「ギ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-049",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "が行",
+          "kana": "グ",
+          "romaji": "gu",
+          "example": {
+            "word": "グッズ",
+            "reading": "グッズ",
+            "zh": "周边商品"
+          },
+          "audio": "/audio/kana/k-049.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b0"
+            ],
+            "note": "按笔顺图逐笔书写「グ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-050",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "が行",
+          "kana": "ゲ",
+          "romaji": "ge",
+          "example": {
+            "word": "ゲーム",
+            "reading": "ゲーム",
+            "zh": "游戏"
+          },
+          "audio": "/audio/kana/k-050.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b2"
+            ],
+            "note": "按笔顺图逐笔书写「ゲ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-051",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "が行",
+          "kana": "ゴ",
+          "romaji": "go",
+          "example": {
+            "word": "ゴール",
+            "reading": "ゴール",
+            "zh": "终点"
+          },
+          "audio": "/audio/kana/k-051.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b4"
+            ],
+            "note": "按笔顺图逐笔书写「ゴ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-052",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "ざ行",
+          "kana": "ザ",
+          "romaji": "za",
+          "example": {
+            "word": "ザック",
+            "reading": "ザック",
+            "zh": "背包"
+          },
+          "audio": "/audio/kana/k-052.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b6"
+            ],
+            "note": "按笔顺图逐笔书写「ザ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-053",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "ざ行",
+          "kana": "ジ",
+          "romaji": "ji",
+          "example": {
+            "word": "ジム",
+            "reading": "ジム",
+            "zh": "健身房"
+          },
+          "audio": "/audio/kana/k-053.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b8"
+            ],
+            "note": "按笔顺图逐笔书写「ジ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-054",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "ざ行",
+          "kana": "ズ",
+          "romaji": "zu",
+          "example": {
+            "word": "ズボン",
+            "reading": "ズボン",
+            "zh": "裤子"
+          },
+          "audio": "/audio/kana/k-054.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ba"
+            ],
+            "note": "按笔顺图逐笔书写「ズ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-055",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "ざ行",
+          "kana": "ゼ",
+          "romaji": "ze",
+          "example": {
+            "word": "ゼロ",
+            "reading": "ゼロ",
+            "zh": "零"
+          },
+          "audio": "/audio/kana/k-055.mp3",
+          "stroke": {
+            "codepoints": [
+              "030bc"
+            ],
+            "note": "按笔顺图逐笔书写「ゼ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-056",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "ざ行",
+          "kana": "ゾ",
+          "romaji": "zo",
+          "example": {
+            "word": "ゾーン",
+            "reading": "ゾーン",
+            "zh": "区域"
+          },
+          "audio": "/audio/kana/k-056.mp3",
+          "stroke": {
+            "codepoints": [
+              "030be"
+            ],
+            "note": "按笔顺图逐笔书写「ゾ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-057",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "だ行",
+          "kana": "ダ",
+          "romaji": "da",
+          "example": {
+            "word": "ダンス",
+            "reading": "ダンス",
+            "zh": "舞蹈"
+          },
+          "audio": "/audio/kana/k-057.mp3",
+          "stroke": {
+            "codepoints": [
+              "030c0"
+            ],
+            "note": "按笔顺图逐笔书写「ダ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-058",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "だ行",
+          "kana": "ヂ",
+          "romaji": "ji",
+          "example": {
+            "word": "ハナヂ",
+            "reading": "はなぢ",
+            "zh": "鼻血（「ヂ」的表记例）"
+          },
+          "audio": "/audio/kana/k-058.mp3",
+          "stroke": {
+            "codepoints": [
+              "030c2"
+            ],
+            "note": "按笔顺图逐笔书写「ヂ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-059",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "だ行",
+          "kana": "ヅ",
+          "romaji": "zu",
+          "example": {
+            "word": "ツヅク",
+            "reading": "つづく",
+            "zh": "继续（「ヅ」的表记例）"
+          },
+          "audio": "/audio/kana/k-059.mp3",
+          "stroke": {
+            "codepoints": [
+              "030c5"
+            ],
+            "note": "按笔顺图逐笔书写「ヅ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-060",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "だ行",
+          "kana": "デ",
+          "romaji": "de",
+          "example": {
+            "word": "デザイン",
+            "reading": "デザイン",
+            "zh": "设计"
+          },
+          "audio": "/audio/kana/k-060.mp3",
+          "stroke": {
+            "codepoints": [
+              "030c7"
+            ],
+            "note": "按笔顺图逐笔书写「デ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-061",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "だ行",
+          "kana": "ド",
+          "romaji": "do",
+          "example": {
+            "word": "ドア",
+            "reading": "ドア",
+            "zh": "门"
+          },
+          "audio": "/audio/kana/k-061.mp3",
+          "stroke": {
+            "codepoints": [
+              "030c9"
+            ],
+            "note": "按笔顺图逐笔书写「ド」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-062",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "ば行",
+          "kana": "バ",
+          "romaji": "ba",
+          "example": {
+            "word": "バス",
+            "reading": "バス",
+            "zh": "公交车"
+          },
+          "audio": "/audio/kana/k-062.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d0"
+            ],
+            "note": "按笔顺图逐笔书写「バ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-063",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "ば行",
+          "kana": "ビ",
+          "romaji": "bi",
+          "example": {
+            "word": "ビル",
+            "reading": "ビル",
+            "zh": "大楼"
+          },
+          "audio": "/audio/kana/k-063.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d3"
+            ],
+            "note": "按笔顺图逐笔书写「ビ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-064",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "ば行",
+          "kana": "ブ",
+          "romaji": "bu",
+          "example": {
+            "word": "ブック",
+            "reading": "ブック",
+            "zh": "书"
+          },
+          "audio": "/audio/kana/k-064.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d6"
+            ],
+            "note": "按笔顺图逐笔书写「ブ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-065",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "ば行",
+          "kana": "ベ",
+          "romaji": "be",
+          "example": {
+            "word": "ベル",
+            "reading": "ベル",
+            "zh": "铃"
+          },
+          "audio": "/audio/kana/k-065.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d9"
+            ],
+            "note": "按笔顺图逐笔书写「ベ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-066",
+          "script": "katakana",
+          "group": "dakuon",
+          "row": "ば行",
+          "kana": "ボ",
+          "romaji": "bo",
+          "example": {
+            "word": "ボール",
+            "reading": "ボール",
+            "zh": "球"
+          },
+          "audio": "/audio/kana/k-066.mp3",
+          "stroke": {
+            "codepoints": [
+              "030dc"
+            ],
+            "note": "按笔顺图逐笔书写「ボ」；右上角的浊点「゛」最后添加，注意与清音区分。"
+          }
+        },
+        {
+          "id": "k-067",
+          "script": "katakana",
+          "group": "handakuon",
+          "row": "ぱ行",
+          "kana": "パ",
+          "romaji": "pa",
+          "example": {
+            "word": "パン",
+            "reading": "パン",
+            "zh": "面包"
+          },
+          "audio": "/audio/kana/k-067.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d1"
+            ],
+            "note": "按笔顺图逐笔书写「パ」；右上角的半浊点「゜」最后添加，注意与浊音区分。"
+          }
+        },
+        {
+          "id": "k-068",
+          "script": "katakana",
+          "group": "handakuon",
+          "row": "ぱ行",
+          "kana": "ピ",
+          "romaji": "pi",
+          "example": {
+            "word": "ピアノ",
+            "reading": "ピアノ",
+            "zh": "钢琴"
+          },
+          "audio": "/audio/kana/k-068.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d4"
+            ],
+            "note": "按笔顺图逐笔书写「ピ」；右上角的半浊点「゜」最后添加，注意与浊音区分。"
+          }
+        },
+        {
+          "id": "k-069",
+          "script": "katakana",
+          "group": "handakuon",
+          "row": "ぱ行",
+          "kana": "プ",
+          "romaji": "pu",
+          "example": {
+            "word": "プール",
+            "reading": "プール",
+            "zh": "游泳池"
+          },
+          "audio": "/audio/kana/k-069.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d7"
+            ],
+            "note": "按笔顺图逐笔书写「プ」；右上角的半浊点「゜」最后添加，注意与浊音区分。"
+          }
+        },
+        {
+          "id": "k-070",
+          "script": "katakana",
+          "group": "handakuon",
+          "row": "ぱ行",
+          "kana": "ペ",
+          "romaji": "pe",
+          "example": {
+            "word": "ペン",
+            "reading": "ペン",
+            "zh": "笔"
+          },
+          "audio": "/audio/kana/k-070.mp3",
+          "stroke": {
+            "codepoints": [
+              "030da"
+            ],
+            "note": "按笔顺图逐笔书写「ペ」；右上角的半浊点「゜」最后添加，注意与浊音区分。"
+          }
+        },
+        {
+          "id": "k-071",
+          "script": "katakana",
+          "group": "handakuon",
+          "row": "ぱ行",
+          "kana": "ポ",
+          "romaji": "po",
+          "example": {
+            "word": "ポスト",
+            "reading": "ポスト",
+            "zh": "邮筒"
+          },
+          "audio": "/audio/kana/k-071.mp3",
+          "stroke": {
+            "codepoints": [
+              "030dd"
+            ],
+            "note": "按笔顺图逐笔书写「ポ」；右上角的半浊点「゜」最后添加，注意与浊音区分。"
+          }
+        },
+        {
+          "id": "k-072",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "きゃ行",
+          "kana": "キャ",
+          "romaji": "kya",
+          "example": {
+            "word": "キャンプ",
+            "reading": "キャンプ",
+            "zh": "露营"
+          },
+          "audio": "/audio/kana/k-072.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ad",
+              "030e3"
+            ],
+            "note": "由「キ」与较小的「ャ」组成；小假名写在右下方，约占一格的三分之二，注意与「キヤ」区分。"
+          }
+        },
+        {
+          "id": "k-073",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "きゅ行",
+          "kana": "キュ",
+          "romaji": "kyu",
+          "example": {
+            "word": "キュート",
+            "reading": "キュート",
+            "zh": "可爱"
+          },
+          "audio": "/audio/kana/k-073.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ad",
+              "030e5"
+            ],
+            "note": "由「キ」与较小的「ュ」组成；小假名写在右下方，约占一格的三分之二，注意与「キユ」区分。"
+          }
+        },
+        {
+          "id": "k-074",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "きょ行",
+          "kana": "キョ",
+          "romaji": "kyo",
+          "example": {
+            "word": "キョロキョロ",
+            "reading": "きょろきょろ",
+            "zh": "东张西望"
+          },
+          "audio": "/audio/kana/k-074.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ad",
+              "030e7"
+            ],
+            "note": "由「キ」与较小的「ョ」组成；小假名写在右下方，约占一格的三分之二，注意与「キヨ」区分。"
+          }
+        },
+        {
+          "id": "k-075",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "しゃ行",
+          "kana": "シャ",
+          "romaji": "sha",
+          "example": {
+            "word": "シャツ",
+            "reading": "シャツ",
+            "zh": "衬衫"
+          },
+          "audio": "/audio/kana/k-075.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b7",
+              "030e3"
+            ],
+            "note": "由「シ」与较小的「ャ」组成；小假名写在右下方，约占一格的三分之二，注意与「シヤ」区分。"
+          }
+        },
+        {
+          "id": "k-076",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "しゅ行",
+          "kana": "シュ",
+          "romaji": "shu",
+          "example": {
+            "word": "シュークリーム",
+            "reading": "シュークリーム",
+            "zh": "泡芙"
+          },
+          "audio": "/audio/kana/k-076.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b7",
+              "030e5"
+            ],
+            "note": "由「シ」与较小的「ュ」组成；小假名写在右下方，约占一格的三分之二，注意与「シユ」区分。"
+          }
+        },
+        {
+          "id": "k-077",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "しょ行",
+          "kana": "ショ",
+          "romaji": "sho",
+          "example": {
+            "word": "ショート",
+            "reading": "ショート",
+            "zh": "短路；短裤"
+          },
+          "audio": "/audio/kana/k-077.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b7",
+              "030e7"
+            ],
+            "note": "由「シ」与较小的「ョ」组成；小假名写在右下方，约占一格的三分之二，注意与「シヨ」区分。"
+          }
+        },
+        {
+          "id": "k-078",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "ちゃ行",
+          "kana": "チャ",
+          "romaji": "cha",
+          "example": {
+            "word": "チャンス",
+            "reading": "チャンス",
+            "zh": "机会"
+          },
+          "audio": "/audio/kana/k-078.mp3",
+          "stroke": {
+            "codepoints": [
+              "030c1",
+              "030e3"
+            ],
+            "note": "由「チ」与较小的「ャ」组成；小假名写在右下方，约占一格的三分之二，注意与「チヤ」区分。"
+          }
+        },
+        {
+          "id": "k-079",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "ちゅ行",
+          "kana": "チュ",
+          "romaji": "chu",
+          "example": {
+            "word": "チューブ",
+            "reading": "チューブ",
+            "zh": "软管"
+          },
+          "audio": "/audio/kana/k-079.mp3",
+          "stroke": {
+            "codepoints": [
+              "030c1",
+              "030e5"
+            ],
+            "note": "由「チ」与较小的「ュ」组成；小假名写在右下方，约占一格的三分之二，注意与「チユ」区分。"
+          }
+        },
+        {
+          "id": "k-080",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "ちょ行",
+          "kana": "チョ",
+          "romaji": "cho",
+          "example": {
+            "word": "チョコレート",
+            "reading": "チョコレート",
+            "zh": "巧克力"
+          },
+          "audio": "/audio/kana/k-080.mp3",
+          "stroke": {
+            "codepoints": [
+              "030c1",
+              "030e7"
+            ],
+            "note": "由「チ」与较小的「ョ」组成；小假名写在右下方，约占一格的三分之二，注意与「チヨ」区分。"
+          }
+        },
+        {
+          "id": "k-081",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "にゃ行",
+          "kana": "ニャ",
+          "romaji": "nya",
+          "example": {
+            "word": "ニャー",
+            "reading": "ニャー",
+            "zh": "喵（猫叫）"
+          },
+          "audio": "/audio/kana/k-081.mp3",
+          "stroke": {
+            "codepoints": [
+              "030cb",
+              "030e3"
+            ],
+            "note": "由「ニ」与较小的「ャ」组成；小假名写在右下方，约占一格的三分之二，注意与「ニヤ」区分。"
+          }
+        },
+        {
+          "id": "k-082",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "にゅ行",
+          "kana": "ニュ",
+          "romaji": "nyu",
+          "example": {
+            "word": "ニュース",
+            "reading": "ニュース",
+            "zh": "新闻"
+          },
+          "audio": "/audio/kana/k-082.mp3",
+          "stroke": {
+            "codepoints": [
+              "030cb",
+              "030e5"
+            ],
+            "note": "由「ニ」与较小的「ュ」组成；小假名写在右下方，约占一格的三分之二，注意与「ニユ」区分。"
+          }
+        },
+        {
+          "id": "k-083",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "にょ行",
+          "kana": "ニョ",
+          "romaji": "nyo",
+          "example": {
+            "word": "ニョロニョロ",
+            "reading": "ニョロニョロ",
+            "zh": "蜿蜒蠕动"
+          },
+          "audio": "/audio/kana/k-083.mp3",
+          "stroke": {
+            "codepoints": [
+              "030cb",
+              "030e7"
+            ],
+            "note": "由「ニ」与较小的「ョ」组成；小假名写在右下方，约占一格的三分之二，注意与「ニヨ」区分。"
+          }
+        },
+        {
+          "id": "k-084",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "ひゃ行",
+          "kana": "ヒャ",
+          "romaji": "hya",
+          "example": {
+            "word": "ヒャク",
+            "reading": "ひゃく",
+            "zh": "百（片假名表记）"
+          },
+          "audio": "/audio/kana/k-084.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d2",
+              "030e3"
+            ],
+            "note": "由「ヒ」与较小的「ャ」组成；小假名写在右下方，约占一格的三分之二，注意与「ヒヤ」区分。"
+          }
+        },
+        {
+          "id": "k-085",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "ひゅ行",
+          "kana": "ヒュ",
+          "romaji": "hyu",
+          "example": {
+            "word": "ヒューマン",
+            "reading": "ヒューマン",
+            "zh": "人性化的"
+          },
+          "audio": "/audio/kana/k-085.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d2",
+              "030e5"
+            ],
+            "note": "由「ヒ」与较小的「ュ」组成；小假名写在右下方，约占一格的三分之二，注意与「ヒユ」区分。"
+          }
+        },
+        {
+          "id": "k-086",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "ひょ行",
+          "kana": "ヒョ",
+          "romaji": "hyo",
+          "example": {
+            "word": "ヒョウ",
+            "reading": "ひょう",
+            "zh": "豹"
+          },
+          "audio": "/audio/kana/k-086.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d2",
+              "030e7"
+            ],
+            "note": "由「ヒ」与较小的「ョ」组成；小假名写在右下方，约占一格的三分之二，注意与「ヒヨ」区分。"
+          }
+        },
+        {
+          "id": "k-087",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "みゃ行",
+          "kana": "ミャ",
+          "romaji": "mya",
+          "example": {
+            "word": "ミャンマー",
+            "reading": "ミャンマー",
+            "zh": "缅甸"
+          },
+          "audio": "/audio/kana/k-087.mp3",
+          "stroke": {
+            "codepoints": [
+              "030df",
+              "030e3"
+            ],
+            "note": "由「ミ」与较小的「ャ」组成；小假名写在右下方，约占一格的三分之二，注意与「ミヤ」区分。"
+          }
+        },
+        {
+          "id": "k-088",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "みゅ行",
+          "kana": "ミュ",
+          "romaji": "myu",
+          "example": {
+            "word": "ミュージック",
+            "reading": "ミュージック",
+            "zh": "音乐"
+          },
+          "audio": "/audio/kana/k-088.mp3",
+          "stroke": {
+            "codepoints": [
+              "030df",
+              "030e5"
+            ],
+            "note": "由「ミ」与较小的「ュ」组成；小假名写在右下方，约占一格的三分之二，注意与「ミユ」区分。"
+          }
+        },
+        {
+          "id": "k-089",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "みょ行",
+          "kana": "ミョ",
+          "romaji": "myo",
+          "example": {
+            "word": "ミョウガ",
+            "reading": "みょうが",
+            "zh": "茗荷"
+          },
+          "audio": "/audio/kana/k-089.mp3",
+          "stroke": {
+            "codepoints": [
+              "030df",
+              "030e7"
+            ],
+            "note": "由「ミ」与较小的「ョ」组成；小假名写在右下方，约占一格的三分之二，注意与「ミヨ」区分。"
+          }
+        },
+        {
+          "id": "k-090",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "りゃ行",
+          "kana": "リャ",
+          "romaji": "rya",
+          "example": {
+            "word": "リャマ",
+            "reading": "リャマ",
+            "zh": "羊驼"
+          },
+          "audio": "/audio/kana/k-090.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ea",
+              "030e3"
+            ],
+            "note": "由「リ」与较小的「ャ」组成；小假名写在右下方，约占一格的三分之二，注意与「リヤ」区分。"
+          }
+        },
+        {
+          "id": "k-091",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "りゅ行",
+          "kana": "リュ",
+          "romaji": "ryu",
+          "example": {
+            "word": "リュック",
+            "reading": "リュック",
+            "zh": "双肩包"
+          },
+          "audio": "/audio/kana/k-091.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ea",
+              "030e5"
+            ],
+            "note": "由「リ」与较小的「ュ」组成；小假名写在右下方，约占一格的三分之二，注意与「リユ」区分。"
+          }
+        },
+        {
+          "id": "k-092",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "りょ行",
+          "kana": "リョ",
+          "romaji": "ryo",
+          "example": {
+            "word": "リョウリ",
+            "reading": "りょうり",
+            "zh": "料理（片假名表记）"
+          },
+          "audio": "/audio/kana/k-092.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ea",
+              "030e7"
+            ],
+            "note": "由「リ」与较小的「ョ」组成；小假名写在右下方，约占一格的三分之二，注意与「リヨ」区分。"
+          }
+        },
+        {
+          "id": "k-093",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "ぎゃ行",
+          "kana": "ギャ",
+          "romaji": "gya",
+          "example": {
+            "word": "ギャラリー",
+            "reading": "ギャラリー",
+            "zh": "画廊"
+          },
+          "audio": "/audio/kana/k-093.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ae",
+              "030e3"
+            ],
+            "note": "由「ギ」与较小的「ャ」组成；小假名写在右下方，约占一格的三分之二，注意与「ギヤ」区分。"
+          }
+        },
+        {
+          "id": "k-094",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "ぎゅ行",
+          "kana": "ギュ",
+          "romaji": "gyu",
+          "example": {
+            "word": "ギュッ",
+            "reading": "ギュッ",
+            "zh": "紧紧地"
+          },
+          "audio": "/audio/kana/k-094.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ae",
+              "030e5"
+            ],
+            "note": "由「ギ」与较小的「ュ」组成；小假名写在右下方，约占一格的三分之二，注意与「ギユ」区分。"
+          }
+        },
+        {
+          "id": "k-095",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "ぎょ行",
+          "kana": "ギョ",
+          "romaji": "gyo",
+          "example": {
+            "word": "ギョーザ",
+            "reading": "ギョーザ",
+            "zh": "饺子"
+          },
+          "audio": "/audio/kana/k-095.mp3",
+          "stroke": {
+            "codepoints": [
+              "030ae",
+              "030e7"
+            ],
+            "note": "由「ギ」与较小的「ョ」组成；小假名写在右下方，约占一格的三分之二，注意与「ギヨ」区分。"
+          }
+        },
+        {
+          "id": "k-096",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "じゃ行",
+          "kana": "ジャ",
+          "romaji": "ja",
+          "example": {
+            "word": "ジャズ",
+            "reading": "ジャズ",
+            "zh": "爵士乐"
+          },
+          "audio": "/audio/kana/k-096.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b8",
+              "030e3"
+            ],
+            "note": "由「ジ」与较小的「ャ」组成；小假名写在右下方，约占一格的三分之二，注意与「ジヤ」区分。"
+          }
+        },
+        {
+          "id": "k-097",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "じゅ行",
+          "kana": "ジュ",
+          "romaji": "ju",
+          "example": {
+            "word": "ジュース",
+            "reading": "ジュース",
+            "zh": "果汁"
+          },
+          "audio": "/audio/kana/k-097.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b8",
+              "030e5"
+            ],
+            "note": "由「ジ」与较小的「ュ」组成；小假名写在右下方，约占一格的三分之二，注意与「ジユ」区分。"
+          }
+        },
+        {
+          "id": "k-098",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "じょ行",
+          "kana": "ジョ",
+          "romaji": "jo",
+          "example": {
+            "word": "ジョギング",
+            "reading": "ジョギング",
+            "zh": "慢跑"
+          },
+          "audio": "/audio/kana/k-098.mp3",
+          "stroke": {
+            "codepoints": [
+              "030b8",
+              "030e7"
+            ],
+            "note": "由「ジ」与较小的「ョ」组成；小假名写在右下方，约占一格的三分之二，注意与「ジヨ」区分。"
+          }
+        },
+        {
+          "id": "k-099",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "びゃ行",
+          "kana": "ビャ",
+          "romaji": "bya",
+          "example": {
+            "word": "ビャク",
+            "reading": "ひゃく",
+            "zh": "百（片假名表记）"
+          },
+          "audio": "/audio/kana/k-099.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d3",
+              "030e3"
+            ],
+            "note": "由「ビ」与较小的「ャ」组成；小假名写在右下方，约占一格的三分之二，注意与「ビヤ」区分。"
+          }
+        },
+        {
+          "id": "k-100",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "びゅ行",
+          "kana": "ビュ",
+          "romaji": "byu",
+          "example": {
+            "word": "ビュッフェ",
+            "reading": "ビュッフェ",
+            "zh": "自助餐"
+          },
+          "audio": "/audio/kana/k-100.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d3",
+              "030e5"
+            ],
+            "note": "由「ビ」与较小的「ュ」组成；小假名写在右下方，约占一格的三分之二，注意与「ビユ」区分。"
+          }
+        },
+        {
+          "id": "k-101",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "びょ行",
+          "kana": "ビョ",
+          "romaji": "byo",
+          "example": {
+            "word": "ビョーキ",
+            "reading": "びょうき",
+            "zh": "生病（口语表记）"
+          },
+          "audio": "/audio/kana/k-101.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d3",
+              "030e7"
+            ],
+            "note": "由「ビ」与较小的「ョ」组成；小假名写在右下方，约占一格的三分之二，注意与「ビヨ」区分。"
+          }
+        },
+        {
+          "id": "k-102",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "ぴゃ行",
+          "kana": "ピャ",
+          "romaji": "pya",
+          "example": {
+            "word": "ピャク",
+            "reading": "ひゃく",
+            "zh": "百（片假名表记）"
+          },
+          "audio": "/audio/kana/k-102.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d4",
+              "030e3"
+            ],
+            "note": "由「ピ」与较小的「ャ」组成；小假名写在右下方，约占一格的三分之二，注意与「ピヤ」区分。"
+          }
+        },
+        {
+          "id": "k-103",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "ぴゅ行",
+          "kana": "ピュ",
+          "romaji": "pyu",
+          "example": {
+            "word": "ピュア",
+            "reading": "ピュア",
+            "zh": "纯净的"
+          },
+          "audio": "/audio/kana/k-103.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d4",
+              "030e5"
+            ],
+            "note": "由「ピ」与较小的「ュ」组成；小假名写在右下方，约占一格的三分之二，注意与「ピユ」区分。"
+          }
+        },
+        {
+          "id": "k-104",
+          "script": "katakana",
+          "group": "yoon",
+          "row": "ぴょ行",
+          "kana": "ピョ",
+          "romaji": "pyo",
+          "example": {
+            "word": "ピョンピョン",
+            "reading": "ぴょんぴょん",
+            "zh": "蹦蹦跳跳"
+          },
+          "audio": "/audio/kana/k-104.mp3",
+          "stroke": {
+            "codepoints": [
+              "030d4",
+              "030e7"
+            ],
+            "note": "由「ピ」与较小的「ョ」组成；小假名写在右下方，约占一格的三分之二，注意与「ピヨ」区分。"
+          }
+        }
+      ]
+    }
+  ],
+  "quiz": [
+    {
+      "id": "kq-001",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「みょ」的罗马音是？",
+      "options": [
+        "hya",
+        "ge",
+        "ka",
+        "myo"
+      ],
+      "answer": 3,
+      "explanation": "「みょ」读作 myo。例词：みょうじ（姓氏）。"
+    },
+    {
+      "id": "kq-002",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「か」的罗马音是？",
+      "options": [
+        "sho",
+        "ka",
+        "ja",
+        "chu"
+      ],
+      "answer": 1,
+      "explanation": "「か」读作 ka。例词：かさ（伞）。"
+    },
+    {
+      "id": "kq-003",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「ひ」的罗马音是？",
+      "options": [
+        "pa",
+        "hi",
+        "hyu",
+        "cho"
+      ],
+      "answer": 1,
+      "explanation": "「ひ」读作 hi。例词：ひこうき（飞机）。"
+    },
+    {
+      "id": "kq-004",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「ぐ」的罗马音是？",
+      "options": [
+        "gu",
+        "ju",
+        "yu",
+        "ka"
+      ],
+      "answer": 0,
+      "explanation": "「ぐ」读作 gu。例词：ぐんぐん（飞快地）。"
+    },
+    {
+      "id": "kq-005",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「ろ」的罗马音是？",
+      "options": [
+        "ma",
+        "hyu",
+        "gu",
+        "ro"
+      ],
+      "answer": 3,
+      "explanation": "「ろ」读作 ro。例词：ろく（六）。"
+    },
+    {
+      "id": "kq-006",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「え」的罗马音是？",
+      "options": [
+        "pyo",
+        "yu",
+        "e",
+        "hyo"
+      ],
+      "answer": 2,
+      "explanation": "「え」读作 e。例词：えき（车站）。"
+    },
+    {
+      "id": "kq-007",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「ぬ」的罗马音是？",
+      "options": [
+        "byo",
+        "nu",
+        "chi",
+        "hi"
+      ],
+      "answer": 1,
+      "explanation": "「ぬ」读作 nu。例词：ぬいぐるみ（毛绒玩具）。"
+    },
+    {
+      "id": "kq-008",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「ぢ」的罗马音是？",
+      "options": [
+        "sha",
+        "gyo",
+        "ji",
+        "ri"
+      ],
+      "answer": 2,
+      "explanation": "「ぢ」读作 ji。例词：はなぢ（鼻血）。"
+    },
+    {
+      "id": "kq-009",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「や」的罗马音是？",
+      "options": [
+        "ya",
+        "ju",
+        "nyo",
+        "hi"
+      ],
+      "answer": 0,
+      "explanation": "「や」读作 ya。例词：やま（山）。"
+    },
+    {
+      "id": "kq-010",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「り」的罗马音是？",
+      "options": [
+        "ra",
+        "cho",
+        "me",
+        "ri"
+      ],
+      "answer": 3,
+      "explanation": "「り」读作 ri。例词：りんご（苹果）。"
+    },
+    {
+      "id": "kq-011",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「て」的罗马音是？",
+      "options": [
+        "te",
+        "ta",
+        "ryo",
+        "pe"
+      ],
+      "answer": 0,
+      "explanation": "「て」读作 te。例词：てがみ（信）。"
+    },
+    {
+      "id": "kq-012",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「ご」的罗马音是？",
+      "options": [
+        "ko",
+        "go",
+        "ni",
+        "ja"
+      ],
+      "answer": 1,
+      "explanation": "「ご」读作 go。例词：ごはん（米饭）。"
+    },
+    {
+      "id": "kq-013",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「ほ」的罗马音是？",
+      "options": [
+        "chu",
+        "sha",
+        "ho",
+        "zu"
+      ],
+      "answer": 2,
+      "explanation": "「ほ」读作 ho。例词：ほん（书）。"
+    },
+    {
+      "id": "kq-014",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「ぜ」的罗马音是？",
+      "options": [
+        "ja",
+        "ze",
+        "do",
+        "hya"
+      ],
+      "answer": 1,
+      "explanation": "「ぜ」读作 ze。例词：ぜんぶ（全部）。"
+    },
+    {
+      "id": "kq-015",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「あ」的罗马音是？",
+      "options": [
+        "kyo",
+        "gya",
+        "a",
+        "de"
+      ],
+      "answer": 2,
+      "explanation": "「あ」读作 a。例词：あめ（雨）。"
+    },
+    {
+      "id": "kq-016",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「ぺ」的罗马音是？",
+      "options": [
+        "wo",
+        "kya",
+        "pe",
+        "u"
+      ],
+      "answer": 2,
+      "explanation": "「ぺ」读作 pe。例词：ぺらぺら（流利）。"
+    },
+    {
+      "id": "kq-017",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「ちゃ」的罗马音是？",
+      "options": [
+        "ryo",
+        "cha",
+        "bya",
+        "byu"
+      ],
+      "answer": 1,
+      "explanation": "「ちゃ」读作 cha。例词：おちゃ（茶）。"
+    },
+    {
+      "id": "kq-018",
+      "mode": "kana-to-romaji",
+      "script": "hiragana",
+      "prompt": "假名「い」的罗马音是？",
+      "options": [
+        "gi",
+        "i",
+        "ri",
+        "ga"
+      ],
+      "answer": 1,
+      "explanation": "「い」读作 i。例词：いぬ（狗）。"
+    },
+    {
+      "id": "kq-019",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ニャ」的罗马音是？",
+      "options": [
+        "ji",
+        "kyo",
+        "ro",
+        "nya"
+      ],
+      "answer": 3,
+      "explanation": "「ニャ」读作 nya。例词：ニャー（喵（猫叫））。"
+    },
+    {
+      "id": "kq-020",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ピョ」的罗马音是？",
+      "options": [
+        "gya",
+        "pyo",
+        "ke",
+        "ja"
+      ],
+      "answer": 1,
+      "explanation": "「ピョ」读作 pyo。例词：ピョンピョン（蹦蹦跳跳）。"
+    },
+    {
+      "id": "kq-021",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ゲ」的罗马音是？",
+      "options": [
+        "ju",
+        "ke",
+        "gyu",
+        "ge"
+      ],
+      "answer": 3,
+      "explanation": "「ゲ」读作 ge。例词：ゲーム（游戏）。"
+    },
+    {
+      "id": "kq-022",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「エ」的罗马音是？",
+      "options": [
+        "he",
+        "o",
+        "e",
+        "ju"
+      ],
+      "answer": 2,
+      "explanation": "「エ」读作 e。例词：エレベーター（电梯）。"
+    },
+    {
+      "id": "kq-023",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ピュ」的罗马音是？",
+      "options": [
+        "pe",
+        "pyu",
+        "shi",
+        "e"
+      ],
+      "answer": 1,
+      "explanation": "「ピュ」读作 pyu。例词：ピュア（纯净的）。"
+    },
+    {
+      "id": "kq-024",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ゴ」的罗马音是？",
+      "options": [
+        "ryu",
+        "to",
+        "fu",
+        "go"
+      ],
+      "answer": 3,
+      "explanation": "「ゴ」读作 go。例词：ゴール（终点）。"
+    },
+    {
+      "id": "kq-025",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ギュ」的罗马音是？",
+      "options": [
+        "gyu",
+        "mu",
+        "ze",
+        "gu"
+      ],
+      "answer": 0,
+      "explanation": "「ギュ」读作 gyu。例词：ギュッ（紧紧地）。"
+    },
+    {
+      "id": "kq-026",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ピャ」的罗马音是？",
+      "options": [
+        "bi",
+        "byo",
+        "bya",
+        "pya"
+      ],
+      "answer": 3,
+      "explanation": "「ピャ」读作 pya。例词：ピャク（百（片假名表记））。"
+    },
+    {
+      "id": "kq-027",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ジ」的罗马音是？",
+      "options": [
+        "o",
+        "cha",
+        "sha",
+        "ji"
+      ],
+      "answer": 3,
+      "explanation": "「ジ」读作 ji。例词：ジム（健身房）。"
+    },
+    {
+      "id": "kq-028",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「キョ」的罗马音是？",
+      "options": [
+        "pe",
+        "ba",
+        "pa",
+        "kyo"
+      ],
+      "answer": 3,
+      "explanation": "「キョ」读作 kyo。例词：キョロキョロ（东张西望）。"
+    },
+    {
+      "id": "kq-029",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「キュ」的罗马音是？",
+      "options": [
+        "ka",
+        "kyu",
+        "pe",
+        "za"
+      ],
+      "answer": 1,
+      "explanation": "「キュ」读作 kyu。例词：キュート（可爱）。"
+    },
+    {
+      "id": "kq-030",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ワ」的罗马音是？",
+      "options": [
+        "ji",
+        "ta",
+        "cha",
+        "wa"
+      ],
+      "answer": 3,
+      "explanation": "「ワ」读作 wa。例词：ワイン（葡萄酒）。"
+    },
+    {
+      "id": "kq-031",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ニュ」的罗马音是？",
+      "options": [
+        "ko",
+        "pa",
+        "nyu",
+        "mya"
+      ],
+      "answer": 2,
+      "explanation": "「ニュ」读作 nyu。例词：ニュース（新闻）。"
+    },
+    {
+      "id": "kq-032",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ザ」的罗马音是？",
+      "options": [
+        "ki",
+        "za",
+        "pya",
+        "ru"
+      ],
+      "answer": 1,
+      "explanation": "「ザ」读作 za。例词：ザック（背包）。"
+    },
+    {
+      "id": "kq-033",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「テ」的罗马音是？",
+      "options": [
+        "te",
+        "yo",
+        "wa",
+        "u"
+      ],
+      "answer": 0,
+      "explanation": "「テ」读作 te。例词：テレビ（电视）。"
+    },
+    {
+      "id": "kq-034",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「サ」的罗马音是？",
+      "options": [
+        "u",
+        "sa",
+        "a",
+        "chu"
+      ],
+      "answer": 1,
+      "explanation": "「サ」读作 sa。例词：サラダ（沙拉）。"
+    },
+    {
+      "id": "kq-035",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ポ」的罗马音是？",
+      "options": [
+        "ru",
+        "to",
+        "po",
+        "nyo"
+      ],
+      "answer": 2,
+      "explanation": "「ポ」读作 po。例词：ポスト（邮筒）。"
+    },
+    {
+      "id": "kq-036",
+      "mode": "kana-to-romaji",
+      "script": "katakana",
+      "prompt": "假名「ヂ」的罗马音是？",
+      "options": [
+        "yo",
+        "ni",
+        "ji",
+        "ka"
+      ],
+      "answer": 2,
+      "explanation": "「ヂ」读作 ji。例词：ハナヂ（鼻血（「ヂ」的表记例））。"
+    },
+    {
+      "id": "kq-037",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「ge」对应哪个平假名？",
+      "options": [
+        "げ",
+        "を",
+        "る",
+        "ぴょ"
+      ],
+      "answer": 0,
+      "explanation": "ge 对应「げ」。例词：げんき（精神）。"
+    },
+    {
+      "id": "kq-038",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「nya」对应哪个平假名？",
+      "options": [
+        "ぞ",
+        "きゃ",
+        "にゃ",
+        "ほ"
+      ],
+      "answer": 2,
+      "explanation": "nya 对应「にゃ」。例词：にゃんこ（猫咪（口语））。"
+    },
+    {
+      "id": "kq-039",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「byo」对应哪个平假名？",
+      "options": [
+        "じゅ",
+        "びょ",
+        "ぴ",
+        "ね"
+      ],
+      "answer": 1,
+      "explanation": "byo 对应「びょ」。例词：びょういん（医院）。"
+    },
+    {
+      "id": "kq-040",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「bu」对应哪个平假名？",
+      "options": [
+        "ぴゅ",
+        "な",
+        "ひゃ",
+        "ぶ"
+      ],
+      "answer": 3,
+      "explanation": "bu 对应「ぶ」。例词：ぶた（猪）。"
+    },
+    {
+      "id": "kq-041",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「yo」对应哪个平假名？",
+      "options": [
+        "け",
+        "ひゃ",
+        "よ",
+        "は"
+      ],
+      "answer": 2,
+      "explanation": "yo 对应「よ」。例词：よる（夜晚）。"
+    },
+    {
+      "id": "kq-042",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「rya」对应哪个平假名？",
+      "options": [
+        "りゃ",
+        "みょ",
+        "ご",
+        "か"
+      ],
+      "answer": 0,
+      "explanation": "rya 对应「りゃ」。例词：りゃく（简略）。"
+    },
+    {
+      "id": "kq-043",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「sa」对应哪个平假名？",
+      "options": [
+        "あ",
+        "りょ",
+        "そ",
+        "さ"
+      ],
+      "answer": 3,
+      "explanation": "sa 对应「さ」。例词：さかな（鱼）。"
+    },
+    {
+      "id": "kq-044",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「ko」对应哪个平假名？",
+      "options": [
+        "こ",
+        "ぱ",
+        "ゆ",
+        "れ"
+      ],
+      "answer": 0,
+      "explanation": "ko 对应「こ」。例词：こども（孩子）。"
+    },
+    {
+      "id": "kq-045",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「ga」对应哪个平假名？",
+      "options": [
+        "が",
+        "しょ",
+        "しゃ",
+        "びゅ"
+      ],
+      "answer": 0,
+      "explanation": "ga 对应「が」。例词：がっこう（学校）。"
+    },
+    {
+      "id": "kq-046",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「ho」对应哪个平假名？",
+      "options": [
+        "や",
+        "ほ",
+        "にゃ",
+        "ちゅ"
+      ],
+      "answer": 1,
+      "explanation": "ho 对应「ほ」。例词：ほん（书）。"
+    },
+    {
+      "id": "kq-047",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「ze」对应哪个平假名？",
+      "options": [
+        "ぜ",
+        "ぴゅ",
+        "よ",
+        "びゅ"
+      ],
+      "answer": 0,
+      "explanation": "ze 对应「ぜ」。例词：ぜんぶ（全部）。"
+    },
+    {
+      "id": "kq-048",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「na」对应哪个平假名？",
+      "options": [
+        "は",
+        "な",
+        "づ",
+        "じゅ"
+      ],
+      "answer": 1,
+      "explanation": "na 对应「な」。例词：なつ（夏天）。"
+    },
+    {
+      "id": "kq-049",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「tsu」对应哪个平假名？",
+      "options": [
+        "め",
+        "づ",
+        "り",
+        "つ"
+      ],
+      "answer": 3,
+      "explanation": "tsu 对应「つ」。例词：つくえ（书桌）。"
+    },
+    {
+      "id": "kq-050",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「gi」对应哪个平假名？",
+      "options": [
+        "さ",
+        "ぎ",
+        "びゅ",
+        "ぎゅ"
+      ],
+      "answer": 1,
+      "explanation": "gi 对应「ぎ」。例词：ぎんこう（银行）。"
+    },
+    {
+      "id": "kq-051",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「mu」对应哪个平假名？",
+      "options": [
+        "む",
+        "だ",
+        "ね",
+        "い"
+      ],
+      "answer": 0,
+      "explanation": "mu 对应「む」。例词：むし（虫子）。"
+    },
+    {
+      "id": "kq-052",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「ni」对应哪个平假名？",
+      "options": [
+        "が",
+        "ぺ",
+        "みゃ",
+        "に"
+      ],
+      "answer": 3,
+      "explanation": "ni 对应「に」。例词：にく（肉）。"
+    },
+    {
+      "id": "kq-053",
+      "mode": "romaji-to-kana",
+      "script": "hiragana",
+      "prompt": "罗马音「hya」对应哪个平假名？",
+      "options": [
+        "ひゃ",
+        "こ",
+        "みゃ",
+        "ぽ"
+      ],
+      "answer": 0,
+      "explanation": "hya 对应「ひゃ」。例词：ひゃく（百）。"
+    },
+    {
+      "id": "kq-054",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「hyu」对应哪个片假名？",
+      "options": [
+        "ピョ",
+        "プ",
+        "ヒュ",
+        "パ"
+      ],
+      "answer": 2,
+      "explanation": "hyu 对应「ヒュ」。例词：ヒューマン（人性化的）。"
+    },
+    {
+      "id": "kq-055",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「sha」对应哪个片假名？",
+      "options": [
+        "チュ",
+        "ト",
+        "リュ",
+        "シャ"
+      ],
+      "answer": 3,
+      "explanation": "sha 对应「シャ」。例词：シャツ（衬衫）。"
+    },
+    {
+      "id": "kq-056",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「gyu」对应哪个片假名？",
+      "options": [
+        "ギュ",
+        "メ",
+        "キュ",
+        "ナ"
+      ],
+      "answer": 0,
+      "explanation": "gyu 对应「ギュ」。例词：ギュッ（紧紧地）。"
+    },
+    {
+      "id": "kq-057",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「zo」对应哪个片假名？",
+      "options": [
+        "エ",
+        "ゾ",
+        "ギャ",
+        "ビョ"
+      ],
+      "answer": 1,
+      "explanation": "zo 对应「ゾ」。例词：ゾーン（区域）。"
+    },
+    {
+      "id": "kq-058",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「wo」对应哪个片假名？",
+      "options": [
+        "ザ",
+        "ブ",
+        "ヲ",
+        "ヒョ"
+      ],
+      "answer": 2,
+      "explanation": "wo 对应「ヲ」。例词：ヲタク（御宅族（「ヲ」的罕见表记））。"
+    },
+    {
+      "id": "kq-059",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「ze」对应哪个片假名？",
+      "options": [
+        "ゴ",
+        "ピュ",
+        "ゼ",
+        "ト"
+      ],
+      "answer": 2,
+      "explanation": "ze 对应「ゼ」。例词：ゼロ（零）。"
+    },
+    {
+      "id": "kq-060",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「sho」对应哪个片假名？",
+      "options": [
+        "グ",
+        "ショ",
+        "コ",
+        "ル"
+      ],
+      "answer": 1,
+      "explanation": "sho 对应「ショ」。例词：ショート（短路；短裤）。"
+    },
+    {
+      "id": "kq-061",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「gya」对应哪个片假名？",
+      "options": [
+        "ガ",
+        "ギャ",
+        "ニャ",
+        "ク"
+      ],
+      "answer": 1,
+      "explanation": "gya 对应「ギャ」。例词：ギャラリー（画廊）。"
+    },
+    {
+      "id": "kq-062",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「ha」对应哪个片假名？",
+      "options": [
+        "ピ",
+        "ハ",
+        "キャ",
+        "ピョ"
+      ],
+      "answer": 1,
+      "explanation": "ha 对应「ハ」。例词：ハンバーガー（汉堡包）。"
+    },
+    {
+      "id": "kq-063",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「to」对应哪个片假名？",
+      "options": [
+        "ト",
+        "ム",
+        "パ",
+        "マ"
+      ],
+      "answer": 0,
+      "explanation": "to 对应「ト」。例词：トイレ（厕所）。"
+    },
+    {
+      "id": "kq-064",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「ro」对应哪个片假名？",
+      "options": [
+        "リャ",
+        "ヒュ",
+        "ロ",
+        "ス"
+      ],
+      "answer": 2,
+      "explanation": "ro 对应「ロ」。例词：ロボット（机器人）。"
+    },
+    {
+      "id": "kq-065",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「ne」对应哪个片假名？",
+      "options": [
+        "ビュ",
+        "ペ",
+        "ネ",
+        "ヨ"
+      ],
+      "answer": 2,
+      "explanation": "ne 对应「ネ」。例词：ネクタイ（领带）。"
+    },
+    {
+      "id": "kq-066",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「pyu」对应哪个片假名？",
+      "options": [
+        "ピュ",
+        "チョ",
+        "ヒャ",
+        "プ"
+      ],
+      "answer": 0,
+      "explanation": "pyu 对应「ピュ」。例词：ピュア（纯净的）。"
+    },
+    {
+      "id": "kq-067",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「nya」对应哪个片假名？",
+      "options": [
+        "ビュ",
+        "ニュ",
+        "ニャ",
+        "ノ"
+      ],
+      "answer": 2,
+      "explanation": "nya 对应「ニャ」。例词：ニャー（喵（猫叫））。"
+    },
+    {
+      "id": "kq-068",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「byu」对应哪个片假名？",
+      "options": [
+        "サ",
+        "ノ",
+        "ネ",
+        "ビュ"
+      ],
+      "answer": 3,
+      "explanation": "byu 对应「ビュ」。例词：ビュッフェ（自助餐）。"
+    },
+    {
+      "id": "kq-069",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「ryu」对应哪个片假名？",
+      "options": [
+        "タ",
+        "ツ",
+        "リュ",
+        "デ"
+      ],
+      "answer": 2,
+      "explanation": "ryu 对应「リュ」。例词：リュック（双肩包）。"
+    },
+    {
+      "id": "kq-070",
+      "mode": "romaji-to-kana",
+      "script": "katakana",
+      "prompt": "罗马音「mu」对应哪个片假名？",
+      "options": [
+        "ゲ",
+        "ム",
+        "ギ",
+        "ベ"
+      ],
+      "answer": 1,
+      "explanation": "mu 对应「ム」。例词：ムービー（电影）。"
+    },
+    {
+      "id": "kq-071",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-011.mp3",
+      "options": [
+        "と",
+        "む",
+        "ほ",
+        "さ"
+      ],
+      "answer": 3,
+      "explanation": "音频开头读的是「さ」（sa），例词是「さかな」。"
+    },
+    {
+      "id": "kq-072",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-029.mp3",
+      "options": [
+        "を",
+        "へ",
+        "は",
+        "にゅ"
+      ],
+      "answer": 1,
+      "explanation": "音频开头读的是「へ」（he），例词是「へび」。"
+    },
+    {
+      "id": "kq-073",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-072.mp3",
+      "options": [
+        "きゃ",
+        "ぷ",
+        "にょ",
+        "ろ"
+      ],
+      "answer": 0,
+      "explanation": "音频开头读的是「きゃ」（kya），例词是「きゃく」。"
+    },
+    {
+      "id": "kq-074",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-010.mp3",
+      "options": [
+        "こ",
+        "ら",
+        "す",
+        "びょ"
+      ],
+      "answer": 0,
+      "explanation": "音频开头读的是「こ」（ko），例词是「こども」。"
+    },
+    {
+      "id": "kq-075",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-102.mp3",
+      "options": [
+        "ぴゃ",
+        "だ",
+        "ちゅ",
+        "れ"
+      ],
+      "answer": 0,
+      "explanation": "音频开头读的是「ぴゃ」（pya），例词是「さんぴゃく」。"
+    },
+    {
+      "id": "kq-076",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-055.mp3",
+      "options": [
+        "りゅ",
+        "ぜ",
+        "ぎ",
+        "ち"
+      ],
+      "answer": 1,
+      "explanation": "音频开头读的是「ぜ」（ze），例词是「ぜんぶ」。"
+    },
+    {
+      "id": "kq-077",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-022.mp3",
+      "options": [
+        "ぞ",
+        "りゅ",
+        "い",
+        "に"
+      ],
+      "answer": 3,
+      "explanation": "音频开头读的是「に」（ni），例词是「にく」。"
+    },
+    {
+      "id": "kq-078",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-024.mp3",
+      "options": [
+        "ね",
+        "ぴゃ",
+        "ぎ",
+        "ほ"
+      ],
+      "answer": 0,
+      "explanation": "音频开头读的是「ね」（ne），例词是「ねこ」。"
+    },
+    {
+      "id": "kq-079",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-084.mp3",
+      "options": [
+        "じゃ",
+        "め",
+        "ひゃ",
+        "ぜ"
+      ],
+      "answer": 2,
+      "explanation": "音频开头读的是「ひゃ」（hya），例词是「ひゃく」。"
+    },
+    {
+      "id": "kq-080",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-062.mp3",
+      "options": [
+        "ぴ",
+        "ちょ",
+        "ば",
+        "ぞ"
+      ],
+      "answer": 2,
+      "explanation": "音频开头读的是「ば」（ba），例词是「ばら」。"
+    },
+    {
+      "id": "kq-081",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-042.mp3",
+      "options": [
+        "りゃ",
+        "ご",
+        "こ",
+        "れ"
+      ],
+      "answer": 3,
+      "explanation": "音频开头读的是「れ」（re），例词是「れいぞうこ」。"
+    },
+    {
+      "id": "kq-082",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-095.mp3",
+      "options": [
+        "しょ",
+        "ち",
+        "ぎょ",
+        "も"
+      ],
+      "answer": 2,
+      "explanation": "音频开头读的是「ぎょ」（gyo），例词是「ぎょせん」。"
+    },
+    {
+      "id": "kq-083",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-093.mp3",
+      "options": [
+        "じょ",
+        "め",
+        "の",
+        "ぎゃ"
+      ],
+      "answer": 3,
+      "explanation": "音频开头读的是「ぎゃ」（gya），例词是「ぎゃく」。"
+    },
+    {
+      "id": "kq-084",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-012.mp3",
+      "options": [
+        "る",
+        "ゆ",
+        "し",
+        "の"
+      ],
+      "answer": 2,
+      "explanation": "音频开头读的是「し」（shi），例词是「しごと」。"
+    },
+    {
+      "id": "kq-085",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-057.mp3",
+      "options": [
+        "じょ",
+        "だ",
+        "ず",
+        "ぴ"
+      ],
+      "answer": 1,
+      "explanation": "音频开头读的是「だ」（da），例词是「だいがく」。"
+    },
+    {
+      "id": "kq-086",
+      "mode": "listening",
+      "script": "hiragana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/h-078.mp3",
+      "options": [
+        "ちゃ",
+        "う",
+        "ぴ",
+        "ひょ"
+      ],
+      "answer": 0,
+      "explanation": "音频开头读的是「ちゃ」（cha），例词是「おちゃ」。"
+    },
+    {
+      "id": "kq-087",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-092.mp3",
+      "options": [
+        "ン",
+        "バ",
+        "サ",
+        "リョ"
+      ],
+      "answer": 3,
+      "explanation": "音频开头读的是「リョ」（ryo），例词是「リョウリ」。"
+    },
+    {
+      "id": "kq-088",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-087.mp3",
+      "options": [
+        "ジョ",
+        "ミャ",
+        "ゴ",
+        "チャ"
+      ],
+      "answer": 1,
+      "explanation": "音频开头读的是「ミャ」（mya），例词是「ミャンマー」。"
+    },
+    {
+      "id": "kq-089",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-027.mp3",
+      "options": [
+        "ヅ",
+        "ヒ",
+        "パ",
+        "ザ"
+      ],
+      "answer": 1,
+      "explanation": "音频开头读的是「ヒ」（hi），例词是「ヒーター」。"
+    },
+    {
+      "id": "kq-090",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-036.mp3",
+      "options": [
+        "ダ",
+        "ヤ",
+        "ジ",
+        "イ"
+      ],
+      "answer": 1,
+      "explanation": "音频开头读的是「ヤ」（ya），例词是「ヤード」。"
+    },
+    {
+      "id": "kq-091",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-011.mp3",
+      "options": [
+        "ヘ",
+        "ツ",
+        "サ",
+        "チョ"
+      ],
+      "answer": 2,
+      "explanation": "音频开头读的是「サ」（sa），例词是「サラダ」。"
+    },
+    {
+      "id": "kq-092",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-058.mp3",
+      "options": [
+        "ム",
+        "ヂ",
+        "フ",
+        "ト"
+      ],
+      "answer": 1,
+      "explanation": "音频开头读的是「ヂ」（ji），例词是「ハナヂ」。"
+    },
+    {
+      "id": "kq-093",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-030.mp3",
+      "options": [
+        "ホ",
+        "ド",
+        "チャ",
+        "ヂ"
+      ],
+      "answer": 0,
+      "explanation": "音频开头读的是「ホ」（ho），例词是「ホテル」。"
+    },
+    {
+      "id": "kq-094",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-039.mp3",
+      "options": [
+        "ラ",
+        "レ",
+        "ヲ",
+        "ク"
+      ],
+      "answer": 0,
+      "explanation": "音频开头读的是「ラ」（ra），例词是「ラジオ」。"
+    },
+    {
+      "id": "kq-095",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-031.mp3",
+      "options": [
+        "ヤ",
+        "リョ",
+        "マ",
+        "ピョ"
+      ],
+      "answer": 2,
+      "explanation": "音频开头读的是「マ」（ma），例词是「マンション」。"
+    },
+    {
+      "id": "kq-096",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-043.mp3",
+      "options": [
+        "ホ",
+        "ビュ",
+        "ロ",
+        "マ"
+      ],
+      "answer": 2,
+      "explanation": "音频开头读的是「ロ」（ro），例词是「ロボット」。"
+    },
+    {
+      "id": "kq-097",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-046.mp3",
+      "options": [
+        "ケ",
+        "ジュ",
+        "ガ",
+        "ン"
+      ],
+      "answer": 3,
+      "explanation": "音频开头读的是「ン」（n），例词是「パン」。"
+    },
+    {
+      "id": "kq-098",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-063.mp3",
+      "options": [
+        "ユ",
+        "ワ",
+        "バ",
+        "ビ"
+      ],
+      "answer": 3,
+      "explanation": "音频开头读的是「ビ」（bi），例词是「ビル」。"
+    },
+    {
+      "id": "kq-099",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-053.mp3",
+      "options": [
+        "サ",
+        "ギュ",
+        "ジ",
+        "レ"
+      ],
+      "answer": 2,
+      "explanation": "音频开头读的是「ジ」（ji），例词是「ジム」。"
+    },
+    {
+      "id": "kq-100",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-084.mp3",
+      "options": [
+        "モ",
+        "セ",
+        "ヒャ",
+        "ニ"
+      ],
+      "answer": 2,
+      "explanation": "音频开头读的是「ヒャ」（hya），例词是「ヒャク」。"
+    },
+    {
+      "id": "kq-101",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-045.mp3",
+      "options": [
+        "ヲ",
+        "チ",
+        "ジョ",
+        "ヤ"
+      ],
+      "answer": 0,
+      "explanation": "音频开头读的是「ヲ」（wo），例词是「ヲタク」。"
+    },
+    {
+      "id": "kq-102",
+      "mode": "listening",
+      "script": "katakana",
+      "prompt": "听音频，选出你听到的假名（音频依次朗读“假名＋例词”）。",
+      "audio": "/audio/kana/k-021.mp3",
+      "options": [
+        "シャ",
+        "シ",
+        "ク",
+        "ナ"
+      ],
+      "answer": 3,
+      "explanation": "音频开头读的是「ナ」（na），例词是「ナイフ」。"
+    }
+  ]
+}

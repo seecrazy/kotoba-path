@@ -1,0 +1,18 @@
+KanjiVG stroke-order SVGs
+=========================
+
+Files in this directory are derived from KanjiVG:
+  https://kanjivg.tagaini.net/
+  https://github.com/KanjiVG/kanjivg
+
+Copyright (C) 2009/2010/2011 Ulrich Apel.
+Licensed under the Creative Commons Attribution-Share Alike 3.0 Licence
+(CC BY-SA 3.0): https://creativecommons.org/licenses/by-sa/3.0/
+
+Modifications for Kotoba Path:
+  - Unified stroke colour to #1f2a24 and increased stroke-width from 3 to 5.5
+    so the glyphs remain legible at thumbnail size.
+  - Changed stroke-order number colour to #b8452f.
+  - File names use the 5-digit lowercase Unicode code point (e.g. 03042.svg).
+
+These modified SVG files remain under CC BY-SA 3.0.
