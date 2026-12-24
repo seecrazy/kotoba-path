@@ -1,0 +1,3964 @@
+{
+  "level": "N3",
+  "items": [
+    {
+      "id": "n3-001",
+      "word": "愛",
+      "reading": "あい",
+      "romaji": "ai",
+      "pos": [
+        "名词",
+        "名词性后缀"
+      ],
+      "zh": [
+        "爱"
+      ],
+      "example": {
+        "ja": "彼への愛はもう冷めてしまった。",
+        "en": "My love for him has already cooled.",
+        "audio": "/audio/n3/vocab/n3-001-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-001-word.mp3"
+    },
+    {
+      "id": "n3-002",
+      "word": "アイロン",
+      "reading": "アイロン",
+      "romaji": "airon",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "熨斗"
+      ],
+      "example": {
+        "ja": "アイロンで手をやけどしました。",
+        "en": "I burned my hand with an iron.",
+        "audio": "/audio/n3/vocab/n3-002-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-002-word.mp3"
+    },
+    {
+      "id": "n3-003",
+      "word": "悪魔",
+      "reading": "あくま",
+      "romaji": "akuma",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "恶魔"
+      ],
+      "example": {
+        "ja": "彼女は悪魔に取り付かれている。",
+        "en": "She is possessed by a devil.",
+        "audio": "/audio/n3/vocab/n3-003-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-003-word.mp3"
+    },
+    {
+      "id": "n3-004",
+      "word": "扱う",
+      "reading": "あつかう",
+      "romaji": "atsukau",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "经营",
+        "对待",
+        "处理"
+      ],
+      "example": {
+        "ja": "この問題は私が扱います。",
+        "en": "I will deal with this problem.",
+        "audio": "/audio/n3/vocab/n3-004-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-004-word.mp3"
+    },
+    {
+      "id": "n3-005",
+      "word": "新た",
+      "reading": "あらた",
+      "romaji": "arata",
+      "pos": [
+        "形容动词（な）"
+      ],
+      "zh": [
+        "新的",
+        "重新"
+      ],
+      "example": {
+        "ja": "彼女は記憶を新たにするためにその写真を見た。",
+        "en": "She looked at the picture to refresh her memory.",
+        "audio": "/audio/n3/vocab/n3-005-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-005-word.mp3"
+    },
+    {
+      "id": "n3-006",
+      "word": "アルバム",
+      "reading": "アルバム",
+      "romaji": "arubamu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "相册",
+        "影集",
+        "纪念册"
+      ],
+      "example": {
+        "ja": "彼は私にアルバムを見せてくれた。",
+        "en": "He showed me his photograph album.",
+        "audio": "/audio/n3/vocab/n3-006-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-006-word.mp3"
+    },
+    {
+      "id": "n3-007",
+      "word": "あんまり",
+      "reading": "あんまり",
+      "romaji": "anmari",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "太",
+        "过分"
+      ],
+      "example": {
+        "ja": "この手の本はあまり読まない。",
+        "en": "I don't read this kind of book much.",
+        "audio": "/audio/n3/vocab/n3-007-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-007-word.mp3"
+    },
+    {
+      "id": "n3-008",
+      "word": "いけない",
+      "reading": "いけない",
+      "romaji": "ikenai",
+      "pos": [
+        "短语/惯用",
+        "形容词（い）"
+      ],
+      "zh": [
+        "不行",
+        "不可以",
+        "糟糕"
+      ],
+      "example": {
+        "ja": "友人は助け合わなければいけない。",
+        "en": "Friends should help one another.",
+        "audio": "/audio/n3/vocab/n3-008-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-008-word.mp3"
+    },
+    {
+      "id": "n3-009",
+      "word": "いずれ",
+      "reading": "いずれ",
+      "romaji": "izure",
+      "pos": [
+        "代词"
+      ],
+      "zh": [
+        "早晚",
+        "反正"
+      ],
+      "example": {
+        "ja": "人間はいずれ死ぬのだ。",
+        "en": "Man will die sooner or later.",
+        "audio": "/audio/n3/vocab/n3-009-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-009-word.mp3"
+    },
+    {
+      "id": "n3-010",
+      "word": "位置",
+      "reading": "いち",
+      "romaji": "ichi",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "位置"
+      ],
+      "example": {
+        "ja": "私はパレードが見えるいい位置にいた。",
+        "en": "I was in a good position to see the parade.",
+        "audio": "/audio/n3/vocab/n3-010-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-010-word.mp3"
+    },
+    {
+      "id": "n3-011",
+      "word": "一生",
+      "reading": "いっしょう",
+      "romaji": "isshou",
+      "pos": [
+        "名词",
+        "连体词",
+        "副词"
+      ],
+      "zh": [
+        "一生"
+      ],
+      "example": {
+        "ja": "彼は科学の研究に一生をささげた。",
+        "en": "He devoted his life to the study of science.",
+        "audio": "/audio/n3/vocab/n3-011-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-011-word.mp3"
+    },
+    {
+      "id": "n3-012",
+      "word": "従兄弟",
+      "reading": "いとこ",
+      "romaji": "itoko",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "堂（表）兄弟",
+        "堂（表）姐妹"
+      ],
+      "example": {
+        "ja": "彼は私の兄ではなくて、いとこである。",
+        "en": "He isn't my brother. He's my cousin.",
+        "audio": "/audio/n3/vocab/n3-012-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-012-word.mp3"
+    },
+    {
+      "id": "n3-013",
+      "word": "今にも",
+      "reading": "いまにも",
+      "romaji": "imanimo",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "眼看就要",
+        "马上"
+      ],
+      "example": {
+        "ja": "彼女は今にも卒倒しそうだった。",
+        "en": "She was on verge of fainting.",
+        "audio": "/audio/n3/vocab/n3-013-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-013-word.mp3"
+    },
+    {
+      "id": "n3-014",
+      "word": "祝い",
+      "reading": "いわい",
+      "romaji": "iwai",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "庆祝",
+        "庆贺"
+      ],
+      "example": {
+        "ja": "父は誕生日の祝いに時計をくれた。",
+        "en": "My father gave me a watch for my birthday.",
+        "audio": "/audio/n3/vocab/n3-014-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-014-word.mp3"
+    },
+    {
+      "id": "n3-015",
+      "word": "引用",
+      "reading": "いんよう",
+      "romaji": "inyou",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词",
+        "连体词"
+      ],
+      "zh": [
+        "引用（文章、事例等）"
+      ],
+      "example": {
+        "ja": "彼はよく聖書から引用する。",
+        "en": "He often quotes the Bible.",
+        "audio": "/audio/n3/vocab/n3-015-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-015-word.mp3"
+    },
+    {
+      "id": "n3-016",
+      "word": "疑う",
+      "reading": "うたがう",
+      "romaji": "utagau",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "怀疑",
+        "猜测"
+      ],
+      "example": {
+        "ja": "彼は勝つ事を疑っているのですか。",
+        "en": "Do you doubt that he will win?",
+        "audio": "/audio/n3/vocab/n3-016-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-016-word.mp3"
+    },
+    {
+      "id": "n3-017",
+      "word": "梅",
+      "reading": "うめ",
+      "romaji": "ume",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "梅花",
+        "梅",
+        "梅树",
+        "梅子"
+      ],
+      "example": {
+        "ja": "梅の花は今週が見頃です。",
+        "en": "The plum blossoms are at their best this week.",
+        "audio": "/audio/n3/vocab/n3-017-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-017-word.mp3"
+    },
+    {
+      "id": "n3-018",
+      "word": "営業",
+      "reading": "えいぎょう",
+      "romaji": "eigyou",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "营业",
+        "经商"
+      ],
+      "example": {
+        "ja": "営業の者と話をしてみました。",
+        "en": "I talked with our sales people.",
+        "audio": "/audio/n3/vocab/n3-018-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-018-word.mp3"
+    },
+    {
+      "id": "n3-019",
+      "word": "延期",
+      "reading": "えんき",
+      "romaji": "enki",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "延期"
+      ],
+      "example": {
+        "ja": "彼らはやむを得ず出発を延期した。",
+        "en": "They were compelled to postpone their departure.",
+        "audio": "/audio/n3/vocab/n3-019-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-019-word.mp3"
+    },
+    {
+      "id": "n3-020",
+      "word": "追い付く",
+      "reading": "おいつく",
+      "romaji": "oitsuku",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "赶上",
+        "追上",
+        "来得及"
+      ],
+      "example": {
+        "ja": "彼は車を加速し、私に追いついた。",
+        "en": "He accelerated his car and overtook me.",
+        "audio": "/audio/n3/vocab/n3-020-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-020-word.mp3"
+    },
+    {
+      "id": "n3-021",
+      "word": "大いに",
+      "reading": "おおいに",
+      "romaji": "ooini",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "大大地",
+        "很",
+        "颇"
+      ],
+      "example": {
+        "ja": "私は彼を大いに尊敬しています。",
+        "en": "I have a great regard for him.",
+        "audio": "/audio/n3/vocab/n3-021-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-021-word.mp3"
+    },
+    {
+      "id": "n3-022",
+      "word": "起こる",
+      "reading": "おこる",
+      "romaji": "okoru",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "发生",
+        "引起"
+      ],
+      "example": {
+        "ja": "彼は何が起こるのかと心配だった。",
+        "en": "He was afraid about what was going to happen.",
+        "audio": "/audio/n3/vocab/n3-022-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-022-word.mp3"
+    },
+    {
+      "id": "n3-023",
+      "word": "お互い",
+      "reading": "おたがい",
+      "romaji": "otagai",
+      "pos": [
+        "名词",
+        "连体词",
+        "副词"
+      ],
+      "zh": [
+        "互相",
+        "彼此"
+      ],
+      "example": {
+        "ja": "お互い相性がいい。",
+        "en": "The chemistry is right for us.",
+        "audio": "/audio/n3/vocab/n3-023-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-023-word.mp3"
+    },
+    {
+      "id": "n3-024",
+      "word": "溺れる",
+      "reading": "おぼれる",
+      "romaji": "oboreru",
+      "pos": [
+        "一段动词",
+        "自动词"
+      ],
+      "zh": [
+        "溺水",
+        "沉溺于"
+      ],
+      "example": {
+        "ja": "彼女は危うく溺れるところだった。",
+        "en": "She came near to drowning.",
+        "audio": "/audio/n3/vocab/n3-024-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-024-word.mp3"
+    },
+    {
+      "id": "n3-025",
+      "word": "およそ",
+      "reading": "およそ",
+      "romaji": "oyoso",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "大概",
+        "大约",
+        "大体上"
+      ],
+      "example": {
+        "ja": "私はおよそ３週間ここにいる。",
+        "en": "I have been here for about three weeks.",
+        "audio": "/audio/n3/vocab/n3-025-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-025-word.mp3"
+    },
+    {
+      "id": "n3-026",
+      "word": "課",
+      "reading": "か",
+      "romaji": "ka",
+      "pos": [
+        "量词/助数词"
+      ],
+      "zh": [
+        "课",
+        "科目",
+        "章节"
+      ],
+      "example": {
+        "ja": "１０課から始めましょう。",
+        "en": "Let's start with Lesson Ten.",
+        "audio": "/audio/n3/vocab/n3-026-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-026-word.mp3"
+    },
+    {
+      "id": "n3-027",
+      "word": "会計",
+      "reading": "かいけい",
+      "romaji": "kaikei",
+      "pos": [
+        "名词",
+        "连体词",
+        "サ变动词"
+      ],
+      "zh": [
+        "结帐",
+        "付款",
+        "会计"
+      ],
+      "example": {
+        "ja": "チェックアウトしたいので、会計をおねがいします。",
+        "en": "I'd like to check out. Do you have my bill?",
+        "audio": "/audio/n3/vocab/n3-027-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-027-word.mp3"
+    },
+    {
+      "id": "n3-028",
+      "word": "快適",
+      "reading": "かいてき",
+      "romaji": "kaiteki",
+      "pos": [
+        "形容动词（な）",
+        "名词"
+      ],
+      "zh": [
+        "舒服",
+        "舒适",
+        "愉快"
+      ],
+      "example": {
+        "ja": "帰りの旅はとても快適だった。",
+        "en": "The trip back was very comfortable.",
+        "audio": "/audio/n3/vocab/n3-028-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-028-word.mp3"
+    },
+    {
+      "id": "n3-029",
+      "word": "価格",
+      "reading": "かかく",
+      "romaji": "kakaku",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "价格"
+      ],
+      "example": {
+        "ja": "価格を値引きする店もあります。",
+        "en": "Some stores discount the price.",
+        "audio": "/audio/n3/vocab/n3-029-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-029-word.mp3"
+    },
+    {
+      "id": "n3-030",
+      "word": "額",
+      "reading": "がく",
+      "romaji": "gaku",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "金额",
+        "数量"
+      ],
+      "example": {
+        "ja": "この額は税込みです。",
+        "en": "This amount includes tax.",
+        "audio": "/audio/n3/vocab/n3-030-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-030-word.mp3"
+    },
+    {
+      "id": "n3-031",
+      "word": "学問",
+      "reading": "がくもん",
+      "romaji": "gakumon",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "学问",
+        "学识"
+      ],
+      "example": {
+        "ja": "学問に王道なし。",
+        "en": "There is no easy road to learning.",
+        "audio": "/audio/n3/vocab/n3-031-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-031-word.mp3"
+    },
+    {
+      "id": "n3-032",
+      "word": "囲む",
+      "reading": "かこむ",
+      "romaji": "kakomu",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "包围",
+        "围绕"
+      ],
+      "example": {
+        "ja": "彼は子供たちに囲まれて座った。",
+        "en": "He sat surrounded by his children.",
+        "audio": "/audio/n3/vocab/n3-032-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-032-word.mp3"
+    },
+    {
+      "id": "n3-033",
+      "word": "数える",
+      "reading": "かぞえる",
+      "romaji": "kazoeru",
+      "pos": [
+        "一段动词",
+        "他动词"
+      ],
+      "zh": [
+        "数",
+        "计算",
+        "列举"
+      ],
+      "example": {
+        "ja": "あの子は２０まで数えられる。",
+        "en": "That child can count to twenty.",
+        "audio": "/audio/n3/vocab/n3-033-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-033-word.mp3"
+    },
+    {
+      "id": "n3-034",
+      "word": "がっかり",
+      "reading": "がっかり",
+      "romaji": "gakkari",
+      "pos": [
+        "サ变动词",
+        "副词"
+      ],
+      "zh": [
+        "失望",
+        "心灰意冷"
+      ],
+      "example": {
+        "ja": "その知らせにはがっかりだ。",
+        "en": "I am disappointed at the news.",
+        "audio": "/audio/n3/vocab/n3-034-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-034-word.mp3"
+    },
+    {
+      "id": "n3-035",
+      "word": "金",
+      "reading": "かね",
+      "romaji": "kane",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "金钱"
+      ],
+      "example": {
+        "ja": "母は子供たちに金をわけてやった。",
+        "en": "The mother divided the money among her children.",
+        "audio": "/audio/n3/vocab/n3-035-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-035-word.mp3"
+    },
+    {
+      "id": "n3-036",
+      "word": "髪の毛",
+      "reading": "かみのけ",
+      "romaji": "kaminoke",
+      "pos": [
+        "短语/惯用",
+        "名词"
+      ],
+      "zh": [
+        "头发"
+      ],
+      "example": {
+        "ja": "どこで髪の毛を切ったの。",
+        "en": "Where did you get your hair cut?",
+        "audio": "/audio/n3/vocab/n3-036-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-036-word.mp3"
+    },
+    {
+      "id": "n3-037",
+      "word": "皮",
+      "reading": "かわ",
+      "romaji": "kawa",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "皮"
+      ],
+      "example": {
+        "ja": "動物の皮は毛でおおわれている。",
+        "en": "The skin of animals is covered with hair.",
+        "audio": "/audio/n3/vocab/n3-037-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-037-word.mp3"
+    },
+    {
+      "id": "n3-038",
+      "word": "環境",
+      "reading": "かんきょう",
+      "romaji": "kankyou",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "环境"
+      ],
+      "example": {
+        "ja": "彼は新しい環境にすばやく慣れた。",
+        "en": "He quickly accustomed himself to his new surroundings.",
+        "audio": "/audio/n3/vocab/n3-038-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-038-word.mp3"
+    },
+    {
+      "id": "n3-039",
+      "word": "感情",
+      "reading": "かんじょう",
+      "romaji": "kanjou",
+      "pos": [
+        "名词",
+        "连体词"
+      ],
+      "zh": [
+        "情",
+        "情绪"
+      ],
+      "example": {
+        "ja": "声の調子が感情を伝える事もある。",
+        "en": "Tone of voice can indicate feelings.",
+        "audio": "/audio/n3/vocab/n3-039-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-039-word.mp3"
+    },
+    {
+      "id": "n3-040",
+      "word": "監督",
+      "reading": "かんとく",
+      "romaji": "kantoku",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "管理人",
+        "导演",
+        "监督"
+      ],
+      "example": {
+        "ja": "その店は警察の監督のもとにある。",
+        "en": "The shop is kept under police supervision.",
+        "audio": "/audio/n3/vocab/n3-040-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-040-word.mp3"
+    },
+    {
+      "id": "n3-041",
+      "word": "期間",
+      "reading": "きかん",
+      "romaji": "kikan",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "期间",
+        "时间段"
+      ],
+      "example": {
+        "ja": "春休みはどれくらいの期間ですか。",
+        "en": "How long is your spring vacation?",
+        "audio": "/audio/n3/vocab/n3-041-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-041-word.mp3"
+    },
+    {
+      "id": "n3-042",
+      "word": "生地",
+      "reading": "きじ",
+      "romaji": "kiji",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "质地",
+        "布料",
+        "本来面目"
+      ],
+      "example": {
+        "ja": "この生地で洋服を作ってください。",
+        "en": "I want a suit made of this material.",
+        "audio": "/audio/n3/vocab/n3-042-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-042-word.mp3"
+    },
+    {
+      "id": "n3-043",
+      "word": "きちんと",
+      "reading": "きちんと",
+      "romaji": "kichinto",
+      "pos": [
+        "副词",
+        "サ变动词"
+      ],
+      "zh": [
+        "整齐",
+        "干净",
+        "准时",
+        "好好地"
+      ],
+      "example": {
+        "ja": "約束はきちんと果たすべきだ。",
+        "en": "You should carry out your promises.",
+        "audio": "/audio/n3/vocab/n3-043-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-043-word.mp3"
+    },
+    {
+      "id": "n3-044",
+      "word": "寄付",
+      "reading": "きふ",
+      "romaji": "kifu",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "捐助",
+        "捐赠"
+      ],
+      "example": {
+        "ja": "彼女は赤十字に寄付した。",
+        "en": "She contributed to the Red Cross.",
+        "audio": "/audio/n3/vocab/n3-044-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-044-word.mp3"
+    },
+    {
+      "id": "n3-045",
+      "word": "キャプテン",
+      "reading": "キャプテン",
+      "romaji": "kyaputen",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "队长",
+        "首领",
+        "船长"
+      ],
+      "example": {
+        "ja": "彼はいいキャプテンになりますよ。",
+        "en": "He will make a good team captain.",
+        "audio": "/audio/n3/vocab/n3-045-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-045-word.mp3"
+    },
+    {
+      "id": "n3-046",
+      "word": "吸収",
+      "reading": "きゅうしゅう",
+      "romaji": "kyuushuu",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "吸收"
+      ],
+      "example": {
+        "ja": "この布は水をよく吸収する。",
+        "en": "This cloth absorbs water well.",
+        "audio": "/audio/n3/vocab/n3-046-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-046-word.mp3"
+    },
+    {
+      "id": "n3-047",
+      "word": "行儀",
+      "reading": "ぎょうぎ",
+      "romaji": "gyougi",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "举止",
+        "礼貌"
+      ],
+      "example": {
+        "ja": "彼女は行儀が極めて上品である。",
+        "en": "She is quite decent in conduct.",
+        "audio": "/audio/n3/vocab/n3-047-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-047-word.mp3"
+    },
+    {
+      "id": "n3-048",
+      "word": "強力",
+      "reading": "きょうりょく",
+      "romaji": "kyouryoku",
+      "pos": [
+        "形容动词（な）",
+        "名词"
+      ],
+      "zh": [
+        "强有力",
+        "强大"
+      ],
+      "example": {
+        "ja": "日本の軍隊は非常に強力だった。",
+        "en": "Japan's army was very powerful.",
+        "audio": "/audio/n3/vocab/n3-048-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-048-word.mp3"
+    },
+    {
+      "id": "n3-049",
+      "word": "記録",
+      "reading": "きろく",
+      "romaji": "kiroku",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "记载",
+        "记录",
+        "（成绩）记录"
+      ],
+      "example": {
+        "ja": "無言が記録されたためしはない。",
+        "en": "No silence was ever written down.",
+        "audio": "/audio/n3/vocab/n3-049-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-049-word.mp3"
+    },
+    {
+      "id": "n3-050",
+      "word": "金属",
+      "reading": "きんぞく",
+      "romaji": "kinzoku",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "金属"
+      ],
+      "example": {
+        "ja": "鉄は最も有用な金属です。",
+        "en": "Iron is the most useful metal.",
+        "audio": "/audio/n3/vocab/n3-050-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-050-word.mp3"
+    },
+    {
+      "id": "n3-051",
+      "word": "偶然",
+      "reading": "ぐうぜん",
+      "romaji": "guuzen",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "偶然"
+      ],
+      "example": {
+        "ja": "私は道で古い友人と偶然出会った。",
+        "en": "I happened across an old friend in the street.",
+        "audio": "/audio/n3/vocab/n3-051-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-051-word.mp3"
+    },
+    {
+      "id": "n3-052",
+      "word": "ぐっすり",
+      "reading": "ぐっすり",
+      "romaji": "gussuri",
+      "pos": [
+        "副词",
+        "副词（と）"
+      ],
+      "zh": [
+        "熟睡",
+        "酣睡"
+      ],
+      "example": {
+        "ja": "昨夜はぐっすり眠れなかった。",
+        "en": "I couldn't sleep well last night.",
+        "audio": "/audio/n3/vocab/n3-052-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-052-word.mp3"
+    },
+    {
+      "id": "n3-053",
+      "word": "暮らす",
+      "reading": "くらす",
+      "romaji": "kurasu",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "生活",
+        "度日"
+      ],
+      "example": {
+        "ja": "彼女が一人で暮らすのはよくない。",
+        "en": "It is not good for her to live alone.",
+        "audio": "/audio/n3/vocab/n3-053-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-053-word.mp3"
+    },
+    {
+      "id": "n3-054",
+      "word": "苦しい",
+      "reading": "くるしい",
+      "romaji": "kurushii",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "痛苦",
+        "苦"
+      ],
+      "example": {
+        "ja": "苦しい、やめろ。",
+        "en": "It's so painful. Stop it!",
+        "audio": "/audio/n3/vocab/n3-054-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-054-word.mp3"
+    },
+    {
+      "id": "n3-055",
+      "word": "軍隊",
+      "reading": "ぐんたい",
+      "romaji": "guntai",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "军队"
+      ],
+      "example": {
+        "ja": "軍隊は川のところまで進出した。",
+        "en": "The army has advanced to the river.",
+        "audio": "/audio/n3/vocab/n3-055-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-055-word.mp3"
+    },
+    {
+      "id": "n3-056",
+      "word": "計算",
+      "reading": "けいさん",
+      "romaji": "keisan",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "计算",
+        "考虑",
+        "估计"
+      ],
+      "example": {
+        "ja": "計算に間違いがあってはならない。",
+        "en": "You must be accurate in counting.",
+        "audio": "/audio/n3/vocab/n3-056-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-056-word.mp3"
+    },
+    {
+      "id": "n3-057",
+      "word": "劇",
+      "reading": "げき",
+      "romaji": "geki",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "戏剧",
+        "话剧"
+      ],
+      "example": {
+        "ja": "劇はちょうど定刻に始まった。",
+        "en": "The play began exactly on time.",
+        "audio": "/audio/n3/vocab/n3-057-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-057-word.mp3"
+    },
+    {
+      "id": "n3-058",
+      "word": "決定",
+      "reading": "けってい",
+      "romaji": "kettei",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词",
+        "自动词"
+      ],
+      "zh": [
+        "决定"
+      ],
+      "example": {
+        "ja": "会合の日にちと場所が決定された。",
+        "en": "The date and place of the meeting have been fixed.",
+        "audio": "/audio/n3/vocab/n3-058-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-058-word.mp3"
+    },
+    {
+      "id": "n3-059",
+      "word": "見解",
+      "reading": "けんかい",
+      "romaji": "kenkai",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "见解",
+        "看法"
+      ],
+      "example": {
+        "ja": "あなたの見解は私とは正反対です。",
+        "en": "Your views are quite opposite to mine.",
+        "audio": "/audio/n3/vocab/n3-059-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-059-word.mp3"
+    },
+    {
+      "id": "n3-060",
+      "word": "現象",
+      "reading": "げんしょう",
+      "romaji": "genshou",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "现象"
+      ],
+      "example": {
+        "ja": "同一現象が観察された。",
+        "en": "The same phenomenon has been observed.",
+        "audio": "/audio/n3/vocab/n3-060-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-060-word.mp3"
+    },
+    {
+      "id": "n3-061",
+      "word": "憲法",
+      "reading": "けんぽう",
+      "romaji": "kenpou",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "宪法"
+      ],
+      "example": {
+        "ja": "平等は憲法で守られている。",
+        "en": "Equality is guaranteed by the Constitution.",
+        "audio": "/audio/n3/vocab/n3-061-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-061-word.mp3"
+    },
+    {
+      "id": "n3-062",
+      "word": "硬貨",
+      "reading": "こうか",
+      "romaji": "kouka",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "硬币"
+      ],
+      "example": {
+        "ja": "硬貨に「あび」がついてるからよ。",
+        "en": "Because there's a red-throated loon on the coin.",
+        "audio": "/audio/n3/vocab/n3-062-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-062-word.mp3"
+    },
+    {
+      "id": "n3-063",
+      "word": "攻撃",
+      "reading": "こうげき",
+      "romaji": "kougeki",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "攻击",
+        "进攻",
+        "抨击"
+      ],
+      "example": {
+        "ja": "急所を除くすべての攻撃を認める。",
+        "en": "I'm allowing all attacks except on vital organs.",
+        "audio": "/audio/n3/vocab/n3-063-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-063-word.mp3"
+    },
+    {
+      "id": "n3-064",
+      "word": "強盗",
+      "reading": "ごうとう",
+      "romaji": "goutou",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "抢劫．强盗"
+      ],
+      "example": {
+        "ja": "暴力団は強盗を計画していた。",
+        "en": "The gang was planning a robbery.",
+        "audio": "/audio/n3/vocab/n3-064-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-064-word.mp3"
+    },
+    {
+      "id": "n3-065",
+      "word": "氷",
+      "reading": "こおり",
+      "romaji": "koori",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "冰"
+      ],
+      "example": {
+        "ja": "船は氷に閉じ込められてしまった。",
+        "en": "The ship was locked in ice.",
+        "audio": "/audio/n3/vocab/n3-065-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-065-word.mp3"
+    },
+    {
+      "id": "n3-066",
+      "word": "黒板",
+      "reading": "こくばん",
+      "romaji": "kokuban",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "黑板"
+      ],
+      "example": {
+        "ja": "黒板に書きますね。",
+        "en": "I'll write it on the blackboard.",
+        "audio": "/audio/n3/vocab/n3-066-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-066-word.mp3"
+    },
+    {
+      "id": "n3-067",
+      "word": "国境",
+      "reading": "こっきょう",
+      "romaji": "kokkyou",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "国境",
+        "边境"
+      ],
+      "example": {
+        "ja": "明日中には国境を越えます。",
+        "en": "We'll be across the border by tomorrow.",
+        "audio": "/audio/n3/vocab/n3-067-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-067-word.mp3"
+    },
+    {
+      "id": "n3-068",
+      "word": "好む",
+      "reading": "このむ",
+      "romaji": "konomu",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "喜欢",
+        "爱好"
+      ],
+      "example": {
+        "ja": "彼は飛行機での海外旅行を好む。",
+        "en": "He likes travelling abroad by air.",
+        "audio": "/audio/n3/vocab/n3-068-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-068-word.mp3"
+    },
+    {
+      "id": "n3-069",
+      "word": "今後",
+      "reading": "こんご",
+      "romaji": "kongo",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "今后"
+      ],
+      "example": {
+        "ja": "今後はお金にもっと注意しなさい。",
+        "en": "In future, be more careful with your money.",
+        "audio": "/audio/n3/vocab/n3-069-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-069-word.mp3"
+    },
+    {
+      "id": "n3-070",
+      "word": "差",
+      "reading": "さ",
+      "romaji": "sa",
+      "pos": [
+        "名词",
+        "名词性后缀"
+      ],
+      "zh": [
+        "差",
+        "差别",
+        "差额"
+      ],
+      "example": {
+        "ja": "２つの意見に大した差はない。",
+        "en": "There is not much difference between the two opinions.",
+        "audio": "/audio/n3/vocab/n3-070-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-070-word.mp3"
+    },
+    {
+      "id": "n3-071",
+      "word": "才能",
+      "reading": "さいのう",
+      "romaji": "sainou",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "才能",
+        "才干",
+        "才华"
+      ],
+      "example": {
+        "ja": "君には音楽の才能がある。",
+        "en": "You have a gift for music.",
+        "audio": "/audio/n3/vocab/n3-071-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-071-word.mp3"
+    },
+    {
+      "id": "n3-072",
+      "word": "昨",
+      "reading": "さく",
+      "romaji": "saku",
+      "pos": [
+        "前缀"
+      ],
+      "zh": [
+        "昨",
+        "上（一年）"
+      ],
+      "example": {
+        "ja": "私は昨シーズンで野球を辞めた。",
+        "en": "I stopped playing baseball last season.",
+        "audio": "/audio/n3/vocab/n3-072-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-072-word.mp3"
+    },
+    {
+      "id": "n3-073",
+      "word": "指す",
+      "reading": "さす",
+      "romaji": "sasu",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "指",
+        "指示"
+      ],
+      "example": {
+        "ja": "＆という記号は、ａｎｄを指す。",
+        "en": "The sign '&' stands for 'and'.",
+        "audio": "/audio/n3/vocab/n3-073-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-073-word.mp3"
+    },
+    {
+      "id": "n3-074",
+      "word": "砂漠",
+      "reading": "さばく",
+      "romaji": "sabaku",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "沙漠"
+      ],
+      "example": {
+        "ja": "ラクダは、いわば砂漠の船です。",
+        "en": "A camel is, so to speak, a ship on the desert.",
+        "audio": "/audio/n3/vocab/n3-074-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-074-word.mp3"
+    },
+    {
+      "id": "n3-075",
+      "word": "更に",
+      "reading": "さらに",
+      "romaji": "sarani",
+      "pos": [
+        "副词",
+        "接续词"
+      ],
+      "zh": [
+        "更加",
+        "并且"
+      ],
+      "example": {
+        "ja": "その小説は彼の名声を更に高めた。",
+        "en": "The novel added to his reputation.",
+        "audio": "/audio/n3/vocab/n3-075-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-075-word.mp3"
+    },
+    {
+      "id": "n3-076",
+      "word": "詩",
+      "reading": "し",
+      "romaji": "shi",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "诗"
+      ],
+      "example": {
+        "ja": "この詩は誰が書いたのですか。",
+        "en": "By whom was this poem written?",
+        "audio": "/audio/n3/vocab/n3-076-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-076-word.mp3"
+    },
+    {
+      "id": "n3-077",
+      "word": "時期",
+      "reading": "じき",
+      "romaji": "jiki",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "时期",
+        "季节"
+      ],
+      "example": {
+        "ja": "君は新しい仕事を始める時期だ。",
+        "en": "It is high time you started a new business.",
+        "audio": "/audio/n3/vocab/n3-077-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-077-word.mp3"
+    },
+    {
+      "id": "n3-078",
+      "word": "事実",
+      "reading": "じじつ",
+      "romaji": "jijitsu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "事实"
+      ],
+      "example": {
+        "ja": "うわさは事実だとわかった。",
+        "en": "The rumor turned out to be true.",
+        "audio": "/audio/n3/vocab/n3-078-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-078-word.mp3"
+    },
+    {
+      "id": "n3-079",
+      "word": "舌",
+      "reading": "した",
+      "romaji": "shita",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "舌头"
+      ],
+      "example": {
+        "ja": "彼は熱いお茶で舌をやけどした。",
+        "en": "He scalded his tongue on the hot tea.",
+        "audio": "/audio/n3/vocab/n3-079-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-079-word.mp3"
+    },
+    {
+      "id": "n3-080",
+      "word": "実験",
+      "reading": "じっけん",
+      "romaji": "jikken",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "试验",
+        "实验"
+      ],
+      "example": {
+        "ja": "彼らは化学の新しい実験をした。",
+        "en": "They carried out a new experiment in chemistry.",
+        "audio": "/audio/n3/vocab/n3-080-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-080-word.mp3"
+    },
+    {
+      "id": "n3-081",
+      "word": "失望",
+      "reading": "しつぼう",
+      "romaji": "shitsubou",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "失望"
+      ],
+      "example": {
+        "ja": "私はその結果に失望した。",
+        "en": "I was disappointed at the results.",
+        "audio": "/audio/n3/vocab/n3-081-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-081-word.mp3"
+    },
+    {
+      "id": "n3-082",
+      "word": "芝生",
+      "reading": "しばふ",
+      "romaji": "shibafu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "草坪",
+        "草地"
+      ],
+      "example": {
+        "ja": "彼女は芝生を横切っていそいだ。",
+        "en": "She hurried across the lawn.",
+        "audio": "/audio/n3/vocab/n3-082-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-082-word.mp3"
+    },
+    {
+      "id": "n3-083",
+      "word": "事務",
+      "reading": "じむ",
+      "romaji": "jimu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "事务",
+        "办公"
+      ],
+      "example": {
+        "ja": "彼は事務に従事している。",
+        "en": "He is engaged in business.",
+        "audio": "/audio/n3/vocab/n3-083-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-083-word.mp3"
+    },
+    {
+      "id": "n3-084",
+      "word": "週",
+      "reading": "しゅう",
+      "romaji": "shuu",
+      "pos": [
+        "名词",
+        "名词性后缀"
+      ],
+      "zh": [
+        "周"
+      ],
+      "example": {
+        "ja": "週に一度でいいから運動しなさい。",
+        "en": "Try to exercise at least once a week.",
+        "audio": "/audio/n3/vocab/n3-084-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-084-word.mp3"
+    },
+    {
+      "id": "n3-085",
+      "word": "ジュース",
+      "reading": "ジュース",
+      "romaji": "juusu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "果汁",
+        "蔬菜汁"
+      ],
+      "example": {
+        "ja": "このジュースは少しすっぱい。",
+        "en": "This juice tastes sour.",
+        "audio": "/audio/n3/vocab/n3-085-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-085-word.mp3"
+    },
+    {
+      "id": "n3-086",
+      "word": "住民",
+      "reading": "じゅうみん",
+      "romaji": "juumin",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "居民"
+      ],
+      "example": {
+        "ja": "住民は当事者に背いた。",
+        "en": "The inhabitants rebelled against the ruler.",
+        "audio": "/audio/n3/vocab/n3-086-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-086-word.mp3"
+    },
+    {
+      "id": "n3-087",
+      "word": "主張",
+      "reading": "しゅちょう",
+      "romaji": "shuchou",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "主张"
+      ],
+      "example": {
+        "ja": "私たちはその重要性を主張した。",
+        "en": "We insisted on its importance.",
+        "audio": "/audio/n3/vocab/n3-087-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-087-word.mp3"
+    },
+    {
+      "id": "n3-088",
+      "word": "順",
+      "reading": "じゅん",
+      "romaji": "jun",
+      "pos": [
+        "名词",
+        "名词性后缀"
+      ],
+      "zh": [
+        "顺序",
+        "次序"
+      ],
+      "example": {
+        "ja": "用紙は順に番号が打ってある。",
+        "en": "Each sheet bears a number in sequence.",
+        "audio": "/audio/n3/vocab/n3-088-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-088-word.mp3"
+    },
+    {
+      "id": "n3-089",
+      "word": "障害",
+      "reading": "しょうがい",
+      "romaji": "shougai",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "残障",
+        "障碍",
+        "妨碍"
+      ],
+      "example": {
+        "ja": "彼は多くの障害に直面している。",
+        "en": "He is confronted by many difficulties.",
+        "audio": "/audio/n3/vocab/n3-089-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-089-word.mp3"
+    },
+    {
+      "id": "n3-090",
+      "word": "少女",
+      "reading": "しょうじょ",
+      "romaji": "shoujo",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "少女",
+        "小女孩"
+      ],
+      "example": {
+        "ja": "青い目をした少女はジェーンです。",
+        "en": "The girl with blue eyes is Jane.",
+        "audio": "/audio/n3/vocab/n3-090-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-090-word.mp3"
+    },
+    {
+      "id": "n3-091",
+      "word": "衝突",
+      "reading": "しょうとつ",
+      "romaji": "shoutotsu",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "撞上",
+        "冲突",
+        "矛盾"
+      ],
+      "example": {
+        "ja": "車がトラックに衝突した。",
+        "en": "The car collided with a truck.",
+        "audio": "/audio/n3/vocab/n3-091-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-091-word.mp3"
+    },
+    {
+      "id": "n3-092",
+      "word": "情報",
+      "reading": "じょうほう",
+      "romaji": "jouhou",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "信息",
+        "消息",
+        "情报"
+      ],
+      "example": {
+        "ja": "この情報は正しいか。",
+        "en": "Is this information right?",
+        "audio": "/audio/n3/vocab/n3-092-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-092-word.mp3"
+    },
+    {
+      "id": "n3-093",
+      "word": "食物",
+      "reading": "しょくもつ",
+      "romaji": "shokumotsu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "食物",
+        "食品"
+      ],
+      "example": {
+        "ja": "人間は食物なしでは生きられない。",
+        "en": "We cannot exist without food.",
+        "audio": "/audio/n3/vocab/n3-093-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-093-word.mp3"
+    },
+    {
+      "id": "n3-094",
+      "word": "署名",
+      "reading": "しょめい",
+      "romaji": "shomei",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "署名",
+        "签名"
+      ],
+      "example": {
+        "ja": "この手紙には署名がない。",
+        "en": "This letter bears no signature.",
+        "audio": "/audio/n3/vocab/n3-094-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-094-word.mp3"
+    },
+    {
+      "id": "n3-095",
+      "word": "城",
+      "reading": "しろ",
+      "romaji": "shiro",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "城",
+        "城堡"
+      ],
+      "example": {
+        "ja": "その城は１６１０年に建てられた。",
+        "en": "The castle dates back to 1610.",
+        "audio": "/audio/n3/vocab/n3-095-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-095-word.mp3"
+    },
+    {
+      "id": "n3-096",
+      "word": "診察",
+      "reading": "しんさつ",
+      "romaji": "shinsatsu",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "看病．检查．诊察"
+      ],
+      "example": {
+        "ja": "診察時間は何時から何時までですか。",
+        "en": "From what time to what time is your office open?",
+        "audio": "/audio/n3/vocab/n3-096-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-096-word.mp3"
+    },
+    {
+      "id": "n3-097",
+      "word": "身長",
+      "reading": "しんちょう",
+      "romaji": "shinchou",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "身高",
+        "身长"
+      ],
+      "example": {
+        "ja": "息子はもう私と同じ身長だ。",
+        "en": "My son is now as tall as I am.",
+        "audio": "/audio/n3/vocab/n3-097-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-097-word.mp3"
+    },
+    {
+      "id": "n3-098",
+      "word": "人類",
+      "reading": "じんるい",
+      "romaji": "jinrui",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "人类"
+      ],
+      "example": {
+        "ja": "人類だけが火の使い方を知っている。",
+        "en": "Only man knows how to use fire.",
+        "audio": "/audio/n3/vocab/n3-098-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-098-word.mp3"
+    },
+    {
+      "id": "n3-099",
+      "word": "スープ",
+      "reading": "スープ",
+      "romaji": "suupu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "（西餐）汤"
+      ],
+      "example": {
+        "ja": "彼はスープのにおいをかいでいる。",
+        "en": "He is smelling the soup.",
+        "audio": "/audio/n3/vocab/n3-099-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-099-word.mp3"
+    },
+    {
+      "id": "n3-100",
+      "word": "過ごす",
+      "reading": "すごす",
+      "romaji": "sugosu",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "度过",
+        "生活"
+      ],
+      "example": {
+        "ja": "いいクリスマスを過ごしましたか。",
+        "en": "Did you have a nice Christmas?",
+        "audio": "/audio/n3/vocab/n3-100-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-100-word.mp3"
+    },
+    {
+      "id": "n3-101",
+      "word": "ずっと",
+      "reading": "ずっと",
+      "romaji": "zutto",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "比……得多",
+        "一直"
+      ],
+      "example": {
+        "ja": "彼女はずっと質問ばかりしていた。",
+        "en": "She kept on asking me questions the whole time.",
+        "audio": "/audio/n3/vocab/n3-101-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-101-word.mp3"
+    },
+    {
+      "id": "n3-102",
+      "word": "せい",
+      "reading": "せい",
+      "romaji": "sei",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "原因",
+        "缘故（多含责备）"
+      ],
+      "example": {
+        "ja": "あなたの頭痛は過労のせいだ。",
+        "en": "Your headache comes from overwork.",
+        "audio": "/audio/n3/vocab/n3-102-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-102-word.mp3"
+    },
+    {
+      "id": "n3-103",
+      "word": "税金",
+      "reading": "ぜいきん",
+      "romaji": "zeikin",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "税金"
+      ],
+      "example": {
+        "ja": "新しい税金がワインにかせられた。",
+        "en": "A new tax was imposed on wine.",
+        "audio": "/audio/n3/vocab/n3-103-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-103-word.mp3"
+    },
+    {
+      "id": "n3-104",
+      "word": "成績",
+      "reading": "せいせき",
+      "romaji": "seiseki",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "成绩"
+      ],
+      "example": {
+        "ja": "学校の成績は普通でしたよ。",
+        "en": "My school grades were average.",
+        "audio": "/audio/n3/vocab/n3-104-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-104-word.mp3"
+    },
+    {
+      "id": "n3-105",
+      "word": "生命",
+      "reading": "せいめい",
+      "romaji": "seimei",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "生命"
+      ],
+      "example": {
+        "ja": "生命はいつ誕生したのですか。",
+        "en": "When did life come into being?",
+        "audio": "/audio/n3/vocab/n3-105-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-105-word.mp3"
+    },
+    {
+      "id": "n3-106",
+      "word": "積極的",
+      "reading": "せっきょくてき",
+      "romaji": "sekkyokuteki",
+      "pos": [
+        "形容动词（な）"
+      ],
+      "zh": [
+        "积极．正面"
+      ],
+      "example": {
+        "ja": "あの学生はとても積極的だ。",
+        "en": "That student is very active.",
+        "audio": "/audio/n3/vocab/n3-106-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-106-word.mp3"
+    },
+    {
+      "id": "n3-107",
+      "word": "善",
+      "reading": "ぜん",
+      "romaji": "zen",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "善",
+        "好事"
+      ],
+      "example": {
+        "ja": "競争それ自体は善でも悪でもない。",
+        "en": "Competition is neither good nor evil in itself.",
+        "audio": "/audio/n3/vocab/n3-107-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-107-word.mp3"
+    },
+    {
+      "id": "n3-108",
+      "word": "前進",
+      "reading": "ぜんしん",
+      "romaji": "zenshin",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "进展",
+        "前进"
+      ],
+      "example": {
+        "ja": "彼は前進も後退もすまいと決めた。",
+        "en": "He decided neither to advance nor to retreat.",
+        "audio": "/audio/n3/vocab/n3-108-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-108-word.mp3"
+    },
+    {
+      "id": "n3-109",
+      "word": "想像",
+      "reading": "そうぞう",
+      "romaji": "souzou",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "想象",
+        "设想"
+      ],
+      "example": {
+        "ja": "勝手にそんなふうに想像するなよ。",
+        "en": "Don't let your imagination run wild.",
+        "audio": "/audio/n3/vocab/n3-109-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-109-word.mp3"
+    },
+    {
+      "id": "n3-110",
+      "word": "そして",
+      "reading": "そして",
+      "romaji": "soshite",
+      "pos": [
+        "接续词"
+      ],
+      "zh": [
+        "而且",
+        "还用（用于接续句子）"
+      ],
+      "example": {
+        "ja": "そして世はこの方によって造られた。",
+        "en": "And the world was made through him.",
+        "audio": "/audio/n3/vocab/n3-110-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-110-word.mp3"
+    },
+    {
+      "id": "n3-111",
+      "word": "そのまま",
+      "reading": "そのまま",
+      "romaji": "sonomama",
+      "pos": [
+        "副词",
+        "连体词",
+        "名词"
+      ],
+      "zh": [
+        "就照原样",
+        "就那样"
+      ],
+      "example": {
+        "ja": "部屋をそのままにしておきなさい。",
+        "en": "Leave the room as it is.",
+        "audio": "/audio/n3/vocab/n3-111-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-111-word.mp3"
+    },
+    {
+      "id": "n3-112",
+      "word": "尊敬",
+      "reading": "そんけい",
+      "romaji": "sonkei",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "尊敬"
+      ],
+      "example": {
+        "ja": "彼女は先生をとても尊敬している。",
+        "en": "She has great respect for her teacher.",
+        "audio": "/audio/n3/vocab/n3-112-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-112-word.mp3"
+    },
+    {
+      "id": "n3-113",
+      "word": "題",
+      "reading": "だい",
+      "romaji": "dai",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "题"
+      ],
+      "example": {
+        "ja": "「友情」という題で作文を書きなさい。",
+        "en": "Write an essay on \"Friendship\".",
+        "audio": "/audio/n3/vocab/n3-113-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-113-word.mp3"
+    },
+    {
+      "id": "n3-114",
+      "word": "大使",
+      "reading": "たいし",
+      "romaji": "taishi",
+      "pos": [
+        "名词",
+        "连体词"
+      ],
+      "zh": [
+        "大使"
+      ],
+      "example": {
+        "ja": "大使はワルシャワから召還された。",
+        "en": "The ambassador was recalled from Warsaw.",
+        "audio": "/audio/n3/vocab/n3-114-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-114-word.mp3"
+    },
+    {
+      "id": "n3-115",
+      "word": "大半",
+      "reading": "たいはん",
+      "romaji": "taihan",
+      "pos": [
+        "名词",
+        "连体词"
+      ],
+      "zh": [
+        "大半",
+        "大部分"
+      ],
+      "example": {
+        "ja": "ここの学生は大半が真面目である。",
+        "en": "The students are for the most part diligent.",
+        "audio": "/audio/n3/vocab/n3-115-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-115-word.mp3"
+    },
+    {
+      "id": "n3-116",
+      "word": "代理",
+      "reading": "だいり",
+      "romaji": "dairi",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词",
+        "连体词"
+      ],
+      "zh": [
+        "代理"
+      ],
+      "example": {
+        "ja": "彼は兄の代理として集会に参加した。",
+        "en": "He took part in the meeting in place of his brother.",
+        "audio": "/audio/n3/vocab/n3-116-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-116-word.mp3"
+    },
+    {
+      "id": "n3-117",
+      "word": "だけど",
+      "reading": "だけど",
+      "romaji": "dakedo",
+      "pos": [
+        "接续词"
+      ],
+      "zh": [
+        "可是",
+        "不过"
+      ],
+      "example": {
+        "ja": "ねえ、元気がないみたいだけど。",
+        "en": "My, you're looking green around the gills.",
+        "audio": "/audio/n3/vocab/n3-117-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-117-word.mp3"
+    },
+    {
+      "id": "n3-118",
+      "word": "直ちに",
+      "reading": "ただちに",
+      "romaji": "tadachini",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "立刻",
+        "马上",
+        "直接"
+      ],
+      "example": {
+        "ja": "彼女は直ちに車の方へ向かった。",
+        "en": "She made for the car right away.",
+        "audio": "/audio/n3/vocab/n3-118-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-118-word.mp3"
+    },
+    {
+      "id": "n3-119",
+      "word": "他人",
+      "reading": "たにん",
+      "romaji": "tanin",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "他人",
+        "别人"
+      ],
+      "example": {
+        "ja": "他人を思いやる気持ちが大切です。",
+        "en": "It's important for us to be thoughtful of others.",
+        "audio": "/audio/n3/vocab/n3-119-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-119-word.mp3"
+    },
+    {
+      "id": "n3-120",
+      "word": "弾",
+      "reading": "たま",
+      "romaji": "tama",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "子弹",
+        "炮弹",
+        "订书钉"
+      ],
+      "example": {
+        "ja": "弾が彼の頬をかすめた。",
+        "en": "The bullet grazed his cheek.",
+        "audio": "/audio/n3/vocab/n3-120-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-120-word.mp3"
+    },
+    {
+      "id": "n3-121",
+      "word": "誰か",
+      "reading": "だれか",
+      "romaji": "dareka",
+      "pos": [
+        "代词"
+      ],
+      "zh": [
+        "某人",
+        "有人"
+      ],
+      "example": {
+        "ja": "彼女は彼を他の誰かとまちがえた。",
+        "en": "She mixed him up with someone else.",
+        "audio": "/audio/n3/vocab/n3-121-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-121-word.mp3"
+    },
+    {
+      "id": "n3-122",
+      "word": "団体",
+      "reading": "だんたい",
+      "romaji": "dantai",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "团体",
+        "集团"
+      ],
+      "example": {
+        "ja": "彼女はこの団体の会員である。",
+        "en": "She is a member of this organization.",
+        "audio": "/audio/n3/vocab/n3-122-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-122-word.mp3"
+    },
+    {
+      "id": "n3-123",
+      "word": "チーム",
+      "reading": "チーム",
+      "romaji": "chiimu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "队",
+        "组"
+      ],
+      "example": {
+        "ja": "彼はチームでダントツの好選手だ。",
+        "en": "He is by far the best player on the team.",
+        "audio": "/audio/n3/vocab/n3-123-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-123-word.mp3"
+    },
+    {
+      "id": "n3-124",
+      "word": "遅刻",
+      "reading": "ちこく",
+      "romaji": "chikoku",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "迟到"
+      ],
+      "example": {
+        "ja": "遅刻するのではないかと心配した。",
+        "en": "I was afraid I might be late.",
+        "audio": "/audio/n3/vocab/n3-124-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-124-word.mp3"
+    },
+    {
+      "id": "n3-125",
+      "word": "チャンス",
+      "reading": "チャンス",
+      "romaji": "chansu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "机会",
+        "机遇"
+      ],
+      "example": {
+        "ja": "お願いだ！俺にチャンスをくれ。",
+        "en": "Come on! Give me a chance.",
+        "audio": "/audio/n3/vocab/n3-125-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-125-word.mp3"
+    },
+    {
+      "id": "n3-126",
+      "word": "昼食",
+      "reading": "ちゅうしょく",
+      "romaji": "chuushoku",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "午餐",
+        "午饭"
+      ],
+      "example": {
+        "ja": "母さんが昼食の用意をしてくれた。",
+        "en": "Mother is preparing lunch.",
+        "audio": "/audio/n3/vocab/n3-126-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-126-word.mp3"
+    },
+    {
+      "id": "n3-127",
+      "word": "ちょうだい",
+      "reading": "ちょうだい",
+      "romaji": "choudai",
+      "pos": [
+        "短语/惯用"
+      ],
+      "zh": [
+        "（自谦语）领受",
+        "接受",
+        "吃",
+        "喝"
+      ],
+      "example": {
+        "ja": "市民の皆様の御意見をちょうだいする予定です。",
+        "en": "We plan to elicit opinions from the public.",
+        "audio": "/audio/n3/vocab/n3-127-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-127-word.mp3"
+    },
+    {
+      "id": "n3-128",
+      "word": "通行",
+      "reading": "つうこう",
+      "romaji": "tsuukou",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "通行",
+        "往来"
+      ],
+      "example": {
+        "ja": "ここは大型車の通行は禁止されている。",
+        "en": "There is no passage for big vehicles here.",
+        "audio": "/audio/n3/vocab/n3-128-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-128-word.mp3"
+    },
+    {
+      "id": "n3-129",
+      "word": "就く",
+      "reading": "つく",
+      "romaji": "tsuku",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "就座",
+        "就职",
+        "师从"
+      ],
+      "example": {
+        "ja": "私たちは家路についた。",
+        "en": "We set out for home.",
+        "audio": "/audio/n3/vocab/n3-129-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-129-word.mp3"
+    },
+    {
+      "id": "n3-130",
+      "word": "常に",
+      "reading": "つねに",
+      "romaji": "tsuneni",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "总是",
+        "常常",
+        "时常"
+      ],
+      "example": {
+        "ja": "常に疲労感があります。",
+        "en": "I always have a tired feeling.",
+        "audio": "/audio/n3/vocab/n3-130-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-130-word.mp3"
+    },
+    {
+      "id": "n3-131",
+      "word": "辛い",
+      "reading": "つらい",
+      "romaji": "tsurai",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "痛苦的",
+        "难受的"
+      ],
+      "example": {
+        "ja": "寒い朝は起きるのが辛い。",
+        "en": "It is difficult to wake up on cold mornings.",
+        "audio": "/audio/n3/vocab/n3-131-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-131-word.mp3"
+    },
+    {
+      "id": "n3-132",
+      "word": "抵抗",
+      "reading": "ていこう",
+      "romaji": "teikou",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "抵抗",
+        "反抗",
+        "反感"
+      ],
+      "example": {
+        "ja": "困難に対してあくまでも抵抗した。",
+        "en": "He breasted it out against difficulties.",
+        "audio": "/audio/n3/vocab/n3-132-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-132-word.mp3"
+    },
+    {
+      "id": "n3-133",
+      "word": "適度",
+      "reading": "てきど",
+      "romaji": "tekido",
+      "pos": [
+        "形容动词（な）",
+        "连体词",
+        "名词"
+      ],
+      "zh": [
+        "适度",
+        "适当"
+      ],
+      "example": {
+        "ja": "適度の運動は体に良い。",
+        "en": "Moderate exercise will do you good.",
+        "audio": "/audio/n3/vocab/n3-133-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-133-word.mp3"
+    },
+    {
+      "id": "n3-134",
+      "word": "徹底",
+      "reading": "てってい",
+      "romaji": "tettei",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词",
+        "自动词"
+      ],
+      "zh": [
+        "彻底",
+        "贯彻始终"
+      ],
+      "example": {
+        "ja": "あなたは徹底した人間嫌いですね。",
+        "en": "You're a complete misanthrope.",
+        "audio": "/audio/n3/vocab/n3-134-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-134-word.mp3"
+    },
+    {
+      "id": "n3-135",
+      "word": "テント",
+      "reading": "テント",
+      "romaji": "tento",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "帐篷"
+      ],
+      "example": {
+        "ja": "私たちはテントのなかで眠りました。",
+        "en": "We slept in a tent.",
+        "audio": "/audio/n3/vocab/n3-135-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-135-word.mp3"
+    },
+    {
+      "id": "n3-136",
+      "word": "どうか",
+      "reading": "どうか",
+      "romaji": "douka",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "请"
+      ],
+      "example": {
+        "ja": "どうか明朝６時に起こして下さい。",
+        "en": "Please wake me up at six tomorrow morning.",
+        "audio": "/audio/n3/vocab/n3-136-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-136-word.mp3"
+    },
+    {
+      "id": "n3-137",
+      "word": "同様",
+      "reading": "どうよう",
+      "romaji": "douyou",
+      "pos": [
+        "连体词",
+        "形容动词（な）",
+        "名词",
+        "名词性后缀"
+      ],
+      "zh": [
+        "同样",
+        "同等"
+      ],
+      "example": {
+        "ja": "この車は新車同様だ。",
+        "en": "This car is like new.",
+        "audio": "/audio/n3/vocab/n3-137-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-137-word.mp3"
+    },
+    {
+      "id": "n3-138",
+      "word": "解く",
+      "reading": "とく",
+      "romaji": "toku",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "解",
+        "解答",
+        "解明"
+      ],
+      "example": {
+        "ja": "彼は重責を解かれた。",
+        "en": "He was relieved of his heavy responsibility.",
+        "audio": "/audio/n3/vocab/n3-138-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-138-word.mp3"
+    },
+    {
+      "id": "n3-139",
+      "word": "解ける",
+      "reading": "とける",
+      "romaji": "tokeru",
+      "pos": [
+        "一段动词",
+        "自动词"
+      ],
+      "zh": [
+        "解开",
+        "消（气）",
+        "解除"
+      ],
+      "example": {
+        "ja": "彼も私もその数学の問題が解けた。",
+        "en": "Both he and I were able to solve the math problem.",
+        "audio": "/audio/n3/vocab/n3-139-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-139-word.mp3"
+    },
+    {
+      "id": "n3-140",
+      "word": "閉じる",
+      "reading": "とじる",
+      "romaji": "tojiru",
+      "pos": [
+        "一段动词",
+        "他动词",
+        "自动词"
+      ],
+      "zh": [
+        "关闭",
+        "合上",
+        "结束"
+      ],
+      "example": {
+        "ja": "彼は目を閉じて彼女にキスをした。",
+        "en": "He kissed her, with his eyes closed.",
+        "audio": "/audio/n3/vocab/n3-140-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-140-word.mp3"
+    },
+    {
+      "id": "n3-141",
+      "word": "飛び出す",
+      "reading": "とびだす",
+      "romaji": "tobidasu",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "跳出",
+        "跑出",
+        "飞起"
+      ],
+      "example": {
+        "ja": "猫が部屋から飛び出した。",
+        "en": "A cat dashed out of the room.",
+        "audio": "/audio/n3/vocab/n3-141-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-141-word.mp3"
+    },
+    {
+      "id": "n3-142",
+      "word": "トランプ",
+      "reading": "トランプ",
+      "romaji": "toranpu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "扑克牌"
+      ],
+      "example": {
+        "ja": "その代わりにトランプをしようよ。",
+        "en": "Let's play cards instead.",
+        "audio": "/audio/n3/vocab/n3-142-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-142-word.mp3"
+    },
+    {
+      "id": "n3-143",
+      "word": "どんなに",
+      "reading": "どんなに",
+      "romaji": "donnani",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "怎样",
+        "怎么"
+      ],
+      "example": {
+        "ja": "君は私がどんなに心配しているかを知らない。",
+        "en": "You don't know how worried I am.",
+        "audio": "/audio/n3/vocab/n3-143-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-143-word.mp3"
+    },
+    {
+      "id": "n3-144",
+      "word": "仲間",
+      "reading": "なかま",
+      "romaji": "nakama",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "朋友",
+        "伙伴",
+        "同事"
+      ],
+      "example": {
+        "ja": "彼女は悪い仲間と付き合っている。",
+        "en": "She is mixing with the wrong crowd.",
+        "audio": "/audio/n3/vocab/n3-144-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-144-word.mp3"
+    },
+    {
+      "id": "n3-145",
+      "word": "納得",
+      "reading": "なっとく",
+      "romaji": "nattoku",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词",
+        "自动词"
+      ],
+      "zh": [
+        "接受",
+        "理解"
+      ],
+      "example": {
+        "ja": "彼女は彼が正直であると納得した。",
+        "en": "She was satisfied that he was honest.",
+        "audio": "/audio/n3/vocab/n3-145-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-145-word.mp3"
+    },
+    {
+      "id": "n3-146",
+      "word": "涙",
+      "reading": "なみだ",
+      "romaji": "namida",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "眼泪",
+        "泪"
+      ],
+      "example": {
+        "ja": "その女の子の目から涙がわきでた。",
+        "en": "Tears welled up in the girl's eyes.",
+        "audio": "/audio/n3/vocab/n3-146-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-146-word.mp3"
+    },
+    {
+      "id": "n3-147",
+      "word": "日",
+      "reading": "にち",
+      "romaji": "nichi",
+      "pos": [
+        "后缀"
+      ],
+      "zh": [
+        "太阳",
+        "日子",
+        "日期"
+      ],
+      "example": {
+        "ja": "土日月の午前１０時半から午後４時まで開館。",
+        "en": "Open from 10:30am to 4pm on Sat, Sun, and Mon.",
+        "audio": "/audio/n3/vocab/n3-147-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-147-word.mp3"
+    },
+    {
+      "id": "n3-148",
+      "word": "人気",
+      "reading": "にんき",
+      "romaji": "ninki",
+      "pos": [
+        "名词",
+        "连体词"
+      ],
+      "zh": [
+        "有人气",
+        "受欢迎"
+      ],
+      "example": {
+        "ja": "人気がでて彼女はうぬぼれた。",
+        "en": "The popularity turned her head.",
+        "audio": "/audio/n3/vocab/n3-148-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-148-word.mp3"
+    },
+    {
+      "id": "n3-149",
+      "word": "願う",
+      "reading": "ねがう",
+      "romaji": "negau",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "请求",
+        "要求",
+        "拜托"
+      ],
+      "example": {
+        "ja": "足元に御用心願います。",
+        "en": "Do watch your step.",
+        "audio": "/audio/n3/vocab/n3-149-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-149-word.mp3"
+    },
+    {
+      "id": "n3-150",
+      "word": "野",
+      "reading": "の",
+      "romaji": "no",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "原野",
+        "田野"
+      ],
+      "example": {
+        "ja": "この野バラは甘い香りを放つ。",
+        "en": "This wild rose gives off a sweet scent.",
+        "audio": "/audio/n3/vocab/n3-150-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-150-word.mp3"
+    },
+    {
+      "id": "n3-151",
+      "word": "残す",
+      "reading": "のこす",
+      "romaji": "nokosu",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "留下",
+        "剩下"
+      ],
+      "example": {
+        "ja": "これは父が私に残してくれたものが一つある。",
+        "en": "This is one thing my father left to me.",
+        "audio": "/audio/n3/vocab/n3-151-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-151-word.mp3"
+    },
+    {
+      "id": "n3-152",
+      "word": "伸ばす",
+      "reading": "のばす",
+      "romaji": "nobasu",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "留（头发）",
+        "拉长",
+        "延长"
+      ],
+      "example": {
+        "ja": "右腕を伸ばせません。",
+        "en": "I can't straighten my right arm.",
+        "audio": "/audio/n3/vocab/n3-152-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-152-word.mp3"
+    },
+    {
+      "id": "n3-153",
+      "word": "灰",
+      "reading": "はい",
+      "romaji": "hai",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "灰",
+        "灰烬"
+      ],
+      "example": {
+        "ja": "すべては燃えて灰となった。",
+        "en": "Everything was burnt to ashes.",
+        "audio": "/audio/n3/vocab/n3-153-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-153-word.mp3"
+    },
+    {
+      "id": "n3-154",
+      "word": "博士",
+      "reading": "はかせ",
+      "romaji": "hakase",
+      "pos": [
+        "名词",
+        "名词性后缀"
+      ],
+      "zh": [
+        "博士"
+      ],
+      "example": {
+        "ja": "ホワイト博士につないで下さい。",
+        "en": "Please connect me with Dr. White.",
+        "audio": "/audio/n3/vocab/n3-154-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-154-word.mp3"
+    },
+    {
+      "id": "n3-155",
+      "word": "破産",
+      "reading": "はさん",
+      "romaji": "hasan",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "破产"
+      ],
+      "example": {
+        "ja": "かけごとのために彼は破産した。",
+        "en": "Gambling brought about his ruin.",
+        "audio": "/audio/n3/vocab/n3-155-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-155-word.mp3"
+    },
+    {
+      "id": "n3-156",
+      "word": "畑",
+      "reading": "はたけ",
+      "romaji": "hatake",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "旱田",
+        "旱地"
+      ],
+      "example": {
+        "ja": "彼は教育畑で育った。",
+        "en": "He has had a long teaching career.",
+        "audio": "/audio/n3/vocab/n3-156-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-156-word.mp3"
+    },
+    {
+      "id": "n3-157",
+      "word": "ばったり",
+      "reading": "ばったり",
+      "romaji": "battari",
+      "pos": [
+        "副词",
+        "副词（と）"
+      ],
+      "zh": [
+        "突然倒下",
+        "偶然相遇",
+        "戛然而止"
+      ],
+      "example": {
+        "ja": "彼は駅でばったり彼女に会った。",
+        "en": "He came across her at the station.",
+        "audio": "/audio/n3/vocab/n3-157-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-157-word.mp3"
+    },
+    {
+      "id": "n3-158",
+      "word": "羽",
+      "reading": "はね",
+      "romaji": "hane",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "羽毛",
+        "翎毛"
+      ],
+      "example": {
+        "ja": "ダチョウは羽があるが飛べない。",
+        "en": "The ostrich has wings, but it cannot fly.",
+        "audio": "/audio/n3/vocab/n3-158-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-158-word.mp3"
+    },
+    {
+      "id": "n3-159",
+      "word": "張る",
+      "reading": "はる",
+      "romaji": "haru",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "伸展",
+        "伸开",
+        "拉紧",
+        "绷直"
+      ],
+      "example": {
+        "ja": "問題はどこにテントを張るかだった。",
+        "en": "The problem was where to set up the tent.",
+        "audio": "/audio/n3/vocab/n3-159-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-159-word.mp3"
+    },
+    {
+      "id": "n3-160",
+      "word": "販売",
+      "reading": "はんばい",
+      "romaji": "hanbai",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "销售",
+        "出售"
+      ],
+      "example": {
+        "ja": "その報告は販売に関しては思わしくない。",
+        "en": "The report is not encouraging sales wise.",
+        "audio": "/audio/n3/vocab/n3-160-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-160-word.mp3"
+    },
+    {
+      "id": "n3-161",
+      "word": "膝",
+      "reading": "ひざ",
+      "romaji": "hiza",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "膝盖"
+      ],
+      "example": {
+        "ja": "膝の上にナプキンを広げなさい。",
+        "en": "Lay the napkin across your lap.",
+        "audio": "/audio/n3/vocab/n3-161-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-161-word.mp3"
+    },
+    {
+      "id": "n3-162",
+      "word": "否定",
+      "reading": "ひてい",
+      "romaji": "hitei",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "否定",
+        "否认"
+      ],
+      "example": {
+        "ja": "彼は彼女に会ったことを否定した。",
+        "en": "He denied having met her.",
+        "audio": "/audio/n3/vocab/n3-162-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-162-word.mp3"
+    },
+    {
+      "id": "n3-163",
+      "word": "批評",
+      "reading": "ひひょう",
+      "romaji": "hihyou",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "批评",
+        "评论",
+        "影评"
+      ],
+      "example": {
+        "ja": "批評にそんなに神経質になるな。",
+        "en": "Don't be so sensitive to criticism.",
+        "audio": "/audio/n3/vocab/n3-163-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-163-word.mp3"
+    },
+    {
+      "id": "n3-164",
+      "word": "表現",
+      "reading": "ひょうげん",
+      "romaji": "hyougen",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "表现",
+        "表达"
+      ],
+      "example": {
+        "ja": "人は言葉によって考えを表現する。",
+        "en": "We express our thoughts by means of words.",
+        "audio": "/audio/n3/vocab/n3-164-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-164-word.mp3"
+    },
+    {
+      "id": "n3-165",
+      "word": "不安",
+      "reading": "ふあん",
+      "romaji": "fuan",
+      "pos": [
+        "名词",
+        "形容动词（な）"
+      ],
+      "zh": [
+        "担心",
+        "不安",
+        "不放心"
+      ],
+      "example": {
+        "ja": "その知らせで彼の不安が増した。",
+        "en": "The news added to his anxiety.",
+        "audio": "/audio/n3/vocab/n3-165-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-165-word.mp3"
+    },
+    {
+      "id": "n3-166",
+      "word": "袋",
+      "reading": "ふくろ",
+      "romaji": "fukuro",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "袋子",
+        "口袋"
+      ],
+      "example": {
+        "ja": "建物は小麦の袋で一杯です。",
+        "en": "The buildings are filled with bags of wheat.",
+        "audio": "/audio/n3/vocab/n3-166-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-166-word.mp3"
+    },
+    {
+      "id": "n3-167",
+      "word": "不正",
+      "reading": "ふせい",
+      "romaji": "fusei",
+      "pos": [
+        "名词",
+        "形容动词（な）",
+        "连体词"
+      ],
+      "zh": [
+        "不正当",
+        "非法"
+      ],
+      "example": {
+        "ja": "不正には抗議せざるをえない。",
+        "en": "You must speak out against injustice.",
+        "audio": "/audio/n3/vocab/n3-167-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-167-word.mp3"
+    },
+    {
+      "id": "n3-168",
+      "word": "打つ",
+      "reading": "ぶつ",
+      "romaji": "butsu",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "敲",
+        "打"
+      ],
+      "example": {
+        "ja": "ぶたれて耳鳴りがした。",
+        "en": "My ears were ringing from being beaten.",
+        "audio": "/audio/n3/vocab/n3-168-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-168-word.mp3"
+    },
+    {
+      "id": "n3-169",
+      "word": "不満",
+      "reading": "ふまん",
+      "romaji": "fuman",
+      "pos": [
+        "名词",
+        "形容动词（な）"
+      ],
+      "zh": [
+        "不满"
+      ],
+      "example": {
+        "ja": "彼女は不満そうに私をチラッと見た。",
+        "en": "She threw a disapproving glance at me.",
+        "audio": "/audio/n3/vocab/n3-169-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-169-word.mp3"
+    },
+    {
+      "id": "n3-170",
+      "word": "プロ",
+      "reading": "プロ",
+      "romaji": "puro",
+      "pos": [
+        "名词",
+        "连体词"
+      ],
+      "zh": [
+        "业",
+        "职业"
+      ],
+      "example": {
+        "ja": "あなたはプロだが私はアマチュアだ。",
+        "en": "You are a professional, but I am an amateur.",
+        "audio": "/audio/n3/vocab/n3-170-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-170-word.mp3"
+    },
+    {
+      "id": "n3-171",
+      "word": "平均",
+      "reading": "へいきん",
+      "romaji": "heikin",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "平均"
+      ],
+      "example": {
+        "ja": "今年の冬は気温が平均以上だ。",
+        "en": "The temperature is above average this winter.",
+        "audio": "/audio/n3/vocab/n3-171-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-171-word.mp3"
+    },
+    {
+      "id": "n3-172",
+      "word": "変更",
+      "reading": "へんこう",
+      "romaji": "henkou",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "改变",
+        "变更",
+        "更改"
+      ],
+      "example": {
+        "ja": "彼は私に計画の変更を知らせてきた。",
+        "en": "He acquainted me with the change of plan.",
+        "audio": "/audio/n3/vocab/n3-172-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-172-word.mp3"
+    },
+    {
+      "id": "n3-173",
+      "word": "報告",
+      "reading": "ほうこく",
+      "romaji": "houkoku",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "报告"
+      ],
+      "example": {
+        "ja": "その報告は残念ながら本当だった。",
+        "en": "The report proved only too true.",
+        "audio": "/audio/n3/vocab/n3-173-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-173-word.mp3"
+    },
+    {
+      "id": "n3-174",
+      "word": "誇り",
+      "reading": "ほこり",
+      "romaji": "hokori",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "骄傲",
+        "自豪",
+        "自尊心"
+      ],
+      "example": {
+        "ja": "彼が父親を誇りに思うのも当然だ。",
+        "en": "He may well be proud of his father.",
+        "audio": "/audio/n3/vocab/n3-174-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-174-word.mp3"
+    },
+    {
+      "id": "n3-175",
+      "word": "頬",
+      "reading": "ほほ",
+      "romaji": "hoho",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "脸颊"
+      ],
+      "example": {
+        "ja": "涙が彼女の頬を伝って流れた。",
+        "en": "Tears trickled down her cheeks.",
+        "audio": "/audio/n3/vocab/n3-175-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-175-word.mp3"
+    },
+    {
+      "id": "n3-176",
+      "word": "迷子",
+      "reading": "まいご",
+      "romaji": "maigo",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "迷路",
+        "走丢的人"
+      ],
+      "example": {
+        "ja": "彼らはみんなで迷子を探した。",
+        "en": "They all sought for the lost child.",
+        "audio": "/audio/n3/vocab/n3-176-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-176-word.mp3"
+    },
+    {
+      "id": "n3-177",
+      "word": "貧しい",
+      "reading": "まずしい",
+      "romaji": "mazushii",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "贫穷的"
+      ],
+      "example": {
+        "ja": "貧しい人をさげすんではならない。",
+        "en": "You should not look down upon the poor.",
+        "audio": "/audio/n3/vocab/n3-177-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-177-word.mp3"
+    },
+    {
+      "id": "n3-178",
+      "word": "祭",
+      "reading": "まつり",
+      "romaji": "matsuri",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "节",
+        "～活动"
+      ],
+      "example": {
+        "ja": "そのお祭りを見たいのですが。",
+        "en": "I would like to see the festival.",
+        "audio": "/audio/n3/vocab/n3-178-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-178-word.mp3"
+    },
+    {
+      "id": "n3-179",
+      "word": "まるで",
+      "reading": "まるで",
+      "romaji": "marude",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "好像",
+        "仿佛",
+        "（后接否定）完全（不）"
+      ],
+      "example": {
+        "ja": "まるで夢を見ているようだよ。",
+        "en": "I feel as if I were dreaming.",
+        "audio": "/audio/n3/vocab/n3-179-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-179-word.mp3"
+    },
+    {
+      "id": "n3-180",
+      "word": "味方",
+      "reading": "みかた",
+      "romaji": "mikata",
+      "pos": [
+        "名词",
+        "连体词"
+      ],
+      "zh": [
+        "我方",
+        "同伴",
+        "伙伴"
+      ],
+      "example": {
+        "ja": "私は民主主義の味方だ。",
+        "en": "I am on the side of democracy.",
+        "audio": "/audio/n3/vocab/n3-180-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-180-word.mp3"
+    },
+    {
+      "id": "n3-181",
+      "word": "明後日",
+      "reading": "みょうごにち",
+      "romaji": "myougonichi",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "后天"
+      ],
+      "example": {
+        "ja": "あさって彼にここへ来てもらうつもりです。",
+        "en": "I will have him come here the day after tomorrow.",
+        "audio": "/audio/n3/vocab/n3-181-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-181-word.mp3"
+    },
+    {
+      "id": "n3-182",
+      "word": "向ける",
+      "reading": "むける",
+      "romaji": "mukeru",
+      "pos": [
+        "一段动词",
+        "他动词"
+      ],
+      "zh": [
+        "向",
+        "朝",
+        "对"
+      ],
+      "example": {
+        "ja": "強盗は店員に銃を向けた。",
+        "en": "The robber aimed his gun at the clerk.",
+        "audio": "/audio/n3/vocab/n3-182-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-182-word.mp3"
+    },
+    {
+      "id": "n3-183",
+      "word": "芽",
+      "reading": "め",
+      "romaji": "me",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "嫩芽",
+        "苗头"
+      ],
+      "example": {
+        "ja": "木々は芽を出し始めた。",
+        "en": "The trees are beginning to bud.",
+        "audio": "/audio/n3/vocab/n3-183-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-183-word.mp3"
+    },
+    {
+      "id": "n3-184",
+      "word": "メモ",
+      "reading": "メモ",
+      "romaji": "memo",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "笔记",
+        "做笔记"
+      ],
+      "example": {
+        "ja": "彼はいつもメモを見ながら話す。",
+        "en": "He always speaks from notes.",
+        "audio": "/audio/n3/vocab/n3-184-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-184-word.mp3"
+    },
+    {
+      "id": "n3-185",
+      "word": "毛布",
+      "reading": "もうふ",
+      "romaji": "moufu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "毯子",
+        "毛毯"
+      ],
+      "example": {
+        "ja": "ケンは毛布を二つに畳んだ。",
+        "en": "Ken folded the blanket in half.",
+        "audio": "/audio/n3/vocab/n3-185-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-185-word.mp3"
+    },
+    {
+      "id": "n3-186",
+      "word": "用いる",
+      "reading": "もちいる",
+      "romaji": "mochiiru",
+      "pos": [
+        "一段动词",
+        "他动词"
+      ],
+      "zh": [
+        "使用",
+        "用"
+      ],
+      "example": {
+        "ja": "この語は今では用いられない。",
+        "en": "That word has fallen out of use.",
+        "audio": "/audio/n3/vocab/n3-186-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-186-word.mp3"
+    },
+    {
+      "id": "n3-187",
+      "word": "者",
+      "reading": "もの",
+      "romaji": "mono",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "人"
+      ],
+      "example": {
+        "ja": "じっくり彼に耳を貸す者はいない。",
+        "en": "No one stops to listen to him.",
+        "audio": "/audio/n3/vocab/n3-187-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-187-word.mp3"
+    },
+    {
+      "id": "n3-188",
+      "word": "役割",
+      "reading": "やくわり",
+      "romaji": "yakuwari",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "任务",
+        "职资",
+        "角色",
+        "作用"
+      ],
+      "example": {
+        "ja": "彼は意思決定でほとんど何の役割も演じていない。",
+        "en": "He plays little part in the decision-making.",
+        "audio": "/audio/n3/vocab/n3-188-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-188-word.mp3"
+    },
+    {
+      "id": "n3-189",
+      "word": "やや",
+      "reading": "やや",
+      "romaji": "yaya",
+      "pos": [
+        "副词",
+        "连体修饰语"
+      ],
+      "zh": [
+        "稍微",
+        "稍稍",
+        "一会儿"
+      ],
+      "example": {
+        "ja": "この学校は規律がやや緩やかだ。",
+        "en": "Discipline is rather mild at this school.",
+        "audio": "/audio/n3/vocab/n3-189-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-189-word.mp3"
+    },
+    {
+      "id": "n3-190",
+      "word": "有能",
+      "reading": "ゆうのう",
+      "romaji": "yuunou",
+      "pos": [
+        "形容动词（な）",
+        "名词"
+      ],
+      "zh": [
+        "有能干",
+        "能干",
+        "有才干"
+      ],
+      "example": {
+        "ja": "彼は有能なようには見えない。",
+        "en": "He doesn't strike me as efficient.",
+        "audio": "/audio/n3/vocab/n3-190-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-190-word.mp3"
+    },
+    {
+      "id": "n3-191",
+      "word": "ゆっくり",
+      "reading": "ゆっくり",
+      "romaji": "yukkuri",
+      "pos": [
+        "副词",
+        "副词（と）",
+        "サ变动词"
+      ],
+      "zh": [
+        "缓慢地",
+        "悠闲地",
+        "舒服地"
+      ],
+      "example": {
+        "ja": "ゆっくりしてお茶でも飲んでいきませんか。",
+        "en": "Won't you stay for tea?",
+        "audio": "/audio/n3/vocab/n3-191-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-191-word.mp3"
+    },
+    {
+      "id": "n3-192",
+      "word": "要求",
+      "reading": "ようきゅう",
+      "romaji": "youkyuu",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "要求",
+        "请求"
+      ],
+      "example": {
+        "ja": "要求されたものは全て送りました。",
+        "en": "Everything that was asked for has now been sent.",
+        "audio": "/audio/n3/vocab/n3-192-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-192-word.mp3"
+    },
+    {
+      "id": "n3-193",
+      "word": "予期",
+      "reading": "よき",
+      "romaji": "yoki",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "预期",
+        "预料",
+        "预想"
+      ],
+      "example": {
+        "ja": "彼がくることを予期している。",
+        "en": "I expect him to come.",
+        "audio": "/audio/n3/vocab/n3-193-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-193-word.mp3"
+    },
+    {
+      "id": "n3-194",
+      "word": "余分",
+      "reading": "よぶん",
+      "romaji": "yobun",
+      "pos": [
+        "形容动词（な）",
+        "名词"
+      ],
+      "zh": [
+        "多余",
+        "剩余",
+        "超额",
+        "额外"
+      ],
+      "example": {
+        "ja": "余分の時間がたくさんある。",
+        "en": "We have plenty of time to spare.",
+        "audio": "/audio/n3/vocab/n3-194-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-194-word.mp3"
+    },
+    {
+      "id": "n3-195",
+      "word": "よろしく",
+      "reading": "よろしく",
+      "romaji": "yoroshiku",
+      "pos": [
+        "短语/惯用",
+        "副词"
+      ],
+      "zh": [
+        "请多关照",
+        "适当地"
+      ],
+      "example": {
+        "ja": "ご家族の皆さんによろしく。",
+        "en": "Give my love to your family.",
+        "audio": "/audio/n3/vocab/n3-195-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-195-word.mp3"
+    },
+    {
+      "id": "n3-196",
+      "word": "離婚",
+      "reading": "りこん",
+      "romaji": "rikon",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "离婚"
+      ],
+      "example": {
+        "ja": "私は離婚に同意するつもりだ。",
+        "en": "I will consent to the divorce.",
+        "audio": "/audio/n3/vocab/n3-196-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-196-word.mp3"
+    },
+    {
+      "id": "n3-197",
+      "word": "礼",
+      "reading": "れい",
+      "romaji": "rei",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "谢意",
+        "礼仪",
+        "礼貌",
+        "礼节"
+      ],
+      "example": {
+        "ja": "私は彼がしてくれた事に対して礼を述べた。",
+        "en": "I thanked him for what he had done.",
+        "audio": "/audio/n3/vocab/n3-197-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-197-word.mp3"
+    },
+    {
+      "id": "n3-198",
+      "word": "労働",
+      "reading": "ろうどう",
+      "romaji": "roudou",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "劳动"
+      ],
+      "example": {
+        "ja": "彼は労働の給料を何ももらわなかった。",
+        "en": "He wasn't given any reward for his service.",
+        "audio": "/audio/n3/vocab/n3-198-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-198-word.mp3"
+    },
+    {
+      "id": "n3-199",
+      "word": "脇",
+      "reading": "わき",
+      "romaji": "waki",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "腋下",
+        "侧面",
+        "旁边"
+      ],
+      "example": {
+        "ja": "彼女は白い本を脇に抱えていた。",
+        "en": "She had a white book under her arm.",
+        "audio": "/audio/n3/vocab/n3-199-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-199-word.mp3"
+    },
+    {
+      "id": "n3-200",
+      "word": "湾",
+      "reading": "わん",
+      "romaji": "wan",
+      "pos": [
+        "名词",
+        "名词性后缀"
+      ],
+      "zh": [
+        "海湾"
+      ],
+      "example": {
+        "ja": "川は山から下って湾に注いでいる。",
+        "en": "The river descends from the mountains to the bay below.",
+        "audio": "/audio/n3/vocab/n3-200-example.mp3"
+      },
+      "audio": "/audio/n3/vocab/n3-200-word.mp3"
+    }
+  ]
+}
