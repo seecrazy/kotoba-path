@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kotoba-path.local/schema/kana.schema.json",
+  "title": "Kana dataset",
+  "type": "object",
+  "required": ["version", "scripts", "quiz"],
+  "additionalProperties": false,
+  "properties": {
+    "version": { "const": 1 },
+    "scripts": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "items"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "enum": ["hiragana", "katakana"] },
+          "name": { "type": "string", "minLength": 2 },
+          "items": {
+            "type": "array",
+            "minItems": 104,
+            "items": { "$ref": "#/$defs/kanaItem" }
+          }
+        }
+      }
+    },
+    "quiz": {
+      "type": "array",
+      "minItems": 100,
+      "items": { "$ref": "#/$defs/quizItem" }
+    }
+  },
+  "$defs": {
+    "audioPath": { "type": "string", "pattern": "^/audio/[A-Za-z0-9_./-]+\\.mp3$" },
+    "kanaItem": {
+      "type": "object",
+      "required": ["id", "script", "group", "row", "kana", "romaji", "example", "audio", "stroke"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^(h|k)-[a-z0-9-]+$" },
+        "script": { "enum": ["hiragana", "katakana"] },
+        "group": { "enum": ["seion", "dakuon", "handakuon", "yoon"] },
+        "row": { "type": "string", "minLength": 1 },
+        "kana": { "type": "string", "minLength": 1, "maxLength": 2 },
+        "romaji": { "type": "string", "pattern": "^[a-z]+$" },
+        "example": {
+          "type": "object",
+          "required": ["word", "reading", "zh"],
+          "additionalProperties": false,
+          "properties": {
+            "word": { "type": "string", "minLength": 1 },
+            "reading": { "type": "string", "minLength": 1 },
+            "zh": { "type": "string", "minLength": 1 }
+          }
+        },
+        "audio": { "$ref": "#/$defs/audioPath" },
+        "stroke": {
+          "type": "object",
+          "required": ["codepoints", "note"],
+          "additionalProperties": false,
+          "properties": {
+            "codepoints": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 2,
+              "items": { "type": "string", "pattern": "^[0-9a-f]{5}$" }
+            },
+            "note": { "type": "string", "minLength": 4 }
+          }
+        }
+      }
+    },
+    "quizItem": {
+      "type": "object",
+      "required": ["id", "mode", "script", "prompt", "options", "answer", "explanation"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "minLength": 3 },
+        "mode": { "enum": ["kana-to-romaji", "romaji-to-kana", "listening"] },
+        "script": { "enum": ["hiragana", "katakana"] },
+        "prompt": { "type": "string", "minLength": 2 },
+        "audio": { "$ref": "#/$defs/audioPath" },
+        "options": {
+          "type": "array",
+          "minItems": 4,
+          "maxItems": 4,
+          "uniqueItems": true,
+          "items": { "type": "string", "minLength": 1 }
+        },
+        "answer": { "type": "integer", "minimum": 0, "maximum": 3 },
+        "explanation": { "type": "string", "minLength": 4 }
+      }
+    }
+  }
+}

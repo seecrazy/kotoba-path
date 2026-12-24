@@ -1,0 +1,3196 @@
+{
+ "level": "N5",
+ "source": "Kotoba JLPT data (CC BY-SA 4.0), selected evenly from eligible entries",
+ "items": [
+  {
+   "sourceId": "n5-0001",
+   "word": "会う",
+   "reading": "あう",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "见面",
+    "遇上"
+   ],
+   "example": {
+    "ja": "もうスミスさんに会われましたね。",
+    "en": "You've met Mr. Smith already, haven't you?"
+   }
+  },
+  {
+   "sourceId": "n5-0004",
+   "word": "赤",
+   "reading": "あか",
+   "pos": [
+    "名词",
+    "连体词"
+   ],
+   "zh": [
+    "红色"
+   ],
+   "example": {
+    "ja": "赤インクで書いてはいけない。",
+    "en": "Don't write in red ink."
+   }
+  },
+  {
+   "sourceId": "n5-0008",
+   "word": "開く",
+   "reading": "あく",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "开",
+    "打开",
+    "开张",
+    "召开"
+   ],
+   "example": {
+    "ja": "ぐいと押すとドアは開いた。",
+    "en": "The door yielded to a strong push."
+   }
+  },
+  {
+   "sourceId": "n5-0011",
+   "word": "朝",
+   "reading": "あさ",
+   "pos": [
+    "名词",
+    "副词"
+   ],
+   "zh": [
+    "早晨"
+   ],
+   "example": {
+    "ja": "朝のラッシュは今がピークだ。",
+    "en": "The morning rush is at its peak now."
+   }
+  },
+  {
+   "sourceId": "n5-0014",
+   "word": "足",
+   "reading": "あし",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "脚",
+    "腿",
+    "脚步"
+   ],
+   "example": {
+    "ja": "また足がしびれた。",
+    "en": "My foot's asleep again!"
+   }
+  },
+  {
+   "sourceId": "n5-0018",
+   "word": "暖かい",
+   "reading": "あたたかい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "热乎",
+    "温暖"
+   ],
+   "example": {
+    "ja": "だんだん暖かくなります。",
+    "en": "It will get warmer and warmer."
+   }
+  },
+  {
+   "sourceId": "n5-0021",
+   "word": "あちら",
+   "reading": "あちら",
+   "pos": [
+    "代词"
+   ],
+   "zh": [
+    "那边（礼貌说法）"
+   ],
+   "example": {
+    "ja": "あちらに着いたら手紙をください。",
+    "en": "Please write to me when you get there."
+   }
+  },
+  {
+   "sourceId": "n5-0024",
+   "word": "熱い",
+   "reading": "あつい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "发烧"
+   ],
+   "example": {
+    "ja": "熱いコーヒーを入れてあげましょう。",
+    "en": "Let me make you a cup of hot coffee."
+   }
+  },
+  {
+   "sourceId": "n5-0028",
+   "word": "兄",
+   "reading": "あに",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "（我）哥哥"
+   ],
+   "example": {
+    "ja": "兄はアパートをさがしています。",
+    "en": "My brother is looking for an apartment."
+   }
+  },
+  {
+   "sourceId": "n5-0031",
+   "word": "アパート",
+   "reading": "アパート",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "公寓"
+   ],
+   "example": {
+    "ja": "兄はアパートをさがしています。",
+    "en": "My brother is looking for an apartment."
+   }
+  },
+  {
+   "sourceId": "n5-0034",
+   "word": "甘い",
+   "reading": "あまい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "（味道）甜的",
+    "（想法）乐观的"
+   ],
+   "example": {
+    "ja": "メアリーにはつい甘くなってしまう。",
+    "en": "I have always had a soft spot in my heart for Mary."
+   }
+  },
+  {
+   "sourceId": "n5-0038",
+   "word": "洗う",
+   "reading": "あらう",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "洗",
+    "清洗"
+   ],
+   "example": {
+    "ja": "いつこの車は洗われましたか。",
+    "en": "When was this car washed?"
+   }
+  },
+  {
+   "sourceId": "n5-0041",
+   "word": "歩く",
+   "reading": "あるく",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "走路",
+    "步行"
+   ],
+   "example": {
+    "ja": "歩きながら本を読んではいけない。",
+    "en": "Do not read while walking."
+   }
+  },
+  {
+   "sourceId": "n5-0046",
+   "word": "家",
+   "reading": "いえ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "家"
+   ],
+   "example": {
+    "ja": "木立の間に家が見える。",
+    "en": "I see a house among the trees."
+   }
+  },
+  {
+   "sourceId": "n5-0050",
+   "word": "いくら",
+   "reading": "いくら",
+   "pos": [
+    "名词",
+    "副词"
+   ],
+   "zh": [
+    "多少钱"
+   ],
+   "example": {
+    "ja": "このハンカチはいくらですか。",
+    "en": "How much is this handkerchief?"
+   }
+  },
+  {
+   "sourceId": "n5-0053",
+   "word": "いす",
+   "reading": "いす",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "椅子"
+   ],
+   "example": {
+    "ja": "ちょっと椅子をずらしてくれない？",
+    "en": "Could you move the chair a bit?"
+   }
+  },
+  {
+   "sourceId": "n5-0056",
+   "word": "いただきます",
+   "reading": "いただきます",
+   "pos": [
+    "短语/惯用"
+   ],
+   "zh": [
+    "我开动了（餐前寒暄）"
+   ],
+   "example": {
+    "ja": "ワインをいただきます。",
+    "en": "We'd like to have some wine."
+   }
+  },
+  {
+   "sourceId": "n5-0060",
+   "word": "いつ",
+   "reading": "いつ",
+   "pos": [
+    "代词"
+   ],
+   "zh": [
+    "什么时候"
+   ],
+   "example": {
+    "ja": "いつ旅行においでになりますか。",
+    "en": "When will you go on a journey?"
+   }
+  },
+  {
+   "sourceId": "n5-0063",
+   "word": "五つ",
+   "reading": "いつつ",
+   "pos": [
+    "数词"
+   ],
+   "zh": [
+    "五个",
+    "五岁"
+   ],
+   "example": {
+    "ja": "この箱にはリンゴが五つ入っている。",
+    "en": "This box contains five apples."
+   }
+  },
+  {
+   "sourceId": "n5-0066",
+   "word": "今",
+   "reading": "いま",
+   "pos": [
+    "名词",
+    "连体词",
+    "副词"
+   ],
+   "zh": [
+    "现在"
+   ],
+   "example": {
+    "ja": "トムもビルも今テニスをしている。",
+    "en": "Both Tom and Bill are playing tennis now."
+   }
+  },
+  {
+   "sourceId": "n5-0070",
+   "word": "入口",
+   "reading": "いりぐち",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "入口"
+   ],
+   "example": {
+    "ja": "数人の人が入り口でぶらついていた。",
+    "en": "Some people were hanging around at the entrance."
+   }
+  },
+  {
+   "sourceId": "n5-0073",
+   "word": "入れる",
+   "reading": "いれる",
+   "pos": [
+    "一段动词",
+    "他动词"
+   ],
+   "zh": [
+    "装进",
+    "放入",
+    "收进"
+   ],
+   "example": {
+    "ja": "本をさかさまに入れないで下さい。",
+    "en": "Don't put the books in the shelf upside down."
+   }
+  },
+  {
+   "sourceId": "n5-0076",
+   "word": "上",
+   "reading": "うえ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "（方位）上",
+    "（年龄）大"
+   ],
+   "example": {
+    "ja": "テーブルの上にオレンジがある。",
+    "en": "There is an orange on the table."
+   }
+  },
+  {
+   "sourceId": "n5-0080",
+   "word": "歌う",
+   "reading": "うたう",
+   "pos": [
+    "五段动词",
+    "他动词",
+    "自动词"
+   ],
+   "zh": [
+    "唱"
+   ],
+   "example": {
+    "ja": "ベティはうまく歌うことができた。",
+    "en": "Betty managed to sing well."
+   }
+  },
+  {
+   "sourceId": "n5-0083",
+   "word": "売る",
+   "reading": "うる",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "卖",
+    "售卖"
+   ],
+   "example": {
+    "ja": "トムはメアリーにバイクを売った。",
+    "en": "Tom sold his motorcycle to Mary."
+   }
+  },
+  {
+   "sourceId": "n5-0086",
+   "word": "絵",
+   "reading": "え",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "画",
+    "图画"
+   ],
+   "example": {
+    "ja": "絵がテーブルの上にかかっている。",
+    "en": "The picture hangs over the table."
+   }
+  },
+  {
+   "sourceId": "n5-0090",
+   "word": "ええ",
+   "reading": "ええ",
+   "pos": [
+    "感叹词"
+   ],
+   "zh": [
+    "是",
+    "嗯（表赞同）"
+   ],
+   "example": {
+    "ja": "ええ、アンソニーです。",
+    "en": "Yes, this is Anthony."
+   }
+  },
+  {
+   "sourceId": "n5-0093",
+   "word": "鉛筆",
+   "reading": "えんぴつ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "铅笔"
+   ],
+   "example": {
+    "ja": "ペンか鉛筆を持っていますか。",
+    "en": "Do you have a pen or a pencil?"
+   }
+  },
+  {
+   "sourceId": "n5-0096",
+   "word": "大きい",
+   "reading": "おおきい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "（规模、年龄等）大的"
+   ],
+   "example": {
+    "ja": "もっと大きいサイズはありますか。",
+    "en": "Do you have a larger size?"
+   }
+  },
+  {
+   "sourceId": "n5-0100",
+   "word": "お菓子",
+   "reading": "おかし",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "点心"
+   ],
+   "example": {
+    "ja": "もうすこしお菓子を食べませんか。",
+    "en": "Will you have some more cake?"
+   }
+  },
+  {
+   "sourceId": "n5-0103",
+   "word": "置く",
+   "reading": "おく",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "放置",
+    "放",
+    "留下"
+   ],
+   "example": {
+    "ja": "それをテーブルの上に置きなさい。",
+    "en": "Lay it on the table."
+   }
+  },
+  {
+   "sourceId": "n5-0106",
+   "word": "お皿",
+   "reading": "おさら",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "盘子"
+   ],
+   "example": {
+    "ja": "私はお皿を洗ってからテレビを見た。",
+    "en": "I watched TV after I washed the dishes."
+   }
+  },
+  {
+   "sourceId": "n5-0110",
+   "word": "遅い",
+   "reading": "おそい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "（速度）慢的",
+    "（时间）晚的"
+   ],
+   "example": {
+    "ja": "遅くなっても何もないよりはまし。",
+    "en": "Better late than never."
+   }
+  },
+  {
+   "sourceId": "n5-0113",
+   "word": "お父さん",
+   "reading": "おとうさん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "父亲",
+    "爸爸"
+   ],
+   "example": {
+    "ja": "お父さんからことづけがあります。",
+    "en": "I have a message for you from your father."
+   }
+  },
+  {
+   "sourceId": "n5-0116",
+   "word": "男の子",
+   "reading": "おとこのこ",
+   "pos": [
+    "短语/惯用",
+    "名词"
+   ],
+   "zh": [
+    "男孩子"
+   ],
+   "example": {
+    "ja": "あのハンサムな男の子を見て。",
+    "en": "Look at that good-looking boy."
+   }
+  },
+  {
+   "sourceId": "n5-0120",
+   "word": "おなか",
+   "reading": "おなか",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "肚子"
+   ],
+   "example": {
+    "ja": "ううん、もういいよ。お腹いっぱい。",
+    "en": "No, thank you. I'm full."
+   }
+  },
+  {
+   "sourceId": "n5-0123",
+   "word": "お姉さん",
+   "reading": "おねえさん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "姐姐"
+   ],
+   "example": {
+    "ja": "お姉さんによろしくね。",
+    "en": "Say hello to your sister for me."
+   }
+  },
+  {
+   "sourceId": "n5-0126",
+   "word": "伯母さん",
+   "reading": "おばさん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "阿姨",
+    "姑母",
+    "舅母"
+   ],
+   "example": {
+    "ja": "叔母さんを訪ねた時はすごいごちそうだったね。",
+    "en": "What a feast we had when we visited my aunt!"
+   }
+  },
+  {
+   "sourceId": "n5-0130",
+   "word": "覚える",
+   "reading": "おぼえる",
+   "pos": [
+    "一段动词",
+    "他动词"
+   ],
+   "zh": [
+    "记住",
+    "学会",
+    "掌握"
+   ],
+   "example": {
+    "ja": "日本語は外人にとって覚えにくい。",
+    "en": "It is hard for foreigners to learn Japanese."
+   }
+  },
+  {
+   "sourceId": "n5-0133",
+   "word": "おもしろい",
+   "reading": "おもしろい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "有趣",
+    "有意思"
+   ],
+   "example": {
+    "ja": "これはとってもおもしろい本です。",
+    "en": "This is a very interesting book."
+   }
+  },
+  {
+   "sourceId": "n5-0136",
+   "word": "終る",
+   "reading": "おわる",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "完毕",
+    "结束",
+    "做完",
+    "完结"
+   ],
+   "example": {
+    "ja": "今日は終わりにしましょう。",
+    "en": "Let's call it a day."
+   }
+  },
+  {
+   "sourceId": "n5-0140",
+   "word": "外国",
+   "reading": "がいこく",
+   "pos": [
+    "名词",
+    "连体词"
+   ],
+   "zh": [
+    "外国"
+   ],
+   "example": {
+    "ja": "ひとりで外国へ出かけてみなさい。",
+    "en": "You must go to a foreign country for yourself."
+   }
+  },
+  {
+   "sourceId": "n5-0143",
+   "word": "階段",
+   "reading": "かいだん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "台阶",
+    "楼梯"
+   ],
+   "example": {
+    "ja": "先生は階段をかけ上がった。",
+    "en": "The teacher ran up the stairs."
+   }
+  },
+  {
+   "sourceId": "n5-0146",
+   "word": "返す",
+   "reading": "かえす",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "归还",
+    "送回"
+   ],
+   "example": {
+    "ja": "車はいつ返したらいいでしょうか。",
+    "en": "When should I return the car?"
+   }
+  },
+  {
+   "sourceId": "n5-0150",
+   "word": "書く",
+   "reading": "かく",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "写"
+   ],
+   "example": {
+    "ja": "すぐに書かなければなりませんか。",
+    "en": "Should I fill it in now?"
+   }
+  },
+  {
+   "sourceId": "n5-0153",
+   "word": "傘",
+   "reading": "かさ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "伞"
+   ],
+   "example": {
+    "ja": "タクシーに傘を忘れてしまった。",
+    "en": "I left my umbrella in the cab."
+   }
+  },
+  {
+   "sourceId": "n5-0156",
+   "word": "風邪",
+   "reading": "かぜ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "冒"
+   ],
+   "example": {
+    "ja": "ただの風邪でしょう。",
+    "en": "You probably just have a cold."
+   }
+  },
+  {
+   "sourceId": "n5-0160",
+   "word": "カップ",
+   "reading": "カップ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "杯子",
+    "茶杯",
+    "咖啡杯"
+   ],
+   "example": {
+    "ja": "テーブルの上にカップがある。",
+    "en": "There is a cup on the table."
+   }
+  },
+  {
+   "sourceId": "n5-0163",
+   "word": "かばん",
+   "reading": "かばん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "包"
+   ],
+   "example": {
+    "ja": "このかばんは６ポンドしました。",
+    "en": "This bag cost me 6 pounds."
+   }
+  },
+  {
+   "sourceId": "n5-0166",
+   "word": "カメラ",
+   "reading": "カメラ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "照相机"
+   ],
+   "example": {
+    "ja": "このカメラはドイツでつくられた。",
+    "en": "This camera was made in Germany."
+   }
+  },
+  {
+   "sourceId": "n5-0170",
+   "word": "借りる",
+   "reading": "かりる",
+   "pos": [
+    "一段动词",
+    "他动词"
+   ],
+   "zh": [
+    "借入",
+    "借助"
+   ],
+   "example": {
+    "ja": "借りた本をなくしてしまいました。",
+    "en": "I lost the book you lent me."
+   }
+  },
+  {
+   "sourceId": "n5-0173",
+   "word": "カレンダー",
+   "reading": "カレンダー",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "日历"
+   ],
+   "example": {
+    "ja": "彼はカレンダーをめくった。",
+    "en": "He turned over a calendar."
+   }
+  },
+  {
+   "sourceId": "n5-0176",
+   "word": "漢字",
+   "reading": "かんじ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "汉字"
+   ],
+   "example": {
+    "ja": "君はこの漢字が読めますか。",
+    "en": "Can you read this kanji?"
+   }
+  },
+  {
+   "sourceId": "n5-0180",
+   "word": "消える",
+   "reading": "きえる",
+   "pos": [
+    "一段动词",
+    "自动词"
+   ],
+   "zh": [
+    "消失",
+    "熄灭"
+   ],
+   "example": {
+    "ja": "ろうそくはひとりでに消えた。",
+    "en": "The candle went out of itself."
+   }
+  },
+  {
+   "sourceId": "n5-0183",
+   "word": "ギター",
+   "reading": "ギター",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "吉他"
+   ],
+   "example": {
+    "ja": "ギターをひくのはおもしろい。",
+    "en": "Playing the guitar is fun."
+   }
+  },
+  {
+   "sourceId": "n5-0186",
+   "word": "切手",
+   "reading": "きって",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "邮票"
+   ],
+   "example": {
+    "ja": "この切手のどちらでもあげよう。",
+    "en": "I'll give you either of these stamps."
+   }
+  },
+  {
+   "sourceId": "n5-0190",
+   "word": "牛肉",
+   "reading": "ぎゅうにく",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "牛肉"
+   ],
+   "example": {
+    "ja": "日本人はイギリス人より牛肉を食べる。",
+    "en": "The Japanese eat more beef than the British do."
+   }
+  },
+  {
+   "sourceId": "n5-0193",
+   "word": "教室",
+   "reading": "きょうしつ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "教室",
+    "课堂"
+   ],
+   "example": {
+    "ja": "ＬＬ教室を使ってもよいですか。",
+    "en": "May we use the language lab?"
+   }
+  },
+  {
+   "sourceId": "n5-0196",
+   "word": "嫌い",
+   "reading": "きらい",
+   "pos": [
+    "形容动词（な）",
+    "名词"
+   ],
+   "zh": [
+    "讨厌",
+    "厌恶",
+    "有⋯⋯之嫌"
+   ],
+   "example": {
+    "ja": "ジムくんは行き過ぎの嫌いがある。",
+    "en": "Jim tends to go too far."
+   }
+  },
+  {
+   "sourceId": "n5-0200",
+   "word": "キロ",
+   "reading": "キロ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "公里",
+    "千克"
+   ],
+   "example": {
+    "ja": "この車は時速６０キロで走っている。",
+    "en": "This car is going 60km an hour."
+   }
+  },
+  {
+   "sourceId": "n5-0203",
+   "word": "薬",
+   "reading": "くすり",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "药",
+    "药物"
+   ],
+   "example": {
+    "ja": "薬がなくなったら来てください。",
+    "en": "Come back again when you finish your medicine."
+   }
+  },
+  {
+   "sourceId": "n5-0206",
+   "word": "口",
+   "reading": "くち",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "嘴",
+    "口"
+   ],
+   "example": {
+    "ja": "口にものをほおばってしゃべるな。",
+    "en": "Don't speak with your mouth full."
+   }
+  },
+  {
+   "sourceId": "n5-0210",
+   "word": "曇り",
+   "reading": "くもり",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "阴天"
+   ],
+   "example": {
+    "ja": "曇りの日です。",
+    "en": "It's a cloudy day."
+   }
+  },
+  {
+   "sourceId": "n5-0213",
+   "word": "クラス",
+   "reading": "クラス",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "班级",
+    "等级"
+   ],
+   "example": {
+    "ja": "このクラスには何人の男の子がいますか。",
+    "en": "How many boys are there in this class?"
+   }
+  },
+  {
+   "sourceId": "n5-0216",
+   "word": "車",
+   "reading": "くるま",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "车",
+    "汽车"
+   ],
+   "example": {
+    "ja": "車のわきの男の子をごらんなさい。",
+    "en": "Look at the boy beside the car."
+   }
+  },
+  {
+   "sourceId": "n5-0220",
+   "word": "今朝",
+   "reading": "けさ",
+   "pos": [
+    "名词",
+    "副词"
+   ],
+   "zh": [
+    "今天早晨"
+   ],
+   "example": {
+    "ja": "今朝はとても寒かった。",
+    "en": "It was very cold this morning."
+   }
+  },
+  {
+   "sourceId": "n5-0223",
+   "word": "結婚",
+   "reading": "けっこん",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "结婚"
+   ],
+   "example": {
+    "ja": "ジョンはジェーンと結婚していた。",
+    "en": "John was married to Jane."
+   }
+  },
+  {
+   "sourceId": "n5-0226",
+   "word": "元気",
+   "reading": "げんき",
+   "pos": [
+    "形容动词（な）",
+    "名词"
+   ],
+   "zh": [
+    "精神",
+    "活力",
+    "健康"
+   ],
+   "example": {
+    "ja": "先生はまたすっかり元気になった。",
+    "en": "The teacher got quite well again."
+   }
+  },
+  {
+   "sourceId": "n5-0230",
+   "word": "紅茶",
+   "reading": "こうちゃ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "红茶"
+   ],
+   "example": {
+    "ja": "紅茶かコーヒーはいかがですか。",
+    "en": "Care for tea or coffee?"
+   }
+  },
+  {
+   "sourceId": "n5-0233",
+   "word": "コート",
+   "reading": "コート",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "大衣",
+    "外套"
+   ],
+   "example": {
+    "ja": "このコートいいですね。試着してもいいですか。",
+    "en": "I like this coat. May I try it on?"
+   }
+  },
+  {
+   "sourceId": "n5-0237",
+   "word": "九日",
+   "reading": "ここのか",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "九号",
+    "九天"
+   ],
+   "example": {
+    "ja": "大会９日目、ベスト８が出揃った。",
+    "en": "The top eight players survived the ninth day of the tournament."
+   }
+  },
+  {
+   "sourceId": "n5-0241",
+   "word": "ごちそうさま",
+   "reading": "ごちそうさま",
+   "pos": [
+    "感叹词"
+   ],
+   "zh": [
+    "我吃饱了（餐后寒暄）"
+   ],
+   "example": {
+    "ja": "もうごちそうさましなさい。",
+    "en": "Now, say thank you for the meal."
+   }
+  },
+  {
+   "sourceId": "n5-0245",
+   "word": "今年",
+   "reading": "ことし",
+   "pos": [
+    "名词",
+    "副词"
+   ],
+   "zh": [
+    "今年"
+   ],
+   "example": {
+    "ja": "今年もよい年でありますように。",
+    "en": "May the new year bring you happiness!"
+   }
+  },
+  {
+   "sourceId": "n5-0248",
+   "word": "この",
+   "reading": "この",
+   "pos": [
+    "连体词"
+   ],
+   "zh": [
+    "这（近己方）"
+   ],
+   "example": {
+    "ja": "このコップをミルクで満たした。",
+    "en": "I filled this glass with milk."
+   }
+  },
+  {
+   "sourceId": "n5-0252",
+   "word": "ごめんなさい",
+   "reading": "ごめんなさい",
+   "pos": [
+    "短语/惯用"
+   ],
+   "zh": [
+    "不好意思"
+   ],
+   "example": {
+    "ja": "お話し中、ごめんなさい。",
+    "en": "Excuse me for interrupting you."
+   }
+  },
+  {
+   "sourceId": "n5-0255",
+   "word": "今週",
+   "reading": "こんしゅう",
+   "pos": [
+    "名词",
+    "副词"
+   ],
+   "zh": [
+    "这周",
+    "本周"
+   ],
+   "example": {
+    "ja": "今週あなたは何をしていましたか。",
+    "en": "What have you been doing this week?"
+   }
+  },
+  {
+   "sourceId": "n5-0258",
+   "word": "今晩",
+   "reading": "こんばん",
+   "pos": [
+    "名词",
+    "副词"
+   ],
+   "zh": [
+    "今天晚上"
+   ],
+   "example": {
+    "ja": "今晩チェスをしてはどうですか。",
+    "en": "How about playing chess tonight?"
+   }
+  },
+  {
+   "sourceId": "n5-0262",
+   "word": "魚",
+   "reading": "さかな",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "鱼"
+   ],
+   "example": {
+    "ja": "日本人は魚をたくさん食べますか。",
+    "en": "Do Japanese eat a lot of fish?"
+   }
+  },
+  {
+   "sourceId": "n5-0265",
+   "word": "作文",
+   "reading": "さくぶん",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "作文"
+   ],
+   "example": {
+    "ja": "作文は書いてしまいましたか。",
+    "en": "Have you finished writing your composition?"
+   }
+  },
+  {
+   "sourceId": "n5-0268",
+   "word": "砂糖",
+   "reading": "さとう",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "糖",
+    "砂糖"
+   ],
+   "example": {
+    "ja": "ポットにはあまり砂糖がなかった。",
+    "en": "There wasn't much sugar in the pot."
+   }
+  },
+  {
+   "sourceId": "n5-0272",
+   "word": "三",
+   "reading": "さん",
+   "pos": [
+    "数词"
+   ],
+   "zh": [
+    "三"
+   ],
+   "example": {
+    "ja": "この本は三千円する。",
+    "en": "This book costs 3,000 yen."
+   }
+  },
+  {
+   "sourceId": "n5-0275",
+   "word": "塩",
+   "reading": "しお",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "食盐"
+   ],
+   "example": {
+    "ja": "このスープは塩が少し足りない。",
+    "en": "This soup wants a bit of salt."
+   }
+  },
+  {
+   "sourceId": "n5-0278",
+   "word": "仕事",
+   "reading": "しごと",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "工作",
+    "职业"
+   ],
+   "example": {
+    "ja": "仕事をサボったからクビになった。",
+    "en": "He got the sack for slacking off at work."
+   }
+  },
+  {
+   "sourceId": "n5-0282",
+   "word": "七",
+   "reading": "しち",
+   "pos": [
+    "数词"
+   ],
+   "zh": [
+    "七"
+   ],
+   "example": {
+    "ja": "ちょうど七時半です。",
+    "en": "It is just half past seven."
+   }
+  },
+  {
+   "sourceId": "n5-0285",
+   "word": "自動車",
+   "reading": "じどうしゃ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "汽车"
+   ],
+   "example": {
+    "ja": "自動車にひかれたのではないですか。",
+    "en": "Wasn't he killed by a car?"
+   }
+  },
+  {
+   "sourceId": "n5-0288",
+   "word": "自分",
+   "reading": "じぶん",
+   "pos": [
+    "代词"
+   ],
+   "zh": [
+    "自己",
+    "本身"
+   ],
+   "example": {
+    "ja": "自分のペースでやってください。",
+    "en": "You can take your time."
+   }
+  },
+  {
+   "sourceId": "n5-0292",
+   "word": "じゃ",
+   "reading": "じゃ",
+   "pos": [
+    "接续词"
+   ],
+   "zh": [
+    "那么",
+    "那就"
+   ],
+   "example": {
+    "ja": "じゃまた後から来ます。",
+    "en": "Then I'll come again later."
+   }
+  },
+  {
+   "sourceId": "n5-0295",
+   "word": "シャワー",
+   "reading": "シャワー",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "淋浴"
+   ],
+   "example": {
+    "ja": "シャワーの水が出ません。",
+    "en": "There's no water coming out of the shower."
+   }
+  },
+  {
+   "sourceId": "n5-0298",
+   "word": "宿題",
+   "reading": "しゅくだい",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "作业"
+   ],
+   "example": {
+    "ja": "宿題はもうやってしまいましたか。",
+    "en": "Have you done your assignment yet?"
+   }
+  },
+  {
+   "sourceId": "n5-0302",
+   "word": "食堂",
+   "reading": "しょくどう",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "食堂"
+   ],
+   "example": {
+    "ja": "食堂は何時にあきますか。",
+    "en": "What time does the dining room open?"
+   }
+  },
+  {
+   "sourceId": "n5-0305",
+   "word": "白い",
+   "reading": "しろい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "白色的"
+   ],
+   "example": {
+    "ja": "それはここからでは白く見える。",
+    "en": "It shows white from here."
+   }
+  },
+  {
+   "sourceId": "n5-0308",
+   "word": "吸う",
+   "reading": "すう",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "吸",
+    "吸入"
+   ],
+   "example": {
+    "ja": "この紙はインクを吸わない。",
+    "en": "This paper does not absorb ink."
+   }
+  },
+  {
+   "sourceId": "n5-0312",
+   "word": "少ない",
+   "reading": "すくない",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "少的",
+    "不多的"
+   ],
+   "example": {
+    "ja": "読書の時間がますます少なくなっている。",
+    "en": "I have less and less time for reading."
+   }
+  },
+  {
+   "sourceId": "n5-0315",
+   "word": "涼しい",
+   "reading": "すずしい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "凉"
+   ],
+   "example": {
+    "ja": "日増しに涼しくなっていく。",
+    "en": "It's getting cooler day by day."
+   }
+  },
+  {
+   "sourceId": "n5-0318",
+   "word": "スポーツ",
+   "reading": "スポーツ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "运动"
+   ],
+   "example": {
+    "ja": "ビリーはスポーツがうまいです。",
+    "en": "Billy is good at sports."
+   }
+  },
+  {
+   "sourceId": "n5-0322",
+   "word": "スリッパ",
+   "reading": "スリッパ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "拖鞋"
+   ],
+   "example": {
+    "ja": "スリッパでロビーに降りたらだめだよ。",
+    "en": "You're not supposed to wear your slippers down to the lobby."
+   }
+  },
+  {
+   "sourceId": "n5-0325",
+   "word": "背",
+   "reading": "せ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "后背",
+    "身高"
+   ],
+   "example": {
+    "ja": "彼はいすの背にもたれている。",
+    "en": "He is leaning on the back of the chair."
+   }
+  },
+  {
+   "sourceId": "n5-0328",
+   "word": "せっけん",
+   "reading": "せっけん",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词",
+    "自动词"
+   ],
+   "zh": [
+    "肥皂"
+   ],
+   "example": {
+    "ja": "せっけんだらけの手で私にさわらないで。",
+    "en": "Don't touch me with your soapy hands."
+   }
+  },
+  {
+   "sourceId": "n5-0332",
+   "word": "千",
+   "reading": "せん",
+   "pos": [
+    "数词"
+   ],
+   "zh": [
+    "千"
+   ],
+   "example": {
+    "ja": "千人もの人がそこにいた。",
+    "en": "As many as a thousand people were there."
+   }
+  },
+  {
+   "sourceId": "n5-0335",
+   "word": "先生",
+   "reading": "せんせい",
+   "pos": [
+    "名词",
+    "名词性后缀"
+   ],
+   "zh": [
+    "老师",
+    "医生",
+    "律师"
+   ],
+   "example": {
+    "ja": "校長が先生の後ろから入ってきた。",
+    "en": "The principal came in after the teacher."
+   }
+  },
+  {
+   "sourceId": "n5-0338",
+   "word": "掃除",
+   "reading": "そうじ",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "扫除",
+    "清扫"
+   ],
+   "example": {
+    "ja": "父はガレージを掃除している。",
+    "en": "My father is sweeping the garage."
+   }
+  },
+  {
+   "sourceId": "n5-0341",
+   "word": "そちら",
+   "reading": "そちら",
+   "pos": [
+    "代词"
+   ],
+   "zh": [
+    "那里"
+   ],
+   "example": {
+    "ja": "そっちの生活はどうだい？",
+    "en": "How are things for you up there?"
+   }
+  },
+  {
+   "sourceId": "n5-0346",
+   "word": "空",
+   "reading": "そら",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "天空",
+    "天气"
+   ],
+   "example": {
+    "ja": "ワシが空を飛んでいる。",
+    "en": "An eagle is flying in the sky."
+   }
+  },
+  {
+   "sourceId": "n5-0349",
+   "word": "それでは",
+   "reading": "それでは",
+   "pos": [
+    "短语/惯用"
+   ],
+   "zh": [
+    "那么"
+   ],
+   "example": {
+    "ja": "それでは学校へ急ぎましょう。",
+    "en": "Now let's hurry to school."
+   }
+  },
+  {
+   "sourceId": "n5-0352",
+   "word": "大丈夫",
+   "reading": "だいじょうぶ",
+   "pos": [
+    "形容动词（な）"
+   ],
+   "zh": [
+    "没关系的",
+    "可靠的",
+    "牢固的"
+   ],
+   "example": {
+    "ja": "いや、大丈夫だ。",
+    "en": "No, no, that's okay."
+   }
+  },
+  {
+   "sourceId": "n5-0356",
+   "word": "たいへん",
+   "reading": "たいへん",
+   "pos": [
+    "副词"
+   ],
+   "zh": [
+    "重大的",
+    "不容易的",
+    "非常"
+   ],
+   "example": {
+    "ja": "この本はたいへんおもしろい。",
+    "en": "This book is very interesting."
+   }
+  },
+  {
+   "sourceId": "n5-0359",
+   "word": "タクシー",
+   "reading": "タクシー",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "出租车"
+   ],
+   "example": {
+    "ja": "そのタクシーはいきなり左に曲がった。",
+    "en": "The taxi abruptly turned left."
+   }
+  },
+  {
+   "sourceId": "n5-0362",
+   "word": "たて",
+   "reading": "たて",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "竖",
+    "长度",
+    "高度"
+   ],
+   "example": {
+    "ja": "テーブルを縦一列に並べなさい。",
+    "en": "Put the tables end to end."
+   }
+  },
+  {
+   "sourceId": "n5-0366",
+   "word": "たばこ",
+   "reading": "たばこ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "香烟"
+   ],
+   "example": {
+    "ja": "男はライターでたばこに火をつけた。",
+    "en": "The man lit a cigarette with a lighter."
+   }
+  },
+  {
+   "sourceId": "n5-0369",
+   "word": "食べる",
+   "reading": "たべる",
+   "pos": [
+    "一段动词",
+    "他动词"
+   ],
+   "zh": [
+    "吃"
+   ],
+   "example": {
+    "ja": "食べながら読んではいけません。",
+    "en": "You must not read while eating."
+   }
+  },
+  {
+   "sourceId": "n5-0372",
+   "word": "誕生日",
+   "reading": "たんじょうび",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "生日"
+   ],
+   "example": {
+    "ja": "これ誕生日のプレゼントなんだ。",
+    "en": "Here is a present for your birthday."
+   }
+  },
+  {
+   "sourceId": "n5-0376",
+   "word": "近い",
+   "reading": "ちかい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "（距离、时间等）近的",
+    "关系亲近的"
+   ],
+   "example": {
+    "ja": "トイレが近いのです。",
+    "en": "Is there a toilet near here?"
+   }
+  },
+  {
+   "sourceId": "n5-0379",
+   "word": "地下鉄",
+   "reading": "ちかてつ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "地铁"
+   ],
+   "example": {
+    "ja": "地下鉄から出るのに私はもがいた。",
+    "en": "I struggled to get out of the subway."
+   }
+  },
+  {
+   "sourceId": "n5-0382",
+   "word": "ちゃわん",
+   "reading": "ちゃわん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "茶杯",
+    "饭碗"
+   ],
+   "example": {
+    "ja": "テーブルの上に茶碗があります。",
+    "en": "There is a cup on the table."
+   }
+  },
+  {
+   "sourceId": "n5-0386",
+   "word": "疲れる",
+   "reading": "つかれる",
+   "pos": [
+    "一段动词",
+    "自动词"
+   ],
+   "zh": [
+    "疲倦",
+    "累"
+   ],
+   "example": {
+    "ja": "とても疲れているように見えます。",
+    "en": "You look very tired."
+   }
+  },
+  {
+   "sourceId": "n5-0389",
+   "word": "机",
+   "reading": "つくえ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "桌子"
+   ],
+   "example": {
+    "ja": "机の上にペンが一本もありません。",
+    "en": "There are no pens on the desk."
+   }
+  },
+  {
+   "sourceId": "n5-0392",
+   "word": "勤める",
+   "reading": "つとめる",
+   "pos": [
+    "一段动词",
+    "他动词",
+    "自动词"
+   ],
+   "zh": [
+    "工作",
+    "做事"
+   ],
+   "example": {
+    "ja": "父は銀行に勤めています。",
+    "en": "My father works for a bank."
+   }
+  },
+  {
+   "sourceId": "n5-0396",
+   "word": "手",
+   "reading": "て",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "手",
+    "手腕"
+   ],
+   "example": {
+    "ja": "いい手を思いついた。",
+    "en": "I hit upon a good idea."
+   }
+  },
+  {
+   "sourceId": "n5-0399",
+   "word": "テープレコーダー",
+   "reading": "テープレコーダー",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "录音机"
+   ],
+   "example": {
+    "ja": "このテープレコーダーは新しくない。",
+    "en": "This tape recorder is not new."
+   }
+  },
+  {
+   "sourceId": "n5-0402",
+   "word": "できる",
+   "reading": "できる",
+   "pos": [
+    "一段动词",
+    "自动词"
+   ],
+   "zh": [
+    "能",
+    "会",
+    "做得到"
+   ],
+   "example": {
+    "ja": "トイレお借りできますか。",
+    "en": "May I use your toilet?"
+   }
+  },
+  {
+   "sourceId": "n5-0406",
+   "word": "デパート",
+   "reading": "デパート",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "商场"
+   ],
+   "example": {
+    "ja": "そのデパートの前に書店がある。",
+    "en": "There is a bookstore in front of the department store."
+   }
+  },
+  {
+   "sourceId": "n5-0409",
+   "word": "テレビ",
+   "reading": "テレビ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "电视机"
+   ],
+   "example": {
+    "ja": "あなたはどこでテレビを見ますか。",
+    "en": "Where do you watch television?"
+   }
+  },
+  {
+   "sourceId": "n5-0412",
+   "word": "電車",
+   "reading": "でんしゃ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "电车"
+   ],
+   "example": {
+    "ja": "電車の中ですりにやられちゃったんだ。",
+    "en": "I had my pocket picked on the train."
+   }
+  },
+  {
+   "sourceId": "n5-0416",
+   "word": "トイレ",
+   "reading": "トイレ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "洗手间"
+   ],
+   "example": {
+    "ja": "トイレの水が止まりません。",
+    "en": "The toilet won't stop running."
+   }
+  },
+  {
+   "sourceId": "n5-0420",
+   "word": "どうぞよろしく",
+   "reading": "どうぞよろしく",
+   "pos": [
+    "短语/惯用"
+   ],
+   "zh": [
+    "请多关照"
+   ],
+   "example": {
+    "ja": "ご家族の皆さんにどうぞよろしく。",
+    "en": "Give my best regards to all your family."
+   }
+  },
+  {
+   "sourceId": "n5-0423",
+   "word": "遠い",
+   "reading": "とおい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "远"
+   ],
+   "example": {
+    "ja": "ここからシドニーは遠いですね。",
+    "en": "Sydney is far from here."
+   }
+  },
+  {
+   "sourceId": "n5-0427",
+   "word": "どこ",
+   "reading": "どこ",
+   "pos": [
+    "代词"
+   ],
+   "zh": [
+    "哪里",
+    "哪个地方"
+   ],
+   "example": {
+    "ja": "あなたはどこでテレビを見ますか。",
+    "en": "Where do you watch television?"
+   }
+  },
+  {
+   "sourceId": "n5-0430",
+   "word": "図書館",
+   "reading": "としょかん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "图书馆"
+   ],
+   "example": {
+    "ja": "図書館の中で話をしてはいけない。",
+    "en": "We must not speak in the library."
+   }
+  },
+  {
+   "sourceId": "n5-0433",
+   "word": "とても",
+   "reading": "とても",
+   "pos": [
+    "副词"
+   ],
+   "zh": [
+    "非常",
+    "很"
+   ],
+   "example": {
+    "ja": "それらはとても大きなりんごです。",
+    "en": "They are very big apples."
+   }
+  },
+  {
+   "sourceId": "n5-0437",
+   "word": "飛ぶ",
+   "reading": "とぶ",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "飞",
+    "吹走",
+    "刮跑"
+   ],
+   "example": {
+    "ja": "ヒューズが飛んだ。",
+    "en": "A fuse has blown."
+   }
+  },
+  {
+   "sourceId": "n5-0440",
+   "word": "土曜日",
+   "reading": "どようび",
+   "pos": [
+    "名词",
+    "副词"
+   ],
+   "zh": [
+    "星期六"
+   ],
+   "example": {
+    "ja": "私は土曜日からここにいます。",
+    "en": "I've been here since Saturday."
+   }
+  },
+  {
+   "sourceId": "n5-0443",
+   "word": "撮る",
+   "reading": "とる",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "拍照",
+    "摄像"
+   ],
+   "example": {
+    "ja": "写真はあまり撮らなかったんだ。",
+    "en": "I did not take many photos."
+   }
+  },
+  {
+   "sourceId": "n5-0448",
+   "word": "長い",
+   "reading": "ながい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "长的",
+    "久远的"
+   ],
+   "example": {
+    "ja": "だんだん日が長くなっています。",
+    "en": "The days are getting longer and longer."
+   }
+  },
+  {
+   "sourceId": "n5-0451",
+   "word": "なぜ",
+   "reading": "なぜ",
+   "pos": [
+    "副词"
+   ],
+   "zh": [
+    "为什么",
+    "为何",
+    "何故"
+   ],
+   "example": {
+    "ja": "あなたはなぜ働いているの。",
+    "en": "How come you're still working?"
+   }
+  },
+  {
+   "sourceId": "n5-0454",
+   "word": "など",
+   "reading": "など",
+   "pos": [
+    "助词"
+   ],
+   "zh": [
+    "等等",
+    "之类"
+   ],
+   "example": {
+    "ja": "ぬくもりなどどこにも見つからない。",
+    "en": "I can't find anything like warmth anywhere."
+   }
+  },
+  {
+   "sourceId": "n5-0458",
+   "word": "習う",
+   "reading": "ならう",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "学习",
+    "练习（某种技能）"
+   ],
+   "example": {
+    "ja": "車の運転を習っています。",
+    "en": "I've been learning to drive."
+   }
+  },
+  {
+   "sourceId": "n5-0461",
+   "word": "なる",
+   "reading": "なる",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "结（果实）"
+   ],
+   "example": {
+    "ja": "日がだんだん長くなってきています。",
+    "en": "The days are getting longer and longer."
+   }
+  },
+  {
+   "sourceId": "n5-0464",
+   "word": "賑やか",
+   "reading": "にぎやか",
+   "pos": [
+    "形容动词（な）"
+   ],
+   "zh": [
+    "热闹的",
+    "繁华的",
+    "极其开朗的"
+   ],
+   "example": {
+    "ja": "この通りは賑やかだ。",
+    "en": "This street is lively."
+   }
+  },
+  {
+   "sourceId": "n5-0468",
+   "word": "荷物",
+   "reading": "にもつ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "行李"
+   ],
+   "example": {
+    "ja": "これ荷物を上にあげてもよろしい。",
+    "en": "Can I put this up for you?"
+   }
+  },
+  {
+   "sourceId": "n5-0471",
+   "word": "脱ぐ",
+   "reading": "ぬぐ",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "脱掉",
+    "摘掉"
+   ],
+   "example": {
+    "ja": "コートを脱いだらどうですか。",
+    "en": "Why not take your coat off?"
+   }
+  },
+  {
+   "sourceId": "n5-0474",
+   "word": "猫",
+   "reading": "ねこ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "猫"
+   ],
+   "example": {
+    "ja": "猫がソファーでねむっている。",
+    "en": "The cat is sleeping on the sofa."
+   }
+  },
+  {
+   "sourceId": "n5-0478",
+   "word": "飲み物",
+   "reading": "のみもの",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "饮料"
+   ],
+   "example": {
+    "ja": "なにかおいしい飲み物をください。",
+    "en": "Give me something nice to drink."
+   }
+  },
+  {
+   "sourceId": "n5-0481",
+   "word": "歯",
+   "reading": "は",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "牙齿"
+   ],
+   "example": {
+    "ja": "歯をくいしばってください。",
+    "en": "Bite together, please."
+   }
+  },
+  {
+   "sourceId": "n5-0484",
+   "word": "灰皿",
+   "reading": "はいざら",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "烟灰缸"
+   ],
+   "example": {
+    "ja": "灰皿を下さい。",
+    "en": "I need an ashtray."
+   }
+  },
+  {
+   "sourceId": "n5-0488",
+   "word": "箱",
+   "reading": "はこ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "箱子"
+   ],
+   "example": {
+    "ja": "その箱はほとんどいっぱいでした。",
+    "en": "The box was almost full."
+   }
+  },
+  {
+   "sourceId": "n5-0491",
+   "word": "始まる",
+   "reading": "はじまる",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "开始"
+   ],
+   "example": {
+    "ja": "学校は８時半に始まりますか。",
+    "en": "Does school start at eight-thirty?"
+   }
+  },
+  {
+   "sourceId": "n5-0494",
+   "word": "はじめまして",
+   "reading": "はじめまして",
+   "pos": [
+    "短语/惯用"
+   ],
+   "zh": [
+    "初次见面"
+   ],
+   "example": {
+    "ja": "初めましてケン。",
+    "en": "Nice to meet you, Ken."
+   }
+  },
+  {
+   "sourceId": "n5-0498",
+   "word": "二十歳",
+   "reading": "はたち",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "二十岁"
+   ],
+   "example": {
+    "ja": "私は２０歳になったところです。",
+    "en": "I have turned 20."
+   }
+  },
+  {
+   "sourceId": "n5-0501",
+   "word": "二十日",
+   "reading": "はつか",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "二十天",
+    "二十号"
+   ],
+   "example": {
+    "ja": "私は二十日までに帰るつもりです。",
+    "en": "I expect to be back by the 20th."
+   }
+  },
+  {
+   "sourceId": "n5-0504",
+   "word": "話",
+   "reading": "はなし",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "话",
+    "说话",
+    "讲话"
+   ],
+   "example": {
+    "ja": "話を聞かせてくれ。",
+    "en": "I want a full report though."
+   }
+  },
+  {
+   "sourceId": "n5-0508",
+   "word": "春",
+   "reading": "はる",
+   "pos": [
+    "名词",
+    "副词"
+   ],
+   "zh": [
+    "春季"
+   ],
+   "example": {
+    "ja": "春になると川がここであふれる。",
+    "en": "Every spring the river floods here."
+   }
+  },
+  {
+   "sourceId": "n5-0511",
+   "word": "晴れる",
+   "reading": "はれる",
+   "pos": [
+    "一段动词",
+    "自动词"
+   ],
+   "zh": [
+    "（天气）放晴",
+    "（疑惑）消散"
+   ],
+   "example": {
+    "ja": "間もなく、晴れてきそうだ。",
+    "en": "It's going to clear up soon."
+   }
+  },
+  {
+   "sourceId": "n5-0515",
+   "word": "ハンカチ",
+   "reading": "ハンカチ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "手帕",
+    "手绢"
+   ],
+   "example": {
+    "ja": "私はハンカチにアイロンをかけた。",
+    "en": "I ironed my handkerchiefs."
+   }
+  },
+  {
+   "sourceId": "n5-0519",
+   "word": "東",
+   "reading": "ひがし",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "东",
+    "东方"
+   ],
+   "example": {
+    "ja": "東の空が白み始めていた。",
+    "en": "The eastern sky was getting light."
+   }
+  },
+  {
+   "sourceId": "n5-0522",
+   "word": "低い",
+   "reading": "ひくい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "（高度、地位等）低的"
+   ],
+   "example": {
+    "ja": "このイスは私には低すぎる。",
+    "en": "This chair is too low for me."
+   }
+  },
+  {
+   "sourceId": "n5-0525",
+   "word": "人",
+   "reading": "ひと",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "人",
+    "别人",
+    "人手"
+   ],
+   "example": {
+    "ja": "どんな人でもいないよりはましだ。",
+    "en": "Anybody would be better than nobody."
+   }
+  },
+  {
+   "sourceId": "n5-0529",
+   "word": "暇",
+   "reading": "ひま",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "空闲"
+   ],
+   "example": {
+    "ja": "あしたは一日中ひまです。",
+    "en": "I'll be free all day tomorrow."
+   }
+  },
+  {
+   "sourceId": "n5-0532",
+   "word": "病気",
+   "reading": "びょうき",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "疾病",
+    "毛病",
+    "缺点"
+   ],
+   "example": {
+    "ja": "ボブはいったい病気なのだろうか。",
+    "en": "Can Bob be sick?"
+   }
+  },
+  {
+   "sourceId": "n5-0535",
+   "word": "広い",
+   "reading": "ひろい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "宽广的",
+    "广泛的"
+   ],
+   "example": {
+    "ja": "どのくらい広い？",
+    "en": "How big?"
+   }
+  },
+  {
+   "sourceId": "n5-0540",
+   "word": "吹く",
+   "reading": "ふく",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "吹",
+    "吹奏"
+   ],
+   "example": {
+    "ja": "あの日は強い風が吹いていました。",
+    "en": "There was a strong wind that day."
+   }
+  },
+  {
+   "sourceId": "n5-0543",
+   "word": "豚肉",
+   "reading": "ぶたにく",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "猪肉"
+   ],
+   "example": {
+    "ja": "この豚肉は少しいたんでいる。",
+    "en": "This pork is a bit off."
+   }
+  },
+  {
+   "sourceId": "n5-0546",
+   "word": "太い",
+   "reading": "ふとい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "粗的",
+    "胖的"
+   ],
+   "example": {
+    "ja": "彼は太い首をしている。",
+    "en": "He has a thick neck."
+   }
+  },
+  {
+   "sourceId": "n5-0550",
+   "word": "ふろ",
+   "reading": "ふろ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "浴室",
+    "洗澡"
+   ],
+   "example": {
+    "ja": "彼はふろに水を入れた。",
+    "en": "He ran water into the bathtub."
+   }
+  },
+  {
+   "sourceId": "n5-0553",
+   "word": "下手",
+   "reading": "へた",
+   "pos": [
+    "形容动词（な）",
+    "名词"
+   ],
+   "zh": [
+    "不高明",
+    "水平低"
+   ],
+   "example": {
+    "ja": "いいわけをするのがとても下手。",
+    "en": "He is very bad at inventing excuses."
+   }
+  },
+  {
+   "sourceId": "n5-0556",
+   "word": "部屋",
+   "reading": "へや",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "房间"
+   ],
+   "example": {
+    "ja": "マユコは部屋に入った。",
+    "en": "Mayuko entered the room."
+   }
+  },
+  {
+   "sourceId": "n5-0560",
+   "word": "便利",
+   "reading": "べんり",
+   "pos": [
+    "形容动词（な）"
+   ],
+   "zh": [
+    "方便",
+    "便利"
+   ],
+   "example": {
+    "ja": "そりゃ便利だね。",
+    "en": "That comes in handy."
+   }
+  },
+  {
+   "sourceId": "n5-0563",
+   "word": "ほか",
+   "reading": "ほか",
+   "pos": [
+    "名词",
+    "连体词"
+   ],
+   "zh": [
+    "其他"
+   ],
+   "example": {
+    "ja": "これはほかのどの木よりも高い。",
+    "en": "This is taller than any other tree."
+   }
+  },
+  {
+   "sourceId": "n5-0566",
+   "word": "ポスト",
+   "reading": "ポスト",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "邮筒",
+    "信箱"
+   ],
+   "example": {
+    "ja": "この辺りにポストはありません。",
+    "en": "Is there a mailbox near here?"
+   }
+  },
+  {
+   "sourceId": "n5-0570",
+   "word": "本",
+   "reading": "ほん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "书"
+   ],
+   "example": {
+    "ja": "本をさかさまに入れないで下さい。",
+    "en": "Don't put the books in the shelf upside down."
+   }
+  },
+  {
+   "sourceId": "n5-0573",
+   "word": "毎朝",
+   "reading": "まいあさ",
+   "pos": [
+    "名词",
+    "副词"
+   ],
+   "zh": [
+    "每天早晨"
+   ],
+   "example": {
+    "ja": "毎朝ジョギングすることにした。",
+    "en": "I've decided to jog every morning."
+   }
+  },
+  {
+   "sourceId": "n5-0576",
+   "word": "毎日",
+   "reading": "まいにち",
+   "pos": [
+    "名词",
+    "副词"
+   ],
+   "zh": [
+    "每天"
+   ],
+   "example": {
+    "ja": "毎日うっとうしくていやですね。",
+    "en": "Don't you just hate this weather?"
+   }
+  },
+  {
+   "sourceId": "n5-0580",
+   "word": "曲る",
+   "reading": "まがる",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "乐曲",
+    "歌曲"
+   ],
+   "example": {
+    "ja": "２ブロック先まで歩き、左へ曲がりなさい。",
+    "en": "Walk two blocks, and turn left."
+   }
+  },
+  {
+   "sourceId": "n5-0583",
+   "word": "まだ",
+   "reading": "まだ",
+   "pos": [
+    "副词"
+   ],
+   "zh": [
+    "还",
+    "仍然"
+   ],
+   "example": {
+    "ja": "まだたっぷり時間がありますよ。",
+    "en": "You've got plenty of time."
+   }
+  },
+  {
+   "sourceId": "n5-0586",
+   "word": "まっすぐ",
+   "reading": "まっすぐ",
+   "pos": [
+    "形容动词（な）",
+    "副词",
+    "名词"
+   ],
+   "zh": [
+    "笔直",
+    "直接",
+    "正直"
+   ],
+   "example": {
+    "ja": "まっすぐ前を見てください。",
+    "en": "Look forward, please."
+   }
+  },
+  {
+   "sourceId": "n5-0590",
+   "word": "万",
+   "reading": "まん",
+   "pos": [
+    "数词"
+   ],
+   "zh": [
+    "万"
+   ],
+   "example": {
+    "ja": "一千万円くらいかな？",
+    "en": "Is it about ten million yen?"
+   }
+  },
+  {
+   "sourceId": "n5-0593",
+   "word": "右",
+   "reading": "みぎ",
+   "pos": [
+    "名词",
+    "连体词"
+   ],
+   "zh": [
+    "右边",
+    "右侧"
+   ],
+   "example": {
+    "ja": "アラビア語は右から左へ書きます。",
+    "en": "Arabic is written from right to left."
+   }
+  },
+  {
+   "sourceId": "n5-0596",
+   "word": "店",
+   "reading": "みせ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "店"
+   ],
+   "example": {
+    "ja": "店はたたまれ、それっきりだった。",
+    "en": "The store closed down for good."
+   }
+  },
+  {
+   "sourceId": "n5-0600",
+   "word": "三つ",
+   "reading": "みっつ",
+   "pos": [
+    "数词"
+   ],
+   "zh": [
+    "三个",
+    "三岁"
+   ],
+   "example": {
+    "ja": "コーヒー三つおねがいします。",
+    "en": "Three coffees, please."
+   }
+  },
+  {
+   "sourceId": "n5-0603",
+   "word": "南",
+   "reading": "みなみ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "南",
+    "南边"
+   ],
+   "example": {
+    "ja": "フランスは英国の南にある。",
+    "en": "France is to the south of England."
+   }
+  },
+  {
+   "sourceId": "n5-0606",
+   "word": "みんな",
+   "reading": "みんな",
+   "pos": [
+    "名词",
+    "代词",
+    "副词"
+   ],
+   "zh": [
+    "全部",
+    "全体"
+   ],
+   "example": {
+    "ja": "女の子はほとんどみんなやさしい。",
+    "en": "Almost all girls are kind."
+   }
+  },
+  {
+   "sourceId": "n5-0610",
+   "word": "六つ",
+   "reading": "むっつ",
+   "pos": [
+    "数词"
+   ],
+   "zh": [
+    "六个",
+    "六岁"
+   ],
+   "example": {
+    "ja": "彼女はそのケーキを６つに分けた。",
+    "en": "She divided the cake into six pieces."
+   }
+  },
+  {
+   "sourceId": "n5-0613",
+   "word": "メートル",
+   "reading": "メートル",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "米",
+    "公尺"
+   ],
+   "example": {
+    "ja": "前の人から1メートル離れて並んでください。",
+    "en": "Form a line, keeping one meter away from the person in front of you."
+   }
+  },
+  {
+   "sourceId": "n5-0616",
+   "word": "もう一度",
+   "reading": "もういちど",
+   "pos": [
+    "短语/惯用",
+    "副词"
+   ],
+   "zh": [
+    "再一次"
+   ],
+   "example": {
+    "ja": "もう一度ゆっくりお話しください。",
+    "en": "Could you please repeat it slowly?"
+   }
+  },
+  {
+   "sourceId": "n5-0620",
+   "word": "物",
+   "reading": "もの",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "物品"
+   ],
+   "example": {
+    "ja": "この本はみなあなたの物ですか。",
+    "en": "Are all these books yours?"
+   }
+  },
+  {
+   "sourceId": "n5-0623",
+   "word": "八百屋",
+   "reading": "やおや",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "蔬菜店",
+    "水果店"
+   ],
+   "example": {
+    "ja": "その八百屋は客にとても親切だ。",
+    "en": "The greengrocer is very kind to his customers."
+   }
+  },
+  {
+   "sourceId": "n5-0626",
+   "word": "安い",
+   "reading": "やすい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "便宜的"
+   ],
+   "example": {
+    "ja": "もっと安いものはありますか。",
+    "en": "Do you have less expensive ones?"
+   }
+  },
+  {
+   "sourceId": "n5-0630",
+   "word": "山",
+   "reading": "やま",
+   "pos": [
+    "名词",
+    "量词/助数词"
+   ],
+   "zh": [
+    "山"
+   ],
+   "example": {
+    "ja": "その山はどれくらいの高さですか。",
+    "en": "How high is the mountain?"
+   }
+  },
+  {
+   "sourceId": "n5-0633",
+   "word": "夕飯",
+   "reading": "ゆうはん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "晚饭",
+    "晚餐"
+   ],
+   "example": {
+    "ja": "夕飯はもう食べましたか。",
+    "en": "Have you had dinner?"
+   }
+  },
+  {
+   "sourceId": "n5-0636",
+   "word": "有名",
+   "reading": "ゆうめい",
+   "pos": [
+    "形容动词（な）"
+   ],
+   "zh": [
+    "有名"
+   ],
+   "example": {
+    "ja": "そのホテルは食事で有名である。",
+    "en": "The hotel is noted for its food."
+   }
+  },
+  {
+   "sourceId": "n5-0640",
+   "word": "洋服",
+   "reading": "ようふく",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "西服",
+    "西装"
+   ],
+   "example": {
+    "ja": "とてもすてきな洋服ですね。",
+    "en": "That's a beautiful dress."
+   }
+  },
+  {
+   "sourceId": "n5-0643",
+   "word": "四日",
+   "reading": "よっか",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "四号",
+    "四天"
+   ],
+   "example": {
+    "ja": "長くても４日しか待てませんよ。",
+    "en": "I can wait four days at the longest."
+   }
+  },
+  {
+   "sourceId": "n5-0646",
+   "word": "読む",
+   "reading": "よむ",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "读",
+    "阅读"
+   ],
+   "example": {
+    "ja": "本を読む時間がほとんどないんだ。",
+    "en": "I have little time to read."
+   }
+  },
+  {
+   "sourceId": "n5-0650",
+   "word": "来月",
+   "reading": "らいげつ",
+   "pos": [
+    "名词",
+    "副词"
+   ],
+   "zh": [
+    "下个月"
+   ],
+   "example": {
+    "ja": "来月タクシー料金があがります。",
+    "en": "Taxi fares will go up next month."
+   }
+  },
+  {
+   "sourceId": "n5-0653",
+   "word": "ラジオ",
+   "reading": "ラジオ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "收音机",
+    "广播"
+   ],
+   "example": {
+    "ja": "そのニュースはラジオで聞いたよ。",
+    "en": "I heard the news on the radio."
+   }
+  },
+  {
+   "sourceId": "n5-0656",
+   "word": "留学生",
+   "reading": "りゅうがくせい",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "留学生"
+   ],
+   "example": {
+    "ja": "留学生も入れるのかしら。",
+    "en": "Can foreign students be in the club?"
+   }
+  },
+  {
+   "sourceId": "n5-0661",
+   "word": "冷蔵庫",
+   "reading": "れいぞうこ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "冰箱"
+   ],
+   "example": {
+    "ja": "冷蔵庫にバターはありますか。",
+    "en": "Is there any butter in the refrigerator?"
+   }
+  },
+  {
+   "sourceId": "n5-0664",
+   "word": "練習",
+   "reading": "れんしゅう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "练习"
+   ],
+   "example": {
+    "ja": "後でテニスの練習があるんだよ。",
+    "en": "I have tennis practice later."
+   }
+  },
+  {
+   "sourceId": "n5-0667",
+   "word": "ワイシャツ",
+   "reading": "ワイシャツ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "男士衬衫"
+   ],
+   "example": {
+    "ja": "母はワイシャツのしわをアイロンでのばすのにいそがしかった。",
+    "en": "I found my mother busy ironing out some shirts."
+   }
+  },
+  {
+   "sourceId": "n5-0671",
+   "word": "私",
+   "reading": "わたくし",
+   "pos": [
+    "代词"
+   ],
+   "zh": [
+    "我"
+   ],
+   "example": {
+    "ja": "私は泳げません。",
+    "en": "I don't know how to swim."
+   }
+  },
+  {
+   "sourceId": "n5-0674",
+   "word": "悪い",
+   "reading": "わるい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "坏的"
+   ],
+   "example": {
+    "ja": "これは悪い話ではないでしょう？",
+    "en": "This isn't an unappealing proposition, is it?"
+   }
+  }
+ ]
+}

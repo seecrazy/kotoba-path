@@ -1,0 +1,1772 @@
+{
+ "units": [
+  {
+   "group": "seion",
+   "row": "あ行",
+   "hiragana": "あ",
+   "katakana": "ア",
+   "romaji": "a",
+   "hiraExample": {
+    "word": "あめ",
+    "reading": "あめ",
+    "zh": "雨"
+   },
+   "kataExample": {
+    "word": "アイス",
+    "reading": "アイス",
+    "zh": "冰淇淋"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "あ行",
+   "hiragana": "い",
+   "katakana": "イ",
+   "romaji": "i",
+   "hiraExample": {
+    "word": "いぬ",
+    "reading": "いぬ",
+    "zh": "狗"
+   },
+   "kataExample": {
+    "word": "イタリア",
+    "reading": "イタリア",
+    "zh": "意大利"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "あ行",
+   "hiragana": "う",
+   "katakana": "ウ",
+   "romaji": "u",
+   "hiraExample": {
+    "word": "うみ",
+    "reading": "うみ",
+    "zh": "海"
+   },
+   "kataExample": {
+    "word": "ウール",
+    "reading": "ウール",
+    "zh": "羊毛"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "あ行",
+   "hiragana": "え",
+   "katakana": "エ",
+   "romaji": "e",
+   "hiraExample": {
+    "word": "えき",
+    "reading": "えき",
+    "zh": "车站"
+   },
+   "kataExample": {
+    "word": "エレベーター",
+    "reading": "エレベーター",
+    "zh": "电梯"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "あ行",
+   "hiragana": "お",
+   "katakana": "オ",
+   "romaji": "o",
+   "hiraExample": {
+    "word": "おかし",
+    "reading": "おかし",
+    "zh": "点心"
+   },
+   "kataExample": {
+    "word": "オレンジ",
+    "reading": "オレンジ",
+    "zh": "橙子"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "か行",
+   "hiragana": "か",
+   "katakana": "カ",
+   "romaji": "ka",
+   "hiraExample": {
+    "word": "かさ",
+    "reading": "かさ",
+    "zh": "伞"
+   },
+   "kataExample": {
+    "word": "カメラ",
+    "reading": "カメラ",
+    "zh": "相机"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "か行",
+   "hiragana": "き",
+   "katakana": "キ",
+   "romaji": "ki",
+   "hiraExample": {
+    "word": "きのこ",
+    "reading": "きのこ",
+    "zh": "蘑菇"
+   },
+   "kataExample": {
+    "word": "キロ",
+    "reading": "キロ",
+    "zh": "公里"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "か行",
+   "hiragana": "く",
+   "katakana": "ク",
+   "romaji": "ku",
+   "hiraExample": {
+    "word": "くるま",
+    "reading": "くるま",
+    "zh": "汽车"
+   },
+   "kataExample": {
+    "word": "クラス",
+    "reading": "クラス",
+    "zh": "班级"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "か行",
+   "hiragana": "け",
+   "katakana": "ケ",
+   "romaji": "ke",
+   "hiraExample": {
+    "word": "けしき",
+    "reading": "けしき",
+    "zh": "景色"
+   },
+   "kataExample": {
+    "word": "ケーキ",
+    "reading": "ケーキ",
+    "zh": "蛋糕"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "か行",
+   "hiragana": "こ",
+   "katakana": "コ",
+   "romaji": "ko",
+   "hiraExample": {
+    "word": "こども",
+    "reading": "こども",
+    "zh": "孩子"
+   },
+   "kataExample": {
+    "word": "コート",
+    "reading": "コート",
+    "zh": "大衣"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "さ行",
+   "hiragana": "さ",
+   "katakana": "サ",
+   "romaji": "sa",
+   "hiraExample": {
+    "word": "さかな",
+    "reading": "さかな",
+    "zh": "鱼"
+   },
+   "kataExample": {
+    "word": "サラダ",
+    "reading": "サラダ",
+    "zh": "沙拉"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "さ行",
+   "hiragana": "し",
+   "katakana": "シ",
+   "romaji": "shi",
+   "hiraExample": {
+    "word": "しごと",
+    "reading": "しごと",
+    "zh": "工作"
+   },
+   "kataExample": {
+    "word": "シャツ",
+    "reading": "シャツ",
+    "zh": "衬衫"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "さ行",
+   "hiragana": "す",
+   "katakana": "ス",
+   "romaji": "su",
+   "hiraExample": {
+    "word": "すいか",
+    "reading": "すいか",
+    "zh": "西瓜"
+   },
+   "kataExample": {
+    "word": "スープ",
+    "reading": "スープ",
+    "zh": "汤"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "さ行",
+   "hiragana": "せ",
+   "katakana": "セ",
+   "romaji": "se",
+   "hiraExample": {
+    "word": "せんせい",
+    "reading": "せんせい",
+    "zh": "老师"
+   },
+   "kataExample": {
+    "word": "セーター",
+    "reading": "セーター",
+    "zh": "毛衣"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "さ行",
+   "hiragana": "そ",
+   "katakana": "ソ",
+   "romaji": "so",
+   "hiraExample": {
+    "word": "そら",
+    "reading": "そら",
+    "zh": "天空"
+   },
+   "kataExample": {
+    "word": "ソファ",
+    "reading": "ソファ",
+    "zh": "沙发"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "た行",
+   "hiragana": "た",
+   "katakana": "タ",
+   "romaji": "ta",
+   "hiraExample": {
+    "word": "たまご",
+    "reading": "たまご",
+    "zh": "鸡蛋"
+   },
+   "kataExample": {
+    "word": "タクシー",
+    "reading": "タクシー",
+    "zh": "出租车"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "た行",
+   "hiragana": "ち",
+   "katakana": "チ",
+   "romaji": "chi",
+   "hiraExample": {
+    "word": "ちず",
+    "reading": "ちず",
+    "zh": "地图"
+   },
+   "kataExample": {
+    "word": "チーム",
+    "reading": "チーム",
+    "zh": "团队"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "た行",
+   "hiragana": "つ",
+   "katakana": "ツ",
+   "romaji": "tsu",
+   "hiraExample": {
+    "word": "つくえ",
+    "reading": "つくえ",
+    "zh": "书桌"
+   },
+   "kataExample": {
+    "word": "ツアー",
+    "reading": "ツアー",
+    "zh": "旅行团"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "た行",
+   "hiragana": "て",
+   "katakana": "テ",
+   "romaji": "te",
+   "hiraExample": {
+    "word": "てがみ",
+    "reading": "てがみ",
+    "zh": "信"
+   },
+   "kataExample": {
+    "word": "テレビ",
+    "reading": "テレビ",
+    "zh": "电视"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "た行",
+   "hiragana": "と",
+   "katakana": "ト",
+   "romaji": "to",
+   "hiraExample": {
+    "word": "とけい",
+    "reading": "とけい",
+    "zh": "钟表"
+   },
+   "kataExample": {
+    "word": "トイレ",
+    "reading": "トイレ",
+    "zh": "厕所"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "な行",
+   "hiragana": "な",
+   "katakana": "ナ",
+   "romaji": "na",
+   "hiraExample": {
+    "word": "なつ",
+    "reading": "なつ",
+    "zh": "夏天"
+   },
+   "kataExample": {
+    "word": "ナイフ",
+    "reading": "ナイフ",
+    "zh": "刀"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "な行",
+   "hiragana": "に",
+   "katakana": "ニ",
+   "romaji": "ni",
+   "hiraExample": {
+    "word": "にく",
+    "reading": "にく",
+    "zh": "肉"
+   },
+   "kataExample": {
+    "word": "ニュース",
+    "reading": "ニュース",
+    "zh": "新闻"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "な行",
+   "hiragana": "ぬ",
+   "katakana": "ヌ",
+   "romaji": "nu",
+   "hiraExample": {
+    "word": "ぬいぐるみ",
+    "reading": "ぬいぐるみ",
+    "zh": "毛绒玩具"
+   },
+   "kataExample": {
+    "word": "ヌードル",
+    "reading": "ヌードル",
+    "zh": "面条"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "な行",
+   "hiragana": "ね",
+   "katakana": "ネ",
+   "romaji": "ne",
+   "hiraExample": {
+    "word": "ねこ",
+    "reading": "ねこ",
+    "zh": "猫"
+   },
+   "kataExample": {
+    "word": "ネクタイ",
+    "reading": "ネクタイ",
+    "zh": "领带"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "な行",
+   "hiragana": "の",
+   "katakana": "ノ",
+   "romaji": "no",
+   "hiraExample": {
+    "word": "のみもの",
+    "reading": "のみもの",
+    "zh": "饮料"
+   },
+   "kataExample": {
+    "word": "ノート",
+    "reading": "ノート",
+    "zh": "笔记本"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "は行",
+   "hiragana": "は",
+   "katakana": "ハ",
+   "romaji": "ha",
+   "hiraExample": {
+    "word": "はな",
+    "reading": "はな",
+    "zh": "花"
+   },
+   "kataExample": {
+    "word": "ハンバーガー",
+    "reading": "ハンバーガー",
+    "zh": "汉堡包"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "は行",
+   "hiragana": "ひ",
+   "katakana": "ヒ",
+   "romaji": "hi",
+   "hiraExample": {
+    "word": "ひこうき",
+    "reading": "ひこうき",
+    "zh": "飞机"
+   },
+   "kataExample": {
+    "word": "ヒーター",
+    "reading": "ヒーター",
+    "zh": "暖气"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "は行",
+   "hiragana": "ふ",
+   "katakana": "フ",
+   "romaji": "fu",
+   "hiraExample": {
+    "word": "ふゆ",
+    "reading": "ふゆ",
+    "zh": "冬天"
+   },
+   "kataExample": {
+    "word": "フォーク",
+    "reading": "フォーク",
+    "zh": "叉子"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "は行",
+   "hiragana": "へ",
+   "katakana": "ヘ",
+   "romaji": "he",
+   "hiraExample": {
+    "word": "へび",
+    "reading": "へび",
+    "zh": "蛇"
+   },
+   "kataExample": {
+    "word": "ヘリコプター",
+    "reading": "ヘリコプター",
+    "zh": "直升机"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "は行",
+   "hiragana": "ほ",
+   "katakana": "ホ",
+   "romaji": "ho",
+   "hiraExample": {
+    "word": "ほん",
+    "reading": "ほん",
+    "zh": "书"
+   },
+   "kataExample": {
+    "word": "ホテル",
+    "reading": "ホテル",
+    "zh": "酒店"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "ま行",
+   "hiragana": "ま",
+   "katakana": "マ",
+   "romaji": "ma",
+   "hiraExample": {
+    "word": "まど",
+    "reading": "まど",
+    "zh": "窗户"
+   },
+   "kataExample": {
+    "word": "マンション",
+    "reading": "マンション",
+    "zh": "公寓"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "ま行",
+   "hiragana": "み",
+   "katakana": "ミ",
+   "romaji": "mi",
+   "hiraExample": {
+    "word": "みず",
+    "reading": "みず",
+    "zh": "水"
+   },
+   "kataExample": {
+    "word": "ミルク",
+    "reading": "ミルク",
+    "zh": "牛奶"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "ま行",
+   "hiragana": "む",
+   "katakana": "ム",
+   "romaji": "mu",
+   "hiraExample": {
+    "word": "むし",
+    "reading": "むし",
+    "zh": "虫子"
+   },
+   "kataExample": {
+    "word": "ムービー",
+    "reading": "ムービー",
+    "zh": "电影"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "ま行",
+   "hiragana": "め",
+   "katakana": "メ",
+   "romaji": "me",
+   "hiraExample": {
+    "word": "めがね",
+    "reading": "めがね",
+    "zh": "眼镜"
+   },
+   "kataExample": {
+    "word": "メニュー",
+    "reading": "メニュー",
+    "zh": "菜单"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "ま行",
+   "hiragana": "も",
+   "katakana": "モ",
+   "romaji": "mo",
+   "hiraExample": {
+    "word": "もり",
+    "reading": "もり",
+    "zh": "森林"
+   },
+   "kataExample": {
+    "word": "モデル",
+    "reading": "モデル",
+    "zh": "模特"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "や行",
+   "hiragana": "や",
+   "katakana": "ヤ",
+   "romaji": "ya",
+   "hiraExample": {
+    "word": "やま",
+    "reading": "やま",
+    "zh": "山"
+   },
+   "kataExample": {
+    "word": "ヤード",
+    "reading": "ヤード",
+    "zh": "码"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "や行",
+   "hiragana": "ゆ",
+   "katakana": "ユ",
+   "romaji": "yu",
+   "hiraExample": {
+    "word": "ゆき",
+    "reading": "ゆき",
+    "zh": "雪"
+   },
+   "kataExample": {
+    "word": "ユーモア",
+    "reading": "ユーモア",
+    "zh": "幽默"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "や行",
+   "hiragana": "よ",
+   "katakana": "ヨ",
+   "romaji": "yo",
+   "hiraExample": {
+    "word": "よる",
+    "reading": "よる",
+    "zh": "夜晚"
+   },
+   "kataExample": {
+    "word": "ヨーグルト",
+    "reading": "ヨーグルト",
+    "zh": "酸奶"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "ら行",
+   "hiragana": "ら",
+   "katakana": "ラ",
+   "romaji": "ra",
+   "hiraExample": {
+    "word": "らいねん",
+    "reading": "らいねん",
+    "zh": "明年"
+   },
+   "kataExample": {
+    "word": "ラジオ",
+    "reading": "ラジオ",
+    "zh": "收音机"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "ら行",
+   "hiragana": "り",
+   "katakana": "リ",
+   "romaji": "ri",
+   "hiraExample": {
+    "word": "りんご",
+    "reading": "りんご",
+    "zh": "苹果"
+   },
+   "kataExample": {
+    "word": "リスト",
+    "reading": "リスト",
+    "zh": "名单"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "ら行",
+   "hiragana": "る",
+   "katakana": "ル",
+   "romaji": "ru",
+   "hiraExample": {
+    "word": "るす",
+    "reading": "るす",
+    "zh": "不在家"
+   },
+   "kataExample": {
+    "word": "ルール",
+    "reading": "ルール",
+    "zh": "规则"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "ら行",
+   "hiragana": "れ",
+   "katakana": "レ",
+   "romaji": "re",
+   "hiraExample": {
+    "word": "れいぞうこ",
+    "reading": "れいぞうこ",
+    "zh": "冰箱"
+   },
+   "kataExample": {
+    "word": "レストラン",
+    "reading": "レストラン",
+    "zh": "餐厅"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "ら行",
+   "hiragana": "ろ",
+   "katakana": "ロ",
+   "romaji": "ro",
+   "hiraExample": {
+    "word": "ろく",
+    "reading": "ろく",
+    "zh": "六"
+   },
+   "kataExample": {
+    "word": "ロボット",
+    "reading": "ロボット",
+    "zh": "机器人"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "わ行",
+   "hiragana": "わ",
+   "katakana": "ワ",
+   "romaji": "wa",
+   "hiraExample": {
+    "word": "わに",
+    "reading": "わに",
+    "zh": "鳄鱼"
+   },
+   "kataExample": {
+    "word": "ワイン",
+    "reading": "ワイン",
+    "zh": "葡萄酒"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "わ行",
+   "hiragana": "を",
+   "katakana": "ヲ",
+   "romaji": "wo",
+   "hiraExample": {
+    "word": "ほんをよむ",
+    "reading": "ほんをよむ",
+    "zh": "读书（「を」作助词）"
+   },
+   "kataExample": {
+    "word": "ヲタク",
+    "reading": "おたく",
+    "zh": "御宅族（「ヲ」的罕见表记）"
+   }
+  },
+  {
+   "group": "seion",
+   "row": "ん",
+   "hiragana": "ん",
+   "katakana": "ン",
+   "romaji": "n",
+   "hiraExample": {
+    "word": "ほん",
+    "reading": "ほん",
+    "zh": "书（词尾拨音）"
+   },
+   "kataExample": {
+    "word": "パン",
+    "reading": "パン",
+    "zh": "面包（词尾拨音）"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "が行",
+   "hiragana": "が",
+   "katakana": "ガ",
+   "romaji": "ga",
+   "hiraExample": {
+    "word": "がっこう",
+    "reading": "がっこう",
+    "zh": "学校"
+   },
+   "kataExample": {
+    "word": "ガス",
+    "reading": "ガス",
+    "zh": "燃气"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "が行",
+   "hiragana": "ぎ",
+   "katakana": "ギ",
+   "romaji": "gi",
+   "hiraExample": {
+    "word": "ぎんこう",
+    "reading": "ぎんこう",
+    "zh": "银行"
+   },
+   "kataExample": {
+    "word": "ギター",
+    "reading": "ギター",
+    "zh": "吉他"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "が行",
+   "hiragana": "ぐ",
+   "katakana": "グ",
+   "romaji": "gu",
+   "hiraExample": {
+    "word": "ぐんぐん",
+    "reading": "ぐんぐん",
+    "zh": "飞快地"
+   },
+   "kataExample": {
+    "word": "グッズ",
+    "reading": "グッズ",
+    "zh": "周边商品"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "が行",
+   "hiragana": "げ",
+   "katakana": "ゲ",
+   "romaji": "ge",
+   "hiraExample": {
+    "word": "げんき",
+    "reading": "げんき",
+    "zh": "精神"
+   },
+   "kataExample": {
+    "word": "ゲーム",
+    "reading": "ゲーム",
+    "zh": "游戏"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "が行",
+   "hiragana": "ご",
+   "katakana": "ゴ",
+   "romaji": "go",
+   "hiraExample": {
+    "word": "ごはん",
+    "reading": "ごはん",
+    "zh": "米饭"
+   },
+   "kataExample": {
+    "word": "ゴール",
+    "reading": "ゴール",
+    "zh": "终点"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "ざ行",
+   "hiragana": "ざ",
+   "katakana": "ザ",
+   "romaji": "za",
+   "hiraExample": {
+    "word": "ざっし",
+    "reading": "ざっし",
+    "zh": "杂志"
+   },
+   "kataExample": {
+    "word": "ザック",
+    "reading": "ザック",
+    "zh": "背包"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "ざ行",
+   "hiragana": "じ",
+   "katakana": "ジ",
+   "romaji": "ji",
+   "hiraExample": {
+    "word": "じかん",
+    "reading": "じかん",
+    "zh": "时间"
+   },
+   "kataExample": {
+    "word": "ジム",
+    "reading": "ジム",
+    "zh": "健身房"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "ざ行",
+   "hiragana": "ず",
+   "katakana": "ズ",
+   "romaji": "zu",
+   "hiraExample": {
+    "word": "ずっと",
+    "reading": "ずっと",
+    "zh": "一直"
+   },
+   "kataExample": {
+    "word": "ズボン",
+    "reading": "ズボン",
+    "zh": "裤子"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "ざ行",
+   "hiragana": "ぜ",
+   "katakana": "ゼ",
+   "romaji": "ze",
+   "hiraExample": {
+    "word": "ぜんぶ",
+    "reading": "ぜんぶ",
+    "zh": "全部"
+   },
+   "kataExample": {
+    "word": "ゼロ",
+    "reading": "ゼロ",
+    "zh": "零"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "ざ行",
+   "hiragana": "ぞ",
+   "katakana": "ゾ",
+   "romaji": "zo",
+   "hiraExample": {
+    "word": "ぞう",
+    "reading": "ぞう",
+    "zh": "大象"
+   },
+   "kataExample": {
+    "word": "ゾーン",
+    "reading": "ゾーン",
+    "zh": "区域"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "だ行",
+   "hiragana": "だ",
+   "katakana": "ダ",
+   "romaji": "da",
+   "hiraExample": {
+    "word": "だいがく",
+    "reading": "だいがく",
+    "zh": "大学"
+   },
+   "kataExample": {
+    "word": "ダンス",
+    "reading": "ダンス",
+    "zh": "舞蹈"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "だ行",
+   "hiragana": "ぢ",
+   "katakana": "ヂ",
+   "romaji": "ji",
+   "hiraExample": {
+    "word": "はなぢ",
+    "reading": "はなぢ",
+    "zh": "鼻血"
+   },
+   "kataExample": {
+    "word": "ハナヂ",
+    "reading": "はなぢ",
+    "zh": "鼻血（「ヂ」的表记例）"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "だ行",
+   "hiragana": "づ",
+   "katakana": "ヅ",
+   "romaji": "zu",
+   "hiraExample": {
+    "word": "つづく",
+    "reading": "つづく",
+    "zh": "继续"
+   },
+   "kataExample": {
+    "word": "ツヅク",
+    "reading": "つづく",
+    "zh": "继续（「ヅ」的表记例）"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "だ行",
+   "hiragana": "で",
+   "katakana": "デ",
+   "romaji": "de",
+   "hiraExample": {
+    "word": "でんしゃ",
+    "reading": "でんしゃ",
+    "zh": "电车"
+   },
+   "kataExample": {
+    "word": "デザイン",
+    "reading": "デザイン",
+    "zh": "设计"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "だ行",
+   "hiragana": "ど",
+   "katakana": "ド",
+   "romaji": "do",
+   "hiraExample": {
+    "word": "どきどき",
+    "reading": "どきどき",
+    "zh": "心怦怦跳"
+   },
+   "kataExample": {
+    "word": "ドア",
+    "reading": "ドア",
+    "zh": "门"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "ば行",
+   "hiragana": "ば",
+   "katakana": "バ",
+   "romaji": "ba",
+   "hiraExample": {
+    "word": "ばら",
+    "reading": "ばら",
+    "zh": "玫瑰"
+   },
+   "kataExample": {
+    "word": "バス",
+    "reading": "バス",
+    "zh": "公交车"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "ば行",
+   "hiragana": "び",
+   "katakana": "ビ",
+   "romaji": "bi",
+   "hiraExample": {
+    "word": "びょういん",
+    "reading": "びょういん",
+    "zh": "医院"
+   },
+   "kataExample": {
+    "word": "ビル",
+    "reading": "ビル",
+    "zh": "大楼"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "ば行",
+   "hiragana": "ぶ",
+   "katakana": "ブ",
+   "romaji": "bu",
+   "hiraExample": {
+    "word": "ぶた",
+    "reading": "ぶた",
+    "zh": "猪"
+   },
+   "kataExample": {
+    "word": "ブック",
+    "reading": "ブック",
+    "zh": "书"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "ば行",
+   "hiragana": "べ",
+   "katakana": "ベ",
+   "romaji": "be",
+   "hiraExample": {
+    "word": "べんとう",
+    "reading": "べんとう",
+    "zh": "便当"
+   },
+   "kataExample": {
+    "word": "ベル",
+    "reading": "ベル",
+    "zh": "铃"
+   }
+  },
+  {
+   "group": "dakuon",
+   "row": "ば行",
+   "hiragana": "ぼ",
+   "katakana": "ボ",
+   "romaji": "bo",
+   "hiraExample": {
+    "word": "ぼうし",
+    "reading": "ぼうし",
+    "zh": "帽子"
+   },
+   "kataExample": {
+    "word": "ボール",
+    "reading": "ボール",
+    "zh": "球"
+   }
+  },
+  {
+   "group": "handakuon",
+   "row": "ぱ行",
+   "hiragana": "ぱ",
+   "katakana": "パ",
+   "romaji": "pa",
+   "hiraExample": {
+    "word": "ぱんだ",
+    "reading": "ぱんだ",
+    "zh": "熊猫"
+   },
+   "kataExample": {
+    "word": "パン",
+    "reading": "パン",
+    "zh": "面包"
+   }
+  },
+  {
+   "group": "handakuon",
+   "row": "ぱ行",
+   "hiragana": "ぴ",
+   "katakana": "ピ",
+   "romaji": "pi",
+   "hiraExample": {
+    "word": "ぴかぴか",
+    "reading": "ぴかぴか",
+    "zh": "闪闪发光"
+   },
+   "kataExample": {
+    "word": "ピアノ",
+    "reading": "ピアノ",
+    "zh": "钢琴"
+   }
+  },
+  {
+   "group": "handakuon",
+   "row": "ぱ行",
+   "hiragana": "ぷ",
+   "katakana": "プ",
+   "romaji": "pu",
+   "hiraExample": {
+    "word": "ぷりん",
+    "reading": "ぷりん",
+    "zh": "布丁"
+   },
+   "kataExample": {
+    "word": "プール",
+    "reading": "プール",
+    "zh": "游泳池"
+   }
+  },
+  {
+   "group": "handakuon",
+   "row": "ぱ行",
+   "hiragana": "ぺ",
+   "katakana": "ペ",
+   "romaji": "pe",
+   "hiraExample": {
+    "word": "ぺらぺら",
+    "reading": "ぺらぺら",
+    "zh": "流利"
+   },
+   "kataExample": {
+    "word": "ペン",
+    "reading": "ペン",
+    "zh": "笔"
+   }
+  },
+  {
+   "group": "handakuon",
+   "row": "ぱ行",
+   "hiragana": "ぽ",
+   "katakana": "ポ",
+   "romaji": "po",
+   "hiraExample": {
+    "word": "ぽかぽか",
+    "reading": "ぽかぽか",
+    "zh": "暖洋洋"
+   },
+   "kataExample": {
+    "word": "ポスト",
+    "reading": "ポスト",
+    "zh": "邮筒"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "きゃ行",
+   "hiragana": "きゃ",
+   "katakana": "キャ",
+   "romaji": "kya",
+   "hiraExample": {
+    "word": "きゃく",
+    "reading": "きゃく",
+    "zh": "客人"
+   },
+   "kataExample": {
+    "word": "キャンプ",
+    "reading": "キャンプ",
+    "zh": "露营"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "きゅ行",
+   "hiragana": "きゅ",
+   "katakana": "キュ",
+   "romaji": "kyu",
+   "hiraExample": {
+    "word": "きゅう",
+    "reading": "きゅう",
+    "zh": "九"
+   },
+   "kataExample": {
+    "word": "キュート",
+    "reading": "キュート",
+    "zh": "可爱"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "きょ行",
+   "hiragana": "きょ",
+   "katakana": "キョ",
+   "romaji": "kyo",
+   "hiraExample": {
+    "word": "きょう",
+    "reading": "きょう",
+    "zh": "今天"
+   },
+   "kataExample": {
+    "word": "キョロキョロ",
+    "reading": "きょろきょろ",
+    "zh": "东张西望"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "しゃ行",
+   "hiragana": "しゃ",
+   "katakana": "シャ",
+   "romaji": "sha",
+   "hiraExample": {
+    "word": "しゃしん",
+    "reading": "しゃしん",
+    "zh": "照片"
+   },
+   "kataExample": {
+    "word": "シャツ",
+    "reading": "シャツ",
+    "zh": "衬衫"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "しゅ行",
+   "hiragana": "しゅ",
+   "katakana": "シュ",
+   "romaji": "shu",
+   "hiraExample": {
+    "word": "しゅくだい",
+    "reading": "しゅくだい",
+    "zh": "作业"
+   },
+   "kataExample": {
+    "word": "シュークリーム",
+    "reading": "シュークリーム",
+    "zh": "泡芙"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "しょ行",
+   "hiragana": "しょ",
+   "katakana": "ショ",
+   "romaji": "sho",
+   "hiraExample": {
+    "word": "しょくじ",
+    "reading": "しょくじ",
+    "zh": "用餐"
+   },
+   "kataExample": {
+    "word": "ショート",
+    "reading": "ショート",
+    "zh": "短路；短裤"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "ちゃ行",
+   "hiragana": "ちゃ",
+   "katakana": "チャ",
+   "romaji": "cha",
+   "hiraExample": {
+    "word": "おちゃ",
+    "reading": "おちゃ",
+    "zh": "茶"
+   },
+   "kataExample": {
+    "word": "チャンス",
+    "reading": "チャンス",
+    "zh": "机会"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "ちゅ行",
+   "hiragana": "ちゅ",
+   "katakana": "チュ",
+   "romaji": "chu",
+   "hiraExample": {
+    "word": "ちゅうごく",
+    "reading": "ちゅうごく",
+    "zh": "中国"
+   },
+   "kataExample": {
+    "word": "チューブ",
+    "reading": "チューブ",
+    "zh": "软管"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "ちょ行",
+   "hiragana": "ちょ",
+   "katakana": "チョ",
+   "romaji": "cho",
+   "hiraExample": {
+    "word": "ちょきん",
+    "reading": "ちょきん",
+    "zh": "储蓄"
+   },
+   "kataExample": {
+    "word": "チョコレート",
+    "reading": "チョコレート",
+    "zh": "巧克力"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "にゃ行",
+   "hiragana": "にゃ",
+   "katakana": "ニャ",
+   "romaji": "nya",
+   "hiraExample": {
+    "word": "にゃんこ",
+    "reading": "にゃんこ",
+    "zh": "猫咪（口语）"
+   },
+   "kataExample": {
+    "word": "ニャー",
+    "reading": "ニャー",
+    "zh": "喵（猫叫）"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "にゅ行",
+   "hiragana": "にゅ",
+   "katakana": "ニュ",
+   "romaji": "nyu",
+   "hiraExample": {
+    "word": "にゅうがく",
+    "reading": "にゅうがく",
+    "zh": "入学"
+   },
+   "kataExample": {
+    "word": "ニュース",
+    "reading": "ニュース",
+    "zh": "新闻"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "にょ行",
+   "hiragana": "にょ",
+   "katakana": "ニョ",
+   "romaji": "nyo",
+   "hiraExample": {
+    "word": "にょろにょろ",
+    "reading": "にょろにょろ",
+    "zh": "蜿蜒地"
+   },
+   "kataExample": {
+    "word": "ニョロニョロ",
+    "reading": "ニョロニョロ",
+    "zh": "蜿蜒蠕动"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "ひゃ行",
+   "hiragana": "ひゃ",
+   "katakana": "ヒャ",
+   "romaji": "hya",
+   "hiraExample": {
+    "word": "ひゃく",
+    "reading": "ひゃく",
+    "zh": "百"
+   },
+   "kataExample": {
+    "word": "ヒャク",
+    "reading": "ひゃく",
+    "zh": "百（片假名表记）"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "ひゅ行",
+   "hiragana": "ひゅ",
+   "katakana": "ヒュ",
+   "romaji": "hyu",
+   "hiraExample": {
+    "word": "ひゅうひゅう",
+    "reading": "ひゅうひゅう",
+    "zh": "呼呼的风声"
+   },
+   "kataExample": {
+    "word": "ヒューマン",
+    "reading": "ヒューマン",
+    "zh": "人性化的"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "ひょ行",
+   "hiragana": "ひょ",
+   "katakana": "ヒョ",
+   "romaji": "hyo",
+   "hiraExample": {
+    "word": "ひょうし",
+    "reading": "ひょうし",
+    "zh": "节拍"
+   },
+   "kataExample": {
+    "word": "ヒョウ",
+    "reading": "ひょう",
+    "zh": "豹"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "みゃ行",
+   "hiragana": "みゃ",
+   "katakana": "ミャ",
+   "romaji": "mya",
+   "hiraExample": {
+    "word": "みゃく",
+    "reading": "みゃく",
+    "zh": "脉搏"
+   },
+   "kataExample": {
+    "word": "ミャンマー",
+    "reading": "ミャンマー",
+    "zh": "缅甸"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "みゅ行",
+   "hiragana": "みゅ",
+   "katakana": "ミュ",
+   "romaji": "myu",
+   "hiraExample": {
+    "word": "みゅーじっく",
+    "reading": "みゅーじっく",
+    "zh": "音乐（借词）"
+   },
+   "kataExample": {
+    "word": "ミュージック",
+    "reading": "ミュージック",
+    "zh": "音乐"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "みょ行",
+   "hiragana": "みょ",
+   "katakana": "ミョ",
+   "romaji": "myo",
+   "hiraExample": {
+    "word": "みょうじ",
+    "reading": "みょうじ",
+    "zh": "姓氏"
+   },
+   "kataExample": {
+    "word": "ミョウガ",
+    "reading": "みょうが",
+    "zh": "茗荷"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "りゃ行",
+   "hiragana": "りゃ",
+   "katakana": "リャ",
+   "romaji": "rya",
+   "hiraExample": {
+    "word": "りゃく",
+    "reading": "りゃく",
+    "zh": "简略"
+   },
+   "kataExample": {
+    "word": "リャマ",
+    "reading": "リャマ",
+    "zh": "羊驼"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "りゅ行",
+   "hiragana": "りゅ",
+   "katakana": "リュ",
+   "romaji": "ryu",
+   "hiraExample": {
+    "word": "りゅう",
+    "reading": "りゅう",
+    "zh": "龙"
+   },
+   "kataExample": {
+    "word": "リュック",
+    "reading": "リュック",
+    "zh": "双肩包"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "りょ行",
+   "hiragana": "りょ",
+   "katakana": "リョ",
+   "romaji": "ryo",
+   "hiraExample": {
+    "word": "りょこう",
+    "reading": "りょこう",
+    "zh": "旅行"
+   },
+   "kataExample": {
+    "word": "リョウリ",
+    "reading": "りょうり",
+    "zh": "料理（片假名表记）"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "ぎゃ行",
+   "hiragana": "ぎゃ",
+   "katakana": "ギャ",
+   "romaji": "gya",
+   "hiraExample": {
+    "word": "ぎゃく",
+    "reading": "ぎゃく",
+    "zh": "相反"
+   },
+   "kataExample": {
+    "word": "ギャラリー",
+    "reading": "ギャラリー",
+    "zh": "画廊"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "ぎゅ行",
+   "hiragana": "ぎゅ",
+   "katakana": "ギュ",
+   "romaji": "gyu",
+   "hiraExample": {
+    "word": "ぎゅうにゅう",
+    "reading": "ぎゅうにゅう",
+    "zh": "牛奶"
+   },
+   "kataExample": {
+    "word": "ギュッ",
+    "reading": "ギュッ",
+    "zh": "紧紧地"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "ぎょ行",
+   "hiragana": "ぎょ",
+   "katakana": "ギョ",
+   "romaji": "gyo",
+   "hiraExample": {
+    "word": "ぎょせん",
+    "reading": "ぎょせん",
+    "zh": "渔船"
+   },
+   "kataExample": {
+    "word": "ギョーザ",
+    "reading": "ギョーザ",
+    "zh": "饺子"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "じゃ行",
+   "hiragana": "じゃ",
+   "katakana": "ジャ",
+   "romaji": "ja",
+   "hiraExample": {
+    "word": "じゃま",
+    "reading": "じゃま",
+    "zh": "妨碍"
+   },
+   "kataExample": {
+    "word": "ジャズ",
+    "reading": "ジャズ",
+    "zh": "爵士乐"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "じゅ行",
+   "hiragana": "じゅ",
+   "katakana": "ジュ",
+   "romaji": "ju",
+   "hiraExample": {
+    "word": "じゅぎょう",
+    "reading": "じゅぎょう",
+    "zh": "上课"
+   },
+   "kataExample": {
+    "word": "ジュース",
+    "reading": "ジュース",
+    "zh": "果汁"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "じょ行",
+   "hiragana": "じょ",
+   "katakana": "ジョ",
+   "romaji": "jo",
+   "hiraExample": {
+    "word": "じょせい",
+    "reading": "じょせい",
+    "zh": "女性"
+   },
+   "kataExample": {
+    "word": "ジョギング",
+    "reading": "ジョギング",
+    "zh": "慢跑"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "びゃ行",
+   "hiragana": "びゃ",
+   "katakana": "ビャ",
+   "romaji": "bya",
+   "hiraExample": {
+    "word": "さんびゃく",
+    "reading": "さんびゃく",
+    "zh": "三百"
+   },
+   "kataExample": {
+    "word": "ビャク",
+    "reading": "ひゃく",
+    "zh": "百（片假名表记）"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "びゅ行",
+   "hiragana": "びゅ",
+   "katakana": "ビュ",
+   "romaji": "byu",
+   "hiraExample": {
+    "word": "びゅっふぇ",
+    "reading": "びゅっふぇ",
+    "zh": "自助餐（借词）"
+   },
+   "kataExample": {
+    "word": "ビュッフェ",
+    "reading": "ビュッフェ",
+    "zh": "自助餐"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "びょ行",
+   "hiragana": "びょ",
+   "katakana": "ビョ",
+   "romaji": "byo",
+   "hiraExample": {
+    "word": "びょういん",
+    "reading": "びょういん",
+    "zh": "医院"
+   },
+   "kataExample": {
+    "word": "ビョーキ",
+    "reading": "びょうき",
+    "zh": "生病（口语表记）"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "ぴゃ行",
+   "hiragana": "ぴゃ",
+   "katakana": "ピャ",
+   "romaji": "pya",
+   "hiraExample": {
+    "word": "さんぴゃく",
+    "reading": "さんぴゃく",
+    "zh": "三百（强调表记）"
+   },
+   "kataExample": {
+    "word": "ピャク",
+    "reading": "ひゃく",
+    "zh": "百（片假名表记）"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "ぴゅ行",
+   "hiragana": "ぴゅ",
+   "katakana": "ピュ",
+   "romaji": "pyu",
+   "hiraExample": {
+    "word": "ぴゅあ",
+    "reading": "ぴゅあ",
+    "zh": "纯净（借词）"
+   },
+   "kataExample": {
+    "word": "ピュア",
+    "reading": "ピュア",
+    "zh": "纯净的"
+   }
+  },
+  {
+   "group": "yoon",
+   "row": "ぴょ行",
+   "hiragana": "ぴょ",
+   "katakana": "ピョ",
+   "romaji": "pyo",
+   "hiraExample": {
+    "word": "ぴょんぴょん",
+    "reading": "ぴょんぴょん",
+    "zh": "蹦蹦跳跳"
+   },
+   "kataExample": {
+    "word": "ピョンピョン",
+    "reading": "ぴょんぴょん",
+    "zh": "蹦蹦跳跳"
+   }
+  }
+ ]
+}

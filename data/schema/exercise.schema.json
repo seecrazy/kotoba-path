@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kotoba-path.local/schema/exercise.schema.json",
+  "title": "JLPT practice exercises",
+  "type": "object",
+  "required": ["level", "items"],
+  "additionalProperties": false,
+  "properties": {
+    "level": { "enum": ["N5", "N4", "N3", "N2", "N1"] },
+    "items": {
+      "type": "array",
+      "minItems": 50,
+      "items": {
+        "type": "object",
+        "required": ["id", "type", "skill", "prompt", "options", "answer", "explanation"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^n[1-5]-e[0-9]{2}$" },
+          "type": { "enum": ["choice", "fill", "order"] },
+          "skill": { "enum": ["vocabulary", "grammar", "reading"] },
+          "prompt": { "type": "string", "minLength": 3 },
+          "options": {
+            "type": "array",
+            "minItems": 3,
+            "maxItems": 6,
+            "uniqueItems": true,
+            "items": { "type": "string", "minLength": 1 }
+          },
+          "answer": {
+            "oneOf": [
+              { "type": "integer", "minimum": 0 },
+              { "type": "array", "minItems": 3, "items": { "type": "integer", "minimum": 0 } }
+            ]
+          },
+          "explanation": { "type": "string", "minLength": 4 }
+        }
+      }
+    }
+  }
+}

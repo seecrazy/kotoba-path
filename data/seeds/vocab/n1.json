@@ -1,0 +1,3401 @@
+{
+ "level": "N1",
+ "source": "Kotoba JLPT data (CC BY-SA 4.0), selected evenly from eligible entries",
+ "items": [
+  {
+   "sourceId": "n1-0001",
+   "word": "嗚呼",
+   "reading": "ああ",
+   "pos": [
+    "感叹词"
+   ],
+   "zh": [
+    "呜呼",
+    "唉"
+   ],
+   "example": {
+    "ja": "ああ飛行機が離陸する。",
+    "en": "Look! There's a plane taking off."
+   }
+  },
+  {
+   "sourceId": "n1-0015",
+   "word": "赤らむ",
+   "reading": "あからむ",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "变红",
+    "发红"
+   ],
+   "example": {
+    "ja": "青白い彼の顔が興奮で赤らんだ。",
+    "en": "His pale face showed a flush of excitement."
+   }
+  },
+  {
+   "sourceId": "n1-0036",
+   "word": "値",
+   "reading": "あたい",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "价值",
+    "价格"
+   ],
+   "example": {
+    "ja": "君この車に高い値を付けすぎだよ。",
+    "en": "You are asking too much for this car."
+   }
+  },
+  {
+   "sourceId": "n1-0050",
+   "word": "当て",
+   "reading": "あて",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "目的",
+    "目标",
+    "期待",
+    "指望"
+   ],
+   "example": {
+    "ja": "この機械は当てにできません。",
+    "en": "You can't rely on this machine."
+   }
+  },
+  {
+   "sourceId": "n1-0067",
+   "word": "過ち",
+   "reading": "あやまち",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "错误",
+    "过失"
+   ],
+   "example": {
+    "ja": "彼は過ちをあからさまに白状した。",
+    "en": "He openly confessed his faults."
+   }
+  },
+  {
+   "sourceId": "n1-0080",
+   "word": "ありのまま",
+   "reading": "ありのまま",
+   "pos": [
+    "连体词",
+    "副词",
+    "名词"
+   ],
+   "zh": [
+    "据实",
+    "如实",
+    "实事求是"
+   ],
+   "example": {
+    "ja": "彼は事実をありのままに述べた。",
+    "en": "He gave a bald statement of the facts."
+   }
+  },
+  {
+   "sourceId": "n1-0093",
+   "word": "案の定",
+   "reading": "あんのじょう",
+   "pos": [
+    "副词"
+   ],
+   "zh": [
+    "果然",
+    "果如所料"
+   ],
+   "example": {
+    "ja": "案の定、彼女は電話をかけてきた。",
+    "en": "She called me up, as I had expected."
+   }
+  },
+  {
+   "sourceId": "n1-0112",
+   "word": "育成",
+   "reading": "いくせい",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "培育",
+    "培养"
+   ],
+   "example": {
+    "ja": "ワインにはいろいろなタイプがあり、それによって育成の仕方もさまざまです。",
+    "en": "There are various types of wines and the way they are matured varies accordingly."
+   }
+  },
+  {
+   "sourceId": "n1-0126",
+   "word": "依然",
+   "reading": "いぜん",
+   "pos": [
+    "タルト型形容词",
+    "副词（と）",
+    "副词"
+   ],
+   "zh": [
+    "依然",
+    "仍然"
+   ],
+   "example": {
+    "ja": "３人が依然行方不明です。",
+    "en": "Three people are still missing."
+   }
+  },
+  {
+   "sourceId": "n1-0139",
+   "word": "一同",
+   "reading": "いちどう",
+   "pos": [
+    "名词",
+    "名词性后缀"
+   ],
+   "zh": [
+    "全体",
+    "大家"
+   ],
+   "example": {
+    "ja": "司祭は会衆一同を祝福した。",
+    "en": "The priest blessed the congregation."
+   }
+  },
+  {
+   "sourceId": "n1-0157",
+   "word": "意図",
+   "reading": "いと",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "意图",
+    "打算",
+    "企图"
+   ],
+   "example": {
+    "ja": "これはいったい何を意図しているのか。",
+    "en": "What's this in aid of?"
+   }
+  },
+  {
+   "sourceId": "n1-0173",
+   "word": "嫌らしい",
+   "reading": "いやらしい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "令人讨厌的",
+    "下流的",
+    "卑鄙的"
+   ],
+   "example": {
+    "ja": "なんていやらしい男でしょう。",
+    "en": "What a nasty man he is!"
+   }
+  },
+  {
+   "sourceId": "n1-0197",
+   "word": "受け入れる",
+   "reading": "うけいれる",
+   "pos": [
+    "一段动词",
+    "他动词"
+   ],
+   "zh": [
+    "接受",
+    "采纳"
+   ],
+   "example": {
+    "ja": "このホテルは犬は受け入れない。",
+    "en": "This hotel does not take dogs."
+   }
+  },
+  {
+   "sourceId": "n1-0212",
+   "word": "団扇",
+   "reading": "うちわ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "团扇",
+    "蒲扇"
+   ],
+   "example": {
+    "ja": "ちなみに、この部屋には冷房設備なんて物は何も無い。あるのはうちわだけ。",
+    "en": "Incidentally, this room doesn't have anything like an air conditioner. All it has is a hand-held paper fan."
+   }
+  },
+  {
+   "sourceId": "n1-0226",
+   "word": "梅干",
+   "reading": "うめぼし",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "梅干",
+    "咸梅"
+   ],
+   "example": {
+    "ja": "この梅干し、塩辛いね。",
+    "en": "This umeboshi tastes really salty."
+   }
+  },
+  {
+   "sourceId": "n1-0245",
+   "word": "運用",
+   "reading": "うんよう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "运用",
+    "活用"
+   ],
+   "example": {
+    "ja": "問題は、お金をどう運用すべきかだ。",
+    "en": "The problem is how we should manage the money."
+   }
+  },
+  {
+   "sourceId": "n1-0261",
+   "word": "園",
+   "reading": "えん",
+   "pos": [
+    "名词性后缀"
+   ],
+   "zh": [
+    "园",
+    "庭院"
+   ],
+   "example": {
+    "ja": "彼らは私の果実園を荒らした。",
+    "en": "They robbed my orchard."
+   }
+  },
+  {
+   "sourceId": "n1-0279",
+   "word": "甥",
+   "reading": "おい",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "侄子",
+    "外甥"
+   ],
+   "example": {
+    "ja": "甥とは兄弟か姉妹の息子のことです。",
+    "en": "A nephew is a son of one's brother or sister."
+   }
+  },
+  {
+   "sourceId": "n1-0292",
+   "word": "大げさ",
+   "reading": "おおげさ",
+   "pos": [
+    "形容动词（な）"
+   ],
+   "zh": [
+    "夸大",
+    "夸张",
+    "小题大做"
+   ],
+   "example": {
+    "ja": "漁師は釣り上げた魚の大きさをおおげさにいった。",
+    "en": "The fisherman exaggerated the size of the fish he had caught."
+   }
+  },
+  {
+   "sourceId": "n1-0308",
+   "word": "おごる",
+   "reading": "おごる",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "请客",
+    "做东",
+    "奢华"
+   ],
+   "example": {
+    "ja": "驕れる者は久しからず。",
+    "en": "Pride goes before a fall."
+   }
+  },
+  {
+   "sourceId": "n1-0323",
+   "word": "恐れ入る",
+   "reading": "おそれいる",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "不好意思",
+    "非常感激",
+    "佩服"
+   ],
+   "example": {
+    "ja": "彼の才能にはおそれいったよ。",
+    "en": "I admire his talent."
+   }
+  },
+  {
+   "sourceId": "n1-0336",
+   "word": "少女",
+   "reading": "おとめ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "少女",
+    "处女"
+   ],
+   "example": {
+    "ja": "あのかわいい少女は私の妹です。",
+    "en": "That pretty girl is my sister."
+   }
+  },
+  {
+   "sourceId": "n1-0353",
+   "word": "趣",
+   "reading": "おもむき",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "要点",
+    "主要内容",
+    "情趣",
+    "风趣",
+    "韵味",
+    "听说的内容、情况"
+   ],
+   "example": {
+    "ja": "趣を説明することはできない。",
+    "en": "There is no accounting for tastes."
+   }
+  },
+  {
+   "sourceId": "n1-0369",
+   "word": "オンライン",
+   "reading": "オンライン",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "联机",
+    "在线"
+   ],
+   "example": {
+    "ja": "オンラインでお話しした方がよろしければそうします。",
+    "en": "If you need to go off-line, that is fine."
+   }
+  },
+  {
+   "sourceId": "n1-0383",
+   "word": "海峡",
+   "reading": "かいきょう",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "海峡"
+   ],
+   "example": {
+    "ja": "その海峡に長い橋を建設中です。",
+    "en": "They are building a long bridge across the channel."
+   }
+  },
+  {
+   "sourceId": "n1-0399",
+   "word": "改訂",
+   "reading": "かいてい",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词",
+    "连体词"
+   ],
+   "zh": [
+    "修订"
+   ],
+   "example": {
+    "ja": "時刻表が改訂された。",
+    "en": "The timetable has been revised."
+   }
+  },
+  {
+   "sourceId": "n1-0412",
+   "word": "回覧",
+   "reading": "かいらん",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "传阅",
+    "传看"
+   ],
+   "example": {
+    "ja": "彼はその手紙を全員に回覧した。",
+    "en": "He circulated the letter among the members."
+   }
+  },
+  {
+   "sourceId": "n1-0428",
+   "word": "画",
+   "reading": "かく",
+   "pos": [
+    "名词",
+    "量词/助数词"
+   ],
+   "zh": [
+    "（汉字的）笔画"
+   ],
+   "example": {
+    "ja": "「道」という漢字の総画数は何画ですか。",
+    "en": "How many strokes does the kanji for \"michi\" have?"
+   }
+  },
+  {
+   "sourceId": "n1-0444",
+   "word": "獲得",
+   "reading": "かくとく",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词",
+    "连体词"
+   ],
+   "zh": [
+    "获得"
+   ],
+   "example": {
+    "ja": "彼は勤勉によって賞を獲得した。",
+    "en": "He gained the prize by dint of hard work."
+   }
+  },
+  {
+   "sourceId": "n1-0457",
+   "word": "駆ける",
+   "reading": "かける",
+   "pos": [
+    "一段动词",
+    "自动词"
+   ],
+   "zh": [
+    "奔跑",
+    "策马奔腾"
+   ],
+   "example": {
+    "ja": "少年が私に向かって駆けてきた。",
+    "en": "A boy came running toward me."
+   }
+  },
+  {
+   "sourceId": "n1-0478",
+   "word": "難い",
+   "reading": "かたい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "困难的",
+    "难以"
+   ],
+   "example": {
+    "ja": "これは始末の難い問題だ。",
+    "en": "This is a difficult problem to solve."
+   }
+  },
+  {
+   "sourceId": "n1-0494",
+   "word": "がっくり",
+   "reading": "がっくり",
+   "pos": [
+    "副词",
+    "名词",
+    "サ变动词",
+    "副词（と）"
+   ],
+   "zh": [
+    "突然无力地",
+    "颓丧"
+   ],
+   "example": {
+    "ja": "彼はがっくりひざをついた。",
+    "en": "His knees gave way."
+   }
+  },
+  {
+   "sourceId": "n1-0510",
+   "word": "予言",
+   "reading": "かねごと",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "预言"
+   ],
+   "example": {
+    "ja": "君の予言どおりやつはうってきた。",
+    "en": "He came out shooting, same as you said he would."
+   }
+  },
+  {
+   "sourceId": "n1-0528",
+   "word": "絡む",
+   "reading": "からむ",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "缠住",
+    "胡搅蛮缠",
+    "无理取闹",
+    "密切相关"
+   ],
+   "example": {
+    "ja": "去年のヒットした音楽は、みんな人気ドラマが絡んでいる。",
+    "en": "Last year's pop hit was set off by a serial TV drama."
+   }
+  },
+  {
+   "sourceId": "n1-0542",
+   "word": "観",
+   "reading": "かん",
+   "pos": [
+    "名词",
+    "名词性后缀"
+   ],
+   "zh": [
+    "观",
+    "景象",
+    "外观"
+   ],
+   "example": {
+    "ja": "私には彼のレジャー観が面白い。",
+    "en": "I find his ideas about leisure interesting."
+   }
+  },
+  {
+   "sourceId": "n1-0559",
+   "word": "換算",
+   "reading": "かんさん",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "换算",
+    "折合"
+   ],
+   "example": {
+    "ja": "彼は何でもお金に換算してしまう。",
+    "en": "He thinks of everything in terms of money."
+   }
+  },
+  {
+   "sourceId": "n1-0573",
+   "word": "簡素",
+   "reading": "かんそ",
+   "pos": [
+    "形容动词（な）",
+    "名词"
+   ],
+   "zh": [
+    "简朴",
+    "简单"
+   ],
+   "example": {
+    "ja": "その式典は簡素だった。",
+    "en": "The ceremony was simple."
+   }
+  },
+  {
+   "sourceId": "n1-0592",
+   "word": "緩和",
+   "reading": "かんわ",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词",
+    "自动词"
+   ],
+   "zh": [
+    "缓和"
+   ],
+   "example": {
+    "ja": "需給関係が緩和している。",
+    "en": "The supply-demand balance is relaxing."
+   }
+  },
+  {
+   "sourceId": "n1-0610",
+   "word": "喜劇",
+   "reading": "きげき",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "喜剧"
+   ],
+   "example": {
+    "ja": "私は悲劇より喜劇の方が好きです。",
+    "en": "I prefer comedy to tragedy."
+   }
+  },
+  {
+   "sourceId": "n1-0623",
+   "word": "気象",
+   "reading": "きしょう",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "气象",
+    "天性",
+    "脾气",
+    "秉性"
+   ],
+   "example": {
+    "ja": "機長は気象訓示を受ける為に気象室へ行く。",
+    "en": "The captain will go to the meteorological office to get a weather briefing."
+   }
+  },
+  {
+   "sourceId": "n1-0636",
+   "word": "来る",
+   "reading": "きたる",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "来",
+    "到来"
+   ],
+   "example": {
+    "ja": "彼女をここに来させよう。",
+    "en": "I'll have her come here."
+   }
+  },
+  {
+   "sourceId": "n1-0654",
+   "word": "生真面目",
+   "reading": "きまじめ",
+   "pos": [
+    "形容动词（な）",
+    "名词"
+   ],
+   "zh": [
+    "一本正经",
+    "死心眼儿"
+   ],
+   "example": {
+    "ja": "彼女はきまじめな気質である。",
+    "en": "She is a serious person."
+   }
+  },
+  {
+   "sourceId": "n1-0670",
+   "word": "救済",
+   "reading": "きゅうさい",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "救济"
+   ],
+   "example": {
+    "ja": "君はその救済事業の資金を集めなければならない。",
+    "en": "You have to raise funds for the relief work."
+   }
+  },
+  {
+   "sourceId": "n1-0686",
+   "word": "協議",
+   "reading": "きょうぎ",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "协议",
+    "协商",
+    "磋商"
+   ],
+   "example": {
+    "ja": "私たちはその問題を彼らと協議した。",
+    "en": "We consulted them about the problem."
+   }
+  },
+  {
+   "sourceId": "n1-0704",
+   "word": "協調",
+   "reading": "きょうちょう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "协调",
+    "合作"
+   ],
+   "example": {
+    "ja": "企業経営で活躍するために必要となるのが多くの仲間と仕事を遂行するための協調精神です。",
+    "en": "What you need to take part in business management is the team spirit to work with many colleagues."
+   }
+  },
+  {
+   "sourceId": "n1-0719",
+   "word": "漁村",
+   "reading": "ぎょそん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "渔村"
+   ],
+   "example": {
+    "ja": "トムは小さな漁村に住んでいた。",
+    "en": "Tom lived in a small fishing village."
+   }
+  },
+  {
+   "sourceId": "n1-0737",
+   "word": "均衡",
+   "reading": "きんこう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "均衡",
+    "平衡"
+   ],
+   "example": {
+    "ja": "予算は均衡がとれていなければならない。",
+    "en": "The budget must be balanced."
+   }
+  },
+  {
+   "sourceId": "n1-0750",
+   "word": "空腹",
+   "reading": "くうふく",
+   "pos": [
+    "名词",
+    "形容动词（な）",
+    "连体词"
+   ],
+   "zh": [
+    "饿肚子",
+    "空腹"
+   ],
+   "example": {
+    "ja": "その食事で彼は空腹を満たした。",
+    "en": "The meal satisfied his hunger."
+   }
+  },
+  {
+   "sourceId": "n1-0768",
+   "word": "ぐっと",
+   "reading": "ぐっと",
+   "pos": [
+    "副词"
+   ],
+   "zh": [
+    "使劲",
+    "一口气",
+    "更加",
+    "格外"
+   ],
+   "example": {
+    "ja": "トムは自分の感情をぐっと抑えた。",
+    "en": "Tom got a grip on his emotions."
+   }
+  },
+  {
+   "sourceId": "n1-0782",
+   "word": "群",
+   "reading": "ぐん",
+   "pos": [
+    "名词",
+    "名词性后缀"
+   ],
+   "zh": [
+    "群（数学）",
+    "群"
+   ],
+   "example": {
+    "ja": "どの羊の群にも黒い羊がいる。",
+    "en": "There's a black sheep in every flock."
+   }
+  },
+  {
+   "sourceId": "n1-0797",
+   "word": "軽減",
+   "reading": "けいげん",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词",
+    "自动词"
+   ],
+   "zh": [
+    "减轻"
+   ],
+   "example": {
+    "ja": "ヨガはストレス軽減に役立つ。",
+    "en": "Yoga can help lower stress."
+   }
+  },
+  {
+   "sourceId": "n1-0811",
+   "word": "汚す",
+   "reading": "けがす",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "弄脏"
+   ],
+   "example": {
+    "ja": "工場の廃棄物が私達の川を汚すことがある。",
+    "en": "Factory waste sometimes pollutes our rivers."
+   }
+  },
+  {
+   "sourceId": "n1-0825",
+   "word": "決算",
+   "reading": "けっさん",
+   "pos": [
+    "名词",
+    "连体词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "结算",
+    "清账"
+   ],
+   "example": {
+    "ja": "水増し決算の噂で株価は上がりませんでした。",
+    "en": "The stock got creamed when they got wind of the dilution."
+   }
+  },
+  {
+   "sourceId": "n1-0841",
+   "word": "乾",
+   "reading": "けん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "乾",
+    "天",
+    "帝王"
+   ],
+   "example": {
+    "ja": "私のシャツはまだ乾いていないの。",
+    "en": "My shirt isn't dry yet."
+   }
+  },
+  {
+   "sourceId": "n1-0857",
+   "word": "減少",
+   "reading": "げんしょう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词",
+    "自动词",
+    "连体词"
+   ],
+   "zh": [
+    "减少"
+   ],
+   "example": {
+    "ja": "死亡により人口は減少しつつある。",
+    "en": "The population is dying off."
+   }
+  },
+  {
+   "sourceId": "n1-0871",
+   "word": "賢明",
+   "reading": "けんめい",
+   "pos": [
+    "形容动词（な）",
+    "名词"
+   ],
+   "zh": [
+    "贤明的",
+    "高明的"
+   ],
+   "example": {
+    "ja": "彼は提案を受け入れて賢明だった。",
+    "en": "He did well to accept the offer."
+   }
+  },
+  {
+   "sourceId": "n1-0889",
+   "word": "好意",
+   "reading": "こうい",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "好意",
+    "美意"
+   ],
+   "example": {
+    "ja": "人の好意に付け込むのはいやだね。",
+    "en": "I wouldn't like to cash in on other people's misfortunes."
+   }
+  },
+  {
+   "sourceId": "n1-0905",
+   "word": "鉱業",
+   "reading": "こうぎょう",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "矿业"
+   ],
+   "example": {
+    "ja": "鉱業はチリの主要な収入源の一つである。",
+    "en": "Mining is one of the main sources of wealth in Chile."
+   }
+  },
+  {
+   "sourceId": "n1-0918",
+   "word": "向上",
+   "reading": "こうじょう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "向上",
+    "提高",
+    "进步"
+   ],
+   "example": {
+    "ja": "彼の英語力は著しく向上した。",
+    "en": "He has made remarkable progress in English."
+   }
+  },
+  {
+   "sourceId": "n1-0935",
+   "word": "購入",
+   "reading": "こうにゅう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "买进",
+    "购入"
+   ],
+   "example": {
+    "ja": "私はその品物を半額で購入した。",
+    "en": "I purchased the goods for half price."
+   }
+  },
+  {
+   "sourceId": "n1-0951",
+   "word": "コーナー",
+   "reading": "コーナー",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "栏目",
+    "专栏",
+    "角落",
+    "专柜"
+   ],
+   "example": {
+    "ja": "いつコーナーを曲がるかはむずかしい問題です。",
+    "en": "When to turn the corner is a difficult problem."
+   }
+  },
+  {
+   "sourceId": "n1-0968",
+   "word": "心地",
+   "reading": "ここち",
+   "pos": [
+    "名词",
+    "名词性后缀"
+   ],
+   "zh": [
+    "心情",
+    "心境",
+    "感觉"
+   ],
+   "example": {
+    "ja": "くつろげば、自信に満ちて心地もよくなります。",
+    "en": "If you are at ease, you are feeling confident and comfortable."
+   }
+  },
+  {
+   "sourceId": "n1-0983",
+   "word": "孤児",
+   "reading": "こじ",
+   "pos": [
+    "名词",
+    "连体词"
+   ],
+   "zh": [
+    "孤儿"
+   ],
+   "example": {
+    "ja": "人々はその孤児を哀れんだ。",
+    "en": "People took pity on the orphan."
+   }
+  },
+  {
+   "sourceId": "n1-0999",
+   "word": "骨董品",
+   "reading": "こっとうひん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "古董",
+    "古玩"
+   ],
+   "example": {
+    "ja": "骨董品を見る目には自信があります。",
+    "en": "I have a good eye for the value of antiques."
+   }
+  },
+  {
+   "sourceId": "n1-1014",
+   "word": "細やか",
+   "reading": "こまやか",
+   "pos": [
+    "形容动词（な）"
+   ],
+   "zh": [
+    "细致的",
+    "详细的",
+    "细腻的"
+   ],
+   "example": {
+    "ja": "愛情こまやかな老夫婦を見るのはいいものだ。",
+    "en": "It is pleasant to watch a loving old couple."
+   }
+  },
+  {
+   "sourceId": "n1-1029",
+   "word": "混血",
+   "reading": "こんけつ",
+   "pos": [
+    "名词",
+    "连体词",
+    "サ变动词"
+   ],
+   "zh": [
+    "混血"
+   ],
+   "example": {
+    "ja": "「そっかぁ、アルクさんはワーウルフなんですね」「俺は混血だから変身したりはしねーよ」",
+    "en": "\"Oh, right, you're a werewolf, aren't you?\" \"I'm mixed blood, so I don't transform or anything.\""
+   }
+  },
+  {
+   "sourceId": "n1-1043",
+   "word": "再会",
+   "reading": "さいかい",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "再会",
+    "重逢"
+   ],
+   "example": {
+    "ja": "私は君との再会を待ち望んでいる。",
+    "en": "I am looking forward to seeing you again."
+   }
+  },
+  {
+   "sourceId": "n1-1057",
+   "word": "再生",
+   "reading": "さいせい",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词",
+    "自动词"
+   ],
+   "zh": [
+    "显示",
+    "再生",
+    "重放"
+   ],
+   "example": {
+    "ja": "音楽を頭の中で再生してみなさい。",
+    "en": "Try to reproduce the music in your mind."
+   }
+  },
+  {
+   "sourceId": "n1-1070",
+   "word": "差額",
+   "reading": "さがく",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "差额"
+   ],
+   "example": {
+    "ja": "差額はありますか。",
+    "en": "Is there a difference?"
+   }
+  },
+  {
+   "sourceId": "n1-1088",
+   "word": "指図",
+   "reading": "さしず",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "指示",
+    "吩咐",
+    "指使",
+    "命令"
+   ],
+   "example": {
+    "ja": "時計が人間の行動を指図する。",
+    "en": "The clock dictates man's movements."
+   }
+  },
+  {
+   "sourceId": "n1-1103",
+   "word": "雑談",
+   "reading": "ざつだん",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "闲谈",
+    "闲聊"
+   ],
+   "example": {
+    "ja": "ぜひ雑談でもしにいらしてください。",
+    "en": "You must come and have a chat with us."
+   }
+  },
+  {
+   "sourceId": "n1-1118",
+   "word": "酸",
+   "reading": "さん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "酸"
+   ],
+   "example": {
+    "ja": "酸は金属を含むものに作用する。",
+    "en": "Acid acts on things which contain metal."
+   }
+  },
+  {
+   "sourceId": "n1-1133",
+   "word": "賛美",
+   "reading": "さんび",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "赞美"
+   ],
+   "example": {
+    "ja": "外国人は富士山を賛美する。",
+    "en": "Foreigners admire Mt. Fuji."
+   }
+  },
+  {
+   "sourceId": "n1-1147",
+   "word": "強いる",
+   "reading": "しいる",
+   "pos": [
+    "一段动词",
+    "他动词"
+   ],
+   "zh": [
+    "强迫",
+    "迫使"
+   ],
+   "example": {
+    "ja": "彼らは我々に服従を強いた。",
+    "en": "They enforced obedience upon us."
+   }
+  },
+  {
+   "sourceId": "n1-1164",
+   "word": "しきたり",
+   "reading": "しきたり",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "惯例",
+    "常规"
+   ],
+   "example": {
+    "ja": "彼はそのしきたりをよく知っている。",
+    "en": "He is acquainted with the custom."
+   }
+  },
+  {
+   "sourceId": "n1-1178",
+   "word": "事項",
+   "reading": "じこう",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "事项",
+    "项目"
+   ],
+   "example": {
+    "ja": "彼はその連絡事項を電話で伝えてくれた。",
+    "en": "He sent me the message by telephone."
+   }
+  },
+  {
+   "sourceId": "n1-1192",
+   "word": "雫",
+   "reading": "しずく",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "水滴"
+   ],
+   "example": {
+    "ja": "濡れたタオルから滴が垂れている。",
+    "en": "Water is dripping from the wet towel."
+   }
+  },
+  {
+   "sourceId": "n1-1208",
+   "word": "仕立てる",
+   "reading": "したてる",
+   "pos": [
+    "一段动词",
+    "他动词"
+   ],
+   "zh": [
+    "缝制衣服",
+    "培养",
+    "准备",
+    "乔装",
+    "扮作"
+   ],
+   "example": {
+    "ja": "新しい服をどこで仕立てましたか。",
+    "en": "Where did you have your new suit made?"
+   }
+  },
+  {
+   "sourceId": "n1-1223",
+   "word": "質素",
+   "reading": "しっそ",
+   "pos": [
+    "形容动词（な）",
+    "名词"
+   ],
+   "zh": [
+    "简朴",
+    "朴素"
+   ],
+   "example": {
+    "ja": "ドイツ人は質素な国民だ。",
+    "en": "Germans are a frugal people."
+   }
+  },
+  {
+   "sourceId": "n1-1243",
+   "word": "私物",
+   "reading": "しぶつ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "私人物品"
+   ],
+   "example": {
+    "ja": "誰かに私物を盗まれた。",
+    "en": "Someone stole my belongings."
+   }
+  },
+  {
+   "sourceId": "n1-1257",
+   "word": "ジャズ",
+   "reading": "ジャズ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "爵士乐"
+   ],
+   "example": {
+    "ja": "彼らはジャズに夢中になっている。",
+    "en": "They are crazy about jazz."
+   }
+  },
+  {
+   "sourceId": "n1-1275",
+   "word": "収益",
+   "reading": "しゅうえき",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "收益"
+   ],
+   "example": {
+    "ja": "旅行会社の収益が急増した。",
+    "en": "Travel agencies' profits soared."
+   }
+  },
+  {
+   "sourceId": "n1-1291",
+   "word": "修飾",
+   "reading": "しゅうしょく",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "修饰",
+    "装饰"
+   ],
+   "example": {
+    "ja": "名詞を修飾するものは、形容詞または形容詞相当語句です。",
+    "en": "Things that modify nouns are adjectives or equivalent to adjectives."
+   }
+  },
+  {
+   "sourceId": "n1-1306",
+   "word": "主権",
+   "reading": "しゅけん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "主权"
+   ],
+   "example": {
+    "ja": "主権は人民にある。",
+    "en": "Sovereignty resides in the people."
+   }
+  },
+  {
+   "sourceId": "n1-1320",
+   "word": "出題",
+   "reading": "しゅつだい",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词",
+    "自动词"
+   ],
+   "zh": [
+    "（考试、诗歌等）出题"
+   ],
+   "example": {
+    "ja": "どういった時事が公務員試験で出題されるのか。",
+    "en": "What sort of current affairs appear in the civil service examination?"
+   }
+  },
+  {
+   "sourceId": "n1-1335",
+   "word": "助",
+   "reading": "じょ",
+   "pos": [
+    "前缀"
+   ],
+   "zh": [
+    "帮助",
+    "救助",
+    "助理"
+   ],
+   "example": {
+    "ja": "盲導犬は目の見えない人を助ける。",
+    "en": "Guide dogs help blind people."
+   }
+  },
+  {
+   "sourceId": "n1-1352",
+   "word": "証言",
+   "reading": "しょうげん",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "证词"
+   ],
+   "example": {
+    "ja": "彼は証言をするために召喚された。",
+    "en": "He was called to give evidence."
+   }
+  },
+  {
+   "sourceId": "n1-1366",
+   "word": "小児科",
+   "reading": "しょうにか",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "儿科"
+   ],
+   "example": {
+    "ja": "トムは小児科の先生じゃないよ。",
+    "en": "Tom isn't a pediatrician."
+   }
+  },
+  {
+   "sourceId": "n1-1380",
+   "word": "職員",
+   "reading": "しょくいん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "工作人员",
+    "职员"
+   ],
+   "example": {
+    "ja": "その火事は職員が帰宅した後で起こった。",
+    "en": "The fire broke out after the staff went home."
+   }
+  },
+  {
+   "sourceId": "n1-1393",
+   "word": "ショック",
+   "reading": "ショック",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "打击",
+    "震惊",
+    "冲击"
+   ],
+   "example": {
+    "ja": "エレンはショックで真っ青だった。",
+    "en": "Ellen was white with shock."
+   }
+  },
+  {
+   "sourceId": "n1-1408",
+   "word": "記す",
+   "reading": "しるす",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "记录",
+    "写下"
+   ],
+   "example": {
+    "ja": "後学のために、この出来事を記しておきます。",
+    "en": "For future reference, I'm going to record this event."
+   }
+  },
+  {
+   "sourceId": "n1-1424",
+   "word": "人材",
+   "reading": "じんざい",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "人才"
+   ],
+   "example": {
+    "ja": "彼は会社にとって重要な人材だ。",
+    "en": "He is a valuable acquisition to our company."
+   }
+  },
+  {
+   "sourceId": "n1-1440",
+   "word": "進展",
+   "reading": "しんてん",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "进展",
+    "发展"
+   ],
+   "example": {
+    "ja": "交渉はほとんど進展しなかった。",
+    "en": "The negotiations made little progress."
+   }
+  },
+  {
+   "sourceId": "n1-1455",
+   "word": "水洗",
+   "reading": "すいせん",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "水洗",
+    "冲水"
+   ],
+   "example": {
+    "ja": "今はほとんどのトイレが水洗ですよ。",
+    "en": "Most toilets nowadays flush."
+   }
+  },
+  {
+   "sourceId": "n1-1472",
+   "word": "裾",
+   "reading": "すそ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "下摆",
+    "山脚",
+    "裤脚"
+   ],
+   "example": {
+    "ja": "カレンの裾が捲れている。",
+    "en": "Karen's skirt is riding up."
+   }
+  },
+  {
+   "sourceId": "n1-1486",
+   "word": "スペース",
+   "reading": "スペース",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "空间",
+    "空白"
+   ],
+   "example": {
+    "ja": "どこでもスペースのある所にそれを置きなさい。",
+    "en": "Put it wherever there is room."
+   }
+  },
+  {
+   "sourceId": "n1-1505",
+   "word": "正義",
+   "reading": "せいぎ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "正义"
+   ],
+   "example": {
+    "ja": "最後には正義は勝つものだ。",
+    "en": "Justice will prevail in the end."
+   }
+  },
+  {
+   "sourceId": "n1-1519",
+   "word": "聖書",
+   "reading": "せいしょ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "圣经"
+   ],
+   "example": {
+    "ja": "君は聖書に手をのせて誓うべきだ。",
+    "en": "You should swear on the Bible."
+   }
+  },
+  {
+   "sourceId": "n1-1533",
+   "word": "征服",
+   "reading": "せいふく",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "征服"
+   ],
+   "example": {
+    "ja": "彼はエベレストを征服した。",
+    "en": "He conquered Mt. Everest."
+   }
+  },
+  {
+   "sourceId": "n1-1546",
+   "word": "責務",
+   "reading": "せきむ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "责任与义务",
+    "职责"
+   ],
+   "example": {
+    "ja": "彼はついに責務を果たした。",
+    "en": "He performed duty at last."
+   }
+  },
+  {
+   "sourceId": "n1-1565",
+   "word": "設立",
+   "reading": "せつりつ",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "设立"
+   ],
+   "example": {
+    "ja": "その学校は１６５０年に設立された。",
+    "en": "The school was established in 1650."
+   }
+  },
+  {
+   "sourceId": "n1-1580",
+   "word": "選考",
+   "reading": "せんこう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "选拔"
+   ],
+   "example": {
+    "ja": "職員の選考に関する規則を次のように定める。",
+    "en": "Rules in connection with staff selection are set as follows."
+   }
+  },
+  {
+   "sourceId": "n1-1596",
+   "word": "全滅",
+   "reading": "ぜんめつ",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词",
+    "自动词"
+   ],
+   "zh": [
+    "全歼",
+    "全军覆没"
+   ],
+   "example": {
+    "ja": "部隊は全滅した。",
+    "en": "The troop was altogether destroyed."
+   }
+  },
+  {
+   "sourceId": "n1-1611",
+   "word": "早急",
+   "reading": "そうきゅう",
+   "pos": [
+    "形容动词（な）",
+    "连体词",
+    "名词"
+   ],
+   "zh": [
+    "紧急",
+    "火速"
+   ],
+   "example": {
+    "ja": "この問題は早急に手を打つ必要がある。",
+    "en": "Something must be done immediately to deal with this problem."
+   }
+  },
+  {
+   "sourceId": "n1-1625",
+   "word": "遭難",
+   "reading": "そうなん",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "遇难",
+    "遇险"
+   ],
+   "example": {
+    "ja": "彼らは山で遭難した。",
+    "en": "They met with an accident in the mountains."
+   }
+  },
+  {
+   "sourceId": "n1-1640",
+   "word": "訴訟",
+   "reading": "そしょう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "诉讼"
+   ],
+   "example": {
+    "ja": "法廷はその訴訟に判決を下した。",
+    "en": "The court judged the case."
+   }
+  },
+  {
+   "sourceId": "n1-1653",
+   "word": "逸らす",
+   "reading": "そらす",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "转移(视线)",
+    "岔开（话题）",
+    "错过（机会）"
+   ],
+   "example": {
+    "ja": "勉強から僕の気をそらさないでくれ。",
+    "en": "Don't distract me from studying."
+   }
+  },
+  {
+   "sourceId": "n1-1668",
+   "word": "体格",
+   "reading": "たいかく",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "体格",
+    "身体"
+   ],
+   "example": {
+    "ja": "彼は体格が良い。",
+    "en": "He's well built."
+   }
+  },
+  {
+   "sourceId": "n1-1682",
+   "word": "大胆",
+   "reading": "だいたん",
+   "pos": [
+    "形容动词（な）",
+    "名词"
+   ],
+   "zh": [
+    "大胆",
+    "勇敢"
+   ],
+   "example": {
+    "ja": "私たちの申し出を断るとは大胆だ。",
+    "en": "It is bold of him to refuse our offer."
+   }
+  },
+  {
+   "sourceId": "n1-1695",
+   "word": "タイマー",
+   "reading": "タイマー",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "秒表",
+    "定时器",
+    "计时员"
+   ],
+   "example": {
+    "ja": "PC内部のタイマー用ボタン電池が切れた。",
+    "en": "The button battery in the PC's internal timer has gone flat."
+   }
+  },
+  {
+   "sourceId": "n1-1711",
+   "word": "高まる",
+   "reading": "たかまる",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "高涨",
+    "提高"
+   ],
+   "example": {
+    "ja": "税制改革への圧力が高まっている。",
+    "en": "The pressure for tax reform is growing."
+   }
+  },
+  {
+   "sourceId": "n1-1725",
+   "word": "漂う",
+   "reading": "ただよう",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "漂浮",
+    "洋溢",
+    "充满"
+   ],
+   "example": {
+    "ja": "そのボートは大海を漂っていた。",
+    "en": "The boat was drifting in the ocean."
+   }
+  },
+  {
+   "sourceId": "n1-1739",
+   "word": "建前",
+   "reading": "たてまえ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "原则",
+    "方针",
+    "场面话"
+   ],
+   "example": {
+    "ja": "アメリカも本音と建前を使い分ける国だ。",
+    "en": "America is also a country that separates its public motives from its private ones."
+   }
+  },
+  {
+   "sourceId": "n1-1755",
+   "word": "容易い",
+   "reading": "たやすい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "容易的",
+    "不难的"
+   ],
+   "example": {
+    "ja": "君が問題を解く容易さには驚くぜ。",
+    "en": "I'm amazed by the ease with which you solve the problem."
+   }
+  },
+  {
+   "sourceId": "n1-1773",
+   "word": "断言",
+   "reading": "だんげん",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "断言",
+    "断定"
+   ],
+   "example": {
+    "ja": "私は彼が潔白だと断言した。",
+    "en": "I affirmed that he was innocent."
+   }
+  },
+  {
+   "sourceId": "n1-1793",
+   "word": "畜生",
+   "reading": "ちくしょう",
+   "pos": [
+    "感叹词"
+   ],
+   "zh": [
+    "畜生",
+    "可恶"
+   ],
+   "example": {
+    "ja": "畜生！バーミセリがもうないんだよ！",
+    "en": "Crap! We're out of vermicelli!"
+   }
+  },
+  {
+   "sourceId": "n1-1810",
+   "word": "茶の間",
+   "reading": "ちゃのま",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "餐厅",
+    "茶室"
+   ],
+   "example": {
+    "ja": "山羽さんが茶の間の大きい盆に胡桃を盛った。",
+    "en": "Mr Yamaha filled the big tray in his living room with walnuts."
+   }
+  },
+  {
+   "sourceId": "n1-1827",
+   "word": "腸",
+   "reading": "ちょう",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "肠"
+   ],
+   "example": {
+    "ja": "腸の具合が悪い。",
+    "en": "I have trouble with my bowels."
+   }
+  },
+  {
+   "sourceId": "n1-1842",
+   "word": "調理",
+   "reading": "ちょうり",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "烹饪",
+    "调理"
+   ],
+   "example": {
+    "ja": "生卵はだめ。調理しないと。",
+    "en": "I can't eat a raw egg; it must be cooked."
+   }
+  },
+  {
+   "sourceId": "n1-1857",
+   "word": "陳列",
+   "reading": "ちんれつ",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "陈列",
+    "展览"
+   ],
+   "example": {
+    "ja": "新しい毛皮のコートがウインドーに陳列されていた。",
+    "en": "The new fur coats were displayed in the window."
+   }
+  },
+  {
+   "sourceId": "n1-1870",
+   "word": "使い道",
+   "reading": "つかいみち",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "用途",
+    "用法"
+   ],
+   "example": {
+    "ja": "彼は金の使い道に困っている。",
+    "en": "He doesn't know what to do with his money."
+   }
+  },
+  {
+   "sourceId": "n1-1884",
+   "word": "造る",
+   "reading": "つくる",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "制造",
+    "建造",
+    "创作"
+   ],
+   "example": {
+    "ja": "例外は作るべきではないと思います。",
+    "en": "I insist that exceptions not be made."
+   }
+  },
+  {
+   "sourceId": "n1-1899",
+   "word": "募る",
+   "reading": "つのる",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "募集",
+    "征募",
+    "招募"
+   ],
+   "example": {
+    "ja": "会社は退職者を募った。",
+    "en": "The company appealed for people to take voluntary resignation."
+   }
+  },
+  {
+   "sourceId": "n1-1916",
+   "word": "体",
+   "reading": "てい",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "身体",
+    "体格",
+    "身材"
+   ],
+   "example": {
+    "ja": "国会は、盗聴法案を巡ってまさに侃々諤々の体であった。",
+    "en": "Parliament members had a raucous argument over the Wiretapping Law."
+   }
+  },
+  {
+   "sourceId": "n1-1930",
+   "word": "データ",
+   "reading": "データ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "数据",
+    "资料",
+    "材料",
+    "论据"
+   ],
+   "example": {
+    "ja": "そのデータは全く役に立たなかった。",
+    "en": "The data was completely useless."
+   }
+  },
+  {
+   "sourceId": "n1-1948",
+   "word": "手錠",
+   "reading": "てじょう",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "手铐"
+   ],
+   "example": {
+    "ja": "私は彼に手錠をかけた。",
+    "en": "I put handcuffs on him."
+   }
+  },
+  {
+   "sourceId": "n1-1964",
+   "word": "手元",
+   "reading": "てもと",
+   "pos": [
+    "副词"
+   ],
+   "zh": [
+    "手边",
+    "手头"
+   ],
+   "example": {
+    "ja": "よい辞書を手元に置いておきなさい。",
+    "en": "Keep a good dictionary at hand."
+   }
+  },
+  {
+   "sourceId": "n1-1979",
+   "word": "天国",
+   "reading": "てんごく",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "天堂",
+    "天国"
+   ],
+   "example": {
+    "ja": "天国で愛しあえるまで待ってるよ。",
+    "en": "I can wait to love in heaven."
+   }
+  },
+  {
+   "sourceId": "n1-1995",
+   "word": "伝来",
+   "reading": "でんらい",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "（从国外）传来",
+    "传入",
+    "祖传"
+   ],
+   "example": {
+    "ja": "私達の生活様式はヨーロッパ文明の伝来以来変化してきた。",
+    "en": "Our mode of life has changed since the introduction of European civilization."
+   }
+  },
+  {
+   "sourceId": "n1-2012",
+   "word": "同居",
+   "reading": "どうきょ",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "共同居住"
+   ],
+   "example": {
+    "ja": "キムはケンと同居している。",
+    "en": "Kim is living with Ken."
+   }
+  },
+  {
+   "sourceId": "n1-2026",
+   "word": "到達",
+   "reading": "とうたつ",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "到达",
+    "达到"
+   ],
+   "example": {
+    "ja": "水は１０メートルまで到達した。",
+    "en": "The water rose to a level of 10 meters."
+   }
+  },
+  {
+   "sourceId": "n1-2042",
+   "word": "どうやら",
+   "reading": "どうやら",
+   "pos": [
+    "副词"
+   ],
+   "zh": [
+    "总算",
+    "好不容易才",
+    "仿佛",
+    "似乎"
+   ],
+   "example": {
+    "ja": "どうやら食べ過ぎたみたいだ。",
+    "en": "I'm afraid I've eaten too much."
+   }
+  },
+  {
+   "sourceId": "n1-2055",
+   "word": "研ぐ",
+   "reading": "とぐ",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "磨快",
+    "磨光亮",
+    "淘"
+   ],
+   "example": {
+    "ja": "猫が柱でつめを研いでいた。",
+    "en": "A cat was sharpening its claws against a post."
+   }
+  },
+  {
+   "sourceId": "n1-2072",
+   "word": "戸締り",
+   "reading": "とじまり",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词",
+    "自动词"
+   ],
+   "zh": [
+    "锁门",
+    "锁紧门户"
+   ],
+   "example": {
+    "ja": "あと、戸締りよろしくな。",
+    "en": "I'll leave you to lock up."
+   }
+  },
+  {
+   "sourceId": "n1-2087",
+   "word": "止まる",
+   "reading": "とどまる",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "停止",
+    "停下来"
+   ],
+   "example": {
+    "ja": "彼が私をとどまらせることにした。",
+    "en": "He chose to have me stay."
+   }
+  },
+  {
+   "sourceId": "n1-2104",
+   "word": "共働き",
+   "reading": "ともばたらき",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词",
+    "连体词"
+   ],
+   "zh": [
+    "夫妻都工作"
+   ],
+   "example": {
+    "ja": "「少しうちに寄っていかない？」「いいの？」「うち共働きで親は遅いの」",
+    "en": "\"Want to drop round my place?\" \"Can I?\" \"My parents come home late as they both work.\""
+   }
+  },
+  {
+   "sourceId": "n1-2119",
+   "word": "取り調べる",
+   "reading": "とりしらべる",
+   "pos": [
+    "一段动词",
+    "他动词"
+   ],
+   "zh": [
+    "调查",
+    "审讯",
+    "审问"
+   ],
+   "example": {
+    "ja": "事件の原因を取り調べるために実情調査委員会が作られた。",
+    "en": "A fact-finding committee was set up to determine the cause of the incident."
+   }
+  },
+  {
+   "sourceId": "n1-2136",
+   "word": "内閣",
+   "reading": "ないかく",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "内阁"
+   ],
+   "example": {
+    "ja": "内閣は辞職するそうだ。",
+    "en": "They say the Cabinet will resign."
+   }
+  },
+  {
+   "sourceId": "n1-2149",
+   "word": "投げ出す",
+   "reading": "なげだす",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "扔出去",
+    "放弃",
+    "抛弃",
+    "豁出去"
+   ],
+   "example": {
+    "ja": "私は新聞を投げ出した。",
+    "en": "I threw down the newspaper."
+   }
+  },
+  {
+   "sourceId": "n1-2163",
+   "word": "ナプキン",
+   "reading": "ナプキン",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "餐巾"
+   ],
+   "example": {
+    "ja": "ナプキンで唇をきれいにしなさい。",
+    "en": "Clean your lips with the napkin."
+   }
+  },
+  {
+   "sourceId": "n1-2178",
+   "word": "成り立つ",
+   "reading": "なりたつ",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "成立"
+   ],
+   "example": {
+    "ja": "このクラスは３５名の生徒から成り立っている。",
+    "en": "This class is made up of thirty-five pupils."
+   }
+  },
+  {
+   "sourceId": "n1-2194",
+   "word": "賑わう",
+   "reading": "にぎわう",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "热闹",
+    "拥挤",
+    "繁荣",
+    "兴盛"
+   ],
+   "example": {
+    "ja": "通りは買い物客でにぎわっている。",
+    "en": "The streets are alive with shoppers."
+   }
+  },
+  {
+   "sourceId": "n1-2207",
+   "word": "鈍る",
+   "reading": "にぶる",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "变钝",
+    "变得迟钝",
+    "变弱"
+   ],
+   "example": {
+    "ja": "テレビは創造力を鈍らせる力がある。",
+    "en": "Television can dull our creative power."
+   }
+  },
+  {
+   "sourceId": "n1-2220",
+   "word": "抜かす",
+   "reading": "ぬかす",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "遗漏",
+    "漏掉",
+    "跳过"
+   ],
+   "example": {
+    "ja": "は？グダグダ抜かすんじゃねぇ。それでもオトコか。",
+    "en": "Huh? Don't be so whiny! And you call yourself a man!"
+   }
+  },
+  {
+   "sourceId": "n1-2235",
+   "word": "熱湯",
+   "reading": "ねっとう",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "热水",
+    "开水"
+   ],
+   "example": {
+    "ja": "彼女はカップに熱湯を注いだ。",
+    "en": "She poured boiling water into the cup."
+   }
+  },
+  {
+   "sourceId": "n1-2249",
+   "word": "燃料",
+   "reading": "ねんりょう",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "燃料"
+   ],
+   "example": {
+    "ja": "冬に向けての燃料が不足している。",
+    "en": "We're running short of fuel for the winter."
+   }
+  },
+  {
+   "sourceId": "n1-2267",
+   "word": "乗り込む",
+   "reading": "のりこむ",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "乘上",
+    "坐上（车、船等）",
+    "（一起）乘坐",
+    "进入",
+    "闯入"
+   ],
+   "example": {
+    "ja": "一人で原始林へ乗り込もうとは君はなんて勇ましいんだ。",
+    "en": "How brave of you to go alone into the primaeval forest!"
+   }
+  },
+  {
+   "sourceId": "n1-2282",
+   "word": "排除",
+   "reading": "はいじょ",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "排除",
+    "消除"
+   ],
+   "example": {
+    "ja": "暴力は排除しなければならない。",
+    "en": "We must do away with violence."
+   }
+  },
+  {
+   "sourceId": "n1-2296",
+   "word": "馬鹿馬鹿しい",
+   "reading": "ばかばかしい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "荒谬的",
+    "愚蠢的"
+   ],
+   "example": {
+    "ja": "ばかばかしいとしか言いようがない。",
+    "en": "It is neither more nor less than absurd."
+   }
+  },
+  {
+   "sourceId": "n1-2312",
+   "word": "化ける",
+   "reading": "ばける",
+   "pos": [
+    "一段动词",
+    "自动词"
+   ],
+   "zh": [
+    "化为",
+    "乔装",
+    "完全变样"
+   ],
+   "example": {
+    "ja": "猫は化けると言われる。",
+    "en": "It is said that cats can change shape."
+   }
+  },
+  {
+   "sourceId": "n1-2326",
+   "word": "裸足",
+   "reading": "はだし",
+   "pos": [
+    "名词",
+    "连体词"
+   ],
+   "zh": [
+    "光脚",
+    "赤脚"
+   ],
+   "example": {
+    "ja": "彼はびっくりして裸足で外に飛び出した。",
+    "en": "He was so startled that he ran outside barefoot."
+   }
+  },
+  {
+   "sourceId": "n1-2343",
+   "word": "果てる",
+   "reading": "はてる",
+   "pos": [
+    "一段动词",
+    "自动词"
+   ],
+   "zh": [
+    "完毕",
+    "结束",
+    "死亡"
+   ],
+   "example": {
+    "ja": "私達は疲れ果てるまで何時間も、その音楽に合わせて踊った。",
+    "en": "We danced to the music for hours until we were all exhausted."
+   }
+  },
+  {
+   "sourceId": "n1-2359",
+   "word": "張り紙",
+   "reading": "はりがみ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "张贴的纸",
+    "招贴"
+   ],
+   "example": {
+    "ja": "張り紙を出した。",
+    "en": "I put up a notice."
+   }
+  },
+  {
+   "sourceId": "n1-2375",
+   "word": "繁盛",
+   "reading": "はんじょう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "繁荣",
+    "昌盛"
+   ],
+   "example": {
+    "ja": "今あまり繁盛していません。",
+    "en": "My business is slow right now."
+   }
+  },
+  {
+   "sourceId": "n1-2389",
+   "word": "美",
+   "reading": "び",
+   "pos": [
+    "名词",
+    "名词性后缀"
+   ],
+   "zh": [
+    "美",
+    "美丽",
+    "出色"
+   ],
+   "example": {
+    "ja": "私は美を愛する人間である。",
+    "en": "I am a lover of the beautiful."
+   }
+  },
+  {
+   "sourceId": "n1-2403",
+   "word": "非行",
+   "reading": "ひこう",
+   "pos": [
+    "名词",
+    "连体词"
+   ],
+   "zh": [
+    "不正当的行为",
+    "不良行为"
+   ],
+   "example": {
+    "ja": "学校をさぼるのは非行の第一段階である。",
+    "en": "Cutting school is the first stage of delinquency."
+   }
+  },
+  {
+   "sourceId": "n1-2417",
+   "word": "引っ掛ける",
+   "reading": "ひっかける",
+   "pos": [
+    "一段动词",
+    "他动词"
+   ],
+   "zh": [
+    "挂上",
+    "挂着"
+   ],
+   "example": {
+    "ja": "彼は私たちに水をひっかけた。",
+    "en": "He dashed us with water."
+   }
+  },
+  {
+   "sourceId": "n1-2432",
+   "word": "日向",
+   "reading": "ひなた",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "向阳处",
+    "太阳地儿"
+   ],
+   "example": {
+    "ja": "日向にあまり長くいてはいけません。",
+    "en": "Don't stay in the sun too long."
+   }
+  },
+  {
+   "sourceId": "n1-2445",
+   "word": "平たい",
+   "reading": "ひらたい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "扁平的",
+    "平坦的",
+    "浅显易懂的"
+   ],
+   "example": {
+    "ja": "古代人たちは地球は平たいと信じていた。",
+    "en": "The ancients believed the earth was flat."
+   }
+  },
+  {
+   "sourceId": "n1-2460",
+   "word": "頻繁",
+   "reading": "ひんぱん",
+   "pos": [
+    "形容动词（な）"
+   ],
+   "zh": [
+    "频繁"
+   ],
+   "example": {
+    "ja": "電車はバスより頻繁に来ます。",
+    "en": "Trains come more often than buses."
+   }
+  },
+  {
+   "sourceId": "n1-2475",
+   "word": "ブーム",
+   "reading": "ブーム",
+   "pos": [
+    "名词",
+    "名词性后缀"
+   ],
+   "zh": [
+    "高潮",
+    "热潮"
+   ],
+   "example": {
+    "ja": "ブームは峠を越した。",
+    "en": "The boom has peaked out."
+   }
+  },
+  {
+   "sourceId": "n1-2489",
+   "word": "膨れる",
+   "reading": "ふくれる",
+   "pos": [
+    "一段动词",
+    "自动词"
+   ],
+   "zh": [
+    "膨胀",
+    "鼓出",
+    "噘嘴"
+   ],
+   "example": {
+    "ja": "たくさん食べたので腹が膨れた。",
+    "en": "I've had enough, so my stomach is full."
+   }
+  },
+  {
+   "sourceId": "n1-2503",
+   "word": "武装",
+   "reading": "ぶそう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "武装"
+   ],
+   "example": {
+    "ja": "彼らは銃で武装した。",
+    "en": "They armed themselves with guns."
+   }
+  },
+  {
+   "sourceId": "n1-2518",
+   "word": "不動産",
+   "reading": "ふどうさん",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "房地产"
+   ],
+   "example": {
+    "ja": "不動産が高すぎるという意見に賛成だ。",
+    "en": "I agree with the opinion that real estate is overpriced."
+   }
+  },
+  {
+   "sourceId": "n1-2534",
+   "word": "不良",
+   "reading": "ふりょう",
+   "pos": [
+    "名词",
+    "连体词",
+    "形容动词（な）"
+   ],
+   "zh": [
+    "不好",
+    "不良",
+    "品行不端"
+   ],
+   "example": {
+    "ja": "彼は不良仲間とぐるになっていた。",
+    "en": "He fell into bad company."
+   }
+  },
+  {
+   "sourceId": "n1-2550",
+   "word": "噴出",
+   "reading": "ふんしゅつ",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词",
+    "自动词"
+   ],
+   "zh": [
+    "喷出",
+    "涌出"
+   ],
+   "example": {
+    "ja": "間欠泉は２時間毎に湯を噴出する。",
+    "en": "The geyser sends up a column of hot water every two hours."
+   }
+  },
+  {
+   "sourceId": "n1-2566",
+   "word": "兵士",
+   "reading": "へいし",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "士兵"
+   ],
+   "example": {
+    "ja": "兵士たちは足踏みをしていた。",
+    "en": "The soldiers were marking time."
+   }
+  },
+  {
+   "sourceId": "n1-2587",
+   "word": "弁償",
+   "reading": "べんしょう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "赔偿"
+   ],
+   "example": {
+    "ja": "彼女に弁償させたら？",
+    "en": "Let her replace it."
+   }
+  },
+  {
+   "sourceId": "n1-2600",
+   "word": "妨害",
+   "reading": "ぼうがい",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "妨碍",
+    "干扰"
+   ],
+   "example": {
+    "ja": "彼は他人の私事を妨害する。",
+    "en": "He invades the privacy of others."
+   }
+  },
+  {
+   "sourceId": "n1-2616",
+   "word": "呆然",
+   "reading": "ぼうぜん",
+   "pos": [
+    "タルト型形容词",
+    "副词（と）"
+   ],
+   "zh": [
+    "发呆的",
+    "发愣的"
+   ],
+   "example": {
+    "ja": "彼は悲嘆に暮れてぼう然としていた。",
+    "en": "He was blind with sorrow."
+   }
+  },
+  {
+   "sourceId": "n1-2634",
+   "word": "捕獲",
+   "reading": "ほかく",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "捕获"
+   ],
+   "example": {
+    "ja": "私たちは、昨日、森に行き、２頭の鹿を捕獲した。",
+    "en": "We went hunting in the forest and caught two deer yesterday."
+   }
+  },
+  {
+   "sourceId": "n1-2649",
+   "word": "補充",
+   "reading": "ほじゅう",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "补充"
+   ],
+   "example": {
+    "ja": "空所を補充せよ。",
+    "en": "Fill in the blanks."
+   }
+  },
+  {
+   "sourceId": "n1-2665",
+   "word": "保母",
+   "reading": "ほぼ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "保姆",
+    "保育员"
+   ],
+   "example": {
+    "ja": "息子の保育園の保母さんにクレームをつけたいと思っています。",
+    "en": "I'm thinking about complaining about my son's teacher at the kindergarten."
+   }
+  },
+  {
+   "sourceId": "n1-2683",
+   "word": "ポンプ",
+   "reading": "ポンプ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "水泵"
+   ],
+   "example": {
+    "ja": "ポンプはちゃんと動かなかった。",
+    "en": "The pump didn't work properly."
+   }
+  },
+  {
+   "sourceId": "n1-2698",
+   "word": "紛らわしい",
+   "reading": "まぎらわしい",
+   "pos": [
+    "形容词（い）"
+   ],
+   "zh": [
+    "容易混淆的",
+    "不易分辨的"
+   ],
+   "example": {
+    "ja": "これはちょっと紛らわしいな。",
+    "en": "This is a bit confusing."
+   }
+  },
+  {
+   "sourceId": "n1-2713",
+   "word": "麻酔",
+   "reading": "ますい",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "麻醉"
+   ],
+   "example": {
+    "ja": "彼は麻酔をかけられた。",
+    "en": "He was put under anesthesia."
+   }
+  },
+  {
+   "sourceId": "n1-2726",
+   "word": "纏まり",
+   "reading": "まとまり",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "连贯，统一",
+    "解决"
+   ],
+   "example": {
+    "ja": "この組織はまとまりに欠けている。",
+    "en": "This organization lacks unity."
+   }
+  },
+  {
+   "sourceId": "n1-2742",
+   "word": "三",
+   "reading": "み",
+   "pos": [
+    "数词"
+   ],
+   "zh": [
+    "三"
+   ],
+   "example": {
+    "ja": "彼は手荷物が三個あった。",
+    "en": "He had three pieces of baggage."
+   }
+  },
+  {
+   "sourceId": "n1-2756",
+   "word": "水気",
+   "reading": "みずけ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "水分"
+   ],
+   "example": {
+    "ja": "お風呂から上がって脱衣所に入る時は、タオルでしっかり水気を拭き取りましょう。",
+    "en": "When you get out of the bath, dry yourself off before going into the dressing room."
+   }
+  },
+  {
+   "sourceId": "n1-2772",
+   "word": "見積り",
+   "reading": "みつもり",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "费用",
+    "估计",
+    "估价"
+   ],
+   "example": {
+    "ja": "特別価格の見積りです。",
+    "en": "We have quoted special prices."
+   }
+  },
+  {
+   "sourceId": "n1-2788",
+   "word": "民族",
+   "reading": "みんぞく",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "民族",
+    "种族"
+   ],
+   "example": {
+    "ja": "アジアにはたくさんの民族がいる。",
+    "en": "There are many people in Asia."
+   }
+  },
+  {
+   "sourceId": "n1-2802",
+   "word": "結び付ける",
+   "reading": "むすびつける",
+   "pos": [
+    "一段动词",
+    "他动词"
+   ],
+   "zh": [
+    "系上",
+    "拴上",
+    "结合起来"
+   ],
+   "example": {
+    "ja": "ロープを木に結び付けなさい。",
+    "en": "Fasten the rope to the tree."
+   }
+  },
+  {
+   "sourceId": "n1-2817",
+   "word": "名称",
+   "reading": "めいしょう",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "称"
+   ],
+   "example": {
+    "ja": "この会の名称はＥ．Ｓ．Ｓ．とする。",
+    "en": "This association shall be called the E.S.S."
+   }
+  },
+  {
+   "sourceId": "n1-2831",
+   "word": "召す",
+   "reading": "めす",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "（敬语）召见、穿、沐浴等"
+   ],
+   "example": {
+    "ja": "お祖父さまはお風邪を召していらっしゃいます。",
+    "en": "Grandfather has caught a cold."
+   }
+  },
+  {
+   "sourceId": "n1-2844",
+   "word": "申し込み",
+   "reading": "もうしこみ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "报名",
+    "申请",
+    "提议"
+   ],
+   "example": {
+    "ja": "彼女はすべての申し込みを断った。",
+    "en": "She turned down every proposal."
+   }
+  },
+  {
+   "sourceId": "n1-2859",
+   "word": "持ち",
+   "reading": "もち",
+   "pos": [
+    "名词",
+    "名词性后缀"
+   ],
+   "zh": [
+    "持有",
+    "持久",
+    "负责"
+   ],
+   "example": {
+    "ja": "腰痛持ちです。",
+    "en": "I have back problems."
+   }
+  },
+  {
+   "sourceId": "n1-2873",
+   "word": "腿",
+   "reading": "もも",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "大腿"
+   ],
+   "example": {
+    "ja": "スケートをするには強い腿の筋肉が必要である。",
+    "en": "You need to have strong thigh muscles to skate."
+   }
+  },
+  {
+   "sourceId": "n1-2886",
+   "word": "役立つ",
+   "reading": "やくだつ",
+   "pos": [
+    "五段动词",
+    "自动词"
+   ],
+   "zh": [
+    "有用",
+    "起效"
+   ],
+   "example": {
+    "ja": "英語は商業において役立つ。",
+    "en": "English is useful in commerce."
+   }
+  },
+  {
+   "sourceId": "n1-2902",
+   "word": "闇",
+   "reading": "やみ",
+   "pos": [
+    "名词",
+    "连体词"
+   ],
+   "zh": [
+    "黑暗",
+    "黑市"
+   ],
+   "example": {
+    "ja": "闇とは光がないことです。",
+    "en": "Darkness is the absence of light."
+   }
+  },
+  {
+   "sourceId": "n1-2915",
+   "word": "夕暮れ",
+   "reading": "ゆうぐれ",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "黄昏",
+    "傍晚"
+   ],
+   "example": {
+    "ja": "夕暮れが谷間に迫っていた。",
+    "en": "Evening was closing in on the valley."
+   }
+  },
+  {
+   "sourceId": "n1-2930",
+   "word": "揺さぶる",
+   "reading": "ゆさぶる",
+   "pos": [
+    "五段动词",
+    "他动词"
+   ],
+   "zh": [
+    "摇动",
+    "晃动",
+    "震撼",
+    "震惊"
+   ],
+   "example": {
+    "ja": "強い円が経済を揺さぶっている。",
+    "en": "A strong yen is shaking the economy."
+   }
+  },
+  {
+   "sourceId": "n1-2946",
+   "word": "様式",
+   "reading": "ようしき",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "样式",
+    "模式"
+   ],
+   "example": {
+    "ja": "この服装様式はパリに始まった。",
+    "en": "This style of costume originated in Paris."
+   }
+  },
+  {
+   "sourceId": "n1-2959",
+   "word": "抑圧",
+   "reading": "よくあつ",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "他动词"
+   ],
+   "zh": [
+    "压制",
+    "压迫"
+   ],
+   "example": {
+    "ja": "その暴動は難なく抑圧された。",
+    "en": "The riot was suppressed without difficulty."
+   }
+  },
+  {
+   "sourceId": "n1-2974",
+   "word": "夜更かし",
+   "reading": "よふかし",
+   "pos": [
+    "名词",
+    "サ变动词",
+    "自动词"
+   ],
+   "zh": [
+    "熬夜"
+   ],
+   "example": {
+    "ja": "彼は夜更かしをするようになった。",
+    "en": "He fell into the habit of keeping late hours."
+   }
+  },
+  {
+   "sourceId": "n1-2991",
+   "word": "利子",
+   "reading": "りし",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "利息"
+   ],
+   "example": {
+    "ja": "彼女はそのローンに７％の利子を払った。",
+    "en": "She paid seven percent interest on the loan."
+   }
+  },
+  {
+   "sourceId": "n1-3009",
+   "word": "良識",
+   "reading": "りょうしき",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "明智",
+    "正确的判断"
+   ],
+   "example": {
+    "ja": "彼は良識ある人です。",
+    "en": "He is a person with good sense."
+   }
+  },
+  {
+   "sourceId": "n1-3028",
+   "word": "冷淡",
+   "reading": "れいたん",
+   "pos": [
+    "形容动词（な）",
+    "名词"
+   ],
+   "zh": [
+    "冷淡",
+    "冷漠"
+   ],
+   "example": {
+    "ja": "彼は確かに利口ではあるが、冷淡でもある。",
+    "en": "He is clever, no doubt, but he is cold, too."
+   }
+  },
+  {
+   "sourceId": "n1-3043",
+   "word": "連邦",
+   "reading": "れんぽう",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "联邦"
+   ],
+   "example": {
+    "ja": "アメリカ人は連邦税と州税の両方を払っている。",
+    "en": "Americans pay both federal taxes and state taxes."
+   }
+  },
+  {
+   "sourceId": "n1-3057",
+   "word": "枠",
+   "reading": "わく",
+   "pos": [
+    "名词",
+    "名词性后缀"
+   ],
+   "zh": [
+    "边框",
+    "范围",
+    "界限"
+   ],
+   "example": {
+    "ja": "彼はドア枠の下に立った。",
+    "en": "He stood under the door frame."
+   }
+  },
+  {
+   "sourceId": "n1-3070",
+   "word": "悪者",
+   "reading": "わるもの",
+   "pos": [
+    "名词"
+   ],
+   "zh": [
+    "坏人"
+   ],
+   "example": {
+    "ja": "いない者がいつも悪者になる。",
+    "en": "The absent are always in the wrong."
+   }
+  }
+ ]
+}

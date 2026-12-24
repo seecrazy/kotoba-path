@@ -1,0 +1,26 @@
+{
+  "name": "kotoba-path",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "言之道 Kotoba Path —— 从五十音到 JLPT N1 的静态日语学习站点",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "content": "node scripts/generate-content.mjs",
+    "validate": "node scripts/validate-content.mjs",
+    "audio": "node scripts/generate-audio.mjs",
+    "check": "npm run validate && npm run build"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "tiny-segmenter": "^0.2.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.4"
+  }
+}

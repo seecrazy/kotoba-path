@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "title": "言之道 Kotoba Path",
+  "voice": "ja-JP-NanamiNeural",
+  "order": ["kana", "n5", "n4", "n3", "n2", "n1"],
+  "targets": {
+    "kana": {
+      "perScript": 104,
+      "seionPerScript": 46,
+      "dakuonPerScript": 20,
+      "handakuonPerScript": 5,
+      "yoonPerScript": 33,
+      "items": 208,
+      "quiz": 102
+    },
+    "levels": {
+      "n5": { "vocab": 200, "grammar": 30, "texts": 10, "exercises": 50 },
+      "n4": { "vocab": 200, "grammar": 30, "texts": 10, "exercises": 50 },
+      "n3": { "vocab": 200, "grammar": 30, "texts": 10, "exercises": 50 },
+      "n2": { "vocab": 200, "grammar": 30, "texts": 10, "exercises": 50 },
+      "n1": { "vocab": 200, "grammar": 30, "texts": 10, "exercises": 50 }
+    }
+  },
+  "batchSizes": {
+    "kana": 26,
+    "vocab": 25,
+    "grammar": 10,
+    "texts": 5,
+    "exercises": 25
+  },
+  "textConstraints": {
+    "minCharsNonWhitespace": 300,
+    "minGrammarExamples": 2,
+    "quizPerMode": { "kana-to-romaji": 36, "romaji-to-kana": 34, "listening": 32 }
+  }
+}
