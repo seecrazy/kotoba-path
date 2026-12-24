@@ -1,0 +1,725 @@
+{
+  "level": "N2",
+  "items": [
+    {
+      "id": "n2-g01",
+      "pattern": "〜に伴って",
+      "formation": "名词／动词辞书形 + に伴って",
+      "meaning": "随着……",
+      "note": "表示两个变化同时发生，书面语。",
+      "focus": "に伴って",
+      "examples": [
+        {
+          "ja": "人口の増加に伴って、住宅問題が深刻になった。",
+          "zh": "随着人口增加，住房问题变得严重。",
+          "audio": "/audio/n2/grammar/n2-g01-ex1.mp3"
+        },
+        {
+          "ja": "経済の成長に伴って、人々の生活も豊かになった。",
+          "zh": "随着经济增长，人们的生活也富裕起来。",
+          "audio": "/audio/n2/grammar/n2-g01-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "人口の増加____、住宅問題が深刻になった。",
+        "answer": "に伴って"
+      }
+    },
+    {
+      "id": "n2-g02",
+      "pattern": "〜に応じて",
+      "formation": "名词 + に応じて",
+      "meaning": "根据……",
+      "note": "表示根据对方情况或条件作相应变化。",
+      "focus": "に応じて",
+      "examples": [
+        {
+          "ja": "経験に応じて、給料を決める。",
+          "zh": "根据经验决定工资。",
+          "audio": "/audio/n2/grammar/n2-g02-ex1.mp3"
+        },
+        {
+          "ja": "客の要望に応じて、メニューを変えた。",
+          "zh": "根据客人的要求改了菜单。",
+          "audio": "/audio/n2/grammar/n2-g02-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "経験____、給料を決める。",
+        "answer": "に応じて"
+      }
+    },
+    {
+      "id": "n2-g03",
+      "pattern": "〜に沿って",
+      "formation": "名词 + に沿って",
+      "meaning": "沿着…… / 按照……",
+      "note": "也可表示按照方针、计划进行。",
+      "focus": "に沿って",
+      "examples": [
+        {
+          "ja": "川に沿って、道が続いている。",
+          "zh": "沿着河边有一条路。",
+          "audio": "/audio/n2/grammar/n2-g03-ex1.mp3"
+        },
+        {
+          "ja": "計画に沿って、工事を進めている。",
+          "zh": "按照计划推进工程。",
+          "audio": "/audio/n2/grammar/n2-g03-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "川____、道が続いている。",
+        "answer": "に沿って"
+      }
+    },
+    {
+      "id": "n2-g04",
+      "pattern": "〜に基づいて",
+      "formation": "名词 + に基づいて",
+      "meaning": "基于……",
+      "note": "表示以某事物为依据。",
+      "focus": "に基づいて",
+      "examples": [
+        {
+          "ja": "事実に基づいて、判断すべきだ。",
+          "zh": "应该基于事实判断。",
+          "audio": "/audio/n2/grammar/n2-g04-ex1.mp3"
+        },
+        {
+          "ja": "データに基づいて、報告書を書いた。",
+          "zh": "基于数据写了报告。",
+          "audio": "/audio/n2/grammar/n2-g04-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "事実____、判断すべきだ。",
+        "answer": "に基づいて"
+      }
+    },
+    {
+      "id": "n2-g05",
+      "pattern": "〜をめぐって",
+      "formation": "名词 + をめぐって",
+      "meaning": "围绕……",
+      "note": "用于争议、讨论或对立的话题。",
+      "focus": "をめぐって",
+      "examples": [
+        {
+          "ja": "環境問題をめぐって、議論が続いている。",
+          "zh": "围绕环境问题，讨论仍在继续。",
+          "audio": "/audio/n2/grammar/n2-g05-ex1.mp3"
+        },
+        {
+          "ja": "新しい法律をめぐって、賛成と反対の意見が分かれた。",
+          "zh": "围绕新法律，赞成和反对意见分歧。",
+          "audio": "/audio/n2/grammar/n2-g05-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "環境問題____、議論が続いている。",
+        "answer": "をめぐって"
+      }
+    },
+    {
+      "id": "n2-g06",
+      "pattern": "〜にわたって",
+      "formation": "时间或空间范围 + にわたって",
+      "meaning": "历经…… / 遍及……",
+      "note": "强调范围之广或时间之长。",
+      "focus": "にわたって",
+      "examples": [
+        {
+          "ja": "十年にわたって、研究を続けてきた。",
+          "zh": "历经十年持续研究。",
+          "audio": "/audio/n2/grammar/n2-g06-ex1.mp3"
+        },
+        {
+          "ja": "この祭りは百年以上にわたって続いている。",
+          "zh": "这个节日持续了一百多年。",
+          "audio": "/audio/n2/grammar/n2-g06-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "十年____、研究を続けてきた。",
+        "answer": "にわたって"
+      }
+    },
+    {
+      "id": "n2-g07",
+      "pattern": "〜を通じて",
+      "formation": "名词 + を通じて",
+      "meaning": "通过……",
+      "note": "可表示手段、媒介，也可表示整个期间。",
+      "focus": "を通じて",
+      "examples": [
+        {
+          "ja": "交流を通じて、理解を深めた。",
+          "zh": "通过交流加深了理解。",
+          "audio": "/audio/n2/grammar/n2-g07-ex1.mp3"
+        },
+        {
+          "ja": "友人を通じて、その仕事を紹介された。",
+          "zh": "通过朋友介绍了那份工作。",
+          "audio": "/audio/n2/grammar/n2-g07-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "交流____、理解を深めた。",
+        "answer": "を通じて"
+      }
+    },
+    {
+      "id": "n2-g08",
+      "pattern": "〜に限り",
+      "formation": "名词 + に限る",
+      "meaning": "只限于……",
+      "note": "表示限定范围，正式通知中常见。",
+      "focus": "に限ります",
+      "examples": [
+        {
+          "ja": "参加者は学生に限ります。",
+          "zh": "参加者仅限学生。",
+          "audio": "/audio/n2/grammar/n2-g08-ex1.mp3"
+        },
+        {
+          "ja": "この割引は会員に限ります。",
+          "zh": "这个折扣仅限会员。",
+          "audio": "/audio/n2/grammar/n2-g08-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "参加者は学生____。",
+        "answer": "に限ります"
+      }
+    },
+    {
+      "id": "n2-g09",
+      "pattern": "〜に限って",
+      "formation": "名词 + に限って",
+      "meaning": "偏偏…… / 唯独……",
+      "note": "常含“只有这个不会”的强烈主观判断。",
+      "focus": "に限って",
+      "examples": [
+        {
+          "ja": "うちの子に限って、そんなことをするはずがない。",
+          "zh": "偏偏我家孩子，不可能做那种事。",
+          "audio": "/audio/n2/grammar/n2-g09-ex1.mp3"
+        },
+        {
+          "ja": "大事な試合の日に限って、風邪をひいてしまった。",
+          "zh": "偏偏在重要比赛那天感冒了。",
+          "audio": "/audio/n2/grammar/n2-g09-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "うちの子____、そんなことをするはずがない。",
+        "answer": "に限って"
+      }
+    },
+    {
+      "id": "n2-g10",
+      "pattern": "〜ざるを得ない",
+      "formation": "动词ない形去「い」 + ざるを得ない",
+      "meaning": "不得不……",
+      "note": "「する」变为「せざるを得ない」。",
+      "focus": "ざるを得ない",
+      "examples": [
+        {
+          "ja": "事故があったので、会議を中止せざるを得ない。",
+          "zh": "因为发生事故，不得不中止会议。",
+          "audio": "/audio/n2/grammar/n2-g10-ex1.mp3"
+        },
+        {
+          "ja": "約束の時間に遅れそうなので、タクシーを使わざるを得ない。",
+          "zh": "眼看要迟到，不得不坐出租车。",
+          "audio": "/audio/n2/grammar/n2-g10-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "事故があったので、会議を中止せ____。",
+        "answer": "ざるを得ない"
+      }
+    },
+    {
+      "id": "n2-g11",
+      "pattern": "〜かねない",
+      "formation": "动词ます形去ます + かねない",
+      "meaning": "有可能……（负面）",
+      "note": "多用于不希望发生的结果。",
+      "focus": "かねない",
+      "examples": [
+        {
+          "ja": "そんなに働いたら、体を壊しかねない。",
+          "zh": "那样工作的话，可能会搞坏身体。",
+          "audio": "/audio/n2/grammar/n2-g11-ex1.mp3"
+        },
+        {
+          "ja": "そんなにスピードを出したら、事故を起こしかねない。",
+          "zh": "开那么快可能会出事故。",
+          "audio": "/audio/n2/grammar/n2-g11-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "そんなに働いたら、体を壊し____。",
+        "answer": "かねない"
+      }
+    },
+    {
+      "id": "n2-g12",
+      "pattern": "〜かねる",
+      "formation": "动词ます形去ます + かねる",
+      "meaning": "难以……",
+      "note": "委婉拒绝或表示困难，商务场合常用。",
+      "focus": "かねます",
+      "examples": [
+        {
+          "ja": "その質問にはお答えしかねます。",
+          "zh": "那个问题我难以回答。",
+          "audio": "/audio/n2/grammar/n2-g12-ex1.mp3"
+        },
+        {
+          "ja": "申し訳ありませんが、そのご要望には応じかねます。",
+          "zh": "抱歉，难以满足您的要求。",
+          "audio": "/audio/n2/grammar/n2-g12-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "その質問にはお答えし____。",
+        "answer": "かねます"
+      }
+    },
+    {
+      "id": "n2-g13",
+      "pattern": "〜得る",
+      "formation": "动词ます形去ます + 得る",
+      "meaning": "有可能……",
+      "note": "书面语；否定为「得ない」。",
+      "focus": "得る",
+      "examples": [
+        {
+          "ja": "誰でも間違え得る。",
+          "zh": "任何人都可能犯错。",
+          "audio": "/audio/n2/grammar/n2-g13-ex1.mp3"
+        },
+        {
+          "ja": "誰にでも失敗はあり得る。",
+          "zh": "谁都可能失败。",
+          "audio": "/audio/n2/grammar/n2-g13-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "誰でも間違え____。",
+        "answer": "得る"
+      }
+    },
+    {
+      "id": "n2-g14",
+      "pattern": "〜つつある",
+      "formation": "动词ます形去ます + つつある",
+      "meaning": "正在……",
+      "note": "表示某种变化正在持续进行。",
+      "focus": "つつある",
+      "examples": [
+        {
+          "ja": "地域の人口は減少しつつある。",
+          "zh": "地区人口正在减少。",
+          "audio": "/audio/n2/grammar/n2-g14-ex1.mp3"
+        },
+        {
+          "ja": "世界の気温は上がりつつある。",
+          "zh": "全球气温正在上升。",
+          "audio": "/audio/n2/grammar/n2-g14-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "地域の人口は減少し____。",
+        "answer": "つつある"
+      }
+    },
+    {
+      "id": "n2-g15",
+      "pattern": "〜一方で",
+      "formation": "普通形 + 一方で",
+      "meaning": "另一方面……",
+      "note": "对比两种同时存在的情况。",
+      "focus": "一方で",
+      "examples": [
+        {
+          "ja": "都市の人口が増える一方で、地方では減っている。",
+          "zh": "城市人口增加，另一方面地方却在减少。",
+          "audio": "/audio/n2/grammar/n2-g15-ex1.mp3"
+        },
+        {
+          "ja": "この薬はよく効く一方で、眠くなることもある。",
+          "zh": "这药很有效，另一方面也会让人犯困。",
+          "audio": "/audio/n2/grammar/n2-g15-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "都市の人口が増える____、地方では減っている。",
+        "answer": "一方で"
+      }
+    },
+    {
+      "id": "n2-g16",
+      "pattern": "〜反面",
+      "formation": "な形容词词干 + な反面／普通形 + 反面",
+      "meaning": "另一方面（存在相反的一面）",
+      "note": "同一事物兼具正反两面。",
+      "focus": "反面",
+      "examples": [
+        {
+          "ja": "便利な反面、使い方が複雑だ。",
+          "zh": "虽然方便，但使用方法复杂。",
+          "audio": "/audio/n2/grammar/n2-g16-ex1.mp3"
+        },
+        {
+          "ja": "この機械は便利な反面、値段が高い。",
+          "zh": "这台机器虽然方便，但价格贵。",
+          "audio": "/audio/n2/grammar/n2-g16-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "便利な____、使い方が複雑だ。",
+        "answer": "反面"
+      }
+    },
+    {
+      "id": "n2-g17",
+      "pattern": "〜ものの",
+      "formation": "普通形 + ものの",
+      "meaning": "虽然……但是……",
+      "note": "书面转折，后项多与预想不符。",
+      "focus": "ものの",
+      "examples": [
+        {
+          "ja": "買ったものの、一度も使っていない。",
+          "zh": "虽然买了，却一次也没用过。",
+          "audio": "/audio/n2/grammar/n2-g17-ex1.mp3"
+        },
+        {
+          "ja": "引き受けたものの、どう進めればいいか分からない。",
+          "zh": "虽然接下了，却不知如何推进。",
+          "audio": "/audio/n2/grammar/n2-g17-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "買った____、一度も使っていない。",
+        "answer": "ものの"
+      }
+    },
+    {
+      "id": "n2-g18",
+      "pattern": "〜からといって",
+      "formation": "普通形 + からといって",
+      "meaning": "虽说……",
+      "note": "后项常否定由前项直接推出的结论。",
+      "focus": "からといって",
+      "examples": [
+        {
+          "ja": "高いからといって、品質がいいとは限らない。",
+          "zh": "虽说贵，未必质量就好。",
+          "audio": "/audio/n2/grammar/n2-g18-ex1.mp3"
+        },
+        {
+          "ja": "安いからといって、たくさん買う必要はない。",
+          "zh": "虽说便宜，也没必要买很多。",
+          "audio": "/audio/n2/grammar/n2-g18-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "高い____、品質がいいとは限らない。",
+        "answer": "からといって"
+      }
+    },
+    {
+      "id": "n2-g19",
+      "pattern": "〜とは限らない",
+      "formation": "普通形 + とは限らない",
+      "meaning": "未必……",
+      "note": "表示存在例外，不能一概而论。",
+      "focus": "とは限らない",
+      "examples": [
+        {
+          "ja": "有名な店がおいしいとは限らない。",
+          "zh": "有名的店未必好吃。",
+          "audio": "/audio/n2/grammar/n2-g19-ex1.mp3"
+        },
+        {
+          "ja": "有名な人がみんな正しいとは限らない。",
+          "zh": "有名的人未必都正确。",
+          "audio": "/audio/n2/grammar/n2-g19-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "有名な店がおいしい____。",
+        "answer": "とは限らない"
+      }
+    },
+    {
+      "id": "n2-g20",
+      "pattern": "〜にしては",
+      "formation": "名词／普通形 + にしては",
+      "meaning": "就……而言（出乎意料）",
+      "note": "后项常与预想相反。",
+      "focus": "にしては",
+      "examples": [
+        {
+          "ja": "彼は大学生にしては、落ち着いている。",
+          "zh": "作为大学生，他显得很沉稳。",
+          "audio": "/audio/n2/grammar/n2-g20-ex1.mp3"
+        },
+        {
+          "ja": "この部屋は狭いにしては、家賃が高い。",
+          "zh": "这房间就面积而言租金偏高。",
+          "audio": "/audio/n2/grammar/n2-g20-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "彼は大学生____、落ち着いている。",
+        "answer": "にしては"
+      }
+    },
+    {
+      "id": "n2-g21",
+      "pattern": "〜わりに",
+      "formation": "普通形 + わりに",
+      "meaning": "虽然……却……",
+      "note": "表示与程度、比例不相称。",
+      "focus": "わりに",
+      "examples": [
+        {
+          "ja": "値段が高いわりに、味は普通だ。",
+          "zh": "价格虽高，味道却很普通。",
+          "audio": "/audio/n2/grammar/n2-g21-ex1.mp3"
+        },
+        {
+          "ja": "この店は人気があるわりに、サービスがよくない。",
+          "zh": "这家店虽然人气高，服务却不怎么好。",
+          "audio": "/audio/n2/grammar/n2-g21-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "値段が高い____、味は普通だ。",
+        "answer": "わりに"
+      }
+    },
+    {
+      "id": "n2-g22",
+      "pattern": "〜だけあって",
+      "formation": "名词／普通形 + だけあって",
+      "meaning": "不愧是……",
+      "note": "表示与前项身份或程度相符，多含赞叹。",
+      "focus": "だけあって",
+      "examples": [
+        {
+          "ja": "さすがプロだけあって、仕事が早い。",
+          "zh": "不愧是专业人士，工作效率很高。",
+          "audio": "/audio/n2/grammar/n2-g22-ex1.mp3"
+        },
+        {
+          "ja": "彼女はモデルだけあって、姿勢がきれいだ。",
+          "zh": "不愧是模特，姿态很美。",
+          "audio": "/audio/n2/grammar/n2-g22-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "さすがプロ____、仕事が早い。",
+        "answer": "だけあって"
+      }
+    },
+    {
+      "id": "n2-g23",
+      "pattern": "〜恐れがある",
+      "formation": "动词辞书形 + 恐れがある",
+      "meaning": "有……的危险",
+      "note": "多用于新闻、通知中的负面可能性。",
+      "focus": "恐れがある",
+      "examples": [
+        {
+          "ja": "台風が上陸する恐れがある。",
+          "zh": "台风有登陆的危险。",
+          "audio": "/audio/n2/grammar/n2-g23-ex1.mp3"
+        },
+        {
+          "ja": "大雪で電車が遅れる恐れがある。",
+          "zh": "大雪可能导致电车晚点。",
+          "audio": "/audio/n2/grammar/n2-g23-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "台風が上陸する____。",
+        "answer": "恐れがある"
+      }
+    },
+    {
+      "id": "n2-g24",
+      "pattern": "〜次第",
+      "formation": "动词ます形去ます + 次第",
+      "meaning": "一……就……",
+      "note": "后项多为说话人的意志或请求。",
+      "focus": "次第",
+      "examples": [
+        {
+          "ja": "詳しいことが分かり次第、ご連絡します。",
+          "zh": "一旦了解详细情况就联系您。",
+          "audio": "/audio/n2/grammar/n2-g24-ex1.mp3"
+        },
+        {
+          "ja": "準備ができ次第、出発します。",
+          "zh": "一准备好就出发。",
+          "audio": "/audio/n2/grammar/n2-g24-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "詳しいことが分かり____、ご連絡します。",
+        "answer": "次第"
+      }
+    },
+    {
+      "id": "n2-g25",
+      "pattern": "〜上で",
+      "formation": "动词た形 + 上で",
+      "meaning": "在……之后 / 在……的基础上",
+      "note": "表示先完成前项，再进行后项。",
+      "focus": "上で",
+      "examples": [
+        {
+          "ja": "内容を確認した上で、返事をします。",
+          "zh": "确认内容之后再回复。",
+          "audio": "/audio/n2/grammar/n2-g25-ex1.mp3"
+        },
+        {
+          "ja": "よく考えた上で、決めたほうがいい。",
+          "zh": "最好充分考虑之后再决定。",
+          "audio": "/audio/n2/grammar/n2-g25-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "内容を確認した____、返事をします。",
+        "answer": "上で"
+      }
+    },
+    {
+      "id": "n2-g26",
+      "pattern": "〜に反して",
+      "formation": "名词 + に反して",
+      "meaning": "与……相反",
+      "note": "表示结果与预期、希望或规定相反。",
+      "focus": "に反して",
+      "examples": [
+        {
+          "ja": "期待に反して、結果は失敗だった。",
+          "zh": "与期待相反，结果失败了。",
+          "audio": "/audio/n2/grammar/n2-g26-ex1.mp3"
+        },
+        {
+          "ja": "予想に反して、客はほとんど来なかった。",
+          "zh": "与预想相反，客人几乎没来。",
+          "audio": "/audio/n2/grammar/n2-g26-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "予想____、客はほとんど来なかった。",
+        "answer": "に反して"
+      }
+    },
+    {
+      "id": "n2-g27",
+      "pattern": "〜に加えて",
+      "formation": "名词 + に加えて",
+      "meaning": "加上……；不仅……而且……",
+      "note": "在前项基础上再加上后项。",
+      "focus": "に加えて",
+      "examples": [
+        {
+          "ja": "料金に加えて、手数料もかかる。",
+          "zh": "除了费用，还要花手续费。",
+          "audio": "/audio/n2/grammar/n2-g27-ex1.mp3"
+        },
+        {
+          "ja": "雨に加えて、風も強くなってきた。",
+          "zh": "除了雨，风也变大了。",
+          "audio": "/audio/n2/grammar/n2-g27-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "雨____、風も強くなってきた。",
+        "answer": "に加えて"
+      }
+    },
+    {
+      "id": "n2-g28",
+      "pattern": "〜次第だ",
+      "formation": "名词 + 次第だ",
+      "meaning": "取决于……",
+      "note": "表示结果由某事决定。",
+      "focus": "次第だ",
+      "examples": [
+        {
+          "ja": "今後の対応は、上司の判断次第だ。",
+          "zh": "今后的应对取决于上司的判断。",
+          "audio": "/audio/n2/grammar/n2-g28-ex1.mp3"
+        },
+        {
+          "ja": "成功するかどうかは、君の努力次第だ。",
+          "zh": "能否成功取决于你的努力。",
+          "audio": "/audio/n2/grammar/n2-g28-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "成功するかどうかは、君の努力____。",
+        "answer": "次第だ"
+      }
+    },
+    {
+      "id": "n2-g29",
+      "pattern": "〜がち",
+      "formation": "动词ます形去ます／名词 + がち",
+      "meaning": "容易……；往往会……",
+      "note": "多用于负面倾向。",
+      "focus": "がち",
+      "examples": [
+        {
+          "ja": "冬は風邪をひきがちだ。",
+          "zh": "冬天容易感冒。",
+          "audio": "/audio/n2/grammar/n2-g29-ex1.mp3"
+        },
+        {
+          "ja": "彼は遅刻がちなので、注意したほうがいい。",
+          "zh": "他经常迟到，最好提醒一下。",
+          "audio": "/audio/n2/grammar/n2-g29-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "彼は遅刻____なので、注意したほうがいい。",
+        "answer": "がち"
+      }
+    },
+    {
+      "id": "n2-g30",
+      "pattern": "〜っぽい",
+      "formation": "名词／形容词词干／动词ます形去ます + っぽい",
+      "meaning": "带有……倾向；像……",
+      "note": "口语中表示某种感觉或倾向很强。",
+      "focus": "っぽい",
+      "examples": [
+        {
+          "ja": "この部屋は少し子供っぽい。",
+          "zh": "这个房间有点孩子气。",
+          "audio": "/audio/n2/grammar/n2-g30-ex1.mp3"
+        },
+        {
+          "ja": "彼は忘れっぽくて困る。",
+          "zh": "他健忘，真让人头疼。",
+          "audio": "/audio/n2/grammar/n2-g30-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "彼は忘れ____くて困る。",
+        "answer": "っぽく"
+      }
+    }
+  ]
+}
