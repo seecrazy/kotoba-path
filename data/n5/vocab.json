@@ -1,0 +1,3795 @@
+{
+  "level": "N5",
+  "items": [
+    {
+      "id": "n5-001",
+      "word": "会う",
+      "reading": "あう",
+      "romaji": "au",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "见面",
+        "遇上"
+      ],
+      "example": {
+        "ja": "もうスミスさんに会われましたね。",
+        "en": "You've met Mr. Smith already, haven't you?",
+        "audio": "/audio/n5/vocab/n5-001-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-001-word.mp3"
+    },
+    {
+      "id": "n5-002",
+      "word": "赤",
+      "reading": "あか",
+      "romaji": "aka",
+      "pos": [
+        "名词",
+        "连体词"
+      ],
+      "zh": [
+        "红色"
+      ],
+      "example": {
+        "ja": "赤インクで書いてはいけない。",
+        "en": "Don't write in red ink.",
+        "audio": "/audio/n5/vocab/n5-002-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-002-word.mp3"
+    },
+    {
+      "id": "n5-003",
+      "word": "開く",
+      "reading": "あく",
+      "romaji": "aku",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "开",
+        "打开",
+        "开张",
+        "召开"
+      ],
+      "example": {
+        "ja": "ぐいと押すとドアは開いた。",
+        "en": "The door yielded to a strong push.",
+        "audio": "/audio/n5/vocab/n5-003-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-003-word.mp3"
+    },
+    {
+      "id": "n5-004",
+      "word": "朝",
+      "reading": "あさ",
+      "romaji": "asa",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "早晨"
+      ],
+      "example": {
+        "ja": "朝のラッシュは今がピークだ。",
+        "en": "The morning rush is at its peak now.",
+        "audio": "/audio/n5/vocab/n5-004-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-004-word.mp3"
+    },
+    {
+      "id": "n5-005",
+      "word": "足",
+      "reading": "あし",
+      "romaji": "ashi",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "脚",
+        "腿",
+        "脚步"
+      ],
+      "example": {
+        "ja": "また足がしびれた。",
+        "en": "My foot's asleep again!",
+        "audio": "/audio/n5/vocab/n5-005-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-005-word.mp3"
+    },
+    {
+      "id": "n5-006",
+      "word": "暖かい",
+      "reading": "あたたかい",
+      "romaji": "atatakai",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "热乎",
+        "温暖"
+      ],
+      "example": {
+        "ja": "だんだん暖かくなります。",
+        "en": "It will get warmer and warmer.",
+        "audio": "/audio/n5/vocab/n5-006-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-006-word.mp3"
+    },
+    {
+      "id": "n5-007",
+      "word": "あちら",
+      "reading": "あちら",
+      "romaji": "achira",
+      "pos": [
+        "代词"
+      ],
+      "zh": [
+        "那边（礼貌说法）"
+      ],
+      "example": {
+        "ja": "あちらに着いたら手紙をください。",
+        "en": "Please write to me when you get there.",
+        "audio": "/audio/n5/vocab/n5-007-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-007-word.mp3"
+    },
+    {
+      "id": "n5-008",
+      "word": "熱い",
+      "reading": "あつい",
+      "romaji": "atsui",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "发烧"
+      ],
+      "example": {
+        "ja": "熱いコーヒーを入れてあげましょう。",
+        "en": "Let me make you a cup of hot coffee.",
+        "audio": "/audio/n5/vocab/n5-008-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-008-word.mp3"
+    },
+    {
+      "id": "n5-009",
+      "word": "兄",
+      "reading": "あに",
+      "romaji": "ani",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "（我）哥哥"
+      ],
+      "example": {
+        "ja": "兄はアパートをさがしています。",
+        "en": "My brother is looking for an apartment.",
+        "audio": "/audio/n5/vocab/n5-009-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-009-word.mp3"
+    },
+    {
+      "id": "n5-010",
+      "word": "アパート",
+      "reading": "アパート",
+      "romaji": "apaato",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "公寓"
+      ],
+      "example": {
+        "ja": "兄はアパートをさがしています。",
+        "en": "My brother is looking for an apartment.",
+        "audio": "/audio/n5/vocab/n5-010-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-010-word.mp3"
+    },
+    {
+      "id": "n5-011",
+      "word": "甘い",
+      "reading": "あまい",
+      "romaji": "amai",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "（味道）甜的",
+        "（想法）乐观的"
+      ],
+      "example": {
+        "ja": "メアリーにはつい甘くなってしまう。",
+        "en": "I have always had a soft spot in my heart for Mary.",
+        "audio": "/audio/n5/vocab/n5-011-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-011-word.mp3"
+    },
+    {
+      "id": "n5-012",
+      "word": "洗う",
+      "reading": "あらう",
+      "romaji": "arau",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "洗",
+        "清洗"
+      ],
+      "example": {
+        "ja": "いつこの車は洗われましたか。",
+        "en": "When was this car washed?",
+        "audio": "/audio/n5/vocab/n5-012-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-012-word.mp3"
+    },
+    {
+      "id": "n5-013",
+      "word": "歩く",
+      "reading": "あるく",
+      "romaji": "aruku",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "走路",
+        "步行"
+      ],
+      "example": {
+        "ja": "歩きながら本を読んではいけない。",
+        "en": "Do not read while walking.",
+        "audio": "/audio/n5/vocab/n5-013-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-013-word.mp3"
+    },
+    {
+      "id": "n5-014",
+      "word": "家",
+      "reading": "いえ",
+      "romaji": "ie",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "家"
+      ],
+      "example": {
+        "ja": "木立の間に家が見える。",
+        "en": "I see a house among the trees.",
+        "audio": "/audio/n5/vocab/n5-014-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-014-word.mp3"
+    },
+    {
+      "id": "n5-015",
+      "word": "いくら",
+      "reading": "いくら",
+      "romaji": "ikura",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "多少钱"
+      ],
+      "example": {
+        "ja": "このハンカチはいくらですか。",
+        "en": "How much is this handkerchief?",
+        "audio": "/audio/n5/vocab/n5-015-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-015-word.mp3"
+    },
+    {
+      "id": "n5-016",
+      "word": "いす",
+      "reading": "いす",
+      "romaji": "isu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "椅子"
+      ],
+      "example": {
+        "ja": "ちょっと椅子をずらしてくれない？",
+        "en": "Could you move the chair a bit?",
+        "audio": "/audio/n5/vocab/n5-016-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-016-word.mp3"
+    },
+    {
+      "id": "n5-017",
+      "word": "いただきます",
+      "reading": "いただきます",
+      "romaji": "itadakimasu",
+      "pos": [
+        "短语/惯用"
+      ],
+      "zh": [
+        "我开动了（餐前寒暄）"
+      ],
+      "example": {
+        "ja": "ワインをいただきます。",
+        "en": "We'd like to have some wine.",
+        "audio": "/audio/n5/vocab/n5-017-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-017-word.mp3"
+    },
+    {
+      "id": "n5-018",
+      "word": "いつ",
+      "reading": "いつ",
+      "romaji": "itsu",
+      "pos": [
+        "代词"
+      ],
+      "zh": [
+        "什么时候"
+      ],
+      "example": {
+        "ja": "いつ旅行においでになりますか。",
+        "en": "When will you go on a journey?",
+        "audio": "/audio/n5/vocab/n5-018-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-018-word.mp3"
+    },
+    {
+      "id": "n5-019",
+      "word": "五つ",
+      "reading": "いつつ",
+      "romaji": "itsutsu",
+      "pos": [
+        "数词"
+      ],
+      "zh": [
+        "五个",
+        "五岁"
+      ],
+      "example": {
+        "ja": "この箱にはリンゴが五つ入っている。",
+        "en": "This box contains five apples.",
+        "audio": "/audio/n5/vocab/n5-019-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-019-word.mp3"
+    },
+    {
+      "id": "n5-020",
+      "word": "今",
+      "reading": "いま",
+      "romaji": "ima",
+      "pos": [
+        "名词",
+        "连体词",
+        "副词"
+      ],
+      "zh": [
+        "现在"
+      ],
+      "example": {
+        "ja": "トムもビルも今テニスをしている。",
+        "en": "Both Tom and Bill are playing tennis now.",
+        "audio": "/audio/n5/vocab/n5-020-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-020-word.mp3"
+    },
+    {
+      "id": "n5-021",
+      "word": "入口",
+      "reading": "いりぐち",
+      "romaji": "iriguchi",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "入口"
+      ],
+      "example": {
+        "ja": "数人の人が入り口でぶらついていた。",
+        "en": "Some people were hanging around at the entrance.",
+        "audio": "/audio/n5/vocab/n5-021-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-021-word.mp3"
+    },
+    {
+      "id": "n5-022",
+      "word": "入れる",
+      "reading": "いれる",
+      "romaji": "ireru",
+      "pos": [
+        "一段动词",
+        "他动词"
+      ],
+      "zh": [
+        "装进",
+        "放入",
+        "收进"
+      ],
+      "example": {
+        "ja": "本をさかさまに入れないで下さい。",
+        "en": "Don't put the books in the shelf upside down.",
+        "audio": "/audio/n5/vocab/n5-022-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-022-word.mp3"
+    },
+    {
+      "id": "n5-023",
+      "word": "上",
+      "reading": "うえ",
+      "romaji": "ue",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "（方位）上",
+        "（年龄）大"
+      ],
+      "example": {
+        "ja": "テーブルの上にオレンジがある。",
+        "en": "There is an orange on the table.",
+        "audio": "/audio/n5/vocab/n5-023-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-023-word.mp3"
+    },
+    {
+      "id": "n5-024",
+      "word": "歌う",
+      "reading": "うたう",
+      "romaji": "utau",
+      "pos": [
+        "五段动词",
+        "他动词",
+        "自动词"
+      ],
+      "zh": [
+        "唱"
+      ],
+      "example": {
+        "ja": "ベティはうまく歌うことができた。",
+        "en": "Betty managed to sing well.",
+        "audio": "/audio/n5/vocab/n5-024-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-024-word.mp3"
+    },
+    {
+      "id": "n5-025",
+      "word": "売る",
+      "reading": "うる",
+      "romaji": "uru",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "卖",
+        "售卖"
+      ],
+      "example": {
+        "ja": "トムはメアリーにバイクを売った。",
+        "en": "Tom sold his motorcycle to Mary.",
+        "audio": "/audio/n5/vocab/n5-025-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-025-word.mp3"
+    },
+    {
+      "id": "n5-026",
+      "word": "絵",
+      "reading": "え",
+      "romaji": "e",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "画",
+        "图画"
+      ],
+      "example": {
+        "ja": "絵がテーブルの上にかかっている。",
+        "en": "The picture hangs over the table.",
+        "audio": "/audio/n5/vocab/n5-026-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-026-word.mp3"
+    },
+    {
+      "id": "n5-027",
+      "word": "ええ",
+      "reading": "ええ",
+      "romaji": "ee",
+      "pos": [
+        "感叹词"
+      ],
+      "zh": [
+        "是",
+        "嗯（表赞同）"
+      ],
+      "example": {
+        "ja": "ええ、アンソニーです。",
+        "en": "Yes, this is Anthony.",
+        "audio": "/audio/n5/vocab/n5-027-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-027-word.mp3"
+    },
+    {
+      "id": "n5-028",
+      "word": "鉛筆",
+      "reading": "えんぴつ",
+      "romaji": "enpitsu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "铅笔"
+      ],
+      "example": {
+        "ja": "ペンか鉛筆を持っていますか。",
+        "en": "Do you have a pen or a pencil?",
+        "audio": "/audio/n5/vocab/n5-028-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-028-word.mp3"
+    },
+    {
+      "id": "n5-029",
+      "word": "大きい",
+      "reading": "おおきい",
+      "romaji": "ookii",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "（规模、年龄等）大的"
+      ],
+      "example": {
+        "ja": "もっと大きいサイズはありますか。",
+        "en": "Do you have a larger size?",
+        "audio": "/audio/n5/vocab/n5-029-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-029-word.mp3"
+    },
+    {
+      "id": "n5-030",
+      "word": "お菓子",
+      "reading": "おかし",
+      "romaji": "okashi",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "点心"
+      ],
+      "example": {
+        "ja": "もうすこしお菓子を食べませんか。",
+        "en": "Will you have some more cake?",
+        "audio": "/audio/n5/vocab/n5-030-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-030-word.mp3"
+    },
+    {
+      "id": "n5-031",
+      "word": "置く",
+      "reading": "おく",
+      "romaji": "oku",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "放置",
+        "放",
+        "留下"
+      ],
+      "example": {
+        "ja": "それをテーブルの上に置きなさい。",
+        "en": "Lay it on the table.",
+        "audio": "/audio/n5/vocab/n5-031-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-031-word.mp3"
+    },
+    {
+      "id": "n5-032",
+      "word": "お皿",
+      "reading": "おさら",
+      "romaji": "osara",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "盘子"
+      ],
+      "example": {
+        "ja": "私はお皿を洗ってからテレビを見た。",
+        "en": "I watched TV after I washed the dishes.",
+        "audio": "/audio/n5/vocab/n5-032-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-032-word.mp3"
+    },
+    {
+      "id": "n5-033",
+      "word": "遅い",
+      "reading": "おそい",
+      "romaji": "osoi",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "（速度）慢的",
+        "（时间）晚的"
+      ],
+      "example": {
+        "ja": "遅くなっても何もないよりはまし。",
+        "en": "Better late than never.",
+        "audio": "/audio/n5/vocab/n5-033-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-033-word.mp3"
+    },
+    {
+      "id": "n5-034",
+      "word": "お父さん",
+      "reading": "おとうさん",
+      "romaji": "otousan",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "父亲",
+        "爸爸"
+      ],
+      "example": {
+        "ja": "お父さんからことづけがあります。",
+        "en": "I have a message for you from your father.",
+        "audio": "/audio/n5/vocab/n5-034-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-034-word.mp3"
+    },
+    {
+      "id": "n5-035",
+      "word": "男の子",
+      "reading": "おとこのこ",
+      "romaji": "otokonoko",
+      "pos": [
+        "短语/惯用",
+        "名词"
+      ],
+      "zh": [
+        "男孩子"
+      ],
+      "example": {
+        "ja": "あのハンサムな男の子を見て。",
+        "en": "Look at that good-looking boy.",
+        "audio": "/audio/n5/vocab/n5-035-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-035-word.mp3"
+    },
+    {
+      "id": "n5-036",
+      "word": "おなか",
+      "reading": "おなか",
+      "romaji": "onaka",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "肚子"
+      ],
+      "example": {
+        "ja": "ううん、もういいよ。お腹いっぱい。",
+        "en": "No, thank you. I'm full.",
+        "audio": "/audio/n5/vocab/n5-036-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-036-word.mp3"
+    },
+    {
+      "id": "n5-037",
+      "word": "お姉さん",
+      "reading": "おねえさん",
+      "romaji": "oneesan",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "姐姐"
+      ],
+      "example": {
+        "ja": "お姉さんによろしくね。",
+        "en": "Say hello to your sister for me.",
+        "audio": "/audio/n5/vocab/n5-037-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-037-word.mp3"
+    },
+    {
+      "id": "n5-038",
+      "word": "伯母さん",
+      "reading": "おばさん",
+      "romaji": "obasan",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "阿姨",
+        "姑母",
+        "舅母"
+      ],
+      "example": {
+        "ja": "叔母さんを訪ねた時はすごいごちそうだったね。",
+        "en": "What a feast we had when we visited my aunt!",
+        "audio": "/audio/n5/vocab/n5-038-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-038-word.mp3"
+    },
+    {
+      "id": "n5-039",
+      "word": "覚える",
+      "reading": "おぼえる",
+      "romaji": "oboeru",
+      "pos": [
+        "一段动词",
+        "他动词"
+      ],
+      "zh": [
+        "记住",
+        "学会",
+        "掌握"
+      ],
+      "example": {
+        "ja": "日本語は外人にとって覚えにくい。",
+        "en": "It is hard for foreigners to learn Japanese.",
+        "audio": "/audio/n5/vocab/n5-039-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-039-word.mp3"
+    },
+    {
+      "id": "n5-040",
+      "word": "おもしろい",
+      "reading": "おもしろい",
+      "romaji": "omoshiroi",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "有趣",
+        "有意思"
+      ],
+      "example": {
+        "ja": "これはとってもおもしろい本です。",
+        "en": "This is a very interesting book.",
+        "audio": "/audio/n5/vocab/n5-040-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-040-word.mp3"
+    },
+    {
+      "id": "n5-041",
+      "word": "終る",
+      "reading": "おわる",
+      "romaji": "owaru",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "完毕",
+        "结束",
+        "做完",
+        "完结"
+      ],
+      "example": {
+        "ja": "今日は終わりにしましょう。",
+        "en": "Let's call it a day.",
+        "audio": "/audio/n5/vocab/n5-041-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-041-word.mp3"
+    },
+    {
+      "id": "n5-042",
+      "word": "外国",
+      "reading": "がいこく",
+      "romaji": "gaikoku",
+      "pos": [
+        "名词",
+        "连体词"
+      ],
+      "zh": [
+        "外国"
+      ],
+      "example": {
+        "ja": "ひとりで外国へ出かけてみなさい。",
+        "en": "You must go to a foreign country for yourself.",
+        "audio": "/audio/n5/vocab/n5-042-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-042-word.mp3"
+    },
+    {
+      "id": "n5-043",
+      "word": "階段",
+      "reading": "かいだん",
+      "romaji": "kaidan",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "台阶",
+        "楼梯"
+      ],
+      "example": {
+        "ja": "先生は階段をかけ上がった。",
+        "en": "The teacher ran up the stairs.",
+        "audio": "/audio/n5/vocab/n5-043-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-043-word.mp3"
+    },
+    {
+      "id": "n5-044",
+      "word": "返す",
+      "reading": "かえす",
+      "romaji": "kaesu",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "归还",
+        "送回"
+      ],
+      "example": {
+        "ja": "車はいつ返したらいいでしょうか。",
+        "en": "When should I return the car?",
+        "audio": "/audio/n5/vocab/n5-044-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-044-word.mp3"
+    },
+    {
+      "id": "n5-045",
+      "word": "書く",
+      "reading": "かく",
+      "romaji": "kaku",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "写"
+      ],
+      "example": {
+        "ja": "すぐに書かなければなりませんか。",
+        "en": "Should I fill it in now?",
+        "audio": "/audio/n5/vocab/n5-045-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-045-word.mp3"
+    },
+    {
+      "id": "n5-046",
+      "word": "傘",
+      "reading": "かさ",
+      "romaji": "kasa",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "伞"
+      ],
+      "example": {
+        "ja": "タクシーに傘を忘れてしまった。",
+        "en": "I left my umbrella in the cab.",
+        "audio": "/audio/n5/vocab/n5-046-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-046-word.mp3"
+    },
+    {
+      "id": "n5-047",
+      "word": "風邪",
+      "reading": "かぜ",
+      "romaji": "kaze",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "冒"
+      ],
+      "example": {
+        "ja": "ただの風邪でしょう。",
+        "en": "You probably just have a cold.",
+        "audio": "/audio/n5/vocab/n5-047-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-047-word.mp3"
+    },
+    {
+      "id": "n5-048",
+      "word": "カップ",
+      "reading": "カップ",
+      "romaji": "kappu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "杯子",
+        "茶杯",
+        "咖啡杯"
+      ],
+      "example": {
+        "ja": "テーブルの上にカップがある。",
+        "en": "There is a cup on the table.",
+        "audio": "/audio/n5/vocab/n5-048-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-048-word.mp3"
+    },
+    {
+      "id": "n5-049",
+      "word": "かばん",
+      "reading": "かばん",
+      "romaji": "kaban",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "包"
+      ],
+      "example": {
+        "ja": "このかばんは６ポンドしました。",
+        "en": "This bag cost me 6 pounds.",
+        "audio": "/audio/n5/vocab/n5-049-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-049-word.mp3"
+    },
+    {
+      "id": "n5-050",
+      "word": "カメラ",
+      "reading": "カメラ",
+      "romaji": "kamera",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "照相机"
+      ],
+      "example": {
+        "ja": "このカメラはドイツでつくられた。",
+        "en": "This camera was made in Germany.",
+        "audio": "/audio/n5/vocab/n5-050-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-050-word.mp3"
+    },
+    {
+      "id": "n5-051",
+      "word": "借りる",
+      "reading": "かりる",
+      "romaji": "kariru",
+      "pos": [
+        "一段动词",
+        "他动词"
+      ],
+      "zh": [
+        "借入",
+        "借助"
+      ],
+      "example": {
+        "ja": "借りた本をなくしてしまいました。",
+        "en": "I lost the book you lent me.",
+        "audio": "/audio/n5/vocab/n5-051-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-051-word.mp3"
+    },
+    {
+      "id": "n5-052",
+      "word": "カレンダー",
+      "reading": "カレンダー",
+      "romaji": "karendaa",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "日历"
+      ],
+      "example": {
+        "ja": "彼はカレンダーをめくった。",
+        "en": "He turned over a calendar.",
+        "audio": "/audio/n5/vocab/n5-052-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-052-word.mp3"
+    },
+    {
+      "id": "n5-053",
+      "word": "漢字",
+      "reading": "かんじ",
+      "romaji": "kanji",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "汉字"
+      ],
+      "example": {
+        "ja": "君はこの漢字が読めますか。",
+        "en": "Can you read this kanji?",
+        "audio": "/audio/n5/vocab/n5-053-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-053-word.mp3"
+    },
+    {
+      "id": "n5-054",
+      "word": "消える",
+      "reading": "きえる",
+      "romaji": "kieru",
+      "pos": [
+        "一段动词",
+        "自动词"
+      ],
+      "zh": [
+        "消失",
+        "熄灭"
+      ],
+      "example": {
+        "ja": "ろうそくはひとりでに消えた。",
+        "en": "The candle went out of itself.",
+        "audio": "/audio/n5/vocab/n5-054-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-054-word.mp3"
+    },
+    {
+      "id": "n5-055",
+      "word": "ギター",
+      "reading": "ギター",
+      "romaji": "gitaa",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "吉他"
+      ],
+      "example": {
+        "ja": "ギターをひくのはおもしろい。",
+        "en": "Playing the guitar is fun.",
+        "audio": "/audio/n5/vocab/n5-055-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-055-word.mp3"
+    },
+    {
+      "id": "n5-056",
+      "word": "切手",
+      "reading": "きって",
+      "romaji": "kitte",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "邮票"
+      ],
+      "example": {
+        "ja": "この切手のどちらでもあげよう。",
+        "en": "I'll give you either of these stamps.",
+        "audio": "/audio/n5/vocab/n5-056-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-056-word.mp3"
+    },
+    {
+      "id": "n5-057",
+      "word": "牛肉",
+      "reading": "ぎゅうにく",
+      "romaji": "gyuuniku",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "牛肉"
+      ],
+      "example": {
+        "ja": "日本人はイギリス人より牛肉を食べる。",
+        "en": "The Japanese eat more beef than the British do.",
+        "audio": "/audio/n5/vocab/n5-057-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-057-word.mp3"
+    },
+    {
+      "id": "n5-058",
+      "word": "教室",
+      "reading": "きょうしつ",
+      "romaji": "kyoushitsu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "教室",
+        "课堂"
+      ],
+      "example": {
+        "ja": "ＬＬ教室を使ってもよいですか。",
+        "en": "May we use the language lab?",
+        "audio": "/audio/n5/vocab/n5-058-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-058-word.mp3"
+    },
+    {
+      "id": "n5-059",
+      "word": "嫌い",
+      "reading": "きらい",
+      "romaji": "kirai",
+      "pos": [
+        "形容动词（な）",
+        "名词"
+      ],
+      "zh": [
+        "讨厌",
+        "厌恶",
+        "有⋯⋯之嫌"
+      ],
+      "example": {
+        "ja": "ジムくんは行き過ぎの嫌いがある。",
+        "en": "Jim tends to go too far.",
+        "audio": "/audio/n5/vocab/n5-059-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-059-word.mp3"
+    },
+    {
+      "id": "n5-060",
+      "word": "キロ",
+      "reading": "キロ",
+      "romaji": "kiro",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "公里",
+        "千克"
+      ],
+      "example": {
+        "ja": "この車は時速６０キロで走っている。",
+        "en": "This car is going 60km an hour.",
+        "audio": "/audio/n5/vocab/n5-060-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-060-word.mp3"
+    },
+    {
+      "id": "n5-061",
+      "word": "薬",
+      "reading": "くすり",
+      "romaji": "kusuri",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "药",
+        "药物"
+      ],
+      "example": {
+        "ja": "薬がなくなったら来てください。",
+        "en": "Come back again when you finish your medicine.",
+        "audio": "/audio/n5/vocab/n5-061-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-061-word.mp3"
+    },
+    {
+      "id": "n5-062",
+      "word": "口",
+      "reading": "くち",
+      "romaji": "kuchi",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "嘴",
+        "口"
+      ],
+      "example": {
+        "ja": "口にものをほおばってしゃべるな。",
+        "en": "Don't speak with your mouth full.",
+        "audio": "/audio/n5/vocab/n5-062-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-062-word.mp3"
+    },
+    {
+      "id": "n5-063",
+      "word": "曇り",
+      "reading": "くもり",
+      "romaji": "kumori",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "阴天"
+      ],
+      "example": {
+        "ja": "曇りの日です。",
+        "en": "It's a cloudy day.",
+        "audio": "/audio/n5/vocab/n5-063-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-063-word.mp3"
+    },
+    {
+      "id": "n5-064",
+      "word": "クラス",
+      "reading": "クラス",
+      "romaji": "kurasu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "班级",
+        "等级"
+      ],
+      "example": {
+        "ja": "このクラスには何人の男の子がいますか。",
+        "en": "How many boys are there in this class?",
+        "audio": "/audio/n5/vocab/n5-064-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-064-word.mp3"
+    },
+    {
+      "id": "n5-065",
+      "word": "車",
+      "reading": "くるま",
+      "romaji": "kuruma",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "车",
+        "汽车"
+      ],
+      "example": {
+        "ja": "車のわきの男の子をごらんなさい。",
+        "en": "Look at the boy beside the car.",
+        "audio": "/audio/n5/vocab/n5-065-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-065-word.mp3"
+    },
+    {
+      "id": "n5-066",
+      "word": "今朝",
+      "reading": "けさ",
+      "romaji": "kesa",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "今天早晨"
+      ],
+      "example": {
+        "ja": "今朝はとても寒かった。",
+        "en": "It was very cold this morning.",
+        "audio": "/audio/n5/vocab/n5-066-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-066-word.mp3"
+    },
+    {
+      "id": "n5-067",
+      "word": "結婚",
+      "reading": "けっこん",
+      "romaji": "kekkon",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "结婚"
+      ],
+      "example": {
+        "ja": "ジョンはジェーンと結婚していた。",
+        "en": "John was married to Jane.",
+        "audio": "/audio/n5/vocab/n5-067-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-067-word.mp3"
+    },
+    {
+      "id": "n5-068",
+      "word": "元気",
+      "reading": "げんき",
+      "romaji": "genki",
+      "pos": [
+        "形容动词（な）",
+        "名词"
+      ],
+      "zh": [
+        "精神",
+        "活力",
+        "健康"
+      ],
+      "example": {
+        "ja": "先生はまたすっかり元気になった。",
+        "en": "The teacher got quite well again.",
+        "audio": "/audio/n5/vocab/n5-068-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-068-word.mp3"
+    },
+    {
+      "id": "n5-069",
+      "word": "紅茶",
+      "reading": "こうちゃ",
+      "romaji": "koucha",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "红茶"
+      ],
+      "example": {
+        "ja": "紅茶かコーヒーはいかがですか。",
+        "en": "Care for tea or coffee?",
+        "audio": "/audio/n5/vocab/n5-069-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-069-word.mp3"
+    },
+    {
+      "id": "n5-070",
+      "word": "コート",
+      "reading": "コート",
+      "romaji": "kooto",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "大衣",
+        "外套"
+      ],
+      "example": {
+        "ja": "このコートいいですね。試着してもいいですか。",
+        "en": "I like this coat. May I try it on?",
+        "audio": "/audio/n5/vocab/n5-070-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-070-word.mp3"
+    },
+    {
+      "id": "n5-071",
+      "word": "九日",
+      "reading": "ここのか",
+      "romaji": "kokonoka",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "九号",
+        "九天"
+      ],
+      "example": {
+        "ja": "大会９日目、ベスト８が出揃った。",
+        "en": "The top eight players survived the ninth day of the tournament.",
+        "audio": "/audio/n5/vocab/n5-071-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-071-word.mp3"
+    },
+    {
+      "id": "n5-072",
+      "word": "ごちそうさま",
+      "reading": "ごちそうさま",
+      "romaji": "gochisousama",
+      "pos": [
+        "感叹词"
+      ],
+      "zh": [
+        "我吃饱了（餐后寒暄）"
+      ],
+      "example": {
+        "ja": "もうごちそうさましなさい。",
+        "en": "Now, say thank you for the meal.",
+        "audio": "/audio/n5/vocab/n5-072-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-072-word.mp3"
+    },
+    {
+      "id": "n5-073",
+      "word": "今年",
+      "reading": "ことし",
+      "romaji": "kotoshi",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "今年"
+      ],
+      "example": {
+        "ja": "今年もよい年でありますように。",
+        "en": "May the new year bring you happiness!",
+        "audio": "/audio/n5/vocab/n5-073-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-073-word.mp3"
+    },
+    {
+      "id": "n5-074",
+      "word": "この",
+      "reading": "この",
+      "romaji": "kono",
+      "pos": [
+        "连体词"
+      ],
+      "zh": [
+        "这（近己方）"
+      ],
+      "example": {
+        "ja": "このコップをミルクで満たした。",
+        "en": "I filled this glass with milk.",
+        "audio": "/audio/n5/vocab/n5-074-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-074-word.mp3"
+    },
+    {
+      "id": "n5-075",
+      "word": "ごめんなさい",
+      "reading": "ごめんなさい",
+      "romaji": "gomennasai",
+      "pos": [
+        "短语/惯用"
+      ],
+      "zh": [
+        "不好意思"
+      ],
+      "example": {
+        "ja": "お話し中、ごめんなさい。",
+        "en": "Excuse me for interrupting you.",
+        "audio": "/audio/n5/vocab/n5-075-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-075-word.mp3"
+    },
+    {
+      "id": "n5-076",
+      "word": "今週",
+      "reading": "こんしゅう",
+      "romaji": "konshuu",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "这周",
+        "本周"
+      ],
+      "example": {
+        "ja": "今週あなたは何をしていましたか。",
+        "en": "What have you been doing this week?",
+        "audio": "/audio/n5/vocab/n5-076-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-076-word.mp3"
+    },
+    {
+      "id": "n5-077",
+      "word": "今晩",
+      "reading": "こんばん",
+      "romaji": "konban",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "今天晚上"
+      ],
+      "example": {
+        "ja": "今晩チェスをしてはどうですか。",
+        "en": "How about playing chess tonight?",
+        "audio": "/audio/n5/vocab/n5-077-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-077-word.mp3"
+    },
+    {
+      "id": "n5-078",
+      "word": "魚",
+      "reading": "さかな",
+      "romaji": "sakana",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "鱼"
+      ],
+      "example": {
+        "ja": "日本人は魚をたくさん食べますか。",
+        "en": "Do Japanese eat a lot of fish?",
+        "audio": "/audio/n5/vocab/n5-078-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-078-word.mp3"
+    },
+    {
+      "id": "n5-079",
+      "word": "作文",
+      "reading": "さくぶん",
+      "romaji": "sakubun",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "作文"
+      ],
+      "example": {
+        "ja": "作文は書いてしまいましたか。",
+        "en": "Have you finished writing your composition?",
+        "audio": "/audio/n5/vocab/n5-079-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-079-word.mp3"
+    },
+    {
+      "id": "n5-080",
+      "word": "砂糖",
+      "reading": "さとう",
+      "romaji": "satou",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "糖",
+        "砂糖"
+      ],
+      "example": {
+        "ja": "ポットにはあまり砂糖がなかった。",
+        "en": "There wasn't much sugar in the pot.",
+        "audio": "/audio/n5/vocab/n5-080-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-080-word.mp3"
+    },
+    {
+      "id": "n5-081",
+      "word": "三",
+      "reading": "さん",
+      "romaji": "san",
+      "pos": [
+        "数词"
+      ],
+      "zh": [
+        "三"
+      ],
+      "example": {
+        "ja": "この本は三千円する。",
+        "en": "This book costs 3,000 yen.",
+        "audio": "/audio/n5/vocab/n5-081-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-081-word.mp3"
+    },
+    {
+      "id": "n5-082",
+      "word": "塩",
+      "reading": "しお",
+      "romaji": "shio",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "食盐"
+      ],
+      "example": {
+        "ja": "このスープは塩が少し足りない。",
+        "en": "This soup wants a bit of salt.",
+        "audio": "/audio/n5/vocab/n5-082-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-082-word.mp3"
+    },
+    {
+      "id": "n5-083",
+      "word": "仕事",
+      "reading": "しごと",
+      "romaji": "shigoto",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "自动词"
+      ],
+      "zh": [
+        "工作",
+        "职业"
+      ],
+      "example": {
+        "ja": "仕事をサボったからクビになった。",
+        "en": "He got the sack for slacking off at work.",
+        "audio": "/audio/n5/vocab/n5-083-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-083-word.mp3"
+    },
+    {
+      "id": "n5-084",
+      "word": "七",
+      "reading": "しち",
+      "romaji": "shichi",
+      "pos": [
+        "数词"
+      ],
+      "zh": [
+        "七"
+      ],
+      "example": {
+        "ja": "ちょうど七時半です。",
+        "en": "It is just half past seven.",
+        "audio": "/audio/n5/vocab/n5-084-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-084-word.mp3"
+    },
+    {
+      "id": "n5-085",
+      "word": "自動車",
+      "reading": "じどうしゃ",
+      "romaji": "jidousha",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "汽车"
+      ],
+      "example": {
+        "ja": "自動車にひかれたのではないですか。",
+        "en": "Wasn't he killed by a car?",
+        "audio": "/audio/n5/vocab/n5-085-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-085-word.mp3"
+    },
+    {
+      "id": "n5-086",
+      "word": "自分",
+      "reading": "じぶん",
+      "romaji": "jibun",
+      "pos": [
+        "代词"
+      ],
+      "zh": [
+        "自己",
+        "本身"
+      ],
+      "example": {
+        "ja": "自分のペースでやってください。",
+        "en": "You can take your time.",
+        "audio": "/audio/n5/vocab/n5-086-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-086-word.mp3"
+    },
+    {
+      "id": "n5-087",
+      "word": "じゃ",
+      "reading": "じゃ",
+      "romaji": "ja",
+      "pos": [
+        "接续词"
+      ],
+      "zh": [
+        "那么",
+        "那就"
+      ],
+      "example": {
+        "ja": "じゃまた後から来ます。",
+        "en": "Then I'll come again later.",
+        "audio": "/audio/n5/vocab/n5-087-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-087-word.mp3"
+    },
+    {
+      "id": "n5-088",
+      "word": "シャワー",
+      "reading": "シャワー",
+      "romaji": "shawaa",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "淋浴"
+      ],
+      "example": {
+        "ja": "シャワーの水が出ません。",
+        "en": "There's no water coming out of the shower.",
+        "audio": "/audio/n5/vocab/n5-088-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-088-word.mp3"
+    },
+    {
+      "id": "n5-089",
+      "word": "宿題",
+      "reading": "しゅくだい",
+      "romaji": "shukudai",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "作业"
+      ],
+      "example": {
+        "ja": "宿題はもうやってしまいましたか。",
+        "en": "Have you done your assignment yet?",
+        "audio": "/audio/n5/vocab/n5-089-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-089-word.mp3"
+    },
+    {
+      "id": "n5-090",
+      "word": "食堂",
+      "reading": "しょくどう",
+      "romaji": "shokudou",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "食堂"
+      ],
+      "example": {
+        "ja": "食堂は何時にあきますか。",
+        "en": "What time does the dining room open?",
+        "audio": "/audio/n5/vocab/n5-090-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-090-word.mp3"
+    },
+    {
+      "id": "n5-091",
+      "word": "白い",
+      "reading": "しろい",
+      "romaji": "shiroi",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "白色的"
+      ],
+      "example": {
+        "ja": "それはここからでは白く見える。",
+        "en": "It shows white from here.",
+        "audio": "/audio/n5/vocab/n5-091-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-091-word.mp3"
+    },
+    {
+      "id": "n5-092",
+      "word": "吸う",
+      "reading": "すう",
+      "romaji": "suu",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "吸",
+        "吸入"
+      ],
+      "example": {
+        "ja": "この紙はインクを吸わない。",
+        "en": "This paper does not absorb ink.",
+        "audio": "/audio/n5/vocab/n5-092-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-092-word.mp3"
+    },
+    {
+      "id": "n5-093",
+      "word": "少ない",
+      "reading": "すくない",
+      "romaji": "sukunai",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "少的",
+        "不多的"
+      ],
+      "example": {
+        "ja": "読書の時間がますます少なくなっている。",
+        "en": "I have less and less time for reading.",
+        "audio": "/audio/n5/vocab/n5-093-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-093-word.mp3"
+    },
+    {
+      "id": "n5-094",
+      "word": "涼しい",
+      "reading": "すずしい",
+      "romaji": "suzushii",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "凉"
+      ],
+      "example": {
+        "ja": "日増しに涼しくなっていく。",
+        "en": "It's getting cooler day by day.",
+        "audio": "/audio/n5/vocab/n5-094-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-094-word.mp3"
+    },
+    {
+      "id": "n5-095",
+      "word": "スポーツ",
+      "reading": "スポーツ",
+      "romaji": "supootsu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "运动"
+      ],
+      "example": {
+        "ja": "ビリーはスポーツがうまいです。",
+        "en": "Billy is good at sports.",
+        "audio": "/audio/n5/vocab/n5-095-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-095-word.mp3"
+    },
+    {
+      "id": "n5-096",
+      "word": "スリッパ",
+      "reading": "スリッパ",
+      "romaji": "surippa",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "拖鞋"
+      ],
+      "example": {
+        "ja": "スリッパでロビーに降りたらだめだよ。",
+        "en": "You're not supposed to wear your slippers down to the lobby.",
+        "audio": "/audio/n5/vocab/n5-096-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-096-word.mp3"
+    },
+    {
+      "id": "n5-097",
+      "word": "背",
+      "reading": "せ",
+      "romaji": "se",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "后背",
+        "身高"
+      ],
+      "example": {
+        "ja": "彼はいすの背にもたれている。",
+        "en": "He is leaning on the back of the chair.",
+        "audio": "/audio/n5/vocab/n5-097-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-097-word.mp3"
+    },
+    {
+      "id": "n5-098",
+      "word": "せっけん",
+      "reading": "せっけん",
+      "romaji": "sekken",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词",
+        "自动词"
+      ],
+      "zh": [
+        "肥皂"
+      ],
+      "example": {
+        "ja": "せっけんだらけの手で私にさわらないで。",
+        "en": "Don't touch me with your soapy hands.",
+        "audio": "/audio/n5/vocab/n5-098-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-098-word.mp3"
+    },
+    {
+      "id": "n5-099",
+      "word": "千",
+      "reading": "せん",
+      "romaji": "sen",
+      "pos": [
+        "数词"
+      ],
+      "zh": [
+        "千"
+      ],
+      "example": {
+        "ja": "千人もの人がそこにいた。",
+        "en": "As many as a thousand people were there.",
+        "audio": "/audio/n5/vocab/n5-099-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-099-word.mp3"
+    },
+    {
+      "id": "n5-100",
+      "word": "先生",
+      "reading": "せんせい",
+      "romaji": "sensei",
+      "pos": [
+        "名词",
+        "名词性后缀"
+      ],
+      "zh": [
+        "老师",
+        "医生",
+        "律师"
+      ],
+      "example": {
+        "ja": "校長が先生の後ろから入ってきた。",
+        "en": "The principal came in after the teacher.",
+        "audio": "/audio/n5/vocab/n5-100-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-100-word.mp3"
+    },
+    {
+      "id": "n5-101",
+      "word": "掃除",
+      "reading": "そうじ",
+      "romaji": "souji",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "扫除",
+        "清扫"
+      ],
+      "example": {
+        "ja": "父はガレージを掃除している。",
+        "en": "My father is sweeping the garage.",
+        "audio": "/audio/n5/vocab/n5-101-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-101-word.mp3"
+    },
+    {
+      "id": "n5-102",
+      "word": "そちら",
+      "reading": "そちら",
+      "romaji": "sochira",
+      "pos": [
+        "代词"
+      ],
+      "zh": [
+        "那里"
+      ],
+      "example": {
+        "ja": "そっちの生活はどうだい？",
+        "en": "How are things for you up there?",
+        "audio": "/audio/n5/vocab/n5-102-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-102-word.mp3"
+    },
+    {
+      "id": "n5-103",
+      "word": "空",
+      "reading": "そら",
+      "romaji": "sora",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "天空",
+        "天气"
+      ],
+      "example": {
+        "ja": "ワシが空を飛んでいる。",
+        "en": "An eagle is flying in the sky.",
+        "audio": "/audio/n5/vocab/n5-103-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-103-word.mp3"
+    },
+    {
+      "id": "n5-104",
+      "word": "それでは",
+      "reading": "それでは",
+      "romaji": "soredeha",
+      "pos": [
+        "短语/惯用"
+      ],
+      "zh": [
+        "那么"
+      ],
+      "example": {
+        "ja": "それでは学校へ急ぎましょう。",
+        "en": "Now let's hurry to school.",
+        "audio": "/audio/n5/vocab/n5-104-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-104-word.mp3"
+    },
+    {
+      "id": "n5-105",
+      "word": "大丈夫",
+      "reading": "だいじょうぶ",
+      "romaji": "daijoubu",
+      "pos": [
+        "形容动词（な）"
+      ],
+      "zh": [
+        "没关系的",
+        "可靠的",
+        "牢固的"
+      ],
+      "example": {
+        "ja": "いや、大丈夫だ。",
+        "en": "No, no, that's okay.",
+        "audio": "/audio/n5/vocab/n5-105-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-105-word.mp3"
+    },
+    {
+      "id": "n5-106",
+      "word": "たいへん",
+      "reading": "たいへん",
+      "romaji": "taihen",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "重大的",
+        "不容易的",
+        "非常"
+      ],
+      "example": {
+        "ja": "この本はたいへんおもしろい。",
+        "en": "This book is very interesting.",
+        "audio": "/audio/n5/vocab/n5-106-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-106-word.mp3"
+    },
+    {
+      "id": "n5-107",
+      "word": "タクシー",
+      "reading": "タクシー",
+      "romaji": "takushii",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "出租车"
+      ],
+      "example": {
+        "ja": "そのタクシーはいきなり左に曲がった。",
+        "en": "The taxi abruptly turned left.",
+        "audio": "/audio/n5/vocab/n5-107-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-107-word.mp3"
+    },
+    {
+      "id": "n5-108",
+      "word": "たて",
+      "reading": "たて",
+      "romaji": "tate",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "竖",
+        "长度",
+        "高度"
+      ],
+      "example": {
+        "ja": "テーブルを縦一列に並べなさい。",
+        "en": "Put the tables end to end.",
+        "audio": "/audio/n5/vocab/n5-108-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-108-word.mp3"
+    },
+    {
+      "id": "n5-109",
+      "word": "たばこ",
+      "reading": "たばこ",
+      "romaji": "tabako",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "香烟"
+      ],
+      "example": {
+        "ja": "男はライターでたばこに火をつけた。",
+        "en": "The man lit a cigarette with a lighter.",
+        "audio": "/audio/n5/vocab/n5-109-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-109-word.mp3"
+    },
+    {
+      "id": "n5-110",
+      "word": "食べる",
+      "reading": "たべる",
+      "romaji": "taberu",
+      "pos": [
+        "一段动词",
+        "他动词"
+      ],
+      "zh": [
+        "吃"
+      ],
+      "example": {
+        "ja": "食べながら読んではいけません。",
+        "en": "You must not read while eating.",
+        "audio": "/audio/n5/vocab/n5-110-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-110-word.mp3"
+    },
+    {
+      "id": "n5-111",
+      "word": "誕生日",
+      "reading": "たんじょうび",
+      "romaji": "tanjoubi",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "生日"
+      ],
+      "example": {
+        "ja": "これ誕生日のプレゼントなんだ。",
+        "en": "Here is a present for your birthday.",
+        "audio": "/audio/n5/vocab/n5-111-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-111-word.mp3"
+    },
+    {
+      "id": "n5-112",
+      "word": "近い",
+      "reading": "ちかい",
+      "romaji": "chikai",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "（距离、时间等）近的",
+        "关系亲近的"
+      ],
+      "example": {
+        "ja": "トイレが近いのです。",
+        "en": "Is there a toilet near here?",
+        "audio": "/audio/n5/vocab/n5-112-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-112-word.mp3"
+    },
+    {
+      "id": "n5-113",
+      "word": "地下鉄",
+      "reading": "ちかてつ",
+      "romaji": "chikatetsu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "地铁"
+      ],
+      "example": {
+        "ja": "地下鉄から出るのに私はもがいた。",
+        "en": "I struggled to get out of the subway.",
+        "audio": "/audio/n5/vocab/n5-113-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-113-word.mp3"
+    },
+    {
+      "id": "n5-114",
+      "word": "ちゃわん",
+      "reading": "ちゃわん",
+      "romaji": "chawan",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "茶杯",
+        "饭碗"
+      ],
+      "example": {
+        "ja": "テーブルの上に茶碗があります。",
+        "en": "There is a cup on the table.",
+        "audio": "/audio/n5/vocab/n5-114-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-114-word.mp3"
+    },
+    {
+      "id": "n5-115",
+      "word": "疲れる",
+      "reading": "つかれる",
+      "romaji": "tsukareru",
+      "pos": [
+        "一段动词",
+        "自动词"
+      ],
+      "zh": [
+        "疲倦",
+        "累"
+      ],
+      "example": {
+        "ja": "とても疲れているように見えます。",
+        "en": "You look very tired.",
+        "audio": "/audio/n5/vocab/n5-115-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-115-word.mp3"
+    },
+    {
+      "id": "n5-116",
+      "word": "机",
+      "reading": "つくえ",
+      "romaji": "tsukue",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "桌子"
+      ],
+      "example": {
+        "ja": "机の上にペンが一本もありません。",
+        "en": "There are no pens on the desk.",
+        "audio": "/audio/n5/vocab/n5-116-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-116-word.mp3"
+    },
+    {
+      "id": "n5-117",
+      "word": "勤める",
+      "reading": "つとめる",
+      "romaji": "tsutomeru",
+      "pos": [
+        "一段动词",
+        "他动词",
+        "自动词"
+      ],
+      "zh": [
+        "工作",
+        "做事"
+      ],
+      "example": {
+        "ja": "父は銀行に勤めています。",
+        "en": "My father works for a bank.",
+        "audio": "/audio/n5/vocab/n5-117-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-117-word.mp3"
+    },
+    {
+      "id": "n5-118",
+      "word": "手",
+      "reading": "て",
+      "romaji": "te",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "手",
+        "手腕"
+      ],
+      "example": {
+        "ja": "いい手を思いついた。",
+        "en": "I hit upon a good idea.",
+        "audio": "/audio/n5/vocab/n5-118-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-118-word.mp3"
+    },
+    {
+      "id": "n5-119",
+      "word": "テープレコーダー",
+      "reading": "テープレコーダー",
+      "romaji": "teepurekoodaa",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "录音机"
+      ],
+      "example": {
+        "ja": "このテープレコーダーは新しくない。",
+        "en": "This tape recorder is not new.",
+        "audio": "/audio/n5/vocab/n5-119-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-119-word.mp3"
+    },
+    {
+      "id": "n5-120",
+      "word": "できる",
+      "reading": "できる",
+      "romaji": "dekiru",
+      "pos": [
+        "一段动词",
+        "自动词"
+      ],
+      "zh": [
+        "能",
+        "会",
+        "做得到"
+      ],
+      "example": {
+        "ja": "トイレお借りできますか。",
+        "en": "May I use your toilet?",
+        "audio": "/audio/n5/vocab/n5-120-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-120-word.mp3"
+    },
+    {
+      "id": "n5-121",
+      "word": "デパート",
+      "reading": "デパート",
+      "romaji": "depaato",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "商场"
+      ],
+      "example": {
+        "ja": "そのデパートの前に書店がある。",
+        "en": "There is a bookstore in front of the department store.",
+        "audio": "/audio/n5/vocab/n5-121-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-121-word.mp3"
+    },
+    {
+      "id": "n5-122",
+      "word": "テレビ",
+      "reading": "テレビ",
+      "romaji": "terebi",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "电视机"
+      ],
+      "example": {
+        "ja": "あなたはどこでテレビを見ますか。",
+        "en": "Where do you watch television?",
+        "audio": "/audio/n5/vocab/n5-122-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-122-word.mp3"
+    },
+    {
+      "id": "n5-123",
+      "word": "電車",
+      "reading": "でんしゃ",
+      "romaji": "densha",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "电车"
+      ],
+      "example": {
+        "ja": "電車の中ですりにやられちゃったんだ。",
+        "en": "I had my pocket picked on the train.",
+        "audio": "/audio/n5/vocab/n5-123-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-123-word.mp3"
+    },
+    {
+      "id": "n5-124",
+      "word": "トイレ",
+      "reading": "トイレ",
+      "romaji": "toire",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "洗手间"
+      ],
+      "example": {
+        "ja": "トイレの水が止まりません。",
+        "en": "The toilet won't stop running.",
+        "audio": "/audio/n5/vocab/n5-124-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-124-word.mp3"
+    },
+    {
+      "id": "n5-125",
+      "word": "どうぞよろしく",
+      "reading": "どうぞよろしく",
+      "romaji": "douzoyoroshiku",
+      "pos": [
+        "短语/惯用"
+      ],
+      "zh": [
+        "请多关照"
+      ],
+      "example": {
+        "ja": "ご家族の皆さんにどうぞよろしく。",
+        "en": "Give my best regards to all your family.",
+        "audio": "/audio/n5/vocab/n5-125-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-125-word.mp3"
+    },
+    {
+      "id": "n5-126",
+      "word": "遠い",
+      "reading": "とおい",
+      "romaji": "tooi",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "远"
+      ],
+      "example": {
+        "ja": "ここからシドニーは遠いですね。",
+        "en": "Sydney is far from here.",
+        "audio": "/audio/n5/vocab/n5-126-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-126-word.mp3"
+    },
+    {
+      "id": "n5-127",
+      "word": "どこ",
+      "reading": "どこ",
+      "romaji": "doko",
+      "pos": [
+        "代词"
+      ],
+      "zh": [
+        "哪里",
+        "哪个地方"
+      ],
+      "example": {
+        "ja": "あなたはどこでテレビを見ますか。",
+        "en": "Where do you watch television?",
+        "audio": "/audio/n5/vocab/n5-127-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-127-word.mp3"
+    },
+    {
+      "id": "n5-128",
+      "word": "図書館",
+      "reading": "としょかん",
+      "romaji": "toshokan",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "图书馆"
+      ],
+      "example": {
+        "ja": "図書館の中で話をしてはいけない。",
+        "en": "We must not speak in the library.",
+        "audio": "/audio/n5/vocab/n5-128-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-128-word.mp3"
+    },
+    {
+      "id": "n5-129",
+      "word": "とても",
+      "reading": "とても",
+      "romaji": "totemo",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "非常",
+        "很"
+      ],
+      "example": {
+        "ja": "それらはとても大きなりんごです。",
+        "en": "They are very big apples.",
+        "audio": "/audio/n5/vocab/n5-129-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-129-word.mp3"
+    },
+    {
+      "id": "n5-130",
+      "word": "飛ぶ",
+      "reading": "とぶ",
+      "romaji": "tobu",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "飞",
+        "吹走",
+        "刮跑"
+      ],
+      "example": {
+        "ja": "ヒューズが飛んだ。",
+        "en": "A fuse has blown.",
+        "audio": "/audio/n5/vocab/n5-130-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-130-word.mp3"
+    },
+    {
+      "id": "n5-131",
+      "word": "土曜日",
+      "reading": "どようび",
+      "romaji": "doyoubi",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "星期六"
+      ],
+      "example": {
+        "ja": "私は土曜日からここにいます。",
+        "en": "I've been here since Saturday.",
+        "audio": "/audio/n5/vocab/n5-131-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-131-word.mp3"
+    },
+    {
+      "id": "n5-132",
+      "word": "撮る",
+      "reading": "とる",
+      "romaji": "toru",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "拍照",
+        "摄像"
+      ],
+      "example": {
+        "ja": "写真はあまり撮らなかったんだ。",
+        "en": "I did not take many photos.",
+        "audio": "/audio/n5/vocab/n5-132-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-132-word.mp3"
+    },
+    {
+      "id": "n5-133",
+      "word": "長い",
+      "reading": "ながい",
+      "romaji": "nagai",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "长的",
+        "久远的"
+      ],
+      "example": {
+        "ja": "だんだん日が長くなっています。",
+        "en": "The days are getting longer and longer.",
+        "audio": "/audio/n5/vocab/n5-133-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-133-word.mp3"
+    },
+    {
+      "id": "n5-134",
+      "word": "なぜ",
+      "reading": "なぜ",
+      "romaji": "naze",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "为什么",
+        "为何",
+        "何故"
+      ],
+      "example": {
+        "ja": "あなたはなぜ働いているの。",
+        "en": "How come you're still working?",
+        "audio": "/audio/n5/vocab/n5-134-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-134-word.mp3"
+    },
+    {
+      "id": "n5-135",
+      "word": "など",
+      "reading": "など",
+      "romaji": "nado",
+      "pos": [
+        "助词"
+      ],
+      "zh": [
+        "等等",
+        "之类"
+      ],
+      "example": {
+        "ja": "ぬくもりなどどこにも見つからない。",
+        "en": "I can't find anything like warmth anywhere.",
+        "audio": "/audio/n5/vocab/n5-135-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-135-word.mp3"
+    },
+    {
+      "id": "n5-136",
+      "word": "習う",
+      "reading": "ならう",
+      "romaji": "narau",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "学习",
+        "练习（某种技能）"
+      ],
+      "example": {
+        "ja": "車の運転を習っています。",
+        "en": "I've been learning to drive.",
+        "audio": "/audio/n5/vocab/n5-136-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-136-word.mp3"
+    },
+    {
+      "id": "n5-137",
+      "word": "なる",
+      "reading": "なる",
+      "romaji": "naru",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "结（果实）"
+      ],
+      "example": {
+        "ja": "日がだんだん長くなってきています。",
+        "en": "The days are getting longer and longer.",
+        "audio": "/audio/n5/vocab/n5-137-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-137-word.mp3"
+    },
+    {
+      "id": "n5-138",
+      "word": "賑やか",
+      "reading": "にぎやか",
+      "romaji": "nigiyaka",
+      "pos": [
+        "形容动词（な）"
+      ],
+      "zh": [
+        "热闹的",
+        "繁华的",
+        "极其开朗的"
+      ],
+      "example": {
+        "ja": "この通りは賑やかだ。",
+        "en": "This street is lively.",
+        "audio": "/audio/n5/vocab/n5-138-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-138-word.mp3"
+    },
+    {
+      "id": "n5-139",
+      "word": "荷物",
+      "reading": "にもつ",
+      "romaji": "nimotsu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "行李"
+      ],
+      "example": {
+        "ja": "これ荷物を上にあげてもよろしい。",
+        "en": "Can I put this up for you?",
+        "audio": "/audio/n5/vocab/n5-139-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-139-word.mp3"
+    },
+    {
+      "id": "n5-140",
+      "word": "脱ぐ",
+      "reading": "ぬぐ",
+      "romaji": "nugu",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "脱掉",
+        "摘掉"
+      ],
+      "example": {
+        "ja": "コートを脱いだらどうですか。",
+        "en": "Why not take your coat off?",
+        "audio": "/audio/n5/vocab/n5-140-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-140-word.mp3"
+    },
+    {
+      "id": "n5-141",
+      "word": "猫",
+      "reading": "ねこ",
+      "romaji": "neko",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "猫"
+      ],
+      "example": {
+        "ja": "猫がソファーでねむっている。",
+        "en": "The cat is sleeping on the sofa.",
+        "audio": "/audio/n5/vocab/n5-141-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-141-word.mp3"
+    },
+    {
+      "id": "n5-142",
+      "word": "飲み物",
+      "reading": "のみもの",
+      "romaji": "nomimono",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "饮料"
+      ],
+      "example": {
+        "ja": "なにかおいしい飲み物をください。",
+        "en": "Give me something nice to drink.",
+        "audio": "/audio/n5/vocab/n5-142-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-142-word.mp3"
+    },
+    {
+      "id": "n5-143",
+      "word": "歯",
+      "reading": "は",
+      "romaji": "ha",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "牙齿"
+      ],
+      "example": {
+        "ja": "歯をくいしばってください。",
+        "en": "Bite together, please.",
+        "audio": "/audio/n5/vocab/n5-143-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-143-word.mp3"
+    },
+    {
+      "id": "n5-144",
+      "word": "灰皿",
+      "reading": "はいざら",
+      "romaji": "haizara",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "烟灰缸"
+      ],
+      "example": {
+        "ja": "灰皿を下さい。",
+        "en": "I need an ashtray.",
+        "audio": "/audio/n5/vocab/n5-144-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-144-word.mp3"
+    },
+    {
+      "id": "n5-145",
+      "word": "箱",
+      "reading": "はこ",
+      "romaji": "hako",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "箱子"
+      ],
+      "example": {
+        "ja": "その箱はほとんどいっぱいでした。",
+        "en": "The box was almost full.",
+        "audio": "/audio/n5/vocab/n5-145-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-145-word.mp3"
+    },
+    {
+      "id": "n5-146",
+      "word": "始まる",
+      "reading": "はじまる",
+      "romaji": "hajimaru",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "开始"
+      ],
+      "example": {
+        "ja": "学校は８時半に始まりますか。",
+        "en": "Does school start at eight-thirty?",
+        "audio": "/audio/n5/vocab/n5-146-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-146-word.mp3"
+    },
+    {
+      "id": "n5-147",
+      "word": "はじめまして",
+      "reading": "はじめまして",
+      "romaji": "hajimemashite",
+      "pos": [
+        "短语/惯用"
+      ],
+      "zh": [
+        "初次见面"
+      ],
+      "example": {
+        "ja": "初めましてケン。",
+        "en": "Nice to meet you, Ken.",
+        "audio": "/audio/n5/vocab/n5-147-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-147-word.mp3"
+    },
+    {
+      "id": "n5-148",
+      "word": "二十歳",
+      "reading": "はたち",
+      "romaji": "hatachi",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "二十岁"
+      ],
+      "example": {
+        "ja": "私は２０歳になったところです。",
+        "en": "I have turned 20.",
+        "audio": "/audio/n5/vocab/n5-148-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-148-word.mp3"
+    },
+    {
+      "id": "n5-149",
+      "word": "二十日",
+      "reading": "はつか",
+      "romaji": "hatsuka",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "二十天",
+        "二十号"
+      ],
+      "example": {
+        "ja": "私は二十日までに帰るつもりです。",
+        "en": "I expect to be back by the 20th.",
+        "audio": "/audio/n5/vocab/n5-149-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-149-word.mp3"
+    },
+    {
+      "id": "n5-150",
+      "word": "話",
+      "reading": "はなし",
+      "romaji": "hanashi",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "话",
+        "说话",
+        "讲话"
+      ],
+      "example": {
+        "ja": "話を聞かせてくれ。",
+        "en": "I want a full report though.",
+        "audio": "/audio/n5/vocab/n5-150-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-150-word.mp3"
+    },
+    {
+      "id": "n5-151",
+      "word": "春",
+      "reading": "はる",
+      "romaji": "haru",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "春季"
+      ],
+      "example": {
+        "ja": "春になると川がここであふれる。",
+        "en": "Every spring the river floods here.",
+        "audio": "/audio/n5/vocab/n5-151-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-151-word.mp3"
+    },
+    {
+      "id": "n5-152",
+      "word": "晴れる",
+      "reading": "はれる",
+      "romaji": "hareru",
+      "pos": [
+        "一段动词",
+        "自动词"
+      ],
+      "zh": [
+        "（天气）放晴",
+        "（疑惑）消散"
+      ],
+      "example": {
+        "ja": "間もなく、晴れてきそうだ。",
+        "en": "It's going to clear up soon.",
+        "audio": "/audio/n5/vocab/n5-152-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-152-word.mp3"
+    },
+    {
+      "id": "n5-153",
+      "word": "ハンカチ",
+      "reading": "ハンカチ",
+      "romaji": "hankachi",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "手帕",
+        "手绢"
+      ],
+      "example": {
+        "ja": "私はハンカチにアイロンをかけた。",
+        "en": "I ironed my handkerchiefs.",
+        "audio": "/audio/n5/vocab/n5-153-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-153-word.mp3"
+    },
+    {
+      "id": "n5-154",
+      "word": "東",
+      "reading": "ひがし",
+      "romaji": "higashi",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "东",
+        "东方"
+      ],
+      "example": {
+        "ja": "東の空が白み始めていた。",
+        "en": "The eastern sky was getting light.",
+        "audio": "/audio/n5/vocab/n5-154-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-154-word.mp3"
+    },
+    {
+      "id": "n5-155",
+      "word": "低い",
+      "reading": "ひくい",
+      "romaji": "hikui",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "（高度、地位等）低的"
+      ],
+      "example": {
+        "ja": "このイスは私には低すぎる。",
+        "en": "This chair is too low for me.",
+        "audio": "/audio/n5/vocab/n5-155-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-155-word.mp3"
+    },
+    {
+      "id": "n5-156",
+      "word": "人",
+      "reading": "ひと",
+      "romaji": "hito",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "人",
+        "别人",
+        "人手"
+      ],
+      "example": {
+        "ja": "どんな人でもいないよりはましだ。",
+        "en": "Anybody would be better than nobody.",
+        "audio": "/audio/n5/vocab/n5-156-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-156-word.mp3"
+    },
+    {
+      "id": "n5-157",
+      "word": "暇",
+      "reading": "ひま",
+      "romaji": "hima",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "空闲"
+      ],
+      "example": {
+        "ja": "あしたは一日中ひまです。",
+        "en": "I'll be free all day tomorrow.",
+        "audio": "/audio/n5/vocab/n5-157-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-157-word.mp3"
+    },
+    {
+      "id": "n5-158",
+      "word": "病気",
+      "reading": "びょうき",
+      "romaji": "byouki",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "疾病",
+        "毛病",
+        "缺点"
+      ],
+      "example": {
+        "ja": "ボブはいったい病気なのだろうか。",
+        "en": "Can Bob be sick?",
+        "audio": "/audio/n5/vocab/n5-158-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-158-word.mp3"
+    },
+    {
+      "id": "n5-159",
+      "word": "広い",
+      "reading": "ひろい",
+      "romaji": "hiroi",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "宽广的",
+        "广泛的"
+      ],
+      "example": {
+        "ja": "どのくらい広い？",
+        "en": "How big?",
+        "audio": "/audio/n5/vocab/n5-159-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-159-word.mp3"
+    },
+    {
+      "id": "n5-160",
+      "word": "吹く",
+      "reading": "ふく",
+      "romaji": "fuku",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "吹",
+        "吹奏"
+      ],
+      "example": {
+        "ja": "あの日は強い風が吹いていました。",
+        "en": "There was a strong wind that day.",
+        "audio": "/audio/n5/vocab/n5-160-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-160-word.mp3"
+    },
+    {
+      "id": "n5-161",
+      "word": "豚肉",
+      "reading": "ぶたにく",
+      "romaji": "butaniku",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "猪肉"
+      ],
+      "example": {
+        "ja": "この豚肉は少しいたんでいる。",
+        "en": "This pork is a bit off.",
+        "audio": "/audio/n5/vocab/n5-161-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-161-word.mp3"
+    },
+    {
+      "id": "n5-162",
+      "word": "太い",
+      "reading": "ふとい",
+      "romaji": "futoi",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "粗的",
+        "胖的"
+      ],
+      "example": {
+        "ja": "彼は太い首をしている。",
+        "en": "He has a thick neck.",
+        "audio": "/audio/n5/vocab/n5-162-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-162-word.mp3"
+    },
+    {
+      "id": "n5-163",
+      "word": "ふろ",
+      "reading": "ふろ",
+      "romaji": "furo",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "浴室",
+        "洗澡"
+      ],
+      "example": {
+        "ja": "彼はふろに水を入れた。",
+        "en": "He ran water into the bathtub.",
+        "audio": "/audio/n5/vocab/n5-163-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-163-word.mp3"
+    },
+    {
+      "id": "n5-164",
+      "word": "下手",
+      "reading": "へた",
+      "romaji": "heta",
+      "pos": [
+        "形容动词（な）",
+        "名词"
+      ],
+      "zh": [
+        "不高明",
+        "水平低"
+      ],
+      "example": {
+        "ja": "いいわけをするのがとても下手。",
+        "en": "He is very bad at inventing excuses.",
+        "audio": "/audio/n5/vocab/n5-164-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-164-word.mp3"
+    },
+    {
+      "id": "n5-165",
+      "word": "部屋",
+      "reading": "へや",
+      "romaji": "heya",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "房间"
+      ],
+      "example": {
+        "ja": "マユコは部屋に入った。",
+        "en": "Mayuko entered the room.",
+        "audio": "/audio/n5/vocab/n5-165-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-165-word.mp3"
+    },
+    {
+      "id": "n5-166",
+      "word": "便利",
+      "reading": "べんり",
+      "romaji": "benri",
+      "pos": [
+        "形容动词（な）"
+      ],
+      "zh": [
+        "方便",
+        "便利"
+      ],
+      "example": {
+        "ja": "そりゃ便利だね。",
+        "en": "That comes in handy.",
+        "audio": "/audio/n5/vocab/n5-166-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-166-word.mp3"
+    },
+    {
+      "id": "n5-167",
+      "word": "ほか",
+      "reading": "ほか",
+      "romaji": "hoka",
+      "pos": [
+        "名词",
+        "连体词"
+      ],
+      "zh": [
+        "其他"
+      ],
+      "example": {
+        "ja": "これはほかのどの木よりも高い。",
+        "en": "This is taller than any other tree.",
+        "audio": "/audio/n5/vocab/n5-167-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-167-word.mp3"
+    },
+    {
+      "id": "n5-168",
+      "word": "ポスト",
+      "reading": "ポスト",
+      "romaji": "posuto",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "邮筒",
+        "信箱"
+      ],
+      "example": {
+        "ja": "この辺りにポストはありません。",
+        "en": "Is there a mailbox near here?",
+        "audio": "/audio/n5/vocab/n5-168-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-168-word.mp3"
+    },
+    {
+      "id": "n5-169",
+      "word": "本",
+      "reading": "ほん",
+      "romaji": "hon",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "书"
+      ],
+      "example": {
+        "ja": "本をさかさまに入れないで下さい。",
+        "en": "Don't put the books in the shelf upside down.",
+        "audio": "/audio/n5/vocab/n5-169-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-169-word.mp3"
+    },
+    {
+      "id": "n5-170",
+      "word": "毎朝",
+      "reading": "まいあさ",
+      "romaji": "maiasa",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "每天早晨"
+      ],
+      "example": {
+        "ja": "毎朝ジョギングすることにした。",
+        "en": "I've decided to jog every morning.",
+        "audio": "/audio/n5/vocab/n5-170-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-170-word.mp3"
+    },
+    {
+      "id": "n5-171",
+      "word": "毎日",
+      "reading": "まいにち",
+      "romaji": "mainichi",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "每天"
+      ],
+      "example": {
+        "ja": "毎日うっとうしくていやですね。",
+        "en": "Don't you just hate this weather?",
+        "audio": "/audio/n5/vocab/n5-171-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-171-word.mp3"
+    },
+    {
+      "id": "n5-172",
+      "word": "曲る",
+      "reading": "まがる",
+      "romaji": "magaru",
+      "pos": [
+        "五段动词",
+        "自动词"
+      ],
+      "zh": [
+        "乐曲",
+        "歌曲"
+      ],
+      "example": {
+        "ja": "２ブロック先まで歩き、左へ曲がりなさい。",
+        "en": "Walk two blocks, and turn left.",
+        "audio": "/audio/n5/vocab/n5-172-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-172-word.mp3"
+    },
+    {
+      "id": "n5-173",
+      "word": "まだ",
+      "reading": "まだ",
+      "romaji": "mada",
+      "pos": [
+        "副词"
+      ],
+      "zh": [
+        "还",
+        "仍然"
+      ],
+      "example": {
+        "ja": "まだたっぷり時間がありますよ。",
+        "en": "You've got plenty of time.",
+        "audio": "/audio/n5/vocab/n5-173-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-173-word.mp3"
+    },
+    {
+      "id": "n5-174",
+      "word": "まっすぐ",
+      "reading": "まっすぐ",
+      "romaji": "massugu",
+      "pos": [
+        "形容动词（な）",
+        "副词",
+        "名词"
+      ],
+      "zh": [
+        "笔直",
+        "直接",
+        "正直"
+      ],
+      "example": {
+        "ja": "まっすぐ前を見てください。",
+        "en": "Look forward, please.",
+        "audio": "/audio/n5/vocab/n5-174-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-174-word.mp3"
+    },
+    {
+      "id": "n5-175",
+      "word": "万",
+      "reading": "まん",
+      "romaji": "man",
+      "pos": [
+        "数词"
+      ],
+      "zh": [
+        "万"
+      ],
+      "example": {
+        "ja": "一千万円くらいかな？",
+        "en": "Is it about ten million yen?",
+        "audio": "/audio/n5/vocab/n5-175-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-175-word.mp3"
+    },
+    {
+      "id": "n5-176",
+      "word": "右",
+      "reading": "みぎ",
+      "romaji": "migi",
+      "pos": [
+        "名词",
+        "连体词"
+      ],
+      "zh": [
+        "右边",
+        "右侧"
+      ],
+      "example": {
+        "ja": "アラビア語は右から左へ書きます。",
+        "en": "Arabic is written from right to left.",
+        "audio": "/audio/n5/vocab/n5-176-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-176-word.mp3"
+    },
+    {
+      "id": "n5-177",
+      "word": "店",
+      "reading": "みせ",
+      "romaji": "mise",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "店"
+      ],
+      "example": {
+        "ja": "店はたたまれ、それっきりだった。",
+        "en": "The store closed down for good.",
+        "audio": "/audio/n5/vocab/n5-177-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-177-word.mp3"
+    },
+    {
+      "id": "n5-178",
+      "word": "三つ",
+      "reading": "みっつ",
+      "romaji": "mittsu",
+      "pos": [
+        "数词"
+      ],
+      "zh": [
+        "三个",
+        "三岁"
+      ],
+      "example": {
+        "ja": "コーヒー三つおねがいします。",
+        "en": "Three coffees, please.",
+        "audio": "/audio/n5/vocab/n5-178-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-178-word.mp3"
+    },
+    {
+      "id": "n5-179",
+      "word": "南",
+      "reading": "みなみ",
+      "romaji": "minami",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "南",
+        "南边"
+      ],
+      "example": {
+        "ja": "フランスは英国の南にある。",
+        "en": "France is to the south of England.",
+        "audio": "/audio/n5/vocab/n5-179-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-179-word.mp3"
+    },
+    {
+      "id": "n5-180",
+      "word": "みんな",
+      "reading": "みんな",
+      "romaji": "minna",
+      "pos": [
+        "名词",
+        "代词",
+        "副词"
+      ],
+      "zh": [
+        "全部",
+        "全体"
+      ],
+      "example": {
+        "ja": "女の子はほとんどみんなやさしい。",
+        "en": "Almost all girls are kind.",
+        "audio": "/audio/n5/vocab/n5-180-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-180-word.mp3"
+    },
+    {
+      "id": "n5-181",
+      "word": "六つ",
+      "reading": "むっつ",
+      "romaji": "muttsu",
+      "pos": [
+        "数词"
+      ],
+      "zh": [
+        "六个",
+        "六岁"
+      ],
+      "example": {
+        "ja": "彼女はそのケーキを６つに分けた。",
+        "en": "She divided the cake into six pieces.",
+        "audio": "/audio/n5/vocab/n5-181-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-181-word.mp3"
+    },
+    {
+      "id": "n5-182",
+      "word": "メートル",
+      "reading": "メートル",
+      "romaji": "meetoru",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "米",
+        "公尺"
+      ],
+      "example": {
+        "ja": "前の人から1メートル離れて並んでください。",
+        "en": "Form a line, keeping one meter away from the person in front of you.",
+        "audio": "/audio/n5/vocab/n5-182-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-182-word.mp3"
+    },
+    {
+      "id": "n5-183",
+      "word": "もう一度",
+      "reading": "もういちど",
+      "romaji": "mouichido",
+      "pos": [
+        "短语/惯用",
+        "副词"
+      ],
+      "zh": [
+        "再一次"
+      ],
+      "example": {
+        "ja": "もう一度ゆっくりお話しください。",
+        "en": "Could you please repeat it slowly?",
+        "audio": "/audio/n5/vocab/n5-183-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-183-word.mp3"
+    },
+    {
+      "id": "n5-184",
+      "word": "物",
+      "reading": "もの",
+      "romaji": "mono",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "物品"
+      ],
+      "example": {
+        "ja": "この本はみなあなたの物ですか。",
+        "en": "Are all these books yours?",
+        "audio": "/audio/n5/vocab/n5-184-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-184-word.mp3"
+    },
+    {
+      "id": "n5-185",
+      "word": "八百屋",
+      "reading": "やおや",
+      "romaji": "yaoya",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "蔬菜店",
+        "水果店"
+      ],
+      "example": {
+        "ja": "その八百屋は客にとても親切だ。",
+        "en": "The greengrocer is very kind to his customers.",
+        "audio": "/audio/n5/vocab/n5-185-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-185-word.mp3"
+    },
+    {
+      "id": "n5-186",
+      "word": "安い",
+      "reading": "やすい",
+      "romaji": "yasui",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "便宜的"
+      ],
+      "example": {
+        "ja": "もっと安いものはありますか。",
+        "en": "Do you have less expensive ones?",
+        "audio": "/audio/n5/vocab/n5-186-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-186-word.mp3"
+    },
+    {
+      "id": "n5-187",
+      "word": "山",
+      "reading": "やま",
+      "romaji": "yama",
+      "pos": [
+        "名词",
+        "量词/助数词"
+      ],
+      "zh": [
+        "山"
+      ],
+      "example": {
+        "ja": "その山はどれくらいの高さですか。",
+        "en": "How high is the mountain?",
+        "audio": "/audio/n5/vocab/n5-187-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-187-word.mp3"
+    },
+    {
+      "id": "n5-188",
+      "word": "夕飯",
+      "reading": "ゆうはん",
+      "romaji": "yuuhan",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "晚饭",
+        "晚餐"
+      ],
+      "example": {
+        "ja": "夕飯はもう食べましたか。",
+        "en": "Have you had dinner?",
+        "audio": "/audio/n5/vocab/n5-188-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-188-word.mp3"
+    },
+    {
+      "id": "n5-189",
+      "word": "有名",
+      "reading": "ゆうめい",
+      "romaji": "yuumei",
+      "pos": [
+        "形容动词（な）"
+      ],
+      "zh": [
+        "有名"
+      ],
+      "example": {
+        "ja": "そのホテルは食事で有名である。",
+        "en": "The hotel is noted for its food.",
+        "audio": "/audio/n5/vocab/n5-189-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-189-word.mp3"
+    },
+    {
+      "id": "n5-190",
+      "word": "洋服",
+      "reading": "ようふく",
+      "romaji": "youfuku",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "西服",
+        "西装"
+      ],
+      "example": {
+        "ja": "とてもすてきな洋服ですね。",
+        "en": "That's a beautiful dress.",
+        "audio": "/audio/n5/vocab/n5-190-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-190-word.mp3"
+    },
+    {
+      "id": "n5-191",
+      "word": "四日",
+      "reading": "よっか",
+      "romaji": "yokka",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "四号",
+        "四天"
+      ],
+      "example": {
+        "ja": "長くても４日しか待てませんよ。",
+        "en": "I can wait four days at the longest.",
+        "audio": "/audio/n5/vocab/n5-191-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-191-word.mp3"
+    },
+    {
+      "id": "n5-192",
+      "word": "読む",
+      "reading": "よむ",
+      "romaji": "yomu",
+      "pos": [
+        "五段动词",
+        "他动词"
+      ],
+      "zh": [
+        "读",
+        "阅读"
+      ],
+      "example": {
+        "ja": "本を読む時間がほとんどないんだ。",
+        "en": "I have little time to read.",
+        "audio": "/audio/n5/vocab/n5-192-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-192-word.mp3"
+    },
+    {
+      "id": "n5-193",
+      "word": "来月",
+      "reading": "らいげつ",
+      "romaji": "raigetsu",
+      "pos": [
+        "名词",
+        "副词"
+      ],
+      "zh": [
+        "下个月"
+      ],
+      "example": {
+        "ja": "来月タクシー料金があがります。",
+        "en": "Taxi fares will go up next month.",
+        "audio": "/audio/n5/vocab/n5-193-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-193-word.mp3"
+    },
+    {
+      "id": "n5-194",
+      "word": "ラジオ",
+      "reading": "ラジオ",
+      "romaji": "rajio",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "收音机",
+        "广播"
+      ],
+      "example": {
+        "ja": "そのニュースはラジオで聞いたよ。",
+        "en": "I heard the news on the radio.",
+        "audio": "/audio/n5/vocab/n5-194-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-194-word.mp3"
+    },
+    {
+      "id": "n5-195",
+      "word": "留学生",
+      "reading": "りゅうがくせい",
+      "romaji": "ryuugakusei",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "留学生"
+      ],
+      "example": {
+        "ja": "留学生も入れるのかしら。",
+        "en": "Can foreign students be in the club?",
+        "audio": "/audio/n5/vocab/n5-195-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-195-word.mp3"
+    },
+    {
+      "id": "n5-196",
+      "word": "冷蔵庫",
+      "reading": "れいぞうこ",
+      "romaji": "reizouko",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "冰箱"
+      ],
+      "example": {
+        "ja": "冷蔵庫にバターはありますか。",
+        "en": "Is there any butter in the refrigerator?",
+        "audio": "/audio/n5/vocab/n5-196-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-196-word.mp3"
+    },
+    {
+      "id": "n5-197",
+      "word": "練習",
+      "reading": "れんしゅう",
+      "romaji": "renshuu",
+      "pos": [
+        "名词",
+        "サ变动词",
+        "他动词"
+      ],
+      "zh": [
+        "练习"
+      ],
+      "example": {
+        "ja": "後でテニスの練習があるんだよ。",
+        "en": "I have tennis practice later.",
+        "audio": "/audio/n5/vocab/n5-197-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-197-word.mp3"
+    },
+    {
+      "id": "n5-198",
+      "word": "ワイシャツ",
+      "reading": "ワイシャツ",
+      "romaji": "waishatsu",
+      "pos": [
+        "名词"
+      ],
+      "zh": [
+        "男士衬衫"
+      ],
+      "example": {
+        "ja": "母はワイシャツのしわをアイロンでのばすのにいそがしかった。",
+        "en": "I found my mother busy ironing out some shirts.",
+        "audio": "/audio/n5/vocab/n5-198-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-198-word.mp3"
+    },
+    {
+      "id": "n5-199",
+      "word": "私",
+      "reading": "わたくし",
+      "romaji": "watakushi",
+      "pos": [
+        "代词"
+      ],
+      "zh": [
+        "我"
+      ],
+      "example": {
+        "ja": "私は泳げません。",
+        "en": "I don't know how to swim.",
+        "audio": "/audio/n5/vocab/n5-199-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-199-word.mp3"
+    },
+    {
+      "id": "n5-200",
+      "word": "悪い",
+      "reading": "わるい",
+      "romaji": "warui",
+      "pos": [
+        "形容词（い）"
+      ],
+      "zh": [
+        "坏的"
+      ],
+      "example": {
+        "ja": "これは悪い話ではないでしょう？",
+        "en": "This isn't an unappealing proposition, is it?",
+        "audio": "/audio/n5/vocab/n5-200-example.mp3"
+      },
+      "audio": "/audio/n5/vocab/n5-200-word.mp3"
+    }
+  ]
+}

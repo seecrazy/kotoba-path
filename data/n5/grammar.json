@@ -1,0 +1,725 @@
+{
+  "level": "N5",
+  "items": [
+    {
+      "id": "n5-g01",
+      "pattern": "〜は〜です",
+      "formation": "名词 + は + 名词 + です",
+      "meaning": "……是……",
+      "note": "否定用「ではありません」，过去用「でした」。",
+      "focus": "です",
+      "examples": [
+        {
+          "ja": "わたしは学生です。",
+          "zh": "我是学生。",
+          "audio": "/audio/n5/grammar/n5-g01-ex1.mp3"
+        },
+        {
+          "ja": "田中さんは会社員です。",
+          "zh": "田中先生是公司职员。",
+          "audio": "/audio/n5/grammar/n5-g01-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "わたしは学生____。",
+        "answer": "です"
+      }
+    },
+    {
+      "id": "n5-g02",
+      "pattern": "〜ではありません",
+      "formation": "名词 + は + 名词 + ではありません",
+      "meaning": "不是……",
+      "note": "口语常说「じゃないです」。",
+      "focus": "ではありません",
+      "examples": [
+        {
+          "ja": "わたしは先生ではありません。",
+          "zh": "我不是老师。",
+          "audio": "/audio/n5/grammar/n5-g02-ex1.mp3"
+        },
+        {
+          "ja": "これは私の傘ではありません。",
+          "zh": "这不是我的伞。",
+          "audio": "/audio/n5/grammar/n5-g02-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "わたしは先生____。",
+        "answer": "ではありません"
+      }
+    },
+    {
+      "id": "n5-g03",
+      "pattern": "〜か",
+      "formation": "句尾 + か",
+      "meaning": "……吗？",
+      "note": "礼貌回答用「はい」或「いいえ」。",
+      "focus": "か",
+      "examples": [
+        {
+          "ja": "あなたは学生ですか。",
+          "zh": "你是学生吗？",
+          "audio": "/audio/n5/grammar/n5-g03-ex1.mp3"
+        },
+        {
+          "ja": "毎日日本語を勉強しますか。",
+          "zh": "你每天学日语吗？",
+          "audio": "/audio/n5/grammar/n5-g03-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "あなたは学生です____。",
+        "answer": "か"
+      }
+    },
+    {
+      "id": "n5-g04",
+      "pattern": "〜も",
+      "formation": "名词 + も",
+      "meaning": "……也……",
+      "note": "否定句中也可用「も」表示“也不”。",
+      "focus": "も",
+      "examples": [
+        {
+          "ja": "田中さんは学生です。李さんも学生です。",
+          "zh": "田中先生是学生，李先生也是学生。",
+          "audio": "/audio/n5/grammar/n5-g04-ex1.mp3"
+        },
+        {
+          "ja": "私も日本語を勉強しています。",
+          "zh": "我也在学日语。",
+          "audio": "/audio/n5/grammar/n5-g04-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "田中さんは学生です。李さん____学生です。",
+        "answer": "も"
+      }
+    },
+    {
+      "id": "n5-g05",
+      "pattern": "〜の",
+      "formation": "名词 + の + 名词",
+      "meaning": "……的（所属或修饰）",
+      "note": "也可表示同位语，如「友だちの田中さん」。",
+      "focus": "の",
+      "examples": [
+        {
+          "ja": "これはわたしの本です。",
+          "zh": "这是我的书。",
+          "audio": "/audio/n5/grammar/n5-g05-ex1.mp3"
+        },
+        {
+          "ja": "あれは友だちの車です。",
+          "zh": "那是朋友的车。",
+          "audio": "/audio/n5/grammar/n5-g05-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "これはわたし____本です。",
+        "answer": "の"
+      }
+    },
+    {
+      "id": "n5-g06",
+      "pattern": "これ・それ・あれ",
+      "formation": "これ／それ／あれ + は",
+      "meaning": "这个 / 那个 / 那个（更远）",
+      "note": "离说话人近用「これ」，离听话人近用「それ」，都远用「あれ」。",
+      "focus": "これ",
+      "examples": [
+        {
+          "ja": "これは本です。",
+          "zh": "这是书。",
+          "audio": "/audio/n5/grammar/n5-g06-ex1.mp3"
+        },
+        {
+          "ja": "それは何ですか。",
+          "zh": "那是什么？",
+          "audio": "/audio/n5/grammar/n5-g06-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "____は本です。",
+        "answer": "これ"
+      }
+    },
+    {
+      "id": "n5-g07",
+      "pattern": "ここ・そこ・あそこ",
+      "formation": "ここ／そこ／あそこ + は",
+      "meaning": "这里 / 那里 / 那里（更远）",
+      "note": "礼貌说法为「こちら／そちら／あちら」。",
+      "focus": "ここ",
+      "examples": [
+        {
+          "ja": "ここは教室です。",
+          "zh": "这里是教室。",
+          "audio": "/audio/n5/grammar/n5-g07-ex1.mp3"
+        },
+        {
+          "ja": "あそこが私たちの学校です。",
+          "zh": "那里是我们的学校。",
+          "audio": "/audio/n5/grammar/n5-g07-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "____は教室です。",
+        "answer": "ここ"
+      }
+    },
+    {
+      "id": "n5-g08",
+      "pattern": "います・あります",
+      "formation": "场所 + に + 人或动物 + が + います（无生命物用 あります）",
+      "meaning": "有 / 在（人或动物；无生命物）",
+      "note": "无生命物用「あります」，如「机の上に本があります」。",
+      "focus": "います",
+      "examples": [
+        {
+          "ja": "教室に学生がいます。",
+          "zh": "教室里有学生。",
+          "audio": "/audio/n5/grammar/n5-g08-ex1.mp3"
+        },
+        {
+          "ja": "冷蔵庫に牛乳があります。",
+          "zh": "冰箱里有牛奶。",
+          "audio": "/audio/n5/grammar/n5-g08-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "教室に学生が____。",
+        "answer": "います"
+      }
+    },
+    {
+      "id": "n5-g09",
+      "pattern": "〜を",
+      "formation": "名词 + を + 他动词",
+      "meaning": "表示动作的对象",
+      "note": "后续动词通常是他动词。",
+      "focus": "を",
+      "examples": [
+        {
+          "ja": "毎朝パンを食べます。",
+          "zh": "每天早上吃面包。",
+          "audio": "/audio/n5/grammar/n5-g09-ex1.mp3"
+        },
+        {
+          "ja": "昨日、手紙を書きました。",
+          "zh": "昨天写了信。",
+          "audio": "/audio/n5/grammar/n5-g09-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "毎朝パン____食べます。",
+        "answer": "を"
+      }
+    },
+    {
+      "id": "n5-g10",
+      "pattern": "〜に（时间）",
+      "formation": "具体时间 + に + 动词",
+      "meaning": "在……（具体时间）",
+      "note": "「今日」「毎日」等相对时间后不加「に」。",
+      "focus": "に",
+      "examples": [
+        {
+          "ja": "七時に起きます。",
+          "zh": "七点起床。",
+          "audio": "/audio/n5/grammar/n5-g10-ex1.mp3"
+        },
+        {
+          "ja": "日曜日に友だちに会います。",
+          "zh": "星期天去见朋友。",
+          "audio": "/audio/n5/grammar/n5-g10-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "七時____起きます。",
+        "answer": "に"
+      }
+    },
+    {
+      "id": "n5-g11",
+      "pattern": "〜へ",
+      "formation": "场所 + へ + 移动动词",
+      "meaning": "往……（方向）",
+      "note": "表示方向时多可与「に」互换。",
+      "focus": "へ",
+      "examples": [
+        {
+          "ja": "学校へ行きます。",
+          "zh": "去学校。",
+          "audio": "/audio/n5/grammar/n5-g11-ex1.mp3"
+        },
+        {
+          "ja": "来年、日本へ行きたいです。",
+          "zh": "明年想去日本。",
+          "audio": "/audio/n5/grammar/n5-g11-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "学校____行きます。",
+        "answer": "へ"
+      }
+    },
+    {
+      "id": "n5-g12",
+      "pattern": "〜で（场所）",
+      "formation": "场所 + で + 动词",
+      "meaning": "在……（做某事）",
+      "note": "表示存在场所时用「に」，如「図書館にいます」。",
+      "focus": "で",
+      "examples": [
+        {
+          "ja": "図書館で勉強します。",
+          "zh": "在图书馆学习。",
+          "audio": "/audio/n5/grammar/n5-g12-ex1.mp3"
+        },
+        {
+          "ja": "レストランで昼ごはんを食べます。",
+          "zh": "在餐厅吃午饭。",
+          "audio": "/audio/n5/grammar/n5-g12-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "図書館____勉強します。",
+        "answer": "で"
+      }
+    },
+    {
+      "id": "n5-g13",
+      "pattern": "〜と",
+      "formation": "人 + と + 动词",
+      "meaning": "和……一起",
+      "note": "也可用于引用，如「行くと言いました」。",
+      "focus": "と",
+      "examples": [
+        {
+          "ja": "わたしは友だちと映画を見ます。",
+          "zh": "我和朋友一起看电影。",
+          "audio": "/audio/n5/grammar/n5-g13-ex1.mp3"
+        },
+        {
+          "ja": "家族と一緒に写真を撮りました。",
+          "zh": "和家人一起拍了照。",
+          "audio": "/audio/n5/grammar/n5-g13-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "わたしは友だち____映画を見ます。",
+        "answer": "と"
+      }
+    },
+    {
+      "id": "n5-g14",
+      "pattern": "〜や〜",
+      "formation": "名词 + や + 名词",
+      "meaning": "……和……等",
+      "note": "只列举部分项目，暗示还有其他。",
+      "focus": "や",
+      "examples": [
+        {
+          "ja": "机の上に本やペンがあります。",
+          "zh": "桌上有书和笔等。",
+          "audio": "/audio/n5/grammar/n5-g14-ex1.mp3"
+        },
+        {
+          "ja": "かばんの中に本やノートがあります。",
+          "zh": "包里有书和笔记本等。",
+          "audio": "/audio/n5/grammar/n5-g14-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "机の上に本____ペンがあります。",
+        "answer": "や"
+      }
+    },
+    {
+      "id": "n5-g15",
+      "pattern": "〜から",
+      "formation": "时间或场所 + から",
+      "meaning": "从……开始",
+      "note": "终点用「まで」，构成「から〜まで」。",
+      "focus": "から",
+      "examples": [
+        {
+          "ja": "授業は九時から始まります。",
+          "zh": "课程九点开始。",
+          "audio": "/audio/n5/grammar/n5-g15-ex1.mp3"
+        },
+        {
+          "ja": "この店は十時から開いています。",
+          "zh": "这家店从十点开始营业。",
+          "audio": "/audio/n5/grammar/n5-g15-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "授業は九時____始まります。",
+        "answer": "から"
+      }
+    },
+    {
+      "id": "n5-g16",
+      "pattern": "〜まで",
+      "formation": "时间或场所 + まで",
+      "meaning": "到……为止",
+      "note": "可表示时间或空间的终点。",
+      "focus": "まで",
+      "examples": [
+        {
+          "ja": "駅まで歩きます。",
+          "zh": "走到车站。",
+          "audio": "/audio/n5/grammar/n5-g16-ex1.mp3"
+        },
+        {
+          "ja": "このバスは駅まで行きます。",
+          "zh": "这辆公交开到车站。",
+          "audio": "/audio/n5/grammar/n5-g16-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "駅____歩きます。",
+        "answer": "まで"
+      }
+    },
+    {
+      "id": "n5-g17",
+      "pattern": "AはBより〜",
+      "formation": "A + は + B + より + 形容词",
+      "meaning": "A 比 B 更……",
+      "note": "比较两个事物时使用。",
+      "focus": "より",
+      "examples": [
+        {
+          "ja": "今日は昨日より寒いです。",
+          "zh": "今天比昨天冷。",
+          "audio": "/audio/n5/grammar/n5-g17-ex1.mp3"
+        },
+        {
+          "ja": "東京は大阪より大きいです。",
+          "zh": "东京比大阪大。",
+          "audio": "/audio/n5/grammar/n5-g17-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "今日は昨日____寒いです。",
+        "answer": "より"
+      }
+    },
+    {
+      "id": "n5-g18",
+      "pattern": "AはBほど〜ない",
+      "formation": "A + は + B + ほど + 否定形式",
+      "meaning": "A 不如 B 那么……",
+      "note": "必须与否定表达呼应。",
+      "focus": "ほど",
+      "examples": [
+        {
+          "ja": "今日は昨日ほど寒くないです。",
+          "zh": "今天没有昨天那么冷。",
+          "audio": "/audio/n5/grammar/n5-g18-ex1.mp3"
+        },
+        {
+          "ja": "今日は昨日ほど暑くないです。",
+          "zh": "今天没有昨天那么热。",
+          "audio": "/audio/n5/grammar/n5-g18-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "今日は昨日____寒くないです。",
+        "answer": "ほど"
+      }
+    },
+    {
+      "id": "n5-g19",
+      "pattern": "い形容词否定",
+      "formation": "い形容词去「い」 + くない",
+      "meaning": "不……（い形容词否定）",
+      "note": "过去否定为「くなかった」。",
+      "focus": "くない",
+      "examples": [
+        {
+          "ja": "この本は高くないです。",
+          "zh": "这本书不贵。",
+          "audio": "/audio/n5/grammar/n5-g19-ex1.mp3"
+        },
+        {
+          "ja": "この映画はおもしろくないです。",
+          "zh": "这部电影没意思。",
+          "audio": "/audio/n5/grammar/n5-g19-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "この本は高____です。",
+        "answer": "くない"
+      }
+    },
+    {
+      "id": "n5-g20",
+      "pattern": "な形容词否定",
+      "formation": "な形容词词干或名词 + じゃない",
+      "meaning": "不……（な形容词或名词否定）",
+      "note": "正式说法为「ではない」。",
+      "focus": "じゃない",
+      "examples": [
+        {
+          "ja": "この部屋は静かじゃないです。",
+          "zh": "这个房间不安静。",
+          "audio": "/audio/n5/grammar/n5-g20-ex1.mp3"
+        },
+        {
+          "ja": "この町はにぎやかじゃないです。",
+          "zh": "这个小镇不热闹。",
+          "audio": "/audio/n5/grammar/n5-g20-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "この部屋は静か____です。",
+        "answer": "じゃない"
+      }
+    },
+    {
+      "id": "n5-g21",
+      "pattern": "い形容词过去式",
+      "formation": "い形容词去「い」 + かった",
+      "meaning": "……了（い形容词过去）",
+      "note": "な形容词过去用「だった」。",
+      "focus": "かった",
+      "examples": [
+        {
+          "ja": "昨日は寒かったです。",
+          "zh": "昨天很冷。",
+          "audio": "/audio/n5/grammar/n5-g21-ex1.mp3"
+        },
+        {
+          "ja": "昨日のテストは難しかったです。",
+          "zh": "昨天的考试很难。",
+          "audio": "/audio/n5/grammar/n5-g21-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "昨日は寒____です。",
+        "answer": "かった"
+      }
+    },
+    {
+      "id": "n5-g22",
+      "pattern": "な形容词过去式",
+      "formation": "な形容词词干或名词 + だった",
+      "meaning": "当时是……（な形容词或名词过去）",
+      "note": "礼貌体为「でした」。",
+      "focus": "だった",
+      "examples": [
+        {
+          "ja": "昔、ここは静かだった。",
+          "zh": "以前这里很安静。",
+          "audio": "/audio/n5/grammar/n5-g22-ex1.mp3"
+        },
+        {
+          "ja": "子供のころ、この家は静かだった。",
+          "zh": "小时候，这个家很安静。",
+          "audio": "/audio/n5/grammar/n5-g22-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "昔、ここは静か____。",
+        "answer": "だった"
+      }
+    },
+    {
+      "id": "n5-g23",
+      "pattern": "〜てください",
+      "formation": "动词て形 + ください",
+      "meaning": "请……",
+      "note": "否定请求用「ないでください」。",
+      "focus": "てください",
+      "examples": [
+        {
+          "ja": "ここに名前を書いてください。",
+          "zh": "请在这里写名字。",
+          "audio": "/audio/n5/grammar/n5-g23-ex1.mp3"
+        },
+        {
+          "ja": "ゆっくり話してください。",
+          "zh": "请慢慢说。",
+          "audio": "/audio/n5/grammar/n5-g23-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "ここに名前を書い____。",
+        "answer": "てください"
+      }
+    },
+    {
+      "id": "n5-g24",
+      "pattern": "〜ています",
+      "formation": "动词て形 + います",
+      "meaning": "正在…… / 状态持续",
+      "note": "也可表示动作结果留下的状态。",
+      "focus": "でいます",
+      "examples": [
+        {
+          "ja": "今、本を読んでいます。",
+          "zh": "现在正在看书。",
+          "audio": "/audio/n5/grammar/n5-g24-ex1.mp3"
+        },
+        {
+          "ja": "母は今、料理を作っています。",
+          "zh": "妈妈现在正在做饭。",
+          "audio": "/audio/n5/grammar/n5-g24-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "今、本を読ん____。",
+        "answer": "でいます"
+      }
+    },
+    {
+      "id": "n5-g25",
+      "pattern": "〜てもいいです",
+      "formation": "动词て形 + もいいです",
+      "meaning": "可以……",
+      "note": "疑问形式常用于请求许可。",
+      "focus": "てもいいです",
+      "examples": [
+        {
+          "ja": "写真を撮ってもいいですか。",
+          "zh": "可以拍照吗？",
+          "audio": "/audio/n5/grammar/n5-g25-ex1.mp3"
+        },
+        {
+          "ja": "ここに座ってもいいですか。",
+          "zh": "可以坐这里吗？",
+          "audio": "/audio/n5/grammar/n5-g25-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "写真を撮っ____か。",
+        "answer": "てもいいです"
+      }
+    },
+    {
+      "id": "n5-g26",
+      "pattern": "〜てはいけません",
+      "formation": "动词て形 + はいけません",
+      "meaning": "不可以……",
+      "note": "表示禁止，语气较正式。",
+      "focus": "てはいけません",
+      "examples": [
+        {
+          "ja": "ここでたばこを吸ってはいけません。",
+          "zh": "这里不可以吸烟。",
+          "audio": "/audio/n5/grammar/n5-g26-ex1.mp3"
+        },
+        {
+          "ja": "図書館で大きい声で話してはいけません。",
+          "zh": "不可以在图书馆大声说话。",
+          "audio": "/audio/n5/grammar/n5-g26-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "ここでたばこを吸っ____。",
+        "answer": "てはいけません"
+      }
+    },
+    {
+      "id": "n5-g27",
+      "pattern": "〜ないでください",
+      "formation": "动词ない形 + でください",
+      "meaning": "请不要……",
+      "note": "礼貌的否定请求。",
+      "focus": "ないでください",
+      "examples": [
+        {
+          "ja": "ここで写真を撮らないでください。",
+          "zh": "请不要在这里拍照。",
+          "audio": "/audio/n5/grammar/n5-g27-ex1.mp3"
+        },
+        {
+          "ja": "危ないですから、触らないでください。",
+          "zh": "很危险，请不要碰。",
+          "audio": "/audio/n5/grammar/n5-g27-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "ここで写真を撮ら____。",
+        "answer": "ないでください"
+      }
+    },
+    {
+      "id": "n5-g28",
+      "pattern": "〜なければなりません",
+      "formation": "动词ない形去「い」 + ければなりません",
+      "meaning": "必须……",
+      "note": "口语常简化为「なきゃ」。",
+      "focus": "なければなりません",
+      "examples": [
+        {
+          "ja": "明日までに返さなければなりません。",
+          "zh": "必须在明天之前归还。",
+          "audio": "/audio/n5/grammar/n5-g28-ex1.mp3"
+        },
+        {
+          "ja": "毎日、漢字を覚えなければなりません。",
+          "zh": "必须每天记汉字。",
+          "audio": "/audio/n5/grammar/n5-g28-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "明日までに返さ____。",
+        "answer": "なければなりません"
+      }
+    },
+    {
+      "id": "n5-g29",
+      "pattern": "〜が（逆接）",
+      "formation": "句子 + が",
+      "meaning": "……但是……",
+      "note": "语气比「けど」正式，转折较轻。",
+      "focus": "が",
+      "examples": [
+        {
+          "ja": "この店は安いですが、おいしいです。",
+          "zh": "这家店虽然便宜，但很好吃。",
+          "audio": "/audio/n5/grammar/n5-g29-ex1.mp3"
+        },
+        {
+          "ja": "この部屋は狭いですが、明るいです。",
+          "zh": "这个房间虽小但明亮。",
+          "audio": "/audio/n5/grammar/n5-g29-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "この店は安い____、おいしいです。",
+        "answer": "ですが"
+      }
+    },
+    {
+      "id": "n5-g30",
+      "pattern": "〜ね・〜よ",
+      "formation": "句尾 + ね／よ",
+      "meaning": "……吧 / ……哦（确认、告知）",
+      "note": "「ね」寻求共鸣，「よ」向对方告知新信息。",
+      "focus": "ね",
+      "examples": [
+        {
+          "ja": "この料理はおいしいですね。",
+          "zh": "这道菜很好吃呢。",
+          "audio": "/audio/n5/grammar/n5-g30-ex1.mp3"
+        },
+        {
+          "ja": "明日は朝が早いですよ。",
+          "zh": "明天要早起哦。",
+          "audio": "/audio/n5/grammar/n5-g30-ex2.mp3"
+        }
+      ],
+      "cloze": {
+        "sentence": "この料理はおいしい____。",
+        "answer": "ですね"
+      }
+    }
+  ]
+}
