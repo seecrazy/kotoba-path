@@ -90,7 +90,7 @@ export function renderHome(): string {
         <h1>言之道 <span class="hero-latin">Kotoba Path</span></h1>
         <p class="hero-lead">
           把日语学习拆成一条清晰的路：<strong>五十音 → N5 → N4 → N3 → N2 → N1</strong>。
-          每个词条、例句与课文都配有真人音色音频，边听边读、边练边记，一步一步走稳。
+          每个词条、例句与课文都配有日语女声音频，边听边读、边练边记，一步一步走稳。
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#/kana/hiragana/seion">从五十音开始 ${icons.arrow}</a>
@@ -99,7 +99,7 @@ export function renderHome(): string {
         <div class="hero-meta">
           <span>${icons.check} 纯静态 · 无需注册</span>
           <span>${icons.check} 学习进度保存在本机</span>
-          <span>${icons.check} 全站音频随页面加载 · 逐句跟读</span>
+          <span>${icons.check} 2558 条配套音频 · 逐句跟读</span>
         </div>
       </div>
       ${dailyCard}
@@ -175,7 +175,7 @@ export function renderHome(): string {
         <article class="feature">
           <span class="feature-no">04</span>
           <h3>本地进度，轻量持久</h3>
-          <p>用 localStorage 记录已掌握词汇、五十音测验最佳成绩与各级练习记录。不登录、不上传，换设备也不会丢数据。</p>
+          <p>用 localStorage 记录已掌握词汇、五十音测验最佳成绩与各级练习记录。不登录、不上传，清除浏览器数据前都会一直保留在本机。</p>
         </article>
       </div>
     </section>

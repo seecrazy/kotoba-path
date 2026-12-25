@@ -14,7 +14,7 @@
 | N3 | 词汇 200 / 语法 30 / 课文 10 / 练习 50 + 470 音频 | 290 / 290 项、470 / 470 音频 | ✅ 已完成 | 20 项指标通过，678 音频非空（含五十音） |
 | N2 | 词汇 200 / 语法 30 / 课文 10 / 练习 50 + 470 音频 | 290 / 290 项、470 / 470 音频 | ✅ 已完成 | 20 项指标通过，678 音频非空（含五十音） |
 | N1 | 词汇 200 / 语法 30 / 课文 10 / 练习 50 + 470 音频 | 290 / 290 项、470 / 470 音频 | ✅ 已完成 | 20 项指标通过，678 音频非空（含五十音） |
-| 收尾 | 全量 validate、截图、README / DESIGN / HANDOFF、build + preview、Actions 核对 | 未开始 | ⏳ 待开始 | - |
+| 收尾 | 全量 validate、截图、README / DESIGN / HANDOFF、build + preview、Actions 核对 | 完成 | ✅ 已完成 | 40 项指标通过，2558 / 2558 音频非空；`npm run check` 通过 |
 
 ## 各模块交付明细
 
@@ -48,7 +48,8 @@
 | N3 | `node scripts/validate-content.mjs --module n3` | ✅ 20 项达标；678 个音频引用非空（五十音 + N3） |
 | N2 | `node scripts/validate-content.mjs --module n2` | ✅ 20 项达标；678 个音频引用非空（五十音 + N2） |
 | N1 | `node scripts/validate-content.mjs --module n1` | ✅ 20 项达标；678 个音频引用非空（五十音 + N1） |
-| 全量 | `node scripts/validate-content.mjs` | 收尾阶段执行 |
+| 全量 | `node scripts/validate-content.mjs` | ✅ 40 项达标；2558 / 2558 音频非空（61.8 MB） |
+| 构建 | `npm run build` | ✅ `tsc --noEmit` + `vite build` 通过 |
 
 ## 提交记录
 
@@ -61,3 +62,4 @@
 | 5 | N3 | `feat(n3): 完成 N3 模块（词汇 200、语法 30、课文 10、练习 50 与音频）` | 成品数据、音频、PROGRESS 更新 |
 | 6 | N2 | `feat(n2): 完成 N2 模块（词汇 200、语法 30、课文 10、练习 50 与音频）` | 成品数据、音频、PROGRESS 更新 |
 | 7 | N1 | `feat(n1): 完成 N1 模块（词汇 200、语法 30、课文 10、练习 50 与音频）` | 成品数据、音频、PROGRESS 更新 |
+| 8 | 收尾文档 | `docs: 补全 README、设计文档、交接文档与项目截图` | 完整 README / DESIGN / HANDOFF、截图与收尾自检 |

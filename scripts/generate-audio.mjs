@@ -59,7 +59,7 @@ if (requested === 'all' || requested === 'kana' || LEVELS.includes(requested)) {
 
 /* JLPT 各级：词汇单词/例句、语法例句、课文全文 */
 for (const lv of LEVELS) {
-  if (!(requested === 'all' || requested === lv || (requested === 'kana' && false))) continue;
+  if (!(requested === 'all' || requested === lv)) continue;
   const dir = path.join(DATA, lv);
   const vocabFile = path.join(dir, 'vocab.json');
   if (fs.existsSync(vocabFile)) {
