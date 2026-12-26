@@ -23,6 +23,725 @@
     "tenchou wa \"wakaranakattara, egao de kikeba ii. machigaeru yori, tekitou ni kotaeru hou ga komaru yo\" to itte kuremashita. sono kotoba o kiite kara, sukoshi kimochi ga raku ni narimashita.",
     "ima de wa, koohii no namae ya keeki no shurui o oboete, jibun kara osusume o shoukai dekiru you ni narimashita. jouren no obaasan wa, itsumo atatakai miruku koohii o tanomimasu.",
     "raigetsu kara jikyuu ga agaru sou desu. ureshii desu ga, tesuto no mae wa sukoshi taihen desu. korekara wa, baito to benkyou no jikan o shikkari wakete, ryouhou ganbaritai to omotte imasu."
+   ],
+   "paragraphSentences": [
+    {
+     "sentences": [
+      {
+       "ja": "わたしは大学の近くのカフェでアルバイトをしています。",
+       "zh": "我在大学附近的咖啡馆打工。",
+       "romaji": "watashi wa daigaku no chikaku no kafe de arubaito o shite imasu.",
+       "chunks": [
+        {
+         "ja": "わたし",
+         "romaji": "watashi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "大学",
+         "romaji": "daigaku"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "近く",
+         "romaji": "chikaku"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "カフェ",
+         "romaji": "kafe"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "アルバイト",
+         "romaji": "arubaito"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "います",
+         "romaji": "imasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "仕事は土曜日と日曜日の午後三時から八時までです。",
+       "zh": "工作时间是周六和周日下午三点到八点。",
+       "romaji": "shigoto wa doyoubi to nichiyoubi no gogo sanji kara hachiji made desu.",
+       "chunks": [
+        {
+         "ja": "仕事",
+         "romaji": "shigoto"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "土曜日",
+         "romaji": "doyoubi"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "日曜日",
+         "romaji": "nichiyoubi"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "午後",
+         "romaji": "gogo"
+        },
+        {
+         "ja": "三時",
+         "romaji": "sanji"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "八時",
+         "romaji": "hachiji"
+        },
+        {
+         "ja": "まで",
+         "romaji": "made"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "最初の日は、お客さんと話すのが怖くて、注文を何度も聞き返してしまいました。",
+       "zh": "第一天，我很害怕和客人说话，点单时问了好几次。",
+       "romaji": "saisho no hi wa, okyaku-san to hanasu no ga kowakute, chuumon o nando mo kikikaeshite shimaimashita.",
+       "chunks": [
+        {
+         "ja": "最初",
+         "romaji": "saisho"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "日",
+         "romaji": "hi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "お客さん",
+         "romaji": "okyaku-san"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "話す",
+         "romaji": "hanasu"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "怖くて",
+         "romaji": "kowakute"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "注文",
+         "romaji": "chuumon"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "何度",
+         "romaji": "nando"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "聞き返して",
+         "romaji": "kikikaeshite"
+        },
+        {
+         "ja": "しまいました",
+         "romaji": "shimaimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "店長は「分からなかったら、笑顔で聞けばいい。",
+       "zh": "“不明白的话，笑着问就好。",
+       "romaji": "tenchou wa \"wakaranakattara, egao de kikeba ii.",
+       "chunks": [
+        {
+         "ja": "店長",
+         "romaji": "tenchou"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "「",
+         "romaji": "\""
+        },
+        {
+         "ja": "分からなかったら",
+         "romaji": "wakaranakattara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "笑顔",
+         "romaji": "egao"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "聞けば",
+         "romaji": "kikeba"
+        },
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "間違えるより、適当に答えるほうが困るよ」と言ってくれました。",
+       "zh": "比起弄错，随便回答更让人困扰。”",
+       "romaji": "machigaeru yori, tekitou ni kotaeru hou ga komaru yo\" to itte kuremashita.",
+       "chunks": [
+        {
+         "ja": "間違える",
+         "romaji": "machigaeru"
+        },
+        {
+         "ja": "より",
+         "romaji": "yori"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "適当",
+         "romaji": "tekitou"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "答える",
+         "romaji": "kotaeru"
+        },
+        {
+         "ja": "ほう",
+         "romaji": "hou"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "困る",
+         "romaji": "komaru"
+        },
+        {
+         "ja": "よ",
+         "romaji": "yo"
+        },
+        {
+         "ja": "」",
+         "romaji": "\""
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "言って",
+         "romaji": "itte"
+        },
+        {
+         "ja": "くれました",
+         "romaji": "kuremashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "その言葉を聞いてから、少し気持ちが楽になりました。",
+       "zh": "听了这句话，我心里稍微轻松了一些。",
+       "romaji": "sono kotoba o kiite kara, sukoshi kimochi ga raku ni narimashita.",
+       "chunks": [
+        {
+         "ja": "その",
+         "romaji": "sono"
+        },
+        {
+         "ja": "言葉",
+         "romaji": "kotoba"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "聞いて",
+         "romaji": "kiite"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "少し",
+         "romaji": "sukoshi"
+        },
+        {
+         "ja": "気持ち",
+         "romaji": "kimochi"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "楽",
+         "romaji": "raku"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "なりました",
+         "romaji": "narimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "今では、コーヒーの名前やケーキの種類を覚えて、自分からおすすめを紹介できるようになりました。",
+       "zh": "现在，我已经记住咖啡的名字和蛋糕的种类，也能主动介绍推荐了。",
+       "romaji": "ima de wa, koohii no namae ya keeki no shurui o oboete, jibun kara osusume o shoukai dekiru you ni narimashita.",
+       "chunks": [
+        {
+         "ja": "今",
+         "romaji": "ima"
+        },
+        {
+         "ja": "では",
+         "romaji": "de wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "コーヒー",
+         "romaji": "koohii"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "名前",
+         "romaji": "namae"
+        },
+        {
+         "ja": "や",
+         "romaji": "ya"
+        },
+        {
+         "ja": "ケーキ",
+         "romaji": "keeki"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "種類",
+         "romaji": "shurui"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "覚えて",
+         "romaji": "oboete"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "自分",
+         "romaji": "jibun"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "おすすめ",
+         "romaji": "osusume"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "紹介",
+         "romaji": "shoukai"
+        },
+        {
+         "ja": "できる",
+         "romaji": "dekiru"
+        },
+        {
+         "ja": "よう",
+         "romaji": "you"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "なりました",
+         "romaji": "narimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "常連のおばあさんは、いつも温かいミルクコーヒーを頼みます。",
+       "zh": "常来的老奶奶总是点热牛奶咖啡。",
+       "romaji": "jouren no obaasan wa, itsumo atatakai miruku koohii o tanomimasu.",
+       "chunks": [
+        {
+         "ja": "常連",
+         "romaji": "jouren"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "おばあさん",
+         "romaji": "obaasan"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "いつも",
+         "romaji": "itsumo"
+        },
+        {
+         "ja": "温かい",
+         "romaji": "atatakai"
+        },
+        {
+         "ja": "ミルク",
+         "romaji": "miruku"
+        },
+        {
+         "ja": "コーヒー",
+         "romaji": "koohii"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "頼みます",
+         "romaji": "tanomimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "来月から時給が上がるそうです。",
+       "zh": "听说下个月起时薪会上涨。",
+       "romaji": "raigetsu kara jikyuu ga agaru sou desu.",
+       "chunks": [
+        {
+         "ja": "来月",
+         "romaji": "raigetsu"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "時給",
+         "romaji": "jikyuu"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "上がる",
+         "romaji": "agaru"
+        },
+        {
+         "ja": "そう",
+         "romaji": "sou"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "うれしいですが、テストの前は少し大変です。",
+       "zh": "很高兴，但考试前还是有点辛苦。",
+       "romaji": "ureshii desu ga, tesuto no mae wa sukoshi taihen desu.",
+       "chunks": [
+        {
+         "ja": "うれしい",
+         "romaji": "ureshii"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "テスト",
+         "romaji": "tesuto"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "前",
+         "romaji": "mae"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "少し",
+         "romaji": "sukoshi"
+        },
+        {
+         "ja": "大変",
+         "romaji": "taihen"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "これからは、バイトと勉強の時間をしっかり分けて、両方頑張りたいと思っています。",
+       "zh": "今后我想把打工和学习的时间好好分开，两边都努力。",
+       "romaji": "korekara wa, baito to benkyou no jikan o shikkari wakete, ryouhou ganbaritai to omotte imasu.",
+       "chunks": [
+        {
+         "ja": "これから",
+         "romaji": "korekara"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "バイト",
+         "romaji": "baito"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "勉強",
+         "romaji": "benkyou"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "時間",
+         "romaji": "jikan"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "しっかり",
+         "romaji": "shikkari"
+        },
+        {
+         "ja": "分けて",
+         "romaji": "wakete"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "両方",
+         "romaji": "ryouhou"
+        },
+        {
+         "ja": "頑張りたい",
+         "romaji": "ganbaritai"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "思って",
+         "romaji": "omotte"
+        },
+        {
+         "ja": "います",
+         "romaji": "imasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -74,6 +793,1013 @@
     "ryokousha: \"iie, mada benkyouchuu desu. nippon wa hajimete de, michi ga yoku wakarimasen.\"",
     "seinen: \"sou desu ka. tanoshinde kudasai ne.\"",
     "futari wa eki made issho ni arukimashita. ryokousha wa seinen ni orei o itte, yuubinkyoku de kitte o kaimashita. shinsetsu ni shite moratte, nippon no inshou ga motto yoku natta sou desu."
+   ],
+   "paragraphSentences": [
+    {
+     "speaker": "旅行者",
+     "sentences": [
+      {
+       "ja": "すみません、駅はどこですか。",
+       "zh": "不好意思，请问车站在哪里？",
+       "romaji": "sumimasen, eki wa doko desu ka.",
+       "chunks": [
+        {
+         "ja": "すみません",
+         "romaji": "sumimasen"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "駅",
+         "romaji": "eki"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "どこ",
+         "romaji": "doko"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "青年",
+     "sentences": [
+      {
+       "ja": "駅ですか。",
+       "zh": "车站吗？",
+       "romaji": "eki desu ka.",
+       "chunks": [
+        {
+         "ja": "駅",
+         "romaji": "eki"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "この道をまっすぐ行って、二つ目の角を右に曲がってください。",
+       "zh": "沿着这条路一直走，在第二个路口向右转。",
+       "romaji": "kono michi o massugu itte, futatsume no kaku o migi ni magatte kudasai.",
+       "chunks": [
+        {
+         "ja": "この",
+         "romaji": "kono"
+        },
+        {
+         "ja": "道",
+         "romaji": "michi"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "まっすぐ",
+         "romaji": "massugu"
+        },
+        {
+         "ja": "行って",
+         "romaji": "itte"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "二つ目",
+         "romaji": "futatsume"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "角",
+         "romaji": "kaku"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "右",
+         "romaji": "migi"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "曲がって",
+         "romaji": "magatte"
+        },
+        {
+         "ja": "ください",
+         "romaji": "kudasai"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "旅行者",
+     "sentences": [
+      {
+       "ja": "二つ目の角を右ですね。",
+       "zh": "第二个路口右转是吧。",
+       "romaji": "futatsume no kaku o migi desu ne.",
+       "chunks": [
+        {
+         "ja": "二つ目",
+         "romaji": "futatsume"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "角",
+         "romaji": "kaku"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "右",
+         "romaji": "migi"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "ね",
+         "romaji": "ne"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "歩いてどのくらいかかりますか。",
+       "zh": "走路要多久？",
+       "romaji": "aruite dono kurai kakarimasu ka.",
+       "chunks": [
+        {
+         "ja": "歩いて",
+         "romaji": "aruite"
+        },
+        {
+         "ja": "どの",
+         "romaji": "dono"
+        },
+        {
+         "ja": "くらい",
+         "romaji": "kurai"
+        },
+        {
+         "ja": "かかります",
+         "romaji": "kakarimasu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "青年",
+     "sentences": [
+      {
+       "ja": "そうですね。",
+       "zh": "这个嘛。",
+       "romaji": "sou desu ne.",
+       "chunks": [
+        {
+         "ja": "そうですね",
+         "romaji": "soudesune"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "十分ぐらいだと思います。",
+       "zh": "我觉得大概十分钟。",
+       "romaji": "juppun gurai da to omoimasu.",
+       "chunks": [
+        {
+         "ja": "十分ぐらい",
+         "romaji": "juppun gurai"
+        },
+        {
+         "ja": "だ",
+         "romaji": "da"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "思います",
+         "romaji": "omoimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "大きい本屋が見えたら、その先です。",
+       "zh": "看到大书店之后，再往前就是。",
+       "romaji": "ookii hon'ya ga mietara, sono saki desu.",
+       "chunks": [
+        {
+         "ja": "大きい",
+         "romaji": "ookii"
+        },
+        {
+         "ja": "本屋",
+         "romaji": "hon'ya"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "見えたら",
+         "romaji": "mietara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "その",
+         "romaji": "sono"
+        },
+        {
+         "ja": "先",
+         "romaji": "saki"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "旅行者",
+     "sentences": [
+      {
+       "ja": "ありがとうございます。",
+       "zh": "谢谢。",
+       "romaji": "arigatou gozaimasu.",
+       "chunks": [
+        {
+         "ja": "ありがとう",
+         "romaji": "arigatou"
+        },
+        {
+         "ja": "ございます",
+         "romaji": "gozaimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "あの、近くに郵便局もありますか。",
+       "zh": "那个，附近有邮局吗？",
+       "romaji": "ano, chikaku ni yuubinkyoku mo arimasu ka.",
+       "chunks": [
+        {
+         "ja": "あの",
+         "romaji": "ano"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "近く",
+         "romaji": "chikaku"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "郵便局",
+         "romaji": "yuubinkyoku"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "あります",
+         "romaji": "arimasu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "青年",
+     "sentences": [
+      {
+       "ja": "はい、駅の前にありますよ。",
+       "zh": "有的，在车站前面。",
+       "romaji": "hai, eki no mae ni arimasu yo.",
+       "chunks": [
+        {
+         "ja": "はい",
+         "romaji": "hai"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "駅",
+         "romaji": "eki"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "前",
+         "romaji": "mae"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "あります",
+         "romaji": "arimasu"
+        },
+        {
+         "ja": "よ",
+         "romaji": "yo"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "赤い郵便のマークが目印です。",
+       "zh": "红色的邮政标志很好认。",
+       "romaji": "akai yuubin no maaku ga mejirushi desu.",
+       "chunks": [
+        {
+         "ja": "赤い",
+         "romaji": "akai"
+        },
+        {
+         "ja": "郵便",
+         "romaji": "yuubin"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "マーク",
+         "romaji": "maaku"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "目印",
+         "romaji": "mejirushi"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "旅行者",
+     "sentences": [
+      {
+       "ja": "よかったです。",
+       "zh": "太好了。",
+       "romaji": "yokatta desu.",
+       "chunks": [
+        {
+         "ja": "よかった",
+         "romaji": "yokatta"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "切手を買いたかったんです。",
+       "zh": "我想买邮票。",
+       "romaji": "kitte o kaitakatta n desu.",
+       "chunks": [
+        {
+         "ja": "切手",
+         "romaji": "kitte"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "買いたかった",
+         "romaji": "kaitakatta"
+        },
+        {
+         "ja": "ん",
+         "romaji": "n"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "青年",
+     "sentences": [
+      {
+       "ja": "よかったら、駅まで一緒に行きましょうか。",
+       "zh": "方便的话，要不要一起走到车站？",
+       "romaji": "yokattara, eki made issho ni ikimashou ka.",
+       "chunks": [
+        {
+         "ja": "よかったら",
+         "romaji": "yokattara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "駅",
+         "romaji": "eki"
+        },
+        {
+         "ja": "まで",
+         "romaji": "made"
+        },
+        {
+         "ja": "一緒",
+         "romaji": "issho"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "行きましょう",
+         "romaji": "ikimashou"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "わたしも帰る途中ですから。",
+       "zh": "我也正在回去的路上。",
+       "romaji": "watashi mo kaeru tochuu desu kara.",
+       "chunks": [
+        {
+         "ja": "わたし",
+         "romaji": "watashi"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "帰る",
+         "romaji": "kaeru"
+        },
+        {
+         "ja": "途中",
+         "romaji": "tochuu"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "旅行者",
+     "sentences": [
+      {
+       "ja": "いいんですか。",
+       "zh": "可以吗？",
+       "romaji": "ii n desu ka.",
+       "chunks": [
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "ん",
+         "romaji": "n"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "助かります。",
+       "zh": "那太感谢了。",
+       "romaji": "tasukarimasu.",
+       "chunks": [
+        {
+         "ja": "助かります",
+         "romaji": "tasukarimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "青年",
+     "sentences": [
+      {
+       "ja": "もちろんです。",
+       "zh": "当然可以。",
+       "romaji": "mochiron desu.",
+       "chunks": [
+        {
+         "ja": "もちろん",
+         "romaji": "mochiron"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "日本語がお上手ですね。",
+       "zh": "你的日语说得真好啊。",
+       "romaji": "nihongo ga ojouzu desu ne.",
+       "chunks": [
+        {
+         "ja": "日本語",
+         "romaji": "nihongo"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "お上手",
+         "romaji": "ojouzu"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "ね",
+         "romaji": "ne"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "旅行者",
+     "sentences": [
+      {
+       "ja": "いいえ、まだ勉強中です。",
+       "zh": "哪里，还在学习中。",
+       "romaji": "iie, mada benkyouchuu desu.",
+       "chunks": [
+        {
+         "ja": "いいえ",
+         "romaji": "iie"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "まだ",
+         "romaji": "mada"
+        },
+        {
+         "ja": "勉強中",
+         "romaji": "benkyouchuu"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "日本は初めてで、道がよく分かりません。",
+       "zh": "第一次来日本，路还不太认识。",
+       "romaji": "nippon wa hajimete de, michi ga yoku wakarimasen.",
+       "chunks": [
+        {
+         "ja": "日本",
+         "romaji": "nippon"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "初めて",
+         "romaji": "hajimete"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "道",
+         "romaji": "michi"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "よく",
+         "romaji": "yoku"
+        },
+        {
+         "ja": "分かりません",
+         "romaji": "wakarimasen"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "青年",
+     "sentences": [
+      {
+       "ja": "そうですか。",
+       "zh": "这样啊。",
+       "romaji": "sou desu ka.",
+       "chunks": [
+        {
+         "ja": "そう",
+         "romaji": "sou"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "楽しんでくださいね。",
+       "zh": "祝你玩得开心。",
+       "romaji": "tanoshinde kudasai ne.",
+       "chunks": [
+        {
+         "ja": "楽しんで",
+         "romaji": "tanoshinde"
+        },
+        {
+         "ja": "ください",
+         "romaji": "kudasai"
+        },
+        {
+         "ja": "ね",
+         "romaji": "ne"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "二人は駅まで一緒に歩きました。",
+       "zh": "两人一起走到了车站。",
+       "romaji": "futari wa eki made issho ni arukimashita.",
+       "chunks": [
+        {
+         "ja": "二人",
+         "romaji": "futari"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "駅",
+         "romaji": "eki"
+        },
+        {
+         "ja": "まで",
+         "romaji": "made"
+        },
+        {
+         "ja": "一緒",
+         "romaji": "issho"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "歩きました",
+         "romaji": "arukimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "旅行者は青年にお礼を言って、郵便局で切手を買いました。",
+       "zh": "旅行者向青年道谢，然后在邮局买了邮票。",
+       "romaji": "ryokousha wa seinen ni orei o itte, yuubinkyoku de kitte o kaimashita.",
+       "chunks": [
+        {
+         "ja": "旅行者",
+         "romaji": "ryokousha"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "青年",
+         "romaji": "seinen"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "お礼",
+         "romaji": "orei"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "言って",
+         "romaji": "itte"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "郵便局",
+         "romaji": "yuubinkyoku"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "切手",
+         "romaji": "kitte"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "買いました",
+         "romaji": "kaimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "親切にしてもらって、日本の印象がもっとよくなったそうです。",
+       "zh": "据说受到这样亲切的对待，他对日本的印象更好了。",
+       "romaji": "shinsetsu ni shite moratte, nippon no inshou ga motto yoku natta sou desu.",
+       "chunks": [
+        {
+         "ja": "親切",
+         "romaji": "shinsetsu"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "もらって",
+         "romaji": "moratte"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "日本",
+         "romaji": "nippon"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "印象",
+         "romaji": "inshou"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "もっと",
+         "romaji": "motto"
+        },
+        {
+         "ja": "よく",
+         "romaji": "yoku"
+        },
+        {
+         "ja": "なった",
+         "romaji": "natta"
+        },
+        {
+         "ja": "そう",
+         "romaji": "sou"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -98,6 +1824,836 @@
     "ryouri ni mo naremashita. saisho wa nippon no yasai no namae ga wakarazu, mainichi onaji mono o katte imashita ga, ima wa sakana ya toufu o tsukatta ryouri mo tsukuremasu. haha no kuni no ryouri ga koishiku natta toki wa, tomodachi to issho ni tsukutte tabemasu.",
     "gakkou de wa, iroiro na kuni no tomodachi ga dekimashita. kurasu de wa nihongo dake de hanasu yakusoku na no de, saisho wa taihen deshita. demo, machigai o ki ni sezu hanasu uchi ni, kiku chikara mo hanasu chikara mo nobita to omoimasu.",
     "mada kanji o yomu no ni jikan ga kakarimasu shi, keigo mo muzukashii desu. raigetsu kara wa, mainichishinbun no mijikai kiji o hitotsu yomu koto ni shimashita. hantoshigo ni wa, motto shizen ni hanaseru you ni naritai desu."
+   ],
+   "paragraphSentences": [
+    {
+     "sentences": [
+      {
+       "ja": "日本に来てから、もう半年になりました。",
+       "zh": "来日本已经半年了。",
+       "romaji": "nippon ni kite kara, mou hantoshi ni narimashita.",
+       "chunks": [
+        {
+         "ja": "日本",
+         "romaji": "nippon"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "来て",
+         "romaji": "kite"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "もう",
+         "romaji": "mou"
+        },
+        {
+         "ja": "半年",
+         "romaji": "hantoshi"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "なりました",
+         "romaji": "narimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "初めのころは、スーパーで店員さんの質問が聞き取れなくて、何度も困りました。",
+       "zh": "刚开始的时候，在超市听不懂店员的提问，好几次都很困扰。",
+       "romaji": "hajime no koro wa, suupaa de ten'in-san no shitsumon ga kikitorenakute, nando mo komarimashita.",
+       "chunks": [
+        {
+         "ja": "初め",
+         "romaji": "hajime"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "ころ",
+         "romaji": "koro"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "スーパー",
+         "romaji": "suupaa"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "店員さん",
+         "romaji": "ten'in-san"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "質問",
+         "romaji": "shitsumon"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "聞き取れなくて",
+         "romaji": "kikitorenakute"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "何度",
+         "romaji": "nando"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "困りました",
+         "romaji": "komarimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "今はゆっくり話してもらえば、だいたい分かるようになりました。",
+       "zh": "现在只要对方慢慢说，大体上都能听懂了。",
+       "romaji": "ima wa yukkuri hanashite moraeba, daitai wakaru you ni narimashita.",
+       "chunks": [
+        {
+         "ja": "今",
+         "romaji": "ima"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "ゆっくり",
+         "romaji": "yukkuri"
+        },
+        {
+         "ja": "話して",
+         "romaji": "hanashite"
+        },
+        {
+         "ja": "もらえば",
+         "romaji": "moraeba"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "だいたい",
+         "romaji": "daitai"
+        },
+        {
+         "ja": "分かる",
+         "romaji": "wakaru"
+        },
+        {
+         "ja": "よう",
+         "romaji": "you"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "なりました",
+         "romaji": "narimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "料理にも慣れました。",
+       "zh": "也习惯做饭了。",
+       "romaji": "ryouri ni mo naremashita.",
+       "chunks": [
+        {
+         "ja": "料理",
+         "romaji": "ryouri"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "慣れました",
+         "romaji": "naremashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "最初は日本の野菜の名前が分からず、毎日同じ物を買っていましたが、今は魚や豆腐を使った料理も作れます。",
+       "zh": "起初不认识日本蔬菜的名字，每天都买同样的东西，现在也能用鱼和豆腐做菜了。",
+       "romaji": "saisho wa nippon no yasai no namae ga wakarazu, mainichi onaji mono o katte imashita ga, ima wa sakana ya toufu o tsukatta ryouri mo tsukuremasu.",
+       "chunks": [
+        {
+         "ja": "最初",
+         "romaji": "saisho"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "日本",
+         "romaji": "nippon"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "野菜",
+         "romaji": "yasai"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "名前",
+         "romaji": "namae"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "分からず",
+         "romaji": "wakarazu"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "毎日",
+         "romaji": "mainichi"
+        },
+        {
+         "ja": "同じ",
+         "romaji": "onaji"
+        },
+        {
+         "ja": "物",
+         "romaji": "mono"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "買って",
+         "romaji": "katte"
+        },
+        {
+         "ja": "いました",
+         "romaji": "imashita"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "今",
+         "romaji": "ima"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "魚",
+         "romaji": "sakana"
+        },
+        {
+         "ja": "や",
+         "romaji": "ya"
+        },
+        {
+         "ja": "豆腐",
+         "romaji": "toufu"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "使った",
+         "romaji": "tsukatta"
+        },
+        {
+         "ja": "料理",
+         "romaji": "ryouri"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "作れます",
+         "romaji": "tsukuremasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "母の国の料理が恋しくなった時は、友だちと一緒に作って食べます。",
+       "zh": "想念家乡菜的时候，就和朋友一起做着吃。",
+       "romaji": "haha no kuni no ryouri ga koishiku natta toki wa, tomodachi to issho ni tsukutte tabemasu.",
+       "chunks": [
+        {
+         "ja": "母",
+         "romaji": "haha"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "国",
+         "romaji": "kuni"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "料理",
+         "romaji": "ryouri"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "恋しく",
+         "romaji": "koishiku"
+        },
+        {
+         "ja": "なった",
+         "romaji": "natta"
+        },
+        {
+         "ja": "時",
+         "romaji": "toki"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "友だち",
+         "romaji": "tomodachi"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "一緒",
+         "romaji": "issho"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "作って",
+         "romaji": "tsukutte"
+        },
+        {
+         "ja": "食べます",
+         "romaji": "tabemasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "学校では、いろいろな国の友だちができました。",
+       "zh": "在学校里，我交到了来自各个国家的朋友。",
+       "romaji": "gakkou de wa, iroiro na kuni no tomodachi ga dekimashita.",
+       "chunks": [
+        {
+         "ja": "学校",
+         "romaji": "gakkou"
+        },
+        {
+         "ja": "では",
+         "romaji": "de wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "いろいろ",
+         "romaji": "iroiro"
+        },
+        {
+         "ja": "な",
+         "romaji": "na"
+        },
+        {
+         "ja": "国",
+         "romaji": "kuni"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "友だち",
+         "romaji": "tomodachi"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "できました",
+         "romaji": "dekimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "クラスでは日本語だけで話す約束なので、最初は大変でした。",
+       "zh": "班里约定只用日语交流，所以起初很辛苦。",
+       "romaji": "kurasu de wa nihongo dake de hanasu yakusoku na no de, saisho wa taihen deshita.",
+       "chunks": [
+        {
+         "ja": "クラス",
+         "romaji": "kurasu"
+        },
+        {
+         "ja": "では",
+         "romaji": "de wa"
+        },
+        {
+         "ja": "日本語",
+         "romaji": "nihongo"
+        },
+        {
+         "ja": "だけ",
+         "romaji": "dake"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "話す",
+         "romaji": "hanasu"
+        },
+        {
+         "ja": "約束",
+         "romaji": "yakusoku"
+        },
+        {
+         "ja": "な",
+         "romaji": "na"
+        },
+        {
+         "ja": "ので",
+         "romaji": "no de"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "最初",
+         "romaji": "saisho"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "大変",
+         "romaji": "taihen"
+        },
+        {
+         "ja": "でした",
+         "romaji": "deshita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "でも、間違いを気にせず話すうちに、聞く力も話す力も伸びたと思います。",
+       "zh": "不过，在不在意错误地说话的过程中，我觉得听力和口语都提高了。",
+       "romaji": "demo, machigai o ki ni sezu hanasu uchi ni, kiku chikara mo hanasu chikara mo nobita to omoimasu.",
+       "chunks": [
+        {
+         "ja": "でも",
+         "romaji": "demo"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "間違い",
+         "romaji": "machigai"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "気",
+         "romaji": "ki"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "せず",
+         "romaji": "sezu"
+        },
+        {
+         "ja": "話す",
+         "romaji": "hanasu"
+        },
+        {
+         "ja": "うち",
+         "romaji": "uchi"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "聞く",
+         "romaji": "kiku"
+        },
+        {
+         "ja": "力",
+         "romaji": "chikara"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "話す",
+         "romaji": "hanasu"
+        },
+        {
+         "ja": "力",
+         "romaji": "chikara"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "伸びた",
+         "romaji": "nobita"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "思います",
+         "romaji": "omoimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "まだ漢字を読むのに時間がかかりますし、敬語も難しいです。",
+       "zh": "读汉字仍然要花时间，敬语也很难。",
+       "romaji": "mada kanji o yomu no ni jikan ga kakarimasu shi, keigo mo muzukashii desu.",
+       "chunks": [
+        {
+         "ja": "まだ",
+         "romaji": "mada"
+        },
+        {
+         "ja": "漢字",
+         "romaji": "kanji"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "読む",
+         "romaji": "yomu"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "時間",
+         "romaji": "jikan"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "かかります",
+         "romaji": "kakarimasu"
+        },
+        {
+         "ja": "し",
+         "romaji": "shi"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "敬語",
+         "romaji": "keigo"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "難しい",
+         "romaji": "muzukashii"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "来月からは、毎日新聞の短い記事を一つ読むことにしました。",
+       "zh": "从下个月起，我决定每天读一篇报纸上的短文章。",
+       "romaji": "raigetsu kara wa, mainichishinbun no mijikai kiji o hitotsu yomu koto ni shimashita.",
+       "chunks": [
+        {
+         "ja": "来月",
+         "romaji": "raigetsu"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "毎日新聞",
+         "romaji": "mainichishinbun"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "短い",
+         "romaji": "mijikai"
+        },
+        {
+         "ja": "記事",
+         "romaji": "kiji"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "一つ",
+         "romaji": "hitotsu"
+        },
+        {
+         "ja": "読む",
+         "romaji": "yomu"
+        },
+        {
+         "ja": "こと",
+         "romaji": "koto"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "しました",
+         "romaji": "shimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "半年後には、もっと自然に話せるようになりたいです。",
+       "zh": "半年后，我希望能说得更自然。",
+       "romaji": "hantoshigo ni wa, motto shizen ni hanaseru you ni naritai desu.",
+       "chunks": [
+        {
+         "ja": "半年後",
+         "romaji": "hantoshigo"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "もっと",
+         "romaji": "motto"
+        },
+        {
+         "ja": "自然",
+         "romaji": "shizen"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "話せる",
+         "romaji": "hanaseru"
+        },
+        {
+         "ja": "よう",
+         "romaji": "you"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "なりたい",
+         "romaji": "naritai"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -152,6 +2708,1020 @@
     "gakusei: \"hai. ii nioi ga shite kimashita ne.\"",
     "sensei: \"mousugu dekimasu yo. aji o mite, tarinakattara shio o sukoshi irete kudasai.\"",
     "minna de tsukutta karee wa totemo oishikatta desu. gakuseitachi wa \"ie demo tsukutte mitai\" to itte imashita."
+   ],
+   "paragraphSentences": [
+    {
+     "speaker": "先生",
+     "sentences": [
+      {
+       "ja": "今日はみんなでカレーを作ります。",
+       "zh": "今天大家一起做咖喱。",
+       "romaji": "kyou wa minna de karee o tsukurimasu.",
+       "chunks": [
+        {
+         "ja": "今日",
+         "romaji": "kyou"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "みんな",
+         "romaji": "minna"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "カレー",
+         "romaji": "karee"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "作ります",
+         "romaji": "tsukurimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "材料は鶏肉と玉ねぎと人参とじゃがいもです。",
+       "zh": "材料是鸡肉、洋葱、胡萝卜和土豆。",
+       "romaji": "zairyou wa keiniku to tamanegi to ninjin to jagaimo desu.",
+       "chunks": [
+        {
+         "ja": "材料",
+         "romaji": "zairyou"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "鶏肉",
+         "romaji": "keiniku"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "玉ねぎ",
+         "romaji": "tamanegi"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "人参",
+         "romaji": "ninjin"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "じゃがいも",
+         "romaji": "jagaimo"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "学生",
+     "sentences": [
+      {
+       "ja": "先生、玉ねぎはどうやって切りますか。",
+       "zh": "老师，洋葱怎么切？",
+       "romaji": "sensei, tamanegi wa dou yatte kirimasu ka.",
+       "chunks": [
+        {
+         "ja": "先生",
+         "romaji": "sensei"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "玉ねぎ",
+         "romaji": "tamanegi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "どう",
+         "romaji": "dou"
+        },
+        {
+         "ja": "やって",
+         "romaji": "yatte"
+        },
+        {
+         "ja": "切ります",
+         "romaji": "kirimasu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "先生",
+     "sentences": [
+      {
+       "ja": "薄く切ってください。",
+       "zh": "请切薄一点。",
+       "romaji": "usuku kitte kudasai.",
+       "chunks": [
+        {
+         "ja": "薄く",
+         "romaji": "usuku"
+        },
+        {
+         "ja": "切って",
+         "romaji": "kitte"
+        },
+        {
+         "ja": "ください",
+         "romaji": "kudasai"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "時間をかけて炒めると、甘くなりますよ。",
+       "zh": "花时间慢慢炒，会变甜的。",
+       "romaji": "jikan o kakete itameru to, amaku narimasu yo.",
+       "chunks": [
+        {
+         "ja": "時間",
+         "romaji": "jikan"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "かけて",
+         "romaji": "kakete"
+        },
+        {
+         "ja": "炒める",
+         "romaji": "itameru"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "甘く",
+         "romaji": "amaku"
+        },
+        {
+         "ja": "なります",
+         "romaji": "narimasu"
+        },
+        {
+         "ja": "よ",
+         "romaji": "yo"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "学生",
+     "sentences": [
+      {
+       "ja": "どのくらい炒めればいいですか。",
+       "zh": "要炒多久比较好？",
+       "romaji": "dono kurai itamereba ii desu ka.",
+       "chunks": [
+        {
+         "ja": "どの",
+         "romaji": "dono"
+        },
+        {
+         "ja": "くらい",
+         "romaji": "kurai"
+        },
+        {
+         "ja": "炒めれば",
+         "romaji": "itamereba"
+        },
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "先生",
+     "sentences": [
+      {
+       "ja": "色が茶色になるまで、十分ぐらいです。",
+       "zh": "炒到颜色变成褐色，大约十分钟。",
+       "romaji": "iro ga chairo ni naru made, juppun gurai desu.",
+       "chunks": [
+        {
+         "ja": "色",
+         "romaji": "iro"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "茶色",
+         "romaji": "chairo"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "なる",
+         "romaji": "naru"
+        },
+        {
+         "ja": "まで",
+         "romaji": "made"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "十分ぐらい",
+         "romaji": "juppun gurai"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "焦がさないように、火は弱めにしてください。",
+       "zh": "为了不炒焦，请把火调小。",
+       "romaji": "kogasanai you ni, hi wa yowame ni shite kudasai.",
+       "chunks": [
+        {
+         "ja": "焦がさない",
+         "romaji": "kogasanai"
+        },
+        {
+         "ja": "よう",
+         "romaji": "you"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "火",
+         "romaji": "hi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "弱め",
+         "romaji": "yowame"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "ください",
+         "romaji": "kudasai"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "学生",
+     "sentences": [
+      {
+       "ja": "肉は先に焼いたほうがいいですか。",
+       "zh": "肉要先煎一下比较好吗？",
+       "romaji": "niku wa saki ni yaita hou ga ii desu ka.",
+       "chunks": [
+        {
+         "ja": "肉",
+         "romaji": "niku"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "先",
+         "romaji": "saki"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "焼いた",
+         "romaji": "yaita"
+        },
+        {
+         "ja": "ほう",
+         "romaji": "hou"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "先生",
+     "sentences": [
+      {
+       "ja": "はい。",
+       "zh": "是的。",
+       "romaji": "hai.",
+       "chunks": [
+        {
+         "ja": "はい",
+         "romaji": "hai"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "肉をいためてから、野菜を入れてください。",
+       "zh": "先把肉炒一下，再放蔬菜。",
+       "romaji": "niku o itamete kara, yasai o irete kudasai.",
+       "chunks": [
+        {
+         "ja": "肉",
+         "romaji": "niku"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "いためて",
+         "romaji": "itamete"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "野菜",
+         "romaji": "yasai"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "入れて",
+         "romaji": "irete"
+        },
+        {
+         "ja": "ください",
+         "romaji": "kudasai"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "そのあとで水を入れます。",
+       "zh": "之后加水。",
+       "romaji": "sono ato de mizu o iremasu.",
+       "chunks": [
+        {
+         "ja": "その",
+         "romaji": "sono"
+        },
+        {
+         "ja": "あと",
+         "romaji": "ato"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "水",
+         "romaji": "mizu"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "入れます",
+         "romaji": "iremasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "学生",
+     "sentences": [
+      {
+       "ja": "カレーのルーはいつ入れますか。",
+       "zh": "咖喱块什么时候放？",
+       "romaji": "karee no ruu wa itsu iremasu ka.",
+       "chunks": [
+        {
+         "ja": "カレー",
+         "romaji": "karee"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "ルー",
+         "romaji": "ruu"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "いつ",
+         "romaji": "itsu"
+        },
+        {
+         "ja": "入れます",
+         "romaji": "iremasu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "先生",
+     "sentences": [
+      {
+       "ja": "野菜がやわらかくなってからです。",
+       "zh": "等蔬菜变软之后。",
+       "romaji": "yasai ga yawarakaku natte kara desu.",
+       "chunks": [
+        {
+         "ja": "野菜",
+         "romaji": "yasai"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "やわらかく",
+         "romaji": "yawarakaku"
+        },
+        {
+         "ja": "なって",
+         "romaji": "natte"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "火を止めてから入れてください。",
+       "zh": "请关火后再放。",
+       "romaji": "hi o tomete kara irete kudasai.",
+       "chunks": [
+        {
+         "ja": "火",
+         "romaji": "hi"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "止めて",
+         "romaji": "tomete"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "入れて",
+         "romaji": "irete"
+        },
+        {
+         "ja": "ください",
+         "romaji": "kudasai"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "学生",
+     "sentences": [
+      {
+       "ja": "分かりました。",
+       "zh": "明白了。",
+       "romaji": "wakarimashita.",
+       "chunks": [
+        {
+         "ja": "分かりました",
+         "romaji": "wakarimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "じゃがいもは大きいほうがおいしいですか。",
+       "zh": "土豆大一点更好吃吗？",
+       "romaji": "jagaimo wa ookii hou ga oishii desu ka.",
+       "chunks": [
+        {
+         "ja": "じゃがいも",
+         "romaji": "jagaimo"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "大きい",
+         "romaji": "ookii"
+        },
+        {
+         "ja": "ほう",
+         "romaji": "hou"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "おいしい",
+         "romaji": "oishii"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "先生",
+     "sentences": [
+      {
+       "ja": "大きすぎると、中まで火が通りません。",
+       "zh": "太大不容易熟透。",
+       "romaji": "ooki sugiru to, naka made hi ga toorimasen.",
+       "chunks": [
+        {
+         "ja": "大き",
+         "romaji": "ooki"
+        },
+        {
+         "ja": "すぎる",
+         "romaji": "sugiru"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "中",
+         "romaji": "naka"
+        },
+        {
+         "ja": "まで",
+         "romaji": "made"
+        },
+        {
+         "ja": "火",
+         "romaji": "hi"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "通りません",
+         "romaji": "toorimasen"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "一口大に切りましょう。",
+       "zh": "切成一口大小吧。",
+       "romaji": "hitokuchidai ni kirimashou.",
+       "chunks": [
+        {
+         "ja": "一口大",
+         "romaji": "hitokuchidai"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "切りましょう",
+         "romaji": "kirimashou"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "学生",
+     "sentences": [
+      {
+       "ja": "はい。",
+       "zh": "好的。",
+       "romaji": "hai.",
+       "chunks": [
+        {
+         "ja": "はい",
+         "romaji": "hai"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "いいにおいがしてきましたね。",
+       "zh": "香味开始飘出来了呢。",
+       "romaji": "ii nioi ga shite kimashita ne.",
+       "chunks": [
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "におい",
+         "romaji": "nioi"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "きました",
+         "romaji": "kimashita"
+        },
+        {
+         "ja": "ね",
+         "romaji": "ne"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "先生",
+     "sentences": [
+      {
+       "ja": "もうすぐできますよ。",
+       "zh": "马上就好了。",
+       "romaji": "mousugu dekimasu yo.",
+       "chunks": [
+        {
+         "ja": "もうすぐ",
+         "romaji": "mousugu"
+        },
+        {
+         "ja": "できます",
+         "romaji": "dekimasu"
+        },
+        {
+         "ja": "よ",
+         "romaji": "yo"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "味を見て、足りなかったら塩を少し入れてください。",
+       "zh": "尝尝味道，不够的话再加一点盐。",
+       "romaji": "aji o mite, tarinakattara shio o sukoshi irete kudasai.",
+       "chunks": [
+        {
+         "ja": "味",
+         "romaji": "aji"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "見て",
+         "romaji": "mite"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "足りなかったら",
+         "romaji": "tarinakattara"
+        },
+        {
+         "ja": "塩",
+         "romaji": "shio"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "少し",
+         "romaji": "sukoshi"
+        },
+        {
+         "ja": "入れて",
+         "romaji": "irete"
+        },
+        {
+         "ja": "ください",
+         "romaji": "kudasai"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "みんなで作ったカレーはとてもおいしかったです。",
+       "zh": "大家一起做的咖喱非常好吃。",
+       "romaji": "minna de tsukutta karee wa totemo oishikatta desu.",
+       "chunks": [
+        {
+         "ja": "みんな",
+         "romaji": "minna"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "作った",
+         "romaji": "tsukutta"
+        },
+        {
+         "ja": "カレー",
+         "romaji": "karee"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "とても",
+         "romaji": "totemo"
+        },
+        {
+         "ja": "おいしかった",
+         "romaji": "oishikatta"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "学生たちは「家でも作ってみたい」と言っていました。",
+       "zh": "学生们说“在家也想试着做做看”。",
+       "romaji": "gakuseitachi wa \"ie demo tsukutte mitai\" to itte imashita.",
+       "chunks": [
+        {
+         "ja": "学生たち",
+         "romaji": "gakuseitachi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "「",
+         "romaji": "\""
+        },
+        {
+         "ja": "家",
+         "romaji": "ie"
+        },
+        {
+         "ja": "でも",
+         "romaji": "demo"
+        },
+        {
+         "ja": "作って",
+         "romaji": "tsukutte"
+        },
+        {
+         "ja": "みたい",
+         "romaji": "mitai"
+        },
+        {
+         "ja": "」",
+         "romaji": "\""
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "言って",
+         "romaji": "itte"
+        },
+        {
+         "ja": "いました",
+         "romaji": "imashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -176,6 +3746,806 @@
     "aru hi, kenkou shindan no kekka o mite, sukoshi undou shiyou to kimemashita. saisho wa, maiasa juu gofun dake aruku koto ni shimashita. tokubetsu na dougu wa irimasen shi, tenki ga warui hi wa ie no naka de sutoretchi o shimashita.",
     "ikkagetsu tsuzukeru to, yoru wa yoku nemureru you ni nari, asa mo sukkiri okirareru you ni narimashita. sore kara, erebeetaa o tsukawazu ni kaidan o nobottari, hiruyasumi ni sukoshi tooku no mise made aruitari shite imasu.",
     "undou wa ichido ni takusan suru yori, mainichi sukoshi zutsu tsuzukeru hou ga ii to omoimasu. ima demo isogashii hi wa mijikai jikan shika dekimasen ga, \"tsuzukeru koto\" o ichiban taisetsu ni shite imasu."
+   ],
+   "paragraphSentences": [
+    {
+     "sentences": [
+      {
+       "ja": "半年前、わたしはほとんど運動をしていませんでした。",
+       "zh": "半年前，我几乎不运动。",
+       "romaji": "hantoshi mae, watashi wa hotondo undou o shite imasen deshita.",
+       "chunks": [
+        {
+         "ja": "半年",
+         "romaji": "hantoshi"
+        },
+        {
+         "ja": "前",
+         "romaji": "mae"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "わたし",
+         "romaji": "watashi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "ほとんど",
+         "romaji": "hotondo"
+        },
+        {
+         "ja": "運動",
+         "romaji": "undou"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "いません",
+         "romaji": "imasen"
+        },
+        {
+         "ja": "でした",
+         "romaji": "deshita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "仕事から帰ると、すぐにソファに座って、夜遅くまでスマホを見ていました。",
+       "zh": "下班回家就马上坐在沙发上，看手机到深夜。",
+       "romaji": "shigoto kara kaeru to, sugu ni sofa ni suwatte, yoru osoku made sumaho o mite imashita.",
+       "chunks": [
+        {
+         "ja": "仕事",
+         "romaji": "shigoto"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "帰る",
+         "romaji": "kaeru"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "すぐ",
+         "romaji": "sugu"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "ソファ",
+         "romaji": "sofa"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "座って",
+         "romaji": "suwatte"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "夜",
+         "romaji": "yoru"
+        },
+        {
+         "ja": "遅く",
+         "romaji": "osoku"
+        },
+        {
+         "ja": "まで",
+         "romaji": "made"
+        },
+        {
+         "ja": "スマホ",
+         "romaji": "sumaho"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "見て",
+         "romaji": "mite"
+        },
+        {
+         "ja": "いました",
+         "romaji": "imashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "朝は起きるのがつらく、昼ごはんのあとも眠くなることが多いでした。",
+       "zh": "早上起床很痛苦，午饭后也经常犯困。",
+       "romaji": "asa wa okiru no ga tsuraku, hiru gohan no ato mo nemuku naru koto ga ooi deshita.",
+       "chunks": [
+        {
+         "ja": "朝",
+         "romaji": "asa"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "起きる",
+         "romaji": "okiru"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "つらく",
+         "romaji": "tsuraku"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "昼",
+         "romaji": "hiru"
+        },
+        {
+         "ja": "ごはん",
+         "romaji": "gohan"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "あと",
+         "romaji": "ato"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "眠く",
+         "romaji": "nemuku"
+        },
+        {
+         "ja": "なる",
+         "romaji": "naru"
+        },
+        {
+         "ja": "こと",
+         "romaji": "koto"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "多い",
+         "romaji": "ooi"
+        },
+        {
+         "ja": "でした",
+         "romaji": "deshita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "ある日、健康診断の結果を見て、少し運動しようと決めました。",
+       "zh": "有一天，看了体检结果后，我决定稍微运动一下。",
+       "romaji": "aru hi, kenkou shindan no kekka o mite, sukoshi undou shiyou to kimemashita.",
+       "chunks": [
+        {
+         "ja": "ある",
+         "romaji": "aru"
+        },
+        {
+         "ja": "日",
+         "romaji": "hi"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "健康",
+         "romaji": "kenkou"
+        },
+        {
+         "ja": "診断",
+         "romaji": "shindan"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "結果",
+         "romaji": "kekka"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "見て",
+         "romaji": "mite"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "少し",
+         "romaji": "sukoshi"
+        },
+        {
+         "ja": "運動",
+         "romaji": "undou"
+        },
+        {
+         "ja": "しよう",
+         "romaji": "shiyou"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "決めました",
+         "romaji": "kimemashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "最初は、毎朝十五分だけ歩くことにしました。",
+       "zh": "起初决定每天早上只走十五分钟。",
+       "romaji": "saisho wa, maiasa juu gofun dake aruku koto ni shimashita.",
+       "chunks": [
+        {
+         "ja": "最初",
+         "romaji": "saisho"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "毎朝",
+         "romaji": "maiasa"
+        },
+        {
+         "ja": "十",
+         "romaji": "juu"
+        },
+        {
+         "ja": "五分",
+         "romaji": "gofun"
+        },
+        {
+         "ja": "だけ",
+         "romaji": "dake"
+        },
+        {
+         "ja": "歩く",
+         "romaji": "aruku"
+        },
+        {
+         "ja": "こと",
+         "romaji": "koto"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "しました",
+         "romaji": "shimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "特別な道具は要りませんし、天気が悪い日は家の中でストレッチをしました。",
+       "zh": "不需要特别的工具，天气不好的日子就在家里做拉伸。",
+       "romaji": "tokubetsu na dougu wa irimasen shi, tenki ga warui hi wa ie no naka de sutoretchi o shimashita.",
+       "chunks": [
+        {
+         "ja": "特別",
+         "romaji": "tokubetsu"
+        },
+        {
+         "ja": "な",
+         "romaji": "na"
+        },
+        {
+         "ja": "道具",
+         "romaji": "dougu"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "要りません",
+         "romaji": "irimasen"
+        },
+        {
+         "ja": "し",
+         "romaji": "shi"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "天気",
+         "romaji": "tenki"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "悪い",
+         "romaji": "warui"
+        },
+        {
+         "ja": "日",
+         "romaji": "hi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "家",
+         "romaji": "ie"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "中",
+         "romaji": "naka"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "ストレッチ",
+         "romaji": "sutoretchi"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "しました",
+         "romaji": "shimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "一か月続けると、夜はよく眠れるようになり、朝もすっきり起きられるようになりました。",
+       "zh": "坚持一个月后，晚上能睡好觉了，早上也能清爽地起床。",
+       "romaji": "ikkagetsu tsuzukeru to, yoru wa yoku nemureru you ni nari, asa mo sukkiri okirareru you ni narimashita.",
+       "chunks": [
+        {
+         "ja": "一か月",
+         "romaji": "ikkagetsu"
+        },
+        {
+         "ja": "続ける",
+         "romaji": "tsuzukeru"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "夜",
+         "romaji": "yoru"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "よく",
+         "romaji": "yoku"
+        },
+        {
+         "ja": "眠れる",
+         "romaji": "nemureru"
+        },
+        {
+         "ja": "よう",
+         "romaji": "you"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "なり",
+         "romaji": "nari"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "朝",
+         "romaji": "asa"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "すっきり",
+         "romaji": "sukkiri"
+        },
+        {
+         "ja": "起きられる",
+         "romaji": "okirareru"
+        },
+        {
+         "ja": "よう",
+         "romaji": "you"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "なりました",
+         "romaji": "narimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "それから、エレベーターを使わずに階段を登ったり、昼休みに少し遠くの店まで歩いたりしています。",
+       "zh": "从那以后，我会不坐电梯而爬楼梯，午休时也会多走一段路去稍远的店。",
+       "romaji": "sore kara, erebeetaa o tsukawazu ni kaidan o nobottari, hiruyasumi ni sukoshi tooku no mise made aruitari shite imasu.",
+       "chunks": [
+        {
+         "ja": "それから",
+         "romaji": "sore kara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "エレベーター",
+         "romaji": "erebeetaa"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "使わず",
+         "romaji": "tsukawazu"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "階段",
+         "romaji": "kaidan"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "登ったり",
+         "romaji": "nobottari"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "昼休み",
+         "romaji": "hiruyasumi"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "少し",
+         "romaji": "sukoshi"
+        },
+        {
+         "ja": "遠く",
+         "romaji": "tooku"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "店",
+         "romaji": "mise"
+        },
+        {
+         "ja": "まで",
+         "romaji": "made"
+        },
+        {
+         "ja": "歩いたり",
+         "romaji": "aruitari"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "います",
+         "romaji": "imasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "運動は一度にたくさんするより、毎日少しずつ続けるほうがいいと思います。",
+       "zh": "运动比起一次做很多，我觉得每天一点点坚持下去更好。",
+       "romaji": "undou wa ichido ni takusan suru yori, mainichi sukoshi zutsu tsuzukeru hou ga ii to omoimasu.",
+       "chunks": [
+        {
+         "ja": "運動",
+         "romaji": "undou"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "一度",
+         "romaji": "ichido"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "たくさん",
+         "romaji": "takusan"
+        },
+        {
+         "ja": "する",
+         "romaji": "suru"
+        },
+        {
+         "ja": "より",
+         "romaji": "yori"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "毎日",
+         "romaji": "mainichi"
+        },
+        {
+         "ja": "少し",
+         "romaji": "sukoshi"
+        },
+        {
+         "ja": "ずつ",
+         "romaji": "zutsu"
+        },
+        {
+         "ja": "続ける",
+         "romaji": "tsuzukeru"
+        },
+        {
+         "ja": "ほう",
+         "romaji": "hou"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "思います",
+         "romaji": "omoimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "今でも忙しい日は短い時間しかできませんが、「続けること」を一番大切にしています。",
+       "zh": "现在忙的时候也只能做很短时间，但我最重视的是“坚持下去”。",
+       "romaji": "ima demo isogashii hi wa mijikai jikan shika dekimasen ga, \"tsuzukeru koto\" o ichiban taisetsu ni shite imasu.",
+       "chunks": [
+        {
+         "ja": "今",
+         "romaji": "ima"
+        },
+        {
+         "ja": "でも",
+         "romaji": "demo"
+        },
+        {
+         "ja": "忙しい",
+         "romaji": "isogashii"
+        },
+        {
+         "ja": "日",
+         "romaji": "hi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "短い",
+         "romaji": "mijikai"
+        },
+        {
+         "ja": "時間",
+         "romaji": "jikan"
+        },
+        {
+         "ja": "しか",
+         "romaji": "shika"
+        },
+        {
+         "ja": "できません",
+         "romaji": "dekimasen"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "、「",
+         "romaji": ",\""
+        },
+        {
+         "ja": "続ける",
+         "romaji": "tsuzukeru"
+        },
+        {
+         "ja": "こと",
+         "romaji": "koto"
+        },
+        {
+         "ja": "」",
+         "romaji": "\""
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "一番",
+         "romaji": "ichiban"
+        },
+        {
+         "ja": "大切",
+         "romaji": "taisetsu"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "います",
+         "romaji": "imasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -227,6 +4597,1224 @@
     "naoki: \"tenki yohou o mite kara, kasa mo motte ikimashou. de wa, kyou no yoru ni hoteru o yoyaku shimasu ne.\"",
     "yumi: \"onegai shimasu. ryokou no mae ni, gaidobukku o issho ni yomimashou.\"",
     "futari wa shuumatsu ni hon'ya de gaidobukku o kaimashita. ikitai tokoro ga takusan atte, dore o erabu ka mayoimashita ga, hanashiatte keikaku o tateru jikan mo tanoshiku narimashita."
+   ],
+   "paragraphSentences": [
+    {
+     "speaker": "直樹",
+     "sentences": [
+      {
+       "ja": "由美さん、来月の連休に京都へ行きませんか。",
+       "zh": "由美，下个月的连休要不要去京都？",
+       "romaji": "yumi-san, raigetsu no renkyuu ni kyouto e ikimasen ka.",
+       "chunks": [
+        {
+         "ja": "由美さん",
+         "romaji": "yumi-san"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "来月",
+         "romaji": "raigetsu"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "連休",
+         "romaji": "renkyuu"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "京都",
+         "romaji": "kyouto"
+        },
+        {
+         "ja": "へ",
+         "romaji": "e"
+        },
+        {
+         "ja": "行きません",
+         "romaji": "ikimasen"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "由美",
+     "sentences": [
+      {
+       "ja": "いいですね。",
+       "zh": "好啊。",
+       "romaji": "ii desu ne.",
+       "chunks": [
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "ね",
+         "romaji": "ne"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "でも、新幹線は込むでしょう。",
+       "zh": "不过新干线会很挤吧。",
+       "romaji": "demo, shinkansen wa komudeshou.",
+       "chunks": [
+        {
+         "ja": "でも",
+         "romaji": "demo"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "新幹線",
+         "romaji": "shinkansen"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "込むでしょう",
+         "romaji": "komudeshou"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "直樹",
+     "sentences": [
+      {
+       "ja": "そうですね。",
+       "zh": "是啊。",
+       "romaji": "sou desu ne.",
+       "chunks": [
+        {
+         "ja": "そうですね",
+         "romaji": "soudesune"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "早めに切符を買ったほうがいいですよ。",
+       "zh": "最好早点买票。",
+       "romaji": "hayame ni kippu o katta hou ga ii desu yo.",
+       "chunks": [
+        {
+         "ja": "早め",
+         "romaji": "hayame"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "切符",
+         "romaji": "kippu"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "買った",
+         "romaji": "katta"
+        },
+        {
+         "ja": "ほう",
+         "romaji": "hou"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "よ",
+         "romaji": "yo"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "朝七時の電車なら、九時ごろに着きます。",
+       "zh": "如果坐早上七点的电车，九点左右就能到。",
+       "romaji": "asa nanaji no densha nara, kyuujigoro ni tsukimasu.",
+       "chunks": [
+        {
+         "ja": "朝",
+         "romaji": "asa"
+        },
+        {
+         "ja": "七時",
+         "romaji": "nanaji"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "電車",
+         "romaji": "densha"
+        },
+        {
+         "ja": "なら",
+         "romaji": "nara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "九時ごろ",
+         "romaji": "kyuujigoro"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "着きます",
+         "romaji": "tsukimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "由美",
+     "sentences": [
+      {
+       "ja": "早いですね。",
+       "zh": "真早啊。",
+       "romaji": "hayai desu ne.",
+       "chunks": [
+        {
+         "ja": "早い",
+         "romaji": "hayai"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "ね",
+         "romaji": "ne"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "ホテルはもう決めましたか。",
+       "zh": "酒店已经定好了吗？",
+       "romaji": "hoteru wa mou kimemashita ka.",
+       "chunks": [
+        {
+         "ja": "ホテル",
+         "romaji": "hoteru"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "もう",
+         "romaji": "mou"
+        },
+        {
+         "ja": "決めました",
+         "romaji": "kimemashita"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "直樹",
+     "sentences": [
+      {
+       "ja": "いいえ、まだです。",
+       "zh": "还没有。",
+       "romaji": "iie, mada desu.",
+       "chunks": [
+        {
+         "ja": "いいえ",
+         "romaji": "iie"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "まだ",
+         "romaji": "mada"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "駅の近くは高いですが、便利です。",
+       "zh": "车站附近虽然贵，但方便。",
+       "romaji": "eki no chikaku wa takai desu ga, benri desu.",
+       "chunks": [
+        {
+         "ja": "駅",
+         "romaji": "eki"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "近く",
+         "romaji": "chikaku"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "高い",
+         "romaji": "takai"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "便利",
+         "romaji": "benri"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "少し歩いてもいいなら、安い所がありますよ。",
+       "zh": "如果愿意走一点路，也有便宜的地方。",
+       "romaji": "sukoshi aruite mo iinara, yasui tokoro ga arimasu yo.",
+       "chunks": [
+        {
+         "ja": "少し",
+         "romaji": "sukoshi"
+        },
+        {
+         "ja": "歩いて",
+         "romaji": "aruite"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "いいなら",
+         "romaji": "iinara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "安い",
+         "romaji": "yasui"
+        },
+        {
+         "ja": "所",
+         "romaji": "tokoro"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "あります",
+         "romaji": "arimasu"
+        },
+        {
+         "ja": "よ",
+         "romaji": "yo"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "由美",
+     "sentences": [
+      {
+       "ja": "歩くのは好きですから、安いほうがいいです。",
+       "zh": "我喜欢走路，便宜点比较好。",
+       "romaji": "aruku no wa suki desu kara, yasui hou ga ii desu.",
+       "chunks": [
+        {
+         "ja": "歩く",
+         "romaji": "aruku"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "好き",
+         "romaji": "suki"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "安い",
+         "romaji": "yasui"
+        },
+        {
+         "ja": "ほう",
+         "romaji": "hou"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "一晩いくらぐらいですか。",
+       "zh": "住一晚大概多少钱？",
+       "romaji": "hitoban ikura gurai desu ka.",
+       "chunks": [
+        {
+         "ja": "一晩",
+         "romaji": "hitoban"
+        },
+        {
+         "ja": "いくら",
+         "romaji": "ikura"
+        },
+        {
+         "ja": "ぐらい",
+         "romaji": "gurai"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "直樹",
+     "sentences": [
+      {
+       "ja": "一人六千円ぐらいです。",
+       "zh": "一人大约六千日元。",
+       "romaji": "hitori rokusen en gurai desu.",
+       "chunks": [
+        {
+         "ja": "一人",
+         "romaji": "hitori"
+        },
+        {
+         "ja": "六千円",
+         "romaji": "rokusen en"
+        },
+        {
+         "ja": "ぐらい",
+         "romaji": "gurai"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "二泊三日なら、電車とホテルで四万円ぐらいだと思います。",
+       "zh": "三天两夜的话，电车和酒店加起来大概四万日元。",
+       "romaji": "nihaku sannichi nara, densha to hoteru de yonman en gurai da to omoimasu.",
+       "chunks": [
+        {
+         "ja": "二泊",
+         "romaji": "nihaku"
+        },
+        {
+         "ja": "三日",
+         "romaji": "sannichi"
+        },
+        {
+         "ja": "なら",
+         "romaji": "nara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "電車",
+         "romaji": "densha"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "ホテル",
+         "romaji": "hoteru"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "四万円",
+         "romaji": "yonman en"
+        },
+        {
+         "ja": "ぐらい",
+         "romaji": "gurai"
+        },
+        {
+         "ja": "だ",
+         "romaji": "da"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "思います",
+         "romaji": "omoimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "由美",
+     "sentences": [
+      {
+       "ja": "分かりました。",
+       "zh": "明白了。",
+       "romaji": "wakarimashita.",
+       "chunks": [
+        {
+         "ja": "分かりました",
+         "romaji": "wakarimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "お寺と美術館に行きたいです。",
+       "zh": "我想去寺庙和美术馆。",
+       "romaji": "otera to bijutsukan ni ikitai desu.",
+       "chunks": [
+        {
+         "ja": "お寺",
+         "romaji": "otera"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "美術館",
+         "romaji": "bijutsukan"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "行きたい",
+         "romaji": "ikitai"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "それから、おいしい豆腐料理も食べたいです。",
+       "zh": "还有，也想吃好吃的豆腐料理。",
+       "romaji": "sore kara, oishii toufu ryouri mo tabetai desu.",
+       "chunks": [
+        {
+         "ja": "それから",
+         "romaji": "sore kara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "おいしい",
+         "romaji": "oishii"
+        },
+        {
+         "ja": "豆腐",
+         "romaji": "toufu"
+        },
+        {
+         "ja": "料理",
+         "romaji": "ryouri"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "食べたい",
+         "romaji": "tabetai"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "直樹",
+     "sentences": [
+      {
+       "ja": "じゃあ、一日目はお寺、二日目は美術館にしましょう。",
+       "zh": "那就第一天去寺庙，第二天去美术馆吧。",
+       "romaji": "jaa, ichinichime wa otera, ninichime wa bijutsukan ni shimashou.",
+       "chunks": [
+        {
+         "ja": "じゃあ",
+         "romaji": "jaa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "一日目",
+         "romaji": "ichinichime"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "お寺",
+         "romaji": "otera"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "二日目",
+         "romaji": "ninichime"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "美術館",
+         "romaji": "bijutsukan"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "しましょう",
+         "romaji": "shimashou"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "夜は鴨川を歩くのもいいですね。",
+       "zh": "晚上在鸭川散步也不错。",
+       "romaji": "yoru wa kamogawa o aruku no mo ii desu ne.",
+       "chunks": [
+        {
+         "ja": "夜",
+         "romaji": "yoru"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "鴨川",
+         "romaji": "kamogawa"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "歩く",
+         "romaji": "aruku"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "ね",
+         "romaji": "ne"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "由美",
+     "sentences": [
+      {
+       "ja": "いい計画ですね。",
+       "zh": "好计划呢。",
+       "romaji": "ii keikaku desu ne.",
+       "chunks": [
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "計画",
+         "romaji": "keikaku"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "ね",
+         "romaji": "ne"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "カメラを持って行きます。",
+       "zh": "我会带相机去。",
+       "romaji": "kamera o motte ikimasu.",
+       "chunks": [
+        {
+         "ja": "カメラ",
+         "romaji": "kamera"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "持って",
+         "romaji": "motte"
+        },
+        {
+         "ja": "行きます",
+         "romaji": "ikimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "直樹",
+     "sentences": [
+      {
+       "ja": "天気予報を見てから、傘も持って行きましょう。",
+       "zh": "看了天气预报之后，也带上伞吧。",
+       "romaji": "tenki yohou o mite kara, kasa mo motte ikimashou.",
+       "chunks": [
+        {
+         "ja": "天気",
+         "romaji": "tenki"
+        },
+        {
+         "ja": "予報",
+         "romaji": "yohou"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "見て",
+         "romaji": "mite"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "傘",
+         "romaji": "kasa"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "持って",
+         "romaji": "motte"
+        },
+        {
+         "ja": "行きましょう",
+         "romaji": "ikimashou"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "では、今日の夜にホテルを予約しますね。",
+       "zh": "那今晚我来预订酒店。",
+       "romaji": "de wa, kyou no yoru ni hoteru o yoyaku shimasu ne.",
+       "chunks": [
+        {
+         "ja": "では",
+         "romaji": "de wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "今日",
+         "romaji": "kyou"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "夜",
+         "romaji": "yoru"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "ホテル",
+         "romaji": "hoteru"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "予約",
+         "romaji": "yoyaku"
+        },
+        {
+         "ja": "します",
+         "romaji": "shimasu"
+        },
+        {
+         "ja": "ね",
+         "romaji": "ne"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "由美",
+     "sentences": [
+      {
+       "ja": "お願いします。",
+       "zh": "拜托了。",
+       "romaji": "onegai shimasu.",
+       "chunks": [
+        {
+         "ja": "お願い",
+         "romaji": "onegai"
+        },
+        {
+         "ja": "します",
+         "romaji": "shimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "旅行の前に、ガイドブックを一緒に読みましょう。",
+       "zh": "旅行之前，我们一起读旅游指南吧。",
+       "romaji": "ryokou no mae ni, gaidobukku o issho ni yomimashou.",
+       "chunks": [
+        {
+         "ja": "旅行",
+         "romaji": "ryokou"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "前",
+         "romaji": "mae"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "ガイドブック",
+         "romaji": "gaidobukku"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "一緒",
+         "romaji": "issho"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "読みましょう",
+         "romaji": "yomimashou"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "二人は週末に本屋でガイドブックを買いました。",
+       "zh": "两人周末在书店买了旅游指南。",
+       "romaji": "futari wa shuumatsu ni hon'ya de gaidobukku o kaimashita.",
+       "chunks": [
+        {
+         "ja": "二人",
+         "romaji": "futari"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "週末",
+         "romaji": "shuumatsu"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "本屋",
+         "romaji": "hon'ya"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "ガイドブック",
+         "romaji": "gaidobukku"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "買いました",
+         "romaji": "kaimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "行きたい所がたくさんあって、どれを選ぶか迷いましたが、話し合って計画を立てる時間も楽しくなりました。",
+       "zh": "想去的地方很多，虽然犹豫选哪个，但一起讨论制定计划的时间也变得很开心。",
+       "romaji": "ikitai tokoro ga takusan atte, dore o erabu ka mayoimashita ga, hanashiatte keikaku o tateru jikan mo tanoshiku narimashita.",
+       "chunks": [
+        {
+         "ja": "行きたい",
+         "romaji": "ikitai"
+        },
+        {
+         "ja": "所",
+         "romaji": "tokoro"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "たくさん",
+         "romaji": "takusan"
+        },
+        {
+         "ja": "あって",
+         "romaji": "atte"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "どれ",
+         "romaji": "dore"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "選ぶ",
+         "romaji": "erabu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "迷いました",
+         "romaji": "mayoimashita"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "話し合って",
+         "romaji": "hanashiatte"
+        },
+        {
+         "ja": "計画",
+         "romaji": "keikaku"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "立てる",
+         "romaji": "tateru"
+        },
+        {
+         "ja": "時間",
+         "romaji": "jikan"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "楽しく",
+         "romaji": "tanoshiku"
+        },
+        {
+         "ja": "なりました",
+         "romaji": "narimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -251,6 +5839,948 @@
     "rokugatsu no tsuyu no jiki wa, mainichi no you ni ame ga orimasu. nureta kasa ga hoka no hito ni ataranai you ni, kasa wa tatande motsu you ni shite imasu. shanai wa sukoshi mushiatsui desu ga, mado no soto no ajisai wa kirei desu.",
     "natsu ni naru to, mado kara hairu hikari ga totemo tsuyoku narimasu. umi no chikaku o tooru hi wa, aoi sora to shiroi kumo ga yoku miemasu. aki wa yama no ki ga aka ya kiiro ni kawari, fuyu wa tooku no yama ni yuki ga tsumorimasu.",
     "onaji michi de mo, kisetsu ni yotte keshiki ga chigaimasu. densha no naka de wa, yuusen seki no chikaku de wa shizuka ni suru, ongaku o kiku toki wa oto o chiisaku suru nado, manaa o mamoru koto ga taisetsu da to omoimasu. korekara mo, kono densha no mado kara nippon no kisetsu o tanoshimitai desu."
+   ],
+   "paragraphSentences": [
+    {
+     "sentences": [
+      {
+       "ja": "わたしは毎朝、電車で学校に通っています。",
+       "zh": "我每天早上坐电车上学。",
+       "romaji": "watashi wa maiasa, densha de gakkou ni kayotte imasu.",
+       "chunks": [
+        {
+         "ja": "わたし",
+         "romaji": "watashi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "毎朝",
+         "romaji": "maiasa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "電車",
+         "romaji": "densha"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "学校",
+         "romaji": "gakkou"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "通って",
+         "romaji": "kayotte"
+        },
+        {
+         "ja": "います",
+         "romaji": "imasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "家の駅から学校の最寄り駅まで、だいたい四十分かかります。",
+       "zh": "从家附近的车站到学校最近的车站，大约要四十分钟。",
+       "romaji": "ie no eki kara gakkou no moyorieki made, daitai yonjuppun kakarimasu.",
+       "chunks": [
+        {
+         "ja": "家",
+         "romaji": "ie"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "駅",
+         "romaji": "eki"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "学校",
+         "romaji": "gakkou"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "最寄り駅",
+         "romaji": "moyorieki"
+        },
+        {
+         "ja": "まで",
+         "romaji": "made"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "だいたい",
+         "romaji": "daitai"
+        },
+        {
+         "ja": "四十分",
+         "romaji": "yonjuppun"
+        },
+        {
+         "ja": "かかります",
+         "romaji": "kakarimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "朝の電車はいつも込んでいて、みんな静かにスマホを見たり、本を読んだりしています。",
+       "zh": "早上的电车总是很挤，大家都安静地看手机或看书。",
+       "romaji": "asa no densha wa itsumo konde ite, minna shizuka ni sumaho o mitari, hon o yondari shite imasu.",
+       "chunks": [
+        {
+         "ja": "朝",
+         "romaji": "asa"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "電車",
+         "romaji": "densha"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "いつも",
+         "romaji": "itsumo"
+        },
+        {
+         "ja": "込んで",
+         "romaji": "konde"
+        },
+        {
+         "ja": "いて",
+         "romaji": "ite"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "みんな",
+         "romaji": "minna"
+        },
+        {
+         "ja": "静か",
+         "romaji": "shizuka"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "スマホ",
+         "romaji": "sumaho"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "見たり",
+         "romaji": "mitari"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "本",
+         "romaji": "hon"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "読んだり",
+         "romaji": "yondari"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "います",
+         "romaji": "imasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "六月の梅雨の時期は、毎日のように雨が降ります。",
+       "zh": "六月的梅雨时节，几乎每天都在下雨。",
+       "romaji": "rokugatsu no tsuyu no jiki wa, mainichi no you ni ame ga orimasu.",
+       "chunks": [
+        {
+         "ja": "六月",
+         "romaji": "rokugatsu"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "梅雨",
+         "romaji": "tsuyu"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "時期",
+         "romaji": "jiki"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "毎日",
+         "romaji": "mainichi"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "よう",
+         "romaji": "you"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "雨",
+         "romaji": "ame"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "降ります",
+         "romaji": "orimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "ぬれた傘がほかの人に当たらないように、傘はたたんで持つようにしています。",
+       "zh": "为了不让湿伞碰到别人，我会把伞收拢拿着。",
+       "romaji": "nureta kasa ga hoka no hito ni ataranai you ni, kasa wa tatande motsu you ni shite imasu.",
+       "chunks": [
+        {
+         "ja": "ぬれた",
+         "romaji": "nureta"
+        },
+        {
+         "ja": "傘",
+         "romaji": "kasa"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "ほか",
+         "romaji": "hoka"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "人",
+         "romaji": "hito"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "当たらない",
+         "romaji": "ataranai"
+        },
+        {
+         "ja": "よう",
+         "romaji": "you"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "傘",
+         "romaji": "kasa"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "たたんで",
+         "romaji": "tatande"
+        },
+        {
+         "ja": "持つ",
+         "romaji": "motsu"
+        },
+        {
+         "ja": "よう",
+         "romaji": "you"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "います",
+         "romaji": "imasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "車内は少し蒸し暑いですが、窓の外のあじさいはきれいです。",
+       "zh": "车内有点闷热，但窗外的绣球花很美。",
+       "romaji": "shanai wa sukoshi mushiatsui desu ga, mado no soto no ajisai wa kirei desu.",
+       "chunks": [
+        {
+         "ja": "車内",
+         "romaji": "shanai"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "少し",
+         "romaji": "sukoshi"
+        },
+        {
+         "ja": "蒸し暑い",
+         "romaji": "mushiatsui"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "窓",
+         "romaji": "mado"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "外",
+         "romaji": "soto"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "あじさい",
+         "romaji": "ajisai"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "きれい",
+         "romaji": "kirei"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "夏になると、窓から入る光がとても強くなります。",
+       "zh": "到了夏天，从窗外照进来的阳光非常强烈。",
+       "romaji": "natsu ni naru to, mado kara hairu hikari ga totemo tsuyoku narimasu.",
+       "chunks": [
+        {
+         "ja": "夏",
+         "romaji": "natsu"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "なる",
+         "romaji": "naru"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "窓",
+         "romaji": "mado"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "入る",
+         "romaji": "hairu"
+        },
+        {
+         "ja": "光",
+         "romaji": "hikari"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "とても",
+         "romaji": "totemo"
+        },
+        {
+         "ja": "強く",
+         "romaji": "tsuyoku"
+        },
+        {
+         "ja": "なります",
+         "romaji": "narimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "海の近くを通る日は、青い空と白い雲がよく見えます。",
+       "zh": "经过海边附近的那天，能清楚地看到蓝天白云。",
+       "romaji": "umi no chikaku o tooru hi wa, aoi sora to shiroi kumo ga yoku miemasu.",
+       "chunks": [
+        {
+         "ja": "海",
+         "romaji": "umi"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "近く",
+         "romaji": "chikaku"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "通る",
+         "romaji": "tooru"
+        },
+        {
+         "ja": "日",
+         "romaji": "hi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "青い",
+         "romaji": "aoi"
+        },
+        {
+         "ja": "空",
+         "romaji": "sora"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "白い",
+         "romaji": "shiroi"
+        },
+        {
+         "ja": "雲",
+         "romaji": "kumo"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "よく",
+         "romaji": "yoku"
+        },
+        {
+         "ja": "見えます",
+         "romaji": "miemasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "秋は山の木が赤や黄色に変わり、冬は遠くの山に雪が積もります。",
+       "zh": "秋天山上的树变成红色和黄色，冬天远处的山上积起雪。",
+       "romaji": "aki wa yama no ki ga aka ya kiiro ni kawari, fuyu wa tooku no yama ni yuki ga tsumorimasu.",
+       "chunks": [
+        {
+         "ja": "秋",
+         "romaji": "aki"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "山",
+         "romaji": "yama"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "木",
+         "romaji": "ki"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "赤",
+         "romaji": "aka"
+        },
+        {
+         "ja": "や",
+         "romaji": "ya"
+        },
+        {
+         "ja": "黄色",
+         "romaji": "kiiro"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "変わり",
+         "romaji": "kawari"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "冬",
+         "romaji": "fuyu"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "遠く",
+         "romaji": "tooku"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "山",
+         "romaji": "yama"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "雪",
+         "romaji": "yuki"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "積もります",
+         "romaji": "tsumorimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "同じ道でも、季節によって景色が違います。",
+       "zh": "即使是同一条路，景色也因季节而不同。",
+       "romaji": "onaji michi de mo, kisetsu ni yotte keshiki ga chigaimasu.",
+       "chunks": [
+        {
+         "ja": "同じ",
+         "romaji": "onaji"
+        },
+        {
+         "ja": "道",
+         "romaji": "michi"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "季節",
+         "romaji": "kisetsu"
+        },
+        {
+         "ja": "によって",
+         "romaji": "ni yotte"
+        },
+        {
+         "ja": "景色",
+         "romaji": "keshiki"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "違います",
+         "romaji": "chigaimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "電車の中では、優先席の近くでは静かにする、音楽を聞く時は音を小さくするなど、マナーを守ることが大切だと思います。",
+       "zh": "在电车里，靠近优先席时要保持安静，听音乐时要把音量调小，我认为遵守礼仪很重要。",
+       "romaji": "densha no naka de wa, yuusen seki no chikaku de wa shizuka ni suru, ongaku o kiku toki wa oto o chiisaku suru nado, manaa o mamoru koto ga taisetsu da to omoimasu.",
+       "chunks": [
+        {
+         "ja": "電車",
+         "romaji": "densha"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "中",
+         "romaji": "naka"
+        },
+        {
+         "ja": "では",
+         "romaji": "de wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "優先",
+         "romaji": "yuusen"
+        },
+        {
+         "ja": "席",
+         "romaji": "seki"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "近く",
+         "romaji": "chikaku"
+        },
+        {
+         "ja": "では",
+         "romaji": "de wa"
+        },
+        {
+         "ja": "静か",
+         "romaji": "shizuka"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "する",
+         "romaji": "suru"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "音楽",
+         "romaji": "ongaku"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "聞く",
+         "romaji": "kiku"
+        },
+        {
+         "ja": "時",
+         "romaji": "toki"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "音",
+         "romaji": "oto"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "小さく",
+         "romaji": "chiisaku"
+        },
+        {
+         "ja": "する",
+         "romaji": "suru"
+        },
+        {
+         "ja": "など",
+         "romaji": "nado"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "マナー",
+         "romaji": "manaa"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "守る",
+         "romaji": "mamoru"
+        },
+        {
+         "ja": "こと",
+         "romaji": "koto"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "大切",
+         "romaji": "taisetsu"
+        },
+        {
+         "ja": "だ",
+         "romaji": "da"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "思います",
+         "romaji": "omoimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "これからも、この電車の窓から日本の季節を楽しみたいです。",
+       "zh": "今后我也想从这列电车的窗口欣赏日本的四季。",
+       "romaji": "korekara mo, kono densha no mado kara nippon no kisetsu o tanoshimitai desu.",
+       "chunks": [
+        {
+         "ja": "これから",
+         "romaji": "korekara"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "この",
+         "romaji": "kono"
+        },
+        {
+         "ja": "電車",
+         "romaji": "densha"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "窓",
+         "romaji": "mado"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "日本",
+         "romaji": "nippon"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "季節",
+         "romaji": "kisetsu"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "楽しみたい",
+         "romaji": "tanoshimitai"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -299,6 +6829,1225 @@
     "misaki: \"ganbatte. hanashita ato de, kekka o oshiete ne.\"",
     "kenta: \"arigatou. sukoshi raku ni natta yo.\"",
     "tsugi no hi, kenta wa tenchou ni soudan shimashita. tenchou wa \"shiken ga owaru made, doyoubi dake ni shiyou\" to itte kuremashita. kenta wa, komatta toki wa hitori de kimenaide, soudan suru koto ga taisetsu da to kanjimashita."
+   ],
+   "paragraphSentences": [
+    {
+     "speaker": "健太",
+     "sentences": [
+      {
+       "ja": "美咲さん、ちょっと相談してもいいですか。",
+       "zh": "美咲，我可以跟你商量一下吗？",
+       "romaji": "misaki-san, chotto soudan shite mo ii desu ka.",
+       "chunks": [
+        {
+         "ja": "美咲さん",
+         "romaji": "misaki-san"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "ちょっと",
+         "romaji": "chotto"
+        },
+        {
+         "ja": "相談",
+         "romaji": "soudan"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "美咲",
+     "sentences": [
+      {
+       "ja": "もちろん。",
+       "zh": "当然。",
+       "romaji": "mochiron.",
+       "chunks": [
+        {
+         "ja": "もちろん",
+         "romaji": "mochiron"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "どうしたの？",
+       "zh": "怎么了？",
+       "romaji": "dou shita no?",
+       "chunks": [
+        {
+         "ja": "どう",
+         "romaji": "dou"
+        },
+        {
+         "ja": "した",
+         "romaji": "shita"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "？",
+         "romaji": "?"
+        }
+       ]
+      },
+      {
+       "ja": "元気がないね。",
+       "zh": "你看起来没什么精神。",
+       "romaji": "genki ga nai ne.",
+       "chunks": [
+        {
+         "ja": "元気",
+         "romaji": "genki"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "ない",
+         "romaji": "nai"
+        },
+        {
+         "ja": "ね",
+         "romaji": "ne"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "健太",
+     "sentences": [
+      {
+       "ja": "実は、アルバイトをやめようかと思っているんだ。",
+       "zh": "其实我在想是不是该辞掉打工。",
+       "romaji": "jitsu wa, arubaito o yameyou ka to omotte iru n da.",
+       "chunks": [
+        {
+         "ja": "実は",
+         "romaji": "jitsuha"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "アルバイト",
+         "romaji": "arubaito"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "やめよう",
+         "romaji": "yameyou"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "思って",
+         "romaji": "omotte"
+        },
+        {
+         "ja": "いる",
+         "romaji": "iru"
+        },
+        {
+         "ja": "ん",
+         "romaji": "n"
+        },
+        {
+         "ja": "だ",
+         "romaji": "da"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "最近、試験の勉強が忙しくて、両方うまくできないんだ。",
+       "zh": "最近考试复习很忙，两边都做不好。",
+       "romaji": "saikin, shiken no benkyou ga isogashikute, ryouhou umaku dekinai n da.",
+       "chunks": [
+        {
+         "ja": "最近",
+         "romaji": "saikin"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "試験",
+         "romaji": "shiken"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "勉強",
+         "romaji": "benkyou"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "忙しくて",
+         "romaji": "isogashikute"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "両方",
+         "romaji": "ryouhou"
+        },
+        {
+         "ja": "うまく",
+         "romaji": "umaku"
+        },
+        {
+         "ja": "できない",
+         "romaji": "dekinai"
+        },
+        {
+         "ja": "ん",
+         "romaji": "n"
+        },
+        {
+         "ja": "だ",
+         "romaji": "da"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "美咲",
+     "sentences": [
+      {
+       "ja": "そうだったんだ。",
+       "zh": "原来是这样。",
+       "romaji": "sou datta n da.",
+       "chunks": [
+        {
+         "ja": "そう",
+         "romaji": "sou"
+        },
+        {
+         "ja": "だった",
+         "romaji": "datta"
+        },
+        {
+         "ja": "ん",
+         "romaji": "n"
+        },
+        {
+         "ja": "だ",
+         "romaji": "da"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "店の人は何と言っているの？",
+       "zh": "店里的人怎么说？",
+       "romaji": "mise no hito wa nani to itte iru no?",
+       "chunks": [
+        {
+         "ja": "店",
+         "romaji": "mise"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "人",
+         "romaji": "hito"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "何",
+         "romaji": "nani"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "言って",
+         "romaji": "itte"
+        },
+        {
+         "ja": "いる",
+         "romaji": "iru"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "？",
+         "romaji": "?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "健太",
+     "sentences": [
+      {
+       "ja": "まだ言っていない。",
+       "zh": "还没说。",
+       "romaji": "mada itte inai.",
+       "chunks": [
+        {
+         "ja": "まだ",
+         "romaji": "mada"
+        },
+        {
+         "ja": "言って",
+         "romaji": "itte"
+        },
+        {
+         "ja": "いない",
+         "romaji": "inai"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "店長はいい人だけど、急にやめると迷惑をかけるから、言い出しにくくて。",
+       "zh": "店长是个好人，但突然辞职会给店里添麻烦，所以很难开口。",
+       "romaji": "tenchou wa ii hito da kedo, kyuu ni yameru to meiwaku o kakeru kara, iidashi nikukute.",
+       "chunks": [
+        {
+         "ja": "店長",
+         "romaji": "tenchou"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "人",
+         "romaji": "hito"
+        },
+        {
+         "ja": "だ",
+         "romaji": "da"
+        },
+        {
+         "ja": "けど",
+         "romaji": "kedo"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "急",
+         "romaji": "kyuu"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "やめる",
+         "romaji": "yameru"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "迷惑",
+         "romaji": "meiwaku"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "かける",
+         "romaji": "kakeru"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "言い出し",
+         "romaji": "iidashi"
+        },
+        {
+         "ja": "にくくて",
+         "romaji": "nikukute"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "美咲",
+     "sentences": [
+      {
+       "ja": "まず、今月と来月は試験が大切だから、週に一回に減らしてもらえないか聞いてみたら？",
+       "zh": "首先，这个月和下个月考试很重要，要不要问问能不能减到每周一次？",
+       "romaji": "mazu, kongetsu to raigetsu wa shiken ga taisetsu da kara, shuu ni ichikai ni herashite moraenai ka kiite mitara?",
+       "chunks": [
+        {
+         "ja": "まず",
+         "romaji": "mazu"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "今月",
+         "romaji": "kongetsu"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "来月",
+         "romaji": "raigetsu"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "試験",
+         "romaji": "shiken"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "大切",
+         "romaji": "taisetsu"
+        },
+        {
+         "ja": "だ",
+         "romaji": "da"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "週",
+         "romaji": "shuu"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "一回",
+         "romaji": "ichikai"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "減らして",
+         "romaji": "herashite"
+        },
+        {
+         "ja": "もらえない",
+         "romaji": "moraenai"
+        },
+        {
+         "ja": "か",
+         "romaji": "ka"
+        },
+        {
+         "ja": "聞いて",
+         "romaji": "kiite"
+        },
+        {
+         "ja": "みたら",
+         "romaji": "mitara"
+        },
+        {
+         "ja": "？",
+         "romaji": "?"
+        }
+       ]
+      },
+      {
+       "ja": "それから、本当に無理なら、テストのあとにやめることを伝えてもいいと思うよ。",
+       "zh": "然后，如果真的不行，我觉得考试结束后再告诉他要辞职也可以。",
+       "romaji": "sore kara, hontouni muri nara, tesuto no ato ni yameru koto o tsutaete mo ii to omou yo.",
+       "chunks": [
+        {
+         "ja": "それから",
+         "romaji": "sore kara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "本当に",
+         "romaji": "hontouni"
+        },
+        {
+         "ja": "無理",
+         "romaji": "muri"
+        },
+        {
+         "ja": "なら",
+         "romaji": "nara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "テスト",
+         "romaji": "tesuto"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "あと",
+         "romaji": "ato"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "やめる",
+         "romaji": "yameru"
+        },
+        {
+         "ja": "こと",
+         "romaji": "koto"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "伝えて",
+         "romaji": "tsutaete"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "思う",
+         "romaji": "omou"
+        },
+        {
+         "ja": "よ",
+         "romaji": "yo"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "健太",
+     "sentences": [
+      {
+       "ja": "なるほど。",
+       "zh": "原来如此。",
+       "romaji": "naruhodo.",
+       "chunks": [
+        {
+         "ja": "なるほど",
+         "romaji": "naruhodo"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "一度、正直に話してみるよ。",
+       "zh": "我试着诚实地说一次。",
+       "romaji": "ichido, shoujiki ni hanashite miru yo.",
+       "chunks": [
+        {
+         "ja": "一度",
+         "romaji": "ichido"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "正直",
+         "romaji": "shoujiki"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "話して",
+         "romaji": "hanashite"
+        },
+        {
+         "ja": "みる",
+         "romaji": "miru"
+        },
+        {
+         "ja": "よ",
+         "romaji": "yo"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "言いにくいけど、黙っているよりいいよね。",
+       "zh": "虽然难开口，但总比不说好对吧。",
+       "romaji": "ii nikui kedo, damatte iru yori ii yo ne.",
+       "chunks": [
+        {
+         "ja": "言い",
+         "romaji": "ii"
+        },
+        {
+         "ja": "にくい",
+         "romaji": "nikui"
+        },
+        {
+         "ja": "けど",
+         "romaji": "kedo"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "黙って",
+         "romaji": "damatte"
+        },
+        {
+         "ja": "いる",
+         "romaji": "iru"
+        },
+        {
+         "ja": "より",
+         "romaji": "yori"
+        },
+        {
+         "ja": "いい",
+         "romaji": "ii"
+        },
+        {
+         "ja": "よ",
+         "romaji": "yo"
+        },
+        {
+         "ja": "ね",
+         "romaji": "ne"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "美咲",
+     "sentences": [
+      {
+       "ja": "うん。",
+       "zh": "嗯。",
+       "romaji": "un.",
+       "chunks": [
+        {
+         "ja": "うん",
+         "romaji": "un"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "店長も、きっと勉強のことを分かってくれるよ。",
+       "zh": "店长一定会理解你学习的事。",
+       "romaji": "tenchou mo, kitto benkyou no koto o wakatte kureru yo.",
+       "chunks": [
+        {
+         "ja": "店長",
+         "romaji": "tenchou"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "きっと",
+         "romaji": "kitto"
+        },
+        {
+         "ja": "勉強",
+         "romaji": "benkyou"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "こと",
+         "romaji": "koto"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "分かって",
+         "romaji": "wakatte"
+        },
+        {
+         "ja": "くれる",
+         "romaji": "kureru"
+        },
+        {
+         "ja": "よ",
+         "romaji": "yo"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "いつ話すの？",
+       "zh": "什么时候说？",
+       "romaji": "itsu hanasu no?",
+       "chunks": [
+        {
+         "ja": "いつ",
+         "romaji": "itsu"
+        },
+        {
+         "ja": "話す",
+         "romaji": "hanasu"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "？",
+         "romaji": "?"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "健太",
+     "sentences": [
+      {
+       "ja": "明日、シフトの前に早めに行って話してみる。",
+       "zh": "明天排班前早点去说。",
+       "romaji": "ashita, shifuto no mae ni hayame ni itte hanashite miru.",
+       "chunks": [
+        {
+         "ja": "明日",
+         "romaji": "ashita"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "シフト",
+         "romaji": "shifuto"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "前",
+         "romaji": "mae"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "早め",
+         "romaji": "hayame"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "行って",
+         "romaji": "itte"
+        },
+        {
+         "ja": "話して",
+         "romaji": "hanashite"
+        },
+        {
+         "ja": "みる",
+         "romaji": "miru"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "美咲",
+     "sentences": [
+      {
+       "ja": "頑張って。",
+       "zh": "加油。",
+       "romaji": "ganbatte.",
+       "chunks": [
+        {
+         "ja": "頑張って",
+         "romaji": "ganbatte"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "話したあとで、結果を教えてね。",
+       "zh": "说完之后告诉我结果哦。",
+       "romaji": "hanashita ato de, kekka o oshiete ne.",
+       "chunks": [
+        {
+         "ja": "話した",
+         "romaji": "hanashita"
+        },
+        {
+         "ja": "あと",
+         "romaji": "ato"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "結果",
+         "romaji": "kekka"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "教えて",
+         "romaji": "oshiete"
+        },
+        {
+         "ja": "ね",
+         "romaji": "ne"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "speaker": "健太",
+     "sentences": [
+      {
+       "ja": "ありがとう。",
+       "zh": "谢谢。",
+       "romaji": "arigatou.",
+       "chunks": [
+        {
+         "ja": "ありがとう",
+         "romaji": "arigatou"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "少し楽になったよ。",
+       "zh": "心里轻松了一些。",
+       "romaji": "sukoshi raku ni natta yo.",
+       "chunks": [
+        {
+         "ja": "少し",
+         "romaji": "sukoshi"
+        },
+        {
+         "ja": "楽",
+         "romaji": "raku"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "なった",
+         "romaji": "natta"
+        },
+        {
+         "ja": "よ",
+         "romaji": "yo"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "次の日、健太は店長に相談しました。",
+       "zh": "第二天，健太找店长商量了。",
+       "romaji": "tsugi no hi, kenta wa tenchou ni soudan shimashita.",
+       "chunks": [
+        {
+         "ja": "次",
+         "romaji": "tsugi"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "日",
+         "romaji": "hi"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "健太",
+         "romaji": "kenta"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "店長",
+         "romaji": "tenchou"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "相談",
+         "romaji": "soudan"
+        },
+        {
+         "ja": "しました",
+         "romaji": "shimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "店長は「試験が終わるまで、土曜日だけにしよう」と言ってくれました。",
+       "zh": "店长对他说“考试结束前，只排周六吧”。",
+       "romaji": "tenchou wa \"shiken ga owaru made, doyoubi dake ni shiyou\" to itte kuremashita.",
+       "chunks": [
+        {
+         "ja": "店長",
+         "romaji": "tenchou"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "「",
+         "romaji": "\""
+        },
+        {
+         "ja": "試験",
+         "romaji": "shiken"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "終わる",
+         "romaji": "owaru"
+        },
+        {
+         "ja": "まで",
+         "romaji": "made"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "土曜日",
+         "romaji": "doyoubi"
+        },
+        {
+         "ja": "だけ",
+         "romaji": "dake"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "しよう",
+         "romaji": "shiyou"
+        },
+        {
+         "ja": "」",
+         "romaji": "\""
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "言って",
+         "romaji": "itte"
+        },
+        {
+         "ja": "くれました",
+         "romaji": "kuremashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "健太は、困った時は一人で決めないで、相談することが大切だと感じました。",
+       "zh": "健太觉得，遇到困难时不要一个人决定，找人商量很重要。",
+       "romaji": "kenta wa, komatta toki wa hitori de kimenaide, soudan suru koto ga taisetsu da to kanjimashita.",
+       "chunks": [
+        {
+         "ja": "健太",
+         "romaji": "kenta"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "困った",
+         "romaji": "komatta"
+        },
+        {
+         "ja": "時",
+         "romaji": "toki"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "一人",
+         "romaji": "hitori"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "決めないで",
+         "romaji": "kimenaide"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "相談",
+         "romaji": "soudan"
+        },
+        {
+         "ja": "する",
+         "romaji": "suru"
+        },
+        {
+         "ja": "こと",
+         "romaji": "koto"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "大切",
+         "romaji": "taisetsu"
+        },
+        {
+         "ja": "だ",
+         "romaji": "da"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "感じました",
+         "romaji": "kanjimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -323,6 +8072,809 @@
     "matsuri no ikkagetsu mae kara, juumintachi wa junbi o hajimemasu. watashi wa kotoshi, hajimete jikkou iin ni hairimashita. posutaa o tsukuttari, kaijou no isu o narabetari, kodomomuke no geemu no kakari o kimetari shimashita.",
     "hajime wa shiranai hito bakari de kinchou shimashita ga, issho ni sagyou suru uchi ni, tonari ni sumu hito no namae mo oboemashita. matsuri no hi ni wa, yukata o kita hito mo ooku, minna de bon'odori o odorimashita.",
     "saigo no yoru, hanabi ga agatta toki, kaijou kara ookina koe ga kikoemashita. junbi wa taihen deshita ga, \"arigatou\" to koe o kakete moratte, sanka shite yokatta to omoimashita. rainen mo mata tetsudaitai desu."
+   ],
+   "paragraphSentences": [
+    {
+     "sentences": [
+      {
+       "ja": "わたしの住む町では、毎年八月の第一週に夏祭りがあります。",
+       "zh": "我住的城镇每年八月第一周有夏日祭。",
+       "romaji": "watashi no sumu machi de wa, maitoshi hachigatsu no daiichishuu ni natsu matsuri ga arimasu.",
+       "chunks": [
+        {
+         "ja": "わたし",
+         "romaji": "watashi"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "住む",
+         "romaji": "sumu"
+        },
+        {
+         "ja": "町",
+         "romaji": "machi"
+        },
+        {
+         "ja": "では",
+         "romaji": "de wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "毎年",
+         "romaji": "maitoshi"
+        },
+        {
+         "ja": "八月",
+         "romaji": "hachigatsu"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "第一週",
+         "romaji": "daiichishuu"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "夏",
+         "romaji": "natsu"
+        },
+        {
+         "ja": "祭り",
+         "romaji": "matsuri"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "あります",
+         "romaji": "arimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "祭りは三日間で、町の広場にたくさんの屋台が並びます。",
+       "zh": "祭典持续三天，镇上的广场会摆出很多摊位。",
+       "romaji": "matsuri wa sannichikan de, machi no hiroba ni takusan no yatai ga narabimasu.",
+       "chunks": [
+        {
+         "ja": "祭り",
+         "romaji": "matsuri"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "三日間",
+         "romaji": "sannichikan"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "町",
+         "romaji": "machi"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "広場",
+         "romaji": "hiroba"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "たくさん",
+         "romaji": "takusan"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "屋台",
+         "romaji": "yatai"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "並びます",
+         "romaji": "narabimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "焼きそばやたこ焼き、かき氷などを売る店があって、子どもからお年寄りまで楽しめます。",
+       "zh": "有卖炒面、章鱼烧、刨冰等的店，从孩子到老人都能乐在其中。",
+       "romaji": "yakisoba ya takoyaki, kakigoori nado o uru mise ga atte, kodomo kara otoshiyori made tanoshimemasu.",
+       "chunks": [
+        {
+         "ja": "焼きそば",
+         "romaji": "yakisoba"
+        },
+        {
+         "ja": "や",
+         "romaji": "ya"
+        },
+        {
+         "ja": "たこ焼き",
+         "romaji": "takoyaki"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "かき氷",
+         "romaji": "kakigoori"
+        },
+        {
+         "ja": "など",
+         "romaji": "nado"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "売る",
+         "romaji": "uru"
+        },
+        {
+         "ja": "店",
+         "romaji": "mise"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "あって",
+         "romaji": "atte"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "子ども",
+         "romaji": "kodomo"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "お年寄り",
+         "romaji": "otoshiyori"
+        },
+        {
+         "ja": "まで",
+         "romaji": "made"
+        },
+        {
+         "ja": "楽しめます",
+         "romaji": "tanoshimemasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "祭りの一か月前から、住民たちは準備を始めます。",
+       "zh": "祭典前一个月起，居民们就开始准备。",
+       "romaji": "matsuri no ikkagetsu mae kara, juumintachi wa junbi o hajimemasu.",
+       "chunks": [
+        {
+         "ja": "祭り",
+         "romaji": "matsuri"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "一か月",
+         "romaji": "ikkagetsu"
+        },
+        {
+         "ja": "前",
+         "romaji": "mae"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "住民たち",
+         "romaji": "juumintachi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "準備",
+         "romaji": "junbi"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "始めます",
+         "romaji": "hajimemasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "わたしは今年、初めて実行委員に入りました。",
+       "zh": "我今年第一次加入了执行委员会。",
+       "romaji": "watashi wa kotoshi, hajimete jikkou iin ni hairimashita.",
+       "chunks": [
+        {
+         "ja": "わたし",
+         "romaji": "watashi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "今年",
+         "romaji": "kotoshi"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "初めて",
+         "romaji": "hajimete"
+        },
+        {
+         "ja": "実行",
+         "romaji": "jikkou"
+        },
+        {
+         "ja": "委員",
+         "romaji": "iin"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "入りました",
+         "romaji": "hairimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "ポスターを作ったり、会場のいすを並べたり、子ども向けのゲームの係を決めたりしました。",
+       "zh": "制作海报、排列会场椅子、决定儿童游戏的负责人等。",
+       "romaji": "posutaa o tsukuttari, kaijou no isu o narabetari, kodomomuke no geemu no kakari o kimetari shimashita.",
+       "chunks": [
+        {
+         "ja": "ポスター",
+         "romaji": "posutaa"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "作ったり",
+         "romaji": "tsukuttari"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "会場",
+         "romaji": "kaijou"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "いす",
+         "romaji": "isu"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "並べたり",
+         "romaji": "narabetari"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "子ども向け",
+         "romaji": "kodomomuke"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "ゲーム",
+         "romaji": "geemu"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "係",
+         "romaji": "kakari"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "決めたり",
+         "romaji": "kimetari"
+        },
+        {
+         "ja": "しました",
+         "romaji": "shimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "初めは知らない人ばかりで緊張しましたが、一緒に作業するうちに、となりに住む人の名前も覚えました。",
+       "zh": "起初都是不认识的人，很紧张，但在一起干活的过程中，也记住了邻居的名字。",
+       "romaji": "hajime wa shiranai hito bakari de kinchou shimashita ga, issho ni sagyou suru uchi ni, tonari ni sumu hito no namae mo oboemashita.",
+       "chunks": [
+        {
+         "ja": "初め",
+         "romaji": "hajime"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "知らない",
+         "romaji": "shiranai"
+        },
+        {
+         "ja": "人",
+         "romaji": "hito"
+        },
+        {
+         "ja": "ばかり",
+         "romaji": "bakari"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "緊張",
+         "romaji": "kinchou"
+        },
+        {
+         "ja": "しました",
+         "romaji": "shimashita"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "一緒",
+         "romaji": "issho"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "作業",
+         "romaji": "sagyou"
+        },
+        {
+         "ja": "する",
+         "romaji": "suru"
+        },
+        {
+         "ja": "うち",
+         "romaji": "uchi"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "となり",
+         "romaji": "tonari"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "住む",
+         "romaji": "sumu"
+        },
+        {
+         "ja": "人",
+         "romaji": "hito"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "名前",
+         "romaji": "namae"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "覚えました",
+         "romaji": "oboemashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "祭りの日には、浴衣を着た人も多く、みんなで盆踊りを踊りました。",
+       "zh": "祭典当天，很多人穿着浴衣，大家一起跳了盆舞。",
+       "romaji": "matsuri no hi ni wa, yukata o kita hito mo ooku, minna de bon'odori o odorimashita.",
+       "chunks": [
+        {
+         "ja": "祭り",
+         "romaji": "matsuri"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "日",
+         "romaji": "hi"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "浴衣",
+         "romaji": "yukata"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "着た",
+         "romaji": "kita"
+        },
+        {
+         "ja": "人",
+         "romaji": "hito"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "多く",
+         "romaji": "ooku"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "みんな",
+         "romaji": "minna"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "盆踊り",
+         "romaji": "bon'odori"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "踊りました",
+         "romaji": "odorimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "最後の夜、花火が上がった時、会場から大きな声が聞こえました。",
+       "zh": "最后一晚，烟花升空时，会场传来很大的欢呼声。",
+       "romaji": "saigo no yoru, hanabi ga agatta toki, kaijou kara ookina koe ga kikoemashita.",
+       "chunks": [
+        {
+         "ja": "最後",
+         "romaji": "saigo"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "夜",
+         "romaji": "yoru"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "花火",
+         "romaji": "hanabi"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "上がった",
+         "romaji": "agatta"
+        },
+        {
+         "ja": "時",
+         "romaji": "toki"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "会場",
+         "romaji": "kaijou"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "大きな",
+         "romaji": "ookina"
+        },
+        {
+         "ja": "声",
+         "romaji": "koe"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "聞こえました",
+         "romaji": "kikoemashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "準備は大変でしたが、「ありがとう」と声をかけてもらって、参加してよかったと思いました。",
+       "zh": "虽然准备很辛苦，但听到有人对我说“谢谢”，觉得能参加真好。",
+       "romaji": "junbi wa taihen deshita ga, \"arigatou\" to koe o kakete moratte, sanka shite yokatta to omoimashita.",
+       "chunks": [
+        {
+         "ja": "準備",
+         "romaji": "junbi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "大変",
+         "romaji": "taihen"
+        },
+        {
+         "ja": "でした",
+         "romaji": "deshita"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "、「",
+         "romaji": ",\""
+        },
+        {
+         "ja": "ありがとう",
+         "romaji": "arigatou"
+        },
+        {
+         "ja": "」",
+         "romaji": "\""
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "声",
+         "romaji": "koe"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "かけて",
+         "romaji": "kakete"
+        },
+        {
+         "ja": "もらって",
+         "romaji": "moratte"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "参加",
+         "romaji": "sanka"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "よかった",
+         "romaji": "yokatta"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "思いました",
+         "romaji": "omoimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "来年もまた手伝いたいです。",
+       "zh": "明年我也想再帮忙。",
+       "romaji": "rainen mo mata tetsudaitai desu.",
+       "chunks": [
+        {
+         "ja": "来年",
+         "romaji": "rainen"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "また",
+         "romaji": "mata"
+        },
+        {
+         "ja": "手伝いたい",
+         "romaji": "tetsudaitai"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    }
    ]
   },
   {
@@ -347,6 +8899,897 @@
     "nihongo o benkyou shi hajimeta no wa, koukou no toki deshita. anime ga suki datta koto ga kikkake desu ga, nippon ni ryuugaku shite kara, kotoba no omoshirosa ni kizukimashita. onaji imi de mo, bamen ni yotte iikata ga kawaru koto ni odorokimashita.",
     "ima wa, mainichi atarashii tango o itsutsu oboe, shuu ni ichido, nippon no nyuusu o kiite, wakaranakatta kotoba o nooto ni kaite imasu. mata, arubaito de wa okyaku-san to hanasu you ni shite, shizen na nihongo o mi ni tsukeyou to shite imasu.",
     "tsuuyaku ni naru ni wa, madamada benkyou ga hitsuyou desu. demo, shippai shite mo tsuzukete ireba, sukoshi zutsu chikazukeru to shinjite imasu. shourai wa, haha no kuni to nippon no hashi no you na hito ni naritai desu."
+   ],
+   "paragraphSentences": [
+    {
+     "sentences": [
+      {
+       "ja": "わたしの夢は、通訳の仕事をすることです。",
+       "zh": "我的梦想是从事口译工作。",
+       "romaji": "watashi no yume wa, tsuuyaku no shigoto o suru koto desu.",
+       "chunks": [
+        {
+         "ja": "わたし",
+         "romaji": "watashi"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "夢",
+         "romaji": "yume"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "通訳",
+         "romaji": "tsuuyaku"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "仕事",
+         "romaji": "shigoto"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "する",
+         "romaji": "suru"
+        },
+        {
+         "ja": "こと",
+         "romaji": "koto"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "母の国と日本の間には、言葉だけでなく、文化や考え方の違いがあります。",
+       "zh": "母亲的祖国和日本之间，不仅有语言，还有文化和思维方式的差异。",
+       "romaji": "haha no kuni to nippon no ma ni wa, kotoba dake denaku, bunka ya kangaekata no chigai ga arimasu.",
+       "chunks": [
+        {
+         "ja": "母",
+         "romaji": "haha"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "国",
+         "romaji": "kuni"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "日本",
+         "romaji": "nippon"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "間",
+         "romaji": "ma"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "言葉",
+         "romaji": "kotoba"
+        },
+        {
+         "ja": "だけ",
+         "romaji": "dake"
+        },
+        {
+         "ja": "でなく",
+         "romaji": "denaku"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "文化",
+         "romaji": "bunka"
+        },
+        {
+         "ja": "や",
+         "romaji": "ya"
+        },
+        {
+         "ja": "考え方",
+         "romaji": "kangaekata"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "違い",
+         "romaji": "chigai"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "あります",
+         "romaji": "arimasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "わたしは、その間に入って、人の気持ちが正しく伝わる手伝いをしたいと思っています。",
+       "zh": "我想站在中间，帮助人们把彼此的心意准确地传达出来。",
+       "romaji": "watashi wa, sonokan ni haitte, hito no kimochi ga masashiku tsutawaru tetsudai o shitai to omotte imasu.",
+       "chunks": [
+        {
+         "ja": "わたし",
+         "romaji": "watashi"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "その間",
+         "romaji": "sonokan"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "入って",
+         "romaji": "haitte"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "人",
+         "romaji": "hito"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "気持ち",
+         "romaji": "kimochi"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "正しく",
+         "romaji": "masashiku"
+        },
+        {
+         "ja": "伝わる",
+         "romaji": "tsutawaru"
+        },
+        {
+         "ja": "手伝い",
+         "romaji": "tetsudai"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "したい",
+         "romaji": "shitai"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "思って",
+         "romaji": "omotte"
+        },
+        {
+         "ja": "います",
+         "romaji": "imasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "日本語を勉強し始めたのは、高校の時でした。",
+       "zh": "我开始学日语是在高中的时候。",
+       "romaji": "nihongo o benkyou shi hajimeta no wa, koukou no toki deshita.",
+       "chunks": [
+        {
+         "ja": "日本語",
+         "romaji": "nihongo"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "勉強",
+         "romaji": "benkyou"
+        },
+        {
+         "ja": "し",
+         "romaji": "shi"
+        },
+        {
+         "ja": "始めた",
+         "romaji": "hajimeta"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "高校",
+         "romaji": "koukou"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "時",
+         "romaji": "toki"
+        },
+        {
+         "ja": "でした",
+         "romaji": "deshita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "アニメが好きだったことがきっかけですが、日本に留学してから、言葉の面白さに気づきました。",
+       "zh": "契机是喜欢动漫，但去日本留学后，我发现了语言的趣味。",
+       "romaji": "anime ga suki datta koto ga kikkake desu ga, nippon ni ryuugaku shite kara, kotoba no omoshirosa ni kizukimashita.",
+       "chunks": [
+        {
+         "ja": "アニメ",
+         "romaji": "anime"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "好き",
+         "romaji": "suki"
+        },
+        {
+         "ja": "だった",
+         "romaji": "datta"
+        },
+        {
+         "ja": "こと",
+         "romaji": "koto"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "きっかけ",
+         "romaji": "kikkake"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "日本",
+         "romaji": "nippon"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "留学",
+         "romaji": "ryuugaku"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "から",
+         "romaji": "kara"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "言葉",
+         "romaji": "kotoba"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "面白さ",
+         "romaji": "omoshirosa"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "気づきました",
+         "romaji": "kizukimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "同じ意味でも、場面によって言い方が変わることに驚きました。",
+       "zh": "即使是相同的意思，不同场合说法也会改变，这让我很惊讶。",
+       "romaji": "onaji imi de mo, bamen ni yotte iikata ga kawaru koto ni odorokimashita.",
+       "chunks": [
+        {
+         "ja": "同じ",
+         "romaji": "onaji"
+        },
+        {
+         "ja": "意味",
+         "romaji": "imi"
+        },
+        {
+         "ja": "で",
+         "romaji": "de"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "場面",
+         "romaji": "bamen"
+        },
+        {
+         "ja": "によって",
+         "romaji": "ni yotte"
+        },
+        {
+         "ja": "言い方",
+         "romaji": "iikata"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "変わる",
+         "romaji": "kawaru"
+        },
+        {
+         "ja": "こと",
+         "romaji": "koto"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "驚きました",
+         "romaji": "odorokimashita"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "今は、毎日新しい単語を五つ覚え、週に一度、日本のニュースを聞いて、分からなかった言葉をノートに書いています。",
+       "zh": "现在，我每天记五个新单词，每周听一次日本新闻，把不懂的词写在笔记本上。",
+       "romaji": "ima wa, mainichi atarashii tango o itsutsu oboe, shuu ni ichido, nippon no nyuusu o kiite, wakaranakatta kotoba o nooto ni kaite imasu.",
+       "chunks": [
+        {
+         "ja": "今",
+         "romaji": "ima"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "毎日",
+         "romaji": "mainichi"
+        },
+        {
+         "ja": "新しい",
+         "romaji": "atarashii"
+        },
+        {
+         "ja": "単語",
+         "romaji": "tango"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "五つ",
+         "romaji": "itsutsu"
+        },
+        {
+         "ja": "覚え",
+         "romaji": "oboe"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "週",
+         "romaji": "shuu"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "一度",
+         "romaji": "ichido"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "日本",
+         "romaji": "nippon"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "ニュース",
+         "romaji": "nyuusu"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "聞いて",
+         "romaji": "kiite"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "分からなかった",
+         "romaji": "wakaranakatta"
+        },
+        {
+         "ja": "言葉",
+         "romaji": "kotoba"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "ノート",
+         "romaji": "nooto"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "書いて",
+         "romaji": "kaite"
+        },
+        {
+         "ja": "います",
+         "romaji": "imasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "また、アルバイトではお客さんと話すようにして、自然な日本語を身につけようとしています。",
+       "zh": "另外，打工时尽量和客人说话，努力掌握自然的日语。",
+       "romaji": "mata, arubaito de wa okyaku-san to hanasu you ni shite, shizen na nihongo o mi ni tsukeyou to shite imasu.",
+       "chunks": [
+        {
+         "ja": "また",
+         "romaji": "mata"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "アルバイト",
+         "romaji": "arubaito"
+        },
+        {
+         "ja": "では",
+         "romaji": "de wa"
+        },
+        {
+         "ja": "お客さん",
+         "romaji": "okyaku-san"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "話す",
+         "romaji": "hanasu"
+        },
+        {
+         "ja": "よう",
+         "romaji": "you"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "自然",
+         "romaji": "shizen"
+        },
+        {
+         "ja": "な",
+         "romaji": "na"
+        },
+        {
+         "ja": "日本語",
+         "romaji": "nihongo"
+        },
+        {
+         "ja": "を",
+         "romaji": "o"
+        },
+        {
+         "ja": "身",
+         "romaji": "mi"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "つけよう",
+         "romaji": "tsukeyou"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "います",
+         "romaji": "imasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "sentences": [
+      {
+       "ja": "通訳になるには、まだまだ勉強が必要です。",
+       "zh": "要成为口译，还需要很多学习。",
+       "romaji": "tsuuyaku ni naru ni wa, madamada benkyou ga hitsuyou desu.",
+       "chunks": [
+        {
+         "ja": "通訳",
+         "romaji": "tsuuyaku"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "なる",
+         "romaji": "naru"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "まだまだ",
+         "romaji": "madamada"
+        },
+        {
+         "ja": "勉強",
+         "romaji": "benkyou"
+        },
+        {
+         "ja": "が",
+         "romaji": "ga"
+        },
+        {
+         "ja": "必要",
+         "romaji": "hitsuyou"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "でも、失敗しても続けていれば、少しずつ近づけると信じています。",
+       "zh": "但我相信，即使失败也坚持下去，就会一点点靠近。",
+       "romaji": "demo, shippai shite mo tsuzukete ireba, sukoshi zutsu chikazukeru to shinjite imasu.",
+       "chunks": [
+        {
+         "ja": "でも",
+         "romaji": "demo"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "失敗",
+         "romaji": "shippai"
+        },
+        {
+         "ja": "して",
+         "romaji": "shite"
+        },
+        {
+         "ja": "も",
+         "romaji": "mo"
+        },
+        {
+         "ja": "続けて",
+         "romaji": "tsuzukete"
+        },
+        {
+         "ja": "いれば",
+         "romaji": "ireba"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "少し",
+         "romaji": "sukoshi"
+        },
+        {
+         "ja": "ずつ",
+         "romaji": "zutsu"
+        },
+        {
+         "ja": "近づける",
+         "romaji": "chikazukeru"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "信じて",
+         "romaji": "shinjite"
+        },
+        {
+         "ja": "います",
+         "romaji": "imasu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      },
+      {
+       "ja": "将来は、母の国と日本の橋のような人になりたいです。",
+       "zh": "将来我想成为连接母亲祖国和日本的桥梁一样的人。",
+       "romaji": "shourai wa, haha no kuni to nippon no hashi no you na hito ni naritai desu.",
+       "chunks": [
+        {
+         "ja": "将来",
+         "romaji": "shourai"
+        },
+        {
+         "ja": "は",
+         "romaji": "wa"
+        },
+        {
+         "ja": "、",
+         "romaji": ","
+        },
+        {
+         "ja": "母",
+         "romaji": "haha"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "国",
+         "romaji": "kuni"
+        },
+        {
+         "ja": "と",
+         "romaji": "to"
+        },
+        {
+         "ja": "日本",
+         "romaji": "nippon"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "橋",
+         "romaji": "hashi"
+        },
+        {
+         "ja": "の",
+         "romaji": "no"
+        },
+        {
+         "ja": "よう",
+         "romaji": "you"
+        },
+        {
+         "ja": "な",
+         "romaji": "na"
+        },
+        {
+         "ja": "人",
+         "romaji": "hito"
+        },
+        {
+         "ja": "に",
+         "romaji": "ni"
+        },
+        {
+         "ja": "なりたい",
+         "romaji": "naritai"
+        },
+        {
+         "ja": "です",
+         "romaji": "desu"
+        },
+        {
+         "ja": "。",
+         "romaji": "."
+        }
+       ]
+      }
+     ]
+    }
    ]
   }
  ]

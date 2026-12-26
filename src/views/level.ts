@@ -1,8 +1,9 @@
 import { levelData, LEVEL_META } from '../lib/data';
 import { audioButton, audioButtonWithText, esc, icons } from '../lib/dom';
+import { playAudio, stopAudio } from '../lib/audio';
 import { loadDisplayPrefs, loadProgress, saveDisplayPrefs, toggleVocabMastered } from '../lib/storage';
 import { boldFocus, clozeHtml, pct, posLabel } from '../lib/text';
-import type { GrammarItem, LevelId, TextItem, VocabItem } from '../lib/types';
+import type { GrammarItem, LevelId, SentenceGroup, TextItem, TextSentence, VocabItem } from '../lib/types';
 import type { LevelTab } from '../lib/router';
 import { mountPractice, renderPracticeShell } from './practice';
 
@@ -391,54 +392,63 @@ function renderTextsList(level: LevelId): string {
   const dialogues = items.filter((t) => t.type === '会話').length;
   return `
     <div class="texts">
-      <p class="texts-intro">共 ${items.length} 篇：${dialogues} 篇会话、${items.length - dialogues} 篇文章，每篇不少于 300 字，均配整篇朗读音频、逐段中文翻译、全文罗马音与中文摘要。</p>
+      <p class="texts-intro">共 ${items.length} 篇：${dialogues} 篇会话、${items.length - dialogues} 篇文章，每篇不少于 300 字，均配整篇朗读与按句播放音频、逐句中文翻译、逐句罗马音与逐词对齐标注、中文摘要。</p>
       <div class="text-grid">${items.map((t, i) => textCard(t, i, level)).join('')}</div>
     </div>
   `;
 }
 
 /* ------------------------------ 课文详情 ------------------------------ */
-function dialogueHtml(body: string[], bodyZh: string[], bodyRomaji: string[]): string {
-  return body
-    .map((line, i) => {
-      const zh = bodyZh[i] ?? '';
-      const romaji = bodyRomaji[i] ?? '';
-      const m = line.match(/^([^：:」]{1,10})[：:](.+)$/);
-      if (m) {
-        const speaker = m[1].trim();
-        const content = m[2].trim();
-        const zhMatch = zh.match(/^([^：:]{1,10})[：:](.+)$/);
-        const zhContent = zhMatch ? zhMatch[2].trim() : zh;
-        const romajiContent = romaji.replace(/^[^:]{1,24}:\s*/, '') || romaji;
+function sentenceChunksHtml(sentence: TextSentence): string {
+  return sentence.chunks
+    .map((chunk) => {
+      const punctuationOnly = /^[^\p{L}\p{N}]+$/u.test(chunk.ja);
+      if (punctuationOnly) return `<span class="jp-punct">${esc(chunk.ja)}</span>`;
+      return `<ruby class="jp-word">${esc(chunk.ja)}<rt class="reader-romaji">${esc(chunk.romaji)}</rt></ruby>`;
+    })
+    .join('');
+}
+
+function sentenceHtml(sentence: TextSentence): string {
+  return `
+    <div class="reader-sentence" data-sentence-id="${esc(sentence.id)}" data-sentence-audio="${esc(sentence.audio)}">
+      <button type="button" class="audio-btn audio-btn--sentence" data-sentence-play aria-label="播放本句" title="播放本句">
+        <span class="audio-btn-icons">${icons.play}${icons.pause}</span>
+      </button>
+      <div class="sentence-main">
+        <p class="sentence-ja">${sentenceChunksHtml(sentence)}</p>
+        <p class="sentence-zh reader-zh">${esc(sentence.zh)}</p>
+      </div>
+    </div>`;
+}
+
+function dialogueHtml(groups: SentenceGroup[]): string {
+  return groups
+    .map((group) => {
+      if (group.speaker) {
         return `
           <div class="dialogue-line">
-            <span class="dialogue-avatar" aria-hidden="true">${esc(speaker.slice(0, 1))}</span>
+            <span class="dialogue-avatar" aria-hidden="true">${esc(group.speaker.slice(0, 1))}</span>
             <div class="dialogue-bubble">
-              <span class="dialogue-speaker">${esc(speaker)}</span>
-              <p class="dialogue-ja">${esc(content)}</p>
-              <p class="dialogue-romaji reader-romaji">${esc(romajiContent)}</p>
-              <p class="dialogue-zh reader-zh">${esc(zhContent)}</p>
+              <span class="dialogue-speaker">${esc(group.speaker)}</span>
+              ${group.sentences.map(sentenceHtml).join('')}
             </div>
           </div>`;
       }
       return `
         <div class="dialogue-narration">
-          <p class="dialogue-narration-ja">${esc(line)}</p>
-          <p class="dialogue-romaji reader-romaji">${esc(romaji)}</p>
-          <p class="dialogue-zh reader-zh">${esc(zh)}</p>
+          ${group.sentences.map(sentenceHtml).join('')}
         </div>`;
     })
     .join('');
 }
 
-function essayHtml(body: string[], bodyZh: string[], bodyRomaji: string[]): string {
-  return body
+function essayHtml(groups: SentenceGroup[]): string {
+  return groups
     .map(
-      (p, i) => `
+      (group) => `
         <div class="essay-block">
-          <p class="essay-para">${esc(p)}</p>
-          <p class="essay-para-romaji reader-romaji">${esc(bodyRomaji[i] ?? '')}</p>
-          <p class="essay-para-zh reader-zh">${esc(bodyZh[i] ?? '')}</p>
+          ${group.sentences.map(sentenceHtml).join('')}
         </div>`,
     )
     .join('');
@@ -469,7 +479,13 @@ function renderTextDetail(level: LevelId, textId: string): string {
         <h2 class="reader-title">${esc(item.title)}</h2>
         <p class="reader-title-zh">${esc(item.titleZh)}</p>
         <div class="reader-tools">
-          ${audioButtonWithText(item.audio, '播放全文朗读', 'audio-btn--lg')}
+          <div class="reader-audio-group">
+            ${audioButtonWithText(item.audio, '播放全文朗读', 'audio-btn--lg reader-full-audio')}
+            <button type="button" class="audio-btn audio-btn--labeled audio-btn--lg reader-play-all" data-reader-play-sentences aria-pressed="false" aria-label="按句播放" title="从第一句开始连续播放">
+              <span class="audio-btn-icons">${icons.play}${icons.pause}</span>
+              <span data-reader-play-label>按句播放</span>
+            </button>
+          </div>
           <div class="reader-toggles" role="group" aria-label="显示或隐藏辅助文本">
             <button type="button" class="toggle-btn" data-reader-translation aria-pressed="${prefs.translation}" title="${prefs.translation ? '隐藏中文翻译' : '显示中文翻译'}">中文翻译</button>
             <button type="button" class="toggle-btn" data-reader-romaji aria-pressed="${prefs.romaji}" title="${prefs.romaji ? '隐藏罗马音' : '显示罗马音'}">罗马音</button>
@@ -486,7 +502,7 @@ function renderTextDetail(level: LevelId, textId: string): string {
         <p>${esc(item.summaryZh)}</p>
       </details>
       <div class="reader-body ${item.type === '会話' ? 'reader-body--dialog' : 'reader-body--essay'}" data-reader-body>
-        ${item.type === '会話' ? dialogueHtml(item.body, item.bodyZh, item.bodyRomaji) : essayHtml(item.body, item.bodyZh, item.bodyRomaji)}
+        ${item.type === '会話' ? dialogueHtml(item.sentenceGroups) : essayHtml(item.sentenceGroups)}
       </div>
       <footer class="reader-foot">
         ${
@@ -534,6 +550,94 @@ function mountReader(root: HTMLElement): void {
     syncToggles();
   });
   syncToggles();
+
+  const sentenceEls = Array.from(body.querySelectorAll<HTMLElement>('[data-sentence-id]'));
+  const playAllBtn = reader.querySelector<HTMLButtonElement>('[data-reader-play-sentences]');
+  const playAllLabel = reader.querySelector<HTMLElement>('[data-reader-play-label]');
+  const fullAudioBtn = reader.querySelector<HTMLButtonElement>('.reader-full-audio');
+  let queueActive = false;
+  let activeSentence: HTMLElement | null = null;
+
+  const setActiveSentence = (el: HTMLElement | null) => {
+    if (activeSentence === el) return;
+    activeSentence?.classList.remove('is-active');
+    activeSentence = el;
+    activeSentence?.classList.add('is-active');
+  };
+  const syncPlayAll = () => {
+    if (!playAllBtn) return;
+    playAllBtn.classList.toggle('is-queueing', queueActive);
+    playAllBtn.setAttribute('aria-pressed', String(queueActive));
+    const label = queueActive ? '停止按句播放' : '按句播放';
+    playAllBtn.setAttribute('aria-label', label);
+    playAllBtn.title = queueActive ? '停止按句播放' : '从第一句开始连续播放';
+    if (playAllLabel) playAllLabel.textContent = label;
+  };
+  const stopQueue = (clearHighlight = true) => {
+    const changed = queueActive || (clearHighlight && activeSentence !== null);
+    queueActive = false;
+    if (clearHighlight) setActiveSentence(null);
+    if (changed) syncPlayAll();
+  };
+  const revealSentence = (el: HTMLElement) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < 90 || rect.bottom > window.innerHeight - 60) {
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  };
+  const playSentenceAt = (index: number, fromQueue: boolean) => {
+    const el = sentenceEls[index];
+    if (!el) {
+      stopQueue(true);
+      return;
+    }
+    const btn = el.querySelector<HTMLButtonElement>('[data-sentence-play]');
+    const src = el.dataset.sentenceAudio || '';
+    setActiveSentence(el);
+    if (fromQueue) revealSentence(el);
+    playAudio(src, btn, {
+      onEnded: () => {
+        if (fromQueue && queueActive) {
+          if (index + 1 < sentenceEls.length) playSentenceAt(index + 1, true);
+          else stopQueue(true);
+        } else if (activeSentence === el) {
+          setActiveSentence(null);
+        }
+      },
+      onError: () => {
+        if (fromQueue) stopQueue(true);
+        else if (activeSentence === el) setActiveSentence(null);
+      },
+      onStop: () => {
+        if (fromQueue && queueActive) stopQueue(true);
+        else if (!fromQueue && activeSentence === el) setActiveSentence(null);
+      },
+    });
+  };
+  sentenceEls.forEach((el, index) => {
+    const btn = el.querySelector<HTMLButtonElement>('[data-sentence-play]');
+    btn?.addEventListener('click', () => {
+      if (queueActive) {
+        queueActive = false;
+        syncPlayAll();
+      }
+      playSentenceAt(index, false);
+    });
+  });
+  playAllBtn?.addEventListener('click', () => {
+    if (queueActive) {
+      stopAudio();
+      stopQueue(true);
+      return;
+    }
+    if (sentenceEls.length === 0) return;
+    queueActive = true;
+    syncPlayAll();
+    playSentenceAt(0, true);
+  });
+  fullAudioBtn?.addEventListener('click', () => {
+    if (queueActive) stopQueue(true);
+  });
 
   const sizes = [1.05, 1.15, 1.28, 1.42, 1.58];
   let sizeIdx = 0;

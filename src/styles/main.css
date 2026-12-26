@@ -435,6 +435,18 @@ code {
   font-weight: 600;
 }
 
+.audio-btn--sentence {
+  width: 30px;
+  height: 30px;
+  margin-top: 2px;
+  border-width: 1.25px;
+}
+
+.audio-btn--sentence .audio-btn-icons .icon {
+  width: 13px;
+  height: 13px;
+}
+
 .audio-btn-icons {
   display: inline-flex;
   align-items: center;
@@ -2831,6 +2843,26 @@ code {
   margin-top: 16px;
 }
 
+.reader-audio-group {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.reader-play-all.is-queueing {
+  background: var(--vermilion);
+  border-color: var(--vermilion);
+  color: #fff8ee;
+}
+
+.reader-play-all.is-queueing .audio-btn-icons .icon-play {
+  display: none;
+}
+
+.reader-play-all.is-queueing .audio-btn-icons .icon-pause {
+  display: block;
+}
+
 .reader-toggles {
   display: inline-flex;
   flex-wrap: wrap;
@@ -2895,21 +2927,14 @@ code {
 }
 
 .reader-body--essay .essay-block {
-  margin-bottom: 1.15em;
+  margin-bottom: 0.85em;
 }
 
 .reader-body--essay .essay-block:last-child {
   margin-bottom: 0;
 }
 
-.reader-body--essay .essay-para {
-  text-indent: 1em;
-}
-
-.reader-body--essay .essay-block:first-child .essay-para::first-letter {
-  font-family: var(--serif);
-  font-size: 1.35em;
-  font-weight: 700;
+.reader-body--essay .essay-block:first-child .reader-sentence:first-child .jp-word:first-child {
   color: var(--vermilion-dark);
 }
 
@@ -2994,12 +3019,76 @@ code {
   color: var(--ink-2);
 }
 
-.dialogue-bubble .reader-romaji {
-  margin-top: 3px;
+.reader-sentence {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  margin: 2px -8px;
+  padding: 5px 8px 7px;
+  border-radius: 10px;
+  transition: background 0.18s ease, box-shadow 0.18s ease;
 }
 
-.dialogue-bubble .reader-zh {
-  margin-top: 5px;
+.reader-sentence.is-active {
+  background: rgba(184, 69, 47, 0.08);
+  box-shadow: inset 3px 0 0 var(--vermilion);
+}
+
+.sentence-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.sentence-ja {
+  line-height: 2.45;
+  overflow-wrap: anywhere;
+}
+
+.is-romaji-hidden .sentence-ja {
+  line-height: 1.95;
+}
+
+.jp-word {
+  ruby-position: under;
+  ruby-align: center;
+}
+
+.jp-word rt,
+.jp-word rt.reader-romaji {
+  margin: 0;
+  padding: 0;
+  font-family: var(--sans);
+  font-size: 0.58em;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: 0.01em;
+  color: var(--ink-3);
+  text-align: center;
+  white-space: nowrap;
+}
+
+.jp-punct {
+  white-space: pre-wrap;
+}
+
+.sentence-zh,
+.dialogue-bubble .sentence-zh {
+  margin-top: 1px;
+}
+
+.dialogue-bubble .reader-sentence {
+  margin-left: -8px;
+  margin-right: -8px;
+}
+
+.dialogue-bubble .reader-sentence:first-of-type {
+  margin-top: 4px;
+}
+
+.dialogue-narration .reader-sentence {
+  margin-left: -6px;
+  margin-right: -6px;
 }
 
 .reader-foot {
@@ -3917,12 +4006,35 @@ code {
   .reader-tools {
     align-items: stretch;
   }
+  .reader-audio-group {
+    order: 0;
+    flex: 1 1 100%;
+  }
+  .reader-audio-group .audio-btn--labeled {
+    flex: 1 1 0;
+    justify-content: center;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
   .reader-toggles {
-    order: 3;
+    order: 1;
     flex-basis: 100%;
   }
   .reader-toggles .toggle-btn {
     flex: 1 1 0;
+  }
+  .reader-font {
+    order: 2;
+  }
+  .reader-sentence {
+    gap: 7px;
+    margin-left: -6px;
+    margin-right: -6px;
+    padding: 5px 6px 6px;
+  }
+  .dialogue-bubble .reader-sentence {
+    margin-left: -6px;
+    margin-right: -6px;
   }
 }
 

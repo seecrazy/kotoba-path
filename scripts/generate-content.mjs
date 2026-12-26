@@ -399,6 +399,32 @@ function buildTexts(lv) {
       if (charCount < minChars) {
         throw new Error(`${id}《${raw.title}》仅 ${charCount} 字，未达到 ${minChars} 字下限`);
       }
+      if (!Array.isArray(raw.paragraphSentences) || raw.paragraphSentences.length !== body.length) {
+        throw new Error(`${id}《${raw.title}》分句种子与正文段数不一致（${raw.paragraphSentences?.length ?? 0}/${body.length}）`);
+      }
+      let sentenceSeq = 0;
+      const sentenceGroups = raw.paragraphSentences.map((group, gi) => {
+        if (!group || !Array.isArray(group.sentences) || group.sentences.length === 0) {
+          throw new Error(`${id}《${raw.title}》第 ${gi + 1} 段缺少分句数据`);
+        }
+        const sentences = group.sentences.map((s) => {
+          if (!s || !s.ja || !s.zh || !s.romaji || !Array.isArray(s.chunks) || s.chunks.length === 0) {
+            throw new Error(`${id}《${raw.title}》第 ${gi + 1} 段分句字段不完整`);
+          }
+          sentenceSeq += 1;
+          const sid = `${id}-s${pad(sentenceSeq, 2)}`;
+          return {
+            id: sid,
+            ja: s.ja.trim(),
+            zh: s.zh.trim(),
+            romaji: s.romaji.trim(),
+            chunks: s.chunks.map((c) => ({ ja: c.ja, romaji: c.romaji })),
+            audio: `/audio/${lv}/texts/sentences/${sid}.mp3`,
+          };
+        });
+        const speaker = group.speaker ? String(group.speaker).trim() : '';
+        return speaker ? { speaker, sentences } : { sentences };
+      });
       items.push({
         id,
         title: raw.title,
@@ -408,6 +434,7 @@ function buildTexts(lv) {
         body,
         bodyZh,
         bodyRomaji,
+        sentenceGroups,
         charCount,
         audio: `/audio/${lv}/texts/${id}.mp3`,
       });

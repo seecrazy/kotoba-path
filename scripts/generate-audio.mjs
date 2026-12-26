@@ -80,6 +80,11 @@ for (const lv of LEVELS) {
   if (fs.existsSync(textsFile)) {
     for (const item of readJSON(textsFile).items) {
       addJob(item.audio, item.body.join('\n'), `${lv}/texts/${item.id}`);
+      for (const group of item.sentenceGroups || []) {
+        for (const sentence of group.sentences || []) {
+          addJob(sentence.audio, sentence.ja, `${lv}/texts/${item.id}/${sentence.id}`);
+        }
+      }
     }
   }
 }

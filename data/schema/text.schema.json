@@ -12,7 +12,7 @@
       "minItems": 10,
       "items": {
         "type": "object",
-        "required": ["id", "title", "titleZh", "type", "summaryZh", "body", "bodyZh", "bodyRomaji", "charCount", "audio"],
+        "required": ["id", "title", "titleZh", "type", "summaryZh", "body", "bodyZh", "bodyRomaji", "sentenceGroups", "charCount", "audio"],
         "additionalProperties": false,
         "properties": {
           "id": { "type": "string", "pattern": "^n[1-5]-t[0-9]{2}$" },
@@ -34,6 +34,47 @@
             "type": "array",
             "minItems": 1,
             "items": { "type": "string", "minLength": 3 }
+          },
+          "sentenceGroups": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["sentences"],
+              "additionalProperties": false,
+              "properties": {
+                "speaker": { "type": "string", "minLength": 1 },
+                "sentences": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "required": ["id", "ja", "zh", "romaji", "chunks", "audio"],
+                    "additionalProperties": false,
+                    "properties": {
+                      "id": { "type": "string", "pattern": "^n[1-5]-t[0-9]{2}-s[0-9]{2}$" },
+                      "ja": { "type": "string", "minLength": 1 },
+                      "zh": { "type": "string", "minLength": 1 },
+                      "romaji": { "type": "string", "minLength": 1 },
+                      "chunks": {
+                        "type": "array",
+                        "minItems": 1,
+                        "items": {
+                          "type": "object",
+                          "required": ["ja", "romaji"],
+                          "additionalProperties": false,
+                          "properties": {
+                            "ja": { "type": "string", "minLength": 1 },
+                            "romaji": { "type": "string" }
+                          }
+                        }
+                      },
+                      "audio": { "type": "string", "pattern": "^/audio/n[1-5]/texts/sentences/n[1-5]-t[0-9]{2}-s[0-9]{2}\\.mp3$" }
+                    }
+                  }
+                }
+              }
+            }
           },
           "charCount": { "type": "integer", "minimum": 300 },
           "audio": { "type": "string", "pattern": "^/audio/[A-Za-z0-9_./-]+\\.mp3$" }

@@ -74,6 +74,25 @@ export interface GrammarItem {
   cloze: { sentence: string; answer: string };
 }
 
+export interface SentenceChunk {
+  ja: string;
+  romaji: string;
+}
+
+export interface TextSentence {
+  id: string;
+  ja: string;
+  zh: string;
+  romaji: string;
+  chunks: SentenceChunk[];
+  audio: string;
+}
+
+export interface SentenceGroup {
+  speaker?: string;
+  sentences: TextSentence[];
+}
+
 export interface TextItem {
   id: string;
   title: string;
@@ -83,6 +102,7 @@ export interface TextItem {
   body: string[];
   bodyZh: string[];
   bodyRomaji: string[];
+  sentenceGroups: SentenceGroup[];
   charCount: number;
   audio: string;
 }

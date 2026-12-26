@@ -25,6 +25,28 @@ order_map = {frozenset(x["options"]): x for x in orders}
 errors = []
 
 
+def all_sentences(item):
+    return [s for g in item["sentenceGroups"] for s in g["sentences"]]
+
+
+def ruby_chunk_count(sentences):
+    return sum(
+        1
+        for s in sentences
+        for c in s["chunks"]
+        if any(ch.isalnum() for ch in c["ja"])
+    )
+
+
+def punct_chunk_count(sentences):
+    return sum(
+        1
+        for s in sentences
+        for c in s["chunks"]
+        if not any(ch.isalnum() for ch in c["ja"])
+    )
+
+
 def check(cond, msg):
     print(("PASS" if cond else "FAIL"), msg)
     if not cond:
@@ -147,21 +169,31 @@ with sync_playwright() as p:
     check(page.locator("[data-grammar-romaji]").get_attribute("aria-pressed") == "false", "grammar romaji toggle turns off")
     check(not page.locator(".ex-romaji").first.is_visible(), "grammar example romaji hidden after toggle off")
 
-    # 课文：列表 → 阅读器 → 翻译/罗马音开关与持久化 → 字号 → 下一篇
+    # 课文：列表 → 阅读器 → 逐词对齐/逐句译文 → 按句播放与全文播放 → 开关持久化 → 字号 → 下一篇
     page.goto(BASE + "#/level/n5/texts", wait_until="networkidle")
     page.wait_for_timeout(250)
     check(page.locator(".text-card").count() == 10, "texts list shows 10 cards")
     page.locator(".text-card a").first.click()
     page.wait_for_timeout(300)
     check("/texts/n5-t01" in page.url, "text card opens reader")
-    check(page.locator(".reader-body p").count() >= 3, "reader body renders paragraphs/dialogue")
+    t0_sentences = all_sentences(texts[0])
+    t0_rubies = ruby_chunk_count(t0_sentences)
+    t0_puncts = punct_chunk_count(t0_sentences)
+    check(page.locator(".reader-body p").count() >= 3, "reader body renders sentences")
+    check(page.locator(".reader-sentence").count() == len(t0_sentences), "reader renders one block per sentence")
+    check(page.locator("[data-sentence-play]").count() == len(t0_sentences), "every sentence has a play button")
+    check(page.locator(".reader-sentence").first.get_attribute("data-sentence-id") == t0_sentences[0]["id"], "first sentence id matches data")
+    check(page.locator(".reader-sentence").first.get_attribute("data-sentence-audio") == t0_sentences[0]["audio"], "first sentence audio matches data")
+    check(page.locator(".jp-word").count() == t0_rubies, "ruby word chunks match aligned data")
+    check(page.locator(".jp-punct").count() == t0_puncts, "punctuation chunks match aligned data")
+    check(page.locator(".reader-romaji").count() == t0_rubies, "romaji aligns one-to-one with non-punctuation chunks")
     check(page.locator("[data-reader-translation]").get_attribute("aria-pressed") == "true", "reader translation toggle on by default")
     check(page.locator(".reader-zh").first.is_visible(), "reader Chinese translation visible by default")
     check(page.locator("[data-reader-romaji]").get_attribute("aria-pressed") == "false", "reader romaji toggle off by default")
     check(not page.locator(".reader-romaji").first.is_visible(), "reader romaji hidden by default")
-    check(page.locator(".reader-zh").count() == len(texts[0]["body"]), "reader translation aligns with dialogue lines")
-    check(page.locator(".reader-romaji").count() == len(texts[0]["body"]), "reader romaji aligns with dialogue lines")
+    check(page.locator(".reader-zh").count() == len(t0_sentences), "reader translation aligns with sentences")
     check(all(x.strip() for x in page.locator(".reader-zh").all_inner_texts()), "reader translation lines non-empty")
+    check(all(x.strip() for x in page.locator(".reader-romaji").all_text_contents()), "ruby romaji chunks non-empty")
     page.locator("[data-reader-translation]").click()
     page.wait_for_timeout(100)
     check(page.locator("[data-reader-translation]").get_attribute("aria-pressed") == "false", "reader translation toggle turns off")
@@ -172,8 +204,48 @@ with sync_playwright() as p:
     page.locator("[data-reader-romaji]").click()
     page.wait_for_timeout(100)
     check(page.locator("[data-reader-romaji]").get_attribute("aria-pressed") == "true", "reader romaji toggle turns on")
-    check(page.locator(".reader-romaji").first.is_visible(), "reader romaji visible after toggle")
-    check(page.locator(".reader-romaji").first.inner_text().strip() != "", "reader romaji has content")
+    check(page.locator(".reader-romaji").first.is_visible(), "ruby romaji visible after toggle")
+    check(page.locator(".reader-romaji").first.inner_text().strip() != "", "ruby romaji has content")
+    # 单句播放：高亮当前句；再次点击停止并清除高亮
+    first_play = page.locator("[data-sentence-play]").first
+    first_play.click()
+    page.wait_for_timeout(350)
+    check(page.locator(".reader-sentence").first.evaluate("el => el.classList.contains('is-active')"), "sentence play highlights current sentence")
+    check(first_play.evaluate("el => el.classList.contains('is-playing')"), "sentence play button shows playing state")
+    first_play.click()
+    page.wait_for_timeout(250)
+    check(not page.locator(".reader-sentence").first.evaluate("el => el.classList.contains('is-active')"), "sentence stop clears highlight")
+    # 按句连续播放：启动后自动切到下一句，可停止
+    page.locator("[data-reader-play-sentences]").click()
+    page.wait_for_timeout(350)
+    check(page.locator("[data-reader-play-sentences]").get_attribute("aria-pressed") == "true", "sentence queue starts")
+    check("停止" in page.locator("[data-reader-play-sentences]").inner_text(), "sentence queue button shows stop label")
+    check(page.locator(".reader-sentence").first.evaluate("el => el.classList.contains('is-active')"), "sentence queue highlights first sentence")
+    advanced = False
+    try:
+        page.wait_for_function(
+            "() => [...document.querySelectorAll('.reader-sentence')].findIndex(e => e.classList.contains('is-active')) >= 1",
+            timeout=15000,
+        )
+        advanced = True
+    except Exception:
+        pass
+    check(advanced, "sentence queue auto-advances to next sentence")
+    page.locator("[data-reader-play-sentences]").click()
+    page.wait_for_timeout(300)
+    check(page.locator("[data-reader-play-sentences]").get_attribute("aria-pressed") == "false", "sentence queue stops")
+    check(page.locator(".reader-sentence.is-active").count() == 0, "sentence queue stop clears highlight")
+    # 全文播放可中断按句队列
+    page.locator("[data-reader-play-sentences]").click()
+    page.wait_for_timeout(300)
+    page.locator(".reader-full-audio").click()
+    page.wait_for_timeout(400)
+    check(page.locator("[data-reader-play-sentences]").get_attribute("aria-pressed") == "false", "full-text audio resets sentence queue state")
+    check(page.locator(".reader-sentence.is-active").count() == 0, "full-text audio clears sentence highlight")
+    check(page.locator(".reader-full-audio").evaluate("el => el.classList.contains('is-playing')"), "full-text audio plays")
+    page.locator(".reader-full-audio").click()
+    page.wait_for_timeout(250)
+    check(not page.locator(".reader-full-audio").evaluate("el => el.classList.contains('is-playing')"), "full-text audio stops")
     page.locator('[data-reader-font="inc"]').click()
     page.wait_for_timeout(100)
     fs = page.evaluate("() => document.querySelector('[data-reader-body]').style.fontSize")
@@ -181,14 +253,18 @@ with sync_playwright() as p:
     page.reload(wait_until="networkidle")
     page.wait_for_timeout(250)
     check(page.locator("[data-reader-romaji]").get_attribute("aria-pressed") == "true", "reader romaji pref persists after reload")
-    check(page.locator(".reader-romaji").first.is_visible(), "reader romaji still visible after reload")
+    check(page.locator(".reader-romaji").first.is_visible(), "ruby romaji still visible after reload")
     check(page.locator(".reader-zh").first.is_visible(), "reader translation still visible after reload")
     page.locator(".reader-nav--next").click()
     page.wait_for_timeout(300)
     check("/texts/n5-t02" in page.url, "reader next text works")
-    check(page.locator(".reader-zh").count() == len(texts[1]["body"]), "essay translation aligns with paragraphs")
-    check(page.locator(".reader-romaji").count() == len(texts[1]["body"]), "essay romaji aligns with paragraphs")
-    check(page.locator(".reader-romaji").first.is_visible(), "essay romaji visible with persisted pref")
+    t1_sentences = all_sentences(texts[1])
+    check(page.locator(".reader-sentence").count() == len(t1_sentences), "dialogue reader renders one block per sentence")
+    check(page.locator(".reader-zh").count() == len(t1_sentences), "dialogue translation aligns with sentences")
+    check(page.locator(".reader-romaji").count() == ruby_chunk_count(t1_sentences), "dialogue ruby romaji aligns with chunks")
+    check(page.locator(".reader-romaji").first.is_visible(), "dialogue ruby romaji visible with persisted pref")
+    check(page.locator(".dialogue-bubble").count() == sum(1 for g in texts[1]["sentenceGroups"] if g.get("speaker")), "dialogue speaker bubbles rendered")
+    check(page.locator(".dialogue-speaker").first.inner_text().strip() != "", "dialogue speaker label non-empty")
 
     # 练习：选择/填空 20 题作答与解析 → 排序 15 题全对 → 答案速览 → 清除进度
     page.goto(BASE + "#/level/n5/practice", wait_until="networkidle")

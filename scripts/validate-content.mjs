@@ -145,6 +145,10 @@ for (const lv of levelsToCheck) {
   let romajiValid = 0;
   let textParagraphs = 0;
   let textZhValid = 0;
+  let textSentences = 0;
+  let textSentenceZhValid = 0;
+  let textSentenceAlignValid = 0;
+  let textChunkCount = 0;
 
   // 词汇
   const vocabFile = path.join(dir, 'vocab.json');
@@ -231,6 +235,67 @@ for (const lv of levelsToCheck) {
           else fail(`${title} 课文 ${item.id} 第 ${i + 1} 段罗马音缺失或非法：${JSON.stringify(romaji)}`);
         }
       }
+      const groups = item.sentenceGroups;
+      if (!Array.isArray(groups) || groups.length !== paragraphCount) {
+        fail(`${title} 课文 ${item.id} 分句组数与正文段数不一致（${groups?.length ?? 0}/${paragraphCount}）`);
+      } else {
+        for (const [gi, group] of groups.entries()) {
+          const para = item.body[gi] || '';
+          const dm = para.match(/^([^：:」]{1,10})[：:](.+)$/);
+          const expectedSpeaker = dm ? dm[1].trim() : '';
+          if (expectedSpeaker && group.speaker !== expectedSpeaker) {
+            fail(`${title} 课文 ${item.id} 第 ${gi + 1} 段说话人不一致（${group.speaker ?? '缺失'}/${expectedSpeaker}）`);
+          } else if (!expectedSpeaker && group.speaker) {
+            fail(`${title} 课文 ${item.id} 第 ${gi + 1} 段旁白不应带说话人（${group.speaker}）`);
+          }
+          let content = (dm ? dm[2] : para).trim();
+          if ((content.startsWith('「') && content.endsWith('」')) || (content.startsWith('『') && content.endsWith('』'))) {
+            content = content.slice(1, -1).trim();
+          }
+          const sentences = group.sentences || [];
+          if (sentences.length === 0) {
+            fail(`${title} 课文 ${item.id} 第 ${gi + 1} 段缺少分句`);
+            continue;
+          }
+          const joinedJa = sentences.map((s) => s.ja).join('').replace(/\s+/g, '');
+          if (joinedJa !== content.replace(/\s+/g, '')) {
+            fail(`${title} 课文 ${item.id} 第 ${gi + 1} 段分句无法拼回原文`);
+          }
+          for (const s of sentences) {
+            textSentences += 1;
+            referenceAudio(s.audio, `${title} 课文 ${item.id} 分句 ${s.id}`);
+            if (isChineseText(s.zh)) textSentenceZhValid += 1;
+            else fail(`${title} 课文 ${item.id} 分句 ${s.id} 缺少中文译文`);
+            romajiExpected += 1;
+            if (isPureRomaji(s.romaji)) romajiValid += 1;
+            else fail(`${title} 课文 ${item.id} 分句 ${s.id} 罗马音缺失或非法：${JSON.stringify(s.romaji)}`);
+            const chunks = s.chunks || [];
+            let alignOk = chunks.length > 0 && chunks.map((c) => c.ja).join('').replace(/\s+/g, '') === s.ja.replace(/\s+/g, '');
+            if (!alignOk) {
+              fail(`${title} 课文 ${item.id} 分句 ${s.id} 逐词对齐无法拼回原句`);
+            }
+            for (const [ci, chunk] of chunks.entries()) {
+              textChunkCount += 1;
+              if (!chunk.ja || typeof chunk.ja !== 'string') {
+                alignOk = false;
+                fail(`${title} 课文 ${item.id} 分句 ${s.id} 词块 ${ci + 1} 缺少日文`);
+                continue;
+              }
+              if (typeof chunk.romaji !== 'string') {
+                alignOk = false;
+                fail(`${title} 课文 ${item.id} 分句 ${s.id} 词块 ${ci + 1} 缺少罗马音`);
+                continue;
+              }
+              const punctuationOnly = /^[^\p{L}\p{N}]+$/u.test(chunk.ja);
+              if (!punctuationOnly && !isPureRomaji(chunk.romaji)) {
+                alignOk = false;
+                fail(`${title} 课文 ${item.id} 分句 ${s.id} 词块「${chunk.ja}」罗马音非法：${JSON.stringify(chunk.romaji)}`);
+              }
+            }
+            if (alignOk) textSentenceAlignValid += 1;
+          }
+        }
+      }
     }
     addRow(
       title,
@@ -242,11 +307,27 @@ for (const lv of levelsToCheck) {
     );
     addRow(
       title,
+      '课文分句·逐句译文',
+      textSentences,
+      textSentenceZhValid,
+      textSentences > 0 && textSentenceZhValid === textSentences,
+      textSentences > 0 ? `共 ${textSentences} 句` : '',
+    );
+    addRow(
+      title,
+      '课文分句·逐词对齐',
+      textSentences,
+      textSentenceAlignValid,
+      textSentences > 0 && textSentenceAlignValid === textSentences,
+      textSentences > 0 ? `共 ${textChunkCount} 个词块` : '',
+    );
+    addRow(
+      title,
       '罗马音·例句与课文',
       romajiExpected,
       romajiValid,
       romajiExpected > 0 && romajiValid === romajiExpected,
-      '词汇例句 / 语法例句 / 课文逐段',
+      '词汇例句 / 语法例句 / 课文逐段与逐句',
     );
   }
 

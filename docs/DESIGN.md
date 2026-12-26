@@ -68,7 +68,7 @@ flowchart TB
 2. **五十音**：每单位生成 `hiragana` 与 `katakana` 两条 `KanaItem`；`toRomaji()` 由读音计算罗马音；笔顺说明 `kanaStrokeNote()` 按清音 / 浊音 / 半浊音 / 拗音生成（拗音拆成两个 Unicode 码位，如 `きゃ → 0304d + 03083`）；由假名池生成 102 道测验题（看假名选读音 36、看读音选假名 34、听音选假名 32），选项排重并排除同音假名（如 じ/ぢ）。
 3. **词汇**：`buildVocab()` 将种子转为 `VocabItem`，派生 `romaji`（`toRomaji(reading)`，支持促音、拗音、长音及 `ん` 在元音 / y 前加撇号如 `gen'in`）、透传例句 `example.romaji`、生成音频路径（`{id}-word.mp3`、`{id}-example.mp3`），按 25 条一批校验。
 4. **语法**：`buildGrammar()` 为每个语法点生成 2 条例句（种子三元组 `[ja, zh, romaji]` → 含 `zh`、`romaji` 与音频 `{id}-ex{1|2}.mp3`）与 `cloze` 填空；每 10 条一批校验。
-5. **课文**：`buildTexts()` 将种子 `paragraphs` / `paragraphsZh` / `paragraphsRomaji` 对齐为等长的 `body` / `bodyZh` / `bodyRomaji`（长度不一致直接抛错），计算 `charCount = 去空白字符数`，不足 300 直接抛错；每 5 篇一批。
+5. **课文**：`buildTexts()` 将种子 `paragraphs` / `paragraphsZh` / `paragraphsRomaji` 对齐为等长的 `body` / `bodyZh` / `bodyRomaji`（长度不一致直接抛错），并从种子 `paragraphSentences` 生成与段落一一对应的 `sentenceGroups`（每组含可选 `speaker` 与 `sentences[]`；每句含 `id`、`ja`、`zh`、`romaji`、逐词对齐 `chunks[{ja, romaji}]` 与音频路径 `/audio/{lv}/texts/sentences/{sentenceId}.mp3`）；计算 `charCount = 去空白字符数`，不足 300、分段分句字段缺失或句数不齐直接抛错；每 5 篇一批。
 6. **练习**：`buildExercises()` 使用确定性随机数 `mulberry32(level×7919+17)`：
    - 读音选择 10 题：`vocab[i*19]`，正确项为 `reading`，干扰项取其他词读音；
    - 词义选择 10 题：`vocab[9+i*19]`，正确项为 `zh.join('；')`；
@@ -76,7 +76,7 @@ flowchart TB
    - 句子排序 15 题：语法的 60 条例句 + 词汇 200 条例句打乱后作候选，使用 `tiny-segmenter` 分词并合并助词/助动词/标点（`ATTACH_TOKENS`）得到词块，打乱且保证顺序与原文不同；解析给出正确句与参考译文/英文。
 7. **写入**：每类产物通过 Ajv 2020 校验后才 `writeJSON()` 到 `data/`；任一模块可用 `--module kana|n5|…|n1` 单独生成。
 
-> 罗马音约定：五十音 `romaji` 与词汇词条 `romaji` 由生成器 `toRomaji()` 从读音即时换算；句子层面的罗马音（词汇例句、语法例句、课文逐段）在维护种子时一次性生成并写入种子（`example.romaji`、`examples[2]`、`paragraphsRomaji`），生成器只做透传与结构校验，因此 `npm run content` / `npm run validate` 不依赖任何分词库。句子罗马音采用 Hepburn 简版并按词切分，数字与量词、专名等已作规则处理，但未逐句人工审校。
+> 罗马音与对齐约定：五十音 `romaji` 与词汇词条 `romaji` 由生成器 `toRomaji()` 从读音即时换算；句子层面的罗马音（词汇例句、语法例句、课文逐段 `paragraphsRomaji`、课文逐句 `paragraphSentences[].sentences[].romaji`）在维护种子时一次性生成并写入种子（`example.romaji`、`examples[2]`），生成器只做透传与结构校验，因此 `npm run content` / `npm run validate` 不依赖任何分词库。句子罗马音采用 Hepburn 简版并按词切分，数字与量词、专名等已作规则处理，但未逐句人工审校。课文逐词对齐 `chunks`（`ja` 与对应 `romaji`）由临时维护脚本借助 Kuromoji 一次性生成并固化到 `data/seeds/texts/nX.json` 的 `paragraphSentences`；句级 `romaji` 从原段落罗马音按句切分（保留既有拼写与空格），3 处段落中文译文按句人工 override，保证 `chunks` 日文拼接（忽略空白）严格等于句子 `ja`。运行时不做分词或罗马音转换。
 
 ### 2.3 验收（`scripts/validate-content.mjs`）
 
@@ -85,12 +85,12 @@ flowchart TB
 - 五类 Schema 校验（`kana` / `vocab` / `grammar` / `text` / `exercise`）；
 - 数量下限：五十音按脚本统计清音/浊音/半浊音/拗音与合计；每级 vocab/grammar/texts/exercises 及练习题型分布（选择、填空、排序均 ≥ 1，实际 20/15/15）；测验各题型下限；
 - 文本约束：语法点例句 ≥ 2；课文 `charCount` 与重新计算的去空白字符数一致且 ≥ 300；
-- 辅助文本：每级统计「课文译文·逐段」（`bodyZh` 与 `body` 等长、逐段含中文）与「罗马音·例句与课文」（词汇 `example.romaji`、语法 `examples[].romaji`、课文 `bodyRomaji` 与正文等长且逐段非空，均为纯拉丁字符 + 空格/标点，不含假名、汉字或数字）；
+- 辅助文本：每级统计「课文译文·逐段」（`bodyZh` 与 `body` 等长、逐段含中文）、「课文分句·逐句译文」（`sentenceGroups` 与正文段数一致、说话人与段落前缀一致、分句 `ja` 拼接（忽略空白）等于段落正文（去掉说话人与外层引号）、每句 `zh` 含中文）、「课文分句·逐词对齐」（每句 `chunks` 非空且日文拼接等于 `ja`，非标点词块 `romaji` 为纯拉丁字符）与「罗马音·例句与课文」（词汇 `example.romaji`、语法 `examples[].romaji`、课文 `bodyRomaji` 与正文等长且逐段非空、逐句 `romaji` 非空，均为纯拉丁字符 + 空格/标点，不含假名、汉字或数字）；
 - 笔顺：`stroke.codepoints` 对应 `public/strokes/{code}.svg` 存在且 ≥ 200 字节；
-- 音频：遍历所有 `audio` 字段（含测验听力题）收集引用，检查 `public/` 下文件存在且 ≥ 200 字节，并汇总 MB 数；
+- 音频：遍历所有 `audio` 字段（含测验听力题、课文全文与逐句 `sentenceGroups[].sentences[].audio`）收集引用，检查 `public/` 下文件存在且 ≥ 200 字节，并汇总 MB 数；
 - 选项与答案结构：测验 `options.length === 4` 且 `answer ∈ [0,3]`；练习 `choice` 答案为整数下标、`order` 答案为排列（`number[]`）。
 
-当前实测（`npm run validate`）：**50 项指标全部达标**（`--skip-audio` 为 49 项），音频引用 2558 个均存在且非空（61.8 MB）；其中每级新增「课文译文·逐段」与「罗马音·例句与课文」各 1 项。支持 `--module <kana|nX>` 只验收单个模块（`nX` 会连同五十音；含音频共 22 项，`--skip-audio` 为 21 项），`--skip-audio` 用于生成音频前调试。
+当前实测（`npm run validate`）：**60 项指标全部达标**（`--skip-audio` 为 59 项），音频引用 3414 个均存在且非空（86.1 MB）；其中每级在既有「课文译文·逐段」「罗马音·例句与课文」之外新增「课文分句·逐句译文」与「课文分句·逐词对齐」各 1 项。支持 `--module <kana|nX>` 只验收单个模块（`nX` 会连同五十音；含音频共 24 项，`--skip-audio` 为 23 项；`kana` 含音频 15 项、`--skip-audio` 为 14 项），`--skip-audio` 用于生成音频前调试。
 
 ### 2.4 可复现性说明
 
@@ -107,16 +107,16 @@ TypeScript 类型定义在 `src/lib/types.ts`，与 `data/schema/*.schema.json` 
 | `kana.schema.json` | `{ version, scripts[], quiz[] }` | `KanaItem`: `id, script, group(seion/dakuon/handakuon/yoon), row, kana, romaji, example{word,reading,zh}, audio, stroke{codepoints[],note}`；`KanaQuizItem`: `id, mode(kana-to-romaji/romaji-to-kana/listening), script, prompt, audio?, options[4], answer, explanation` |
 | `vocab.schema.json` | `{ level, items[] }` | `VocabItem`: `id, word, reading, romaji, pos[], zh[], example{ja, romaji, en?, zh?, audio}, audio` |
 | `grammar.schema.json` | `{ level, items[] }` | `GrammarItem`: `id, pattern, formation, meaning, note, focus, examples[{ja, zh, romaji, audio}], cloze{sentence, answer}` |
-| `text.schema.json` | `{ level, items[] }` | `TextItem`: `id, title, titleZh, type(会話/文章), summaryZh, body[], bodyZh[], bodyRomaji[], charCount, audio` |
+| `text.schema.json` | `{ level, items[] }` | `TextItem`: `id, title, titleZh, type(会話/文章), summaryZh, body[], bodyZh[], bodyRomaji[], sentenceGroups[], charCount, audio`；`SentenceGroup`: `{ speaker?, sentences[] }`；`TextSentence`: `id, ja, zh, romaji, chunks[{ja, romaji}], audio` |
 | `exercise.schema.json` | `{ level, items[] }` | `ExerciseItem`: `id, type(choice/fill/order), skill(vocabulary/grammar/reading), prompt, options[], answer(number | number[]), explanation` |
 
 字段约定：
 
-- 所有 `audio` 存以 `/audio/` 开头的相对路径（如 `/audio/kana/h-001.mp3`、`/audio/n5/texts/n5-t01.mp3`）；构建时 `assetUrl()` 拼接 `import.meta.env.BASE_URL`（Vite 已按 `base` 注入前缀）。
+- 所有 `audio` 存以 `/audio/` 开头的相对路径（如 `/audio/kana/h-001.mp3`、`/audio/n5/texts/n5-t01.mp3`、`/audio/n5/texts/sentences/n5-t01-s01.mp3`）；构建时 `assetUrl()` 拼接 `import.meta.env.BASE_URL`（Vite 已按 `base` 注入前缀）。
 - `VocabItem.example.romaji` 为必填句子罗马音；`example.en` 为数据源自带的英文参考，`zh` 可选（当前词汇例句仍不强制中文翻译，语法例句均带 `zh`）。
 - `GrammarItem.focus` 用于在例句中高亮目标词；`examples[].romaji` 必填；`cloze` 用于语法卡片答案折叠与练习填空题源。
-- `TextItem.body` 为段落数组：`会話` 类型按行渲染为对话气泡，`文章` 类型渲染为段落；`bodyZh`（逐段中文翻译）与 `bodyRomaji`（逐段罗马音）为与 `body` 严格等长的平行数组；`charCount` 统一按去除空白后的字符数统计。
-- 种子字段对应关系：`vocab/nX.json` 的 `example.romaji` 直接透传；`grammar/nX.json` 的 `examples` 为 `[ja, zh, romaji]` 三元组；`texts/nX.json` 的 `paragraphs` / `paragraphsZh` / `paragraphsRomaji` 一一对应。
+- `TextItem.body` 为段落数组；`bodyZh`（逐段中文翻译）与 `bodyRomaji`（逐段罗马音）为与 `body` 严格等长的平行数组；`sentenceGroups` 与 `body` 段落一一对应，供阅读器按句渲染与播放：对话段带 `speaker`、旁白段省略；`sentences[].id` 在篇内按序编号（`n5-t01-s01`），`ja` / `zh` 为去掉说话人前缀与外层「」引号后的干净句子，`romaji` 为该句整句罗马音，`chunks` 为逐词 / 标点块对齐（`ja` 为词块原文，`romaji` 为对应读音，标点块 `romaji` 仅作占位，UI 只渲染标点），`audio` 为该句独立 MP3；`charCount` 统一按去除空白后的字符数统计。
+- 种子字段对应关系：`vocab/nX.json` 的 `example.romaji` 直接透传；`grammar/nX.json` 的 `examples` 为 `[ja, zh, romaji]` 三元组；`texts/nX.json` 的 `paragraphs` / `paragraphsZh` / `paragraphsRomaji` / `paragraphSentences` 一一对应（`paragraphSentences[].sentences[]` 含 `ja`、`zh`、`romaji`、`chunks`，由生成器补齐 `id` 与 `audio`）。
 
 ### 3.1 前端数据加载（`src/lib/data.ts`）
 
@@ -143,7 +143,7 @@ interface ProgressState {
 
 写入时机：点击「掌握了」/取消、五十音测验最后一题提交、练习成绩页到达；关于页提供「清除本机学习进度」（确认后移除进度键并重渲染，显示偏好保留）。不采集任何个人信息。
 
-显示偏好键 `kotoba-path-display-v1` 保存 `{ translation: boolean; romaji: boolean }`，默认 `{ translation: true, romaji: false }`：`translation` 控制课文逐段中文翻译显示，`romaji` 控制词汇例句、语法例句与课文正文的罗马音显示（各视图工具栏 / 阅读器内的开关共享同一偏好并即时持久化）。
+显示偏好键 `kotoba-path-display-v1` 保存 `{ translation: boolean; romaji: boolean }`，默认 `{ translation: true, romaji: false }`：`translation` 控制课文逐句中文翻译显示，`romaji` 控制词汇例句、语法例句与课文正文（逐词 ruby 罗马音）的显示（各视图工具栏 / 阅读器内的开关共享同一偏好并即时持久化）。
 
 ## 4. 页面与路由
 
@@ -168,7 +168,7 @@ interface ProgressState {
   - 进度条随词汇掌握数更新；`updateHeaderProgress()` 从 `.page` 内更新（模块级事件绑定，不随局部刷新丢失）。
 - **词汇（`level.ts`）**：搜索框（假名 / 汉字 / 中文 / 罗马音，忽略大小写）、词性下拉框（从词条 `pos` 动态汇总）、「只看未掌握」开关、「罗马音」开关（`data-vocab-romaji`，`aria-pressed` 标注状态）、结果计数；每页 20 条卡片（词形、读音、罗马音、词性标签、中文释义、例句日文 + 罗马音 + 参考英文 + 音频、掌握按钮）；分页条含上一页 / 下一页与页码；按钮切换后局部刷新列表、计数与级别进度，并持久化到 `localStorage`。
 - **语法（`level.ts`）**：搜索（按句型、释义、说明、例句文本与例句罗马音）与语法索引（点击滚动到对应卡片并加 `.flash` 高亮，`scroll-margin-top` 避开吸顶头部）；工具栏「罗马音」开关（`data-grammar-romaji`）；卡片展示编号、句型、中文释义、接续、说明、两条例句（`boldFocus()` 高亮目标词 + 罗马音 + 中文 + 音频）与 `<details>` 语法填空答案（`clozeHtml()` 将 `____` 渲染为空白占位）。
-- **课文（`level.ts`）**：列表卡片显示编号、类型（会话 / 文章）、字数、日文标题、中文标题、摘要与整篇音频按钮；`textId` 进入阅读器：返回链接、元信息、日文/中文标题、整篇音频、「中文翻译」与「罗马音」开关（`data-reader-translation` / `data-reader-romaji`，`aria-pressed` 标注状态）、字号调节（`data-reader-font="dec|reset|inc"`，五档 `rem` 字号）、「内容摘要」折叠、正文（会话气泡与旁白 / 文章段落，每段依次展示日文、罗马音、中文翻译），以及上一篇 / 下一篇导航。阅读器根元素通过 `.is-translation-hidden` / `.is-romaji-hidden` 控制辅助文本显隐；会话中文译文自动去掉重复的说话人前缀，日文旁白同样配译文与罗马音。
+- **课文（`level.ts`）**：列表卡片显示编号、类型（会话 / 文章）、字数、日文标题、中文标题、摘要与整篇音频按钮；`textId` 进入阅读器：返回链接、元信息、日文/中文标题、「播放全文朗读」与「按句播放」按钮、单句播放按钮、「中文翻译」与「罗马音」开关（`data-reader-translation` / `data-reader-romaji`，`aria-pressed` 标注状态）、字号调节（`data-reader-font="dec|reset|inc"`，五档 `rem` 字号）、「内容摘要」折叠、按 `sentenceGroups` 渲染的逐句正文（会话为气泡 + 旁白，文章为段落块；每句 `.reader-sentence` 带 `data-sentence-id` / `data-sentence-audio`，内含单句播放按钮、`.sentence-ja` 的 chunk 级 `<ruby class="jp-word">` + `<rt class="reader-romaji">` 或 `.jp-punct`、以及 `.sentence-zh.reader-zh`），以及上一篇 / 下一篇导航。按句连续播放（`data-reader-play-sentences`）从第一句开始顺序播放，当前句加 `.is-active` 并自动滚动到可视区，按钮切换为「停止按句播放」；单句播放可独立开始 / 停止，全文播放或切页会中断队列并清理高亮。阅读器根元素通过 `.is-romaji-hidden` 控制逐词与句级罗马音显隐；保留 `.reader-romaji` / `.reader-zh` 类名供测试与样式兼容。
 - **练习（`src/views/practice.ts`）**：
   - 进入后为练习说明页：题型筛选分段按钮（全部 50 / 选择 20 / 填空 15 / 排序 15）、本机最佳与次数、开始按钮；同步提供「答案速览」列出当前范围所有题目、选项、正确答案（选择 / 填空高亮正确项，排序展示正确顺序）与解析。
   - 作答：选择题与填空题点选项即时判定；排序题在词块池点击词块添加到答题区（带序号），可点击已选词块撤回或清空，提交后按 `answer` 排列与选择顺序比对；每题作答后显示正误、正确答案、解析并可继续；底部进度条与 `第 n / N 题`。全部完成后记录 `recordPractice()`，展示成绩环、最佳分数、错题回顾、返回与重新练习。
@@ -176,9 +176,9 @@ interface ProgressState {
 
 ### 4.2 音频播放（`src/lib/audio.ts`）
 
-- 事件委托：`document` 单击任意 `[data-audio]` 按钮 → `playAudio(src, button)`。
-- 单例播放：`currentAudio` / `currentButton` 保证同一时刻仅播放一条；再次点击同一按钮则停止；播放结束恢复按钮图标；`error` 或 `play()` 拒绝时展示底部 toast「音频加载失败，请检查网络或稍后重试」并抖动按钮。
-- 按钮通过 `.is-playing` 在播放图标与暂停图标间切换（纯 CSS）；路由切换与组件卸载前调用 `stopAudio()`。
+- 事件委托：`document` 单击任意 `[data-audio]` 按钮 → `playAudio(src, button)`；阅读器句级按钮不使用 `data-audio`，而是在 `mountReader()` 中直接调用 `playAudio(src, button, { onEnded, onError, onStop })`。
+- 单例播放：`currentAudio` / `currentButton` / `currentOptions` 保证同一时刻仅播放一条；再次点击同一按钮则停止并通过 `onStop` 通知调用方；播放结束恢复按钮图标并触发 `onEnded`；`error` 或 `play()` 拒绝时展示底部 toast「音频加载失败，请检查网络或稍后重试」、抖动按钮并触发 `onError`；被其他音频抢占时通过 `onStop` 清理旧状态。
+- 按钮通过 `.is-playing` 在播放图标与暂停图标间切换（纯 CSS）；路由切换与组件卸载前调用 `stopAudio()`（内部触发当前播放的 `onStop`）。
 
 ## 5. 音频管线
 
@@ -197,21 +197,21 @@ data/**/*.json ──► scripts/generate-audio.mjs
                 public/audio/{kana,n5..n1}/**.mp3
 ```
 
-- **文本规则**（`generate-audio.mjs`）：五十音 `假名、例词读音`；词汇 `reading` 与 `example.ja` 两条；语法每个 `examples[].ja` 一条；课文 `body.join('\n')`。
-- **路径规则**：`/audio/kana/{kanaId}.mp3`；`/audio/{lv}/vocab/{id}-word.mp3` / `-example.mp3`；`/audio/{lv}/grammar/{id}-ex1.mp3` / `-ex2.mp3`；`/audio/{lv}/texts/{textId}.mp3`。测试题的听力题复用对应假名的 `kana` 音频。
+- **文本规则**（`generate-audio.mjs`）：五十音 `假名、例词读音`；词汇 `reading` 与 `example.ja` 两条；语法每个 `examples[].ja` 一条；课文 `body.join('\n')` 整篇一条，另遍历 `sentenceGroups[].sentences[]` 以干净句子 `sentence.ja` 逐句各一条。
+- **路径规则**：`/audio/kana/{kanaId}.mp3`；`/audio/{lv}/vocab/{id}-word.mp3` / `-example.mp3`；`/audio/{lv}/grammar/{id}-ex1.mp3` / `-ex2.mp3`；`/audio/{lv}/texts/{textId}.mp3`；`/audio/{lv}/texts/sentences/{sentenceId}.mp3`。测试题的听力题复用对应假名的 `kana` 音频。
 - **幂等与续跑**：已存在且 ≥ 200 字节的文件被跳过；失败任务保留成功产物，再次运行自动补齐；脚本在所有任务完成后检查是否仍有缺失，若有则以非零退出。
-- **生成记录**：全量 2558 条（五十音 208 + 五级各 470）；首次批量补齐 2350 条约 342 s（并发 12），总大小 61.8 MB。
+- **生成记录**：全量 3414 条（五十音 208 + 五级整篇/词汇/语法 2350 + 课文逐句 856）；首轮补齐 2350 条约 342 s（并发 12），本次补齐 856 条逐句音频约 127 s（并发 12），按字节合计 86.1 MB。
 
 ## 6. 前端结构与样式
 
 - `src/views/*.ts`：每个页面导出 `renderXxx(...): string`（返回 HTML 字符串）与可选的 `mountXxx(root, ...)`（绑定事件 / 局部刷新）。模板中所有动态文本经 `esc()` 转义。
 - `src/lib/`：`types`（类型）、`data`（数据加载与统计）、`router`（解析 / 导航）、`storage`（进度）、`audio`（全局播放器）、`dom`（转义、图标、音频按钮、`assetUrl`）、`text`（KANA 分组元数据、`posLabel`、`boldFocus`、`clozeHtml`、`pct`）。
-- `src/styles/main.css`：CSS 变量设计令牌（纸色 `--paper`、墨色 `--ink`、朱红 `--vermilion` 与各级 `--accent`），组件类 + 四个响应式断点（1040 / 920 / 760 / 480 px），移动端五十音表转为卡片式 Grid Areas，支持 `prefers-reduced-motion`；翻译 / 罗马音与开关按钮样式（`.reader-zh`、`.reader-romaji`、`.example-romaji`、`.ex-romaji`、`.toggle-btn`）在 760px 以下自动换行并均分宽度。
+- `src/styles/main.css`：CSS 变量设计令牌（纸色 `--paper`、墨色 `--ink`、朱红 `--vermilion` 与各级 `--accent`），组件类 + 四个响应式断点（1040 / 920 / 760 / 480 px），移动端五十音表转为卡片式 Grid Areas，支持 `prefers-reduced-motion`；译文 / 罗马音与开关按钮样式（`.reader-zh`、`.reader-romaji`、`.example-romaji`、`.ex-romaji`、`.toggle-btn`）在 760px 以下自动换行并均分宽度；阅读器句级样式包含 `.reader-sentence` / `.is-active` 高亮、`.audio-btn--sentence`、`.sentence-ja` 的 ruby 下置罗马音（`.jp-word` + `rt.reader-romaji`，隐藏时 `.is-romaji-hidden rt` 不占位并收紧行高）与 `.jp-punct`。
 - 无障碍：跳转正文链接 `.skip-link`、语义地标（`header/nav/main/footer`）、`aria-current`、`aria-expanded`、`aria-pressed`、音频按钮 `aria-label`、`<dialog>` 焦点与 Esc 关闭、可见 `:focus-visible`。
 
 ## 7. 构建与部署
 
-- `vite.config.ts`：`base = normalizeBase(process.env.BASE_PATH)`；未设时默认 `/kotoba-path/`，`BASE_PATH=/` 时为根路径；`build.chunkSizeWarningLimit = 1200`（全站数据内嵌，单包约 930 KB / gzip 269 KB，属预期）。
+- `vite.config.ts`：`base = normalizeBase(process.env.BASE_PATH)`；未设时默认 `/kotoba-path/`，`BASE_PATH=/` 时为根路径；`build.chunkSizeWarningLimit = 1200`（全站数据内嵌，单包约 1.55 MB / gzip 349 KB，属预期）。
 - `npm run build` = `tsc --noEmit && vite build`；`dist/` 包含 `index.html`、`assets/`、`audio/`、`strokes/`、`favicon.svg`、`robots.txt`、`.nojekyll`。
 - `.github/workflows/deploy.yml`：触发条件 `push main` 与 `workflow_dispatch`；权限 `contents: read`、`pages: write`、`id-token: write`；`build` job 执行 `npm ci → npm run validate → configure-pages → Resolve BASE_PATH → npm run build → upload-pages-artifact`，`deploy` job 由 `actions/deploy-pages` 发布。
 - `Resolve BASE_PATH` 规则：`REPO_NAME == "${GITHUB_REPOSITORY_OWNER}.github.io"` → `BASE_PATH=/`；否则 `BASE_PATH=/${REPO_NAME}/`。
@@ -220,9 +220,9 @@ data/**/*.json ──► scripts/generate-audio.mjs
 
 ### 8.1 修改 / 补充现有内容
 
-1. 编辑对应种子文件（`data/seeds/...`）；若改动日文课文或例句，需同步更新对应的 `paragraphsZh` / `paragraphsRomaji`、`example.romaji` 或 `examples` 三元组，保持数组等长且罗马音为纯拉丁字符。
+1. 编辑对应种子文件（`data/seeds/...`）；若改动日文课文或例句，需同步更新对应的 `paragraphsZh` / `paragraphsRomaji` / `paragraphSentences`（含 `chunks` 逐词对齐）、`example.romaji` 或 `examples` 三元组，保持数组等长、分句可拼回段落、词块可拼回句子且罗马音为纯拉丁字符。
 2. 运行 `node scripts/generate-content.mjs --module <kana|nX>` 重新生成成品并通过 Schema 校验。
-3. 若日文文本发生变化，删除对应 MP3（例如 `rm public/audio/n5/vocab/n5-001-*.mp3`）后运行 `node scripts/generate-audio.mjs --module n5` 补齐；仅修改译文 / 罗马音不影响音频。
+3. 若日文文本发生变化，删除对应 MP3（例如 `rm public/audio/n5/vocab/n5-001-*.mp3`、`rm public/audio/n5/texts/sentences/n5-t01-s*.mp3`）后运行 `node scripts/generate-audio.mjs --module n5` 补齐；仅修改译文 / 罗马音不影响音频。
 4. 运行 `node scripts/validate-content.mjs` 全量验收，`npm run build` 验证前端。
 
 ### 8.2 扩展新级别（例如 N0 或自定义课程）
@@ -250,8 +250,8 @@ data/**/*.json ──► scripts/generate-audio.mjs
 
 ## 9. 已知约束
 
-- 全站内容一次性打包进单个 JS（约 930 KB，gzip 约 269 KB），换来零运行时数据请求；若未来扩充到数万词条，应改为按级别动态 `import()` 或外部 JSON 懒加载。
+- 全站内容一次性打包进单个 JS（约 1.55 MB，gzip 约 349 KB），换来零运行时数据请求；若未来扩充到数万词条，应改为按级别动态 `import()` 或外部 JSON 懒加载。
 - 站点无服务端与账号系统，进度与显示偏好仅存于当前浏览器 `localStorage`。
 - 音频依赖外部 TTS 服务生成；仓库仅提交成品 MP3，不在 CI 中重新合成。
 - 词汇例句的参考翻译以英文为主（来源数据限制），本轮已补齐 50 篇课文逐段中文翻译与全部例句 / 课文罗马音，但词汇例句仍未配中文翻译；中文讲解见词条 `zh` 与语法例句 `zh`。
-- 句子级罗马音由分词与规则自动生成（句子种子中已固化），未逐句人工审校；多音词、专有名词与个别数量词读法可能存在偏差，上线后建议抽检。
+- 句子级罗马音与逐词对齐由分词与规则自动生成（种子中已固化），未逐句人工审校；多音词、专有名词与个别数量词读法可能存在偏差，上线后建议抽检。逐词对齐词块以 Kuromoji 分词为基础，词语切分粒度可能与教学用词略有差异。

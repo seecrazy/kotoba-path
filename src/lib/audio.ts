@@ -2,6 +2,13 @@ import { assetUrl, icons } from './dom';
 
 let currentAudio: HTMLAudioElement | null = null;
 let currentButton: HTMLElement | null = null;
+let currentOptions: PlayAudioOptions | null = null;
+
+export interface PlayAudioOptions {
+  onEnded?: () => void;
+  onError?: () => void;
+  onStop?: () => void;
+}
 
 function setButtonPlaying(button: HTMLElement | null, playing: boolean): void {
   if (!button) return;
@@ -9,7 +16,8 @@ function setButtonPlaying(button: HTMLElement | null, playing: boolean): void {
   button.setAttribute('aria-pressed', playing ? 'true' : 'false');
 }
 
-function stopCurrent(): void {
+function stopCurrent(notify = true): void {
+  const options = currentOptions;
   if (currentAudio) {
     currentAudio.pause();
     currentAudio.currentTime = 0;
@@ -17,6 +25,8 @@ function stopCurrent(): void {
   }
   setButtonPlaying(currentButton, false);
   currentButton = null;
+  currentOptions = null;
+  if (notify) options?.onStop?.();
 }
 
 function showAudioToast(message: string): void {
@@ -34,7 +44,7 @@ function showAudioToast(message: string): void {
   el.dataset.timer = String(timer);
 }
 
-export function playAudio(src: string, button: HTMLElement | null): void {
+export function playAudio(src: string, button: HTMLElement | null, options: PlayAudioOptions = {}): void {
   if (currentButton === button && currentAudio && !currentAudio.paused) {
     stopCurrent();
     return;
@@ -45,6 +55,7 @@ export function playAudio(src: string, button: HTMLElement | null): void {
   audio.preload = 'auto';
   currentAudio = audio;
   currentButton = button;
+  currentOptions = options;
   setButtonPlaying(button, true);
 
   const fail = () => {
@@ -52,15 +63,21 @@ export function playAudio(src: string, button: HTMLElement | null): void {
     setButtonPlaying(button, false);
     currentButton = null;
     currentAudio = null;
+    const opts = currentOptions;
+    currentOptions = null;
     showAudioToast('音频加载失败，请检查网络或稍后重试');
     button?.classList.add('is-error');
     window.setTimeout(() => button?.classList.remove('is-error'), 1200);
+    opts?.onError?.();
   };
   audio.addEventListener('ended', () => {
     if (currentAudio === audio) {
       setButtonPlaying(button, false);
       currentButton = null;
       currentAudio = null;
+      const opts = currentOptions;
+      currentOptions = null;
+      opts?.onEnded?.();
     }
   });
   audio.addEventListener('error', fail);
