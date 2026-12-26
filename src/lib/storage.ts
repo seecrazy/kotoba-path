@@ -1,6 +1,36 @@
 import type { LevelId } from './types';
 
 const STORAGE_KEY = 'kotoba-path-progress-v1';
+const DISPLAY_KEY = 'kotoba-path-display-v1';
+
+export interface DisplayPrefs {
+  translation: boolean;
+  romaji: boolean;
+}
+
+const defaultDisplayPrefs = (): DisplayPrefs => ({ translation: true, romaji: false });
+
+export function loadDisplayPrefs(): DisplayPrefs {
+  try {
+    const raw = localStorage.getItem(DISPLAY_KEY);
+    if (!raw) return defaultDisplayPrefs();
+    const parsed = JSON.parse(raw) as Partial<DisplayPrefs>;
+    return {
+      translation: typeof parsed.translation === 'boolean' ? parsed.translation : true,
+      romaji: typeof parsed.romaji === 'boolean' ? parsed.romaji : false,
+    };
+  } catch {
+    return defaultDisplayPrefs();
+  }
+}
+
+export function saveDisplayPrefs(prefs: DisplayPrefs): void {
+  try {
+    localStorage.setItem(DISPLAY_KEY, JSON.stringify(prefs));
+  } catch {
+    /* 无痕模式或存储已满时静默降级 */
+  }
+}
 
 export interface PracticeRecord {
   best: number;

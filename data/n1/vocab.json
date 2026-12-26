@@ -15,6 +15,7 @@
       ],
       "example": {
         "ja": "ああ飛行機が離陸する。",
+        "romaji": "aa hikouki ga ririku suru.",
         "en": "Look! There's a plane taking off.",
         "audio": "/audio/n1/vocab/n1-001-example.mp3"
       },
@@ -35,6 +36,7 @@
       ],
       "example": {
         "ja": "青白い彼の顔が興奮で赤らんだ。",
+        "romaji": "aojiroi kare no kao ga koufun de akaran da.",
         "en": "His pale face showed a flush of excitement.",
         "audio": "/audio/n1/vocab/n1-002-example.mp3"
       },
@@ -54,6 +56,7 @@
       ],
       "example": {
         "ja": "君この車に高い値を付けすぎだよ。",
+        "romaji": "kimi kono kuruma ni takai ne o tsuke sugi da yo.",
         "en": "You are asking too much for this car.",
         "audio": "/audio/n1/vocab/n1-003-example.mp3"
       },
@@ -75,6 +78,7 @@
       ],
       "example": {
         "ja": "この機械は当てにできません。",
+        "romaji": "kono kikai wa ate ni dekimasen.",
         "en": "You can't rely on this machine.",
         "audio": "/audio/n1/vocab/n1-004-example.mp3"
       },
@@ -94,6 +98,7 @@
       ],
       "example": {
         "ja": "彼は過ちをあからさまに白状した。",
+        "romaji": "kare wa ayamachi o akarasama ni hakujou shita.",
         "en": "He openly confessed his faults.",
         "audio": "/audio/n1/vocab/n1-005-example.mp3"
       },
@@ -116,6 +121,7 @@
       ],
       "example": {
         "ja": "彼は事実をありのままに述べた。",
+        "romaji": "kare wa jijitsu o arinomama ni nobeta.",
         "en": "He gave a bald statement of the facts.",
         "audio": "/audio/n1/vocab/n1-006-example.mp3"
       },
@@ -135,6 +141,7 @@
       ],
       "example": {
         "ja": "案の定、彼女は電話をかけてきた。",
+        "romaji": "annojou, kanojo wa denwa o kakete kita.",
         "en": "She called me up, as I had expected.",
         "audio": "/audio/n1/vocab/n1-007-example.mp3"
       },
@@ -156,6 +163,7 @@
       ],
       "example": {
         "ja": "ワインにはいろいろなタイプがあり、それによって育成の仕方もさまざまです。",
+        "romaji": "wain ni wa iroiro na taipu ga ari, sore ni yotte ikusei no shikata mo samazama desu.",
         "en": "There are various types of wines and the way they are matured varies accordingly.",
         "audio": "/audio/n1/vocab/n1-008-example.mp3"
       },
@@ -177,6 +185,7 @@
       ],
       "example": {
         "ja": "３人が依然行方不明です。",
+        "romaji": "sannin ga izen yukue fumei desu.",
         "en": "Three people are still missing.",
         "audio": "/audio/n1/vocab/n1-009-example.mp3"
       },
@@ -197,6 +206,7 @@
       ],
       "example": {
         "ja": "司祭は会衆一同を祝福した。",
+        "romaji": "shisai wa kaishuu ichidou o shukufuku shita.",
         "en": "The priest blessed the congregation.",
         "audio": "/audio/n1/vocab/n1-010-example.mp3"
       },
@@ -219,6 +229,7 @@
       ],
       "example": {
         "ja": "これはいったい何を意図しているのか。",
+        "romaji": "kore wa ittai nani o ito shite iru no ka.",
         "en": "What's this in aid of?",
         "audio": "/audio/n1/vocab/n1-011-example.mp3"
       },
@@ -239,6 +250,7 @@
       ],
       "example": {
         "ja": "なんていやらしい男でしょう。",
+        "romaji": "nante iyarashii otoko deshou.",
         "en": "What a nasty man he is!",
         "audio": "/audio/n1/vocab/n1-012-example.mp3"
       },
@@ -259,6 +271,7 @@
       ],
       "example": {
         "ja": "このホテルは犬は受け入れない。",
+        "romaji": "kono hoteru wa inu wa ukeirenai.",
         "en": "This hotel does not take dogs.",
         "audio": "/audio/n1/vocab/n1-013-example.mp3"
       },
@@ -278,6 +291,7 @@
       ],
       "example": {
         "ja": "ちなみに、この部屋には冷房設備なんて物は何も無い。あるのはうちわだけ。",
+        "romaji": "chinamini, kono heya ni wa reibou setsubi nante mono wa nani mo nai. aru no wa uchiwa dake.",
         "en": "Incidentally, this room doesn't have anything like an air conditioner. All it has is a hand-held paper fan.",
         "audio": "/audio/n1/vocab/n1-014-example.mp3"
       },
@@ -297,6 +311,7 @@
       ],
       "example": {
         "ja": "この梅干し、塩辛いね。",
+        "romaji": "kono umeboshi, shiokarai ne.",
         "en": "This umeboshi tastes really salty.",
         "audio": "/audio/n1/vocab/n1-015-example.mp3"
       },
@@ -306,7 +321,7 @@
       "id": "n1-016",
       "word": "運用",
       "reading": "うんよう",
-      "romaji": "unyou",
+      "romaji": "un'you",
       "pos": [
         "名词",
         "サ变动词",
@@ -318,6 +333,7 @@
       ],
       "example": {
         "ja": "問題は、お金をどう運用すべきかだ。",
+        "romaji": "mondai wa, okane o dou un'you su beki ka da.",
         "en": "The problem is how we should manage the money.",
         "audio": "/audio/n1/vocab/n1-016-example.mp3"
       },
@@ -337,6 +353,7 @@
       ],
       "example": {
         "ja": "彼らは私の果実園を荒らした。",
+        "romaji": "karera wa watashi no kajitsuen o arashita.",
         "en": "They robbed my orchard.",
         "audio": "/audio/n1/vocab/n1-017-example.mp3"
       },
@@ -356,6 +373,7 @@
       ],
       "example": {
         "ja": "甥とは兄弟か姉妹の息子のことです。",
+        "romaji": "oi to wa kyoudai ka shimai no musuko no koto desu.",
         "en": "A nephew is a son of one's brother or sister.",
         "audio": "/audio/n1/vocab/n1-018-example.mp3"
       },
@@ -376,6 +394,7 @@
       ],
       "example": {
         "ja": "漁師は釣り上げた魚の大きさをおおげさにいった。",
+        "romaji": "ryoushi wa tsuriageta sakana no ookisa o oogesa ni itta.",
         "en": "The fisherman exaggerated the size of the fish he had caught.",
         "audio": "/audio/n1/vocab/n1-019-example.mp3"
       },
@@ -397,6 +416,7 @@
       ],
       "example": {
         "ja": "驕れる者は久しからず。",
+        "romaji": "ogoreru mono wa hisa shikarazu.",
         "en": "Pride goes before a fall.",
         "audio": "/audio/n1/vocab/n1-020-example.mp3"
       },
@@ -418,6 +438,7 @@
       ],
       "example": {
         "ja": "彼の才能にはおそれいったよ。",
+        "romaji": "kare no sainou ni wa osoreitta yo.",
         "en": "I admire his talent.",
         "audio": "/audio/n1/vocab/n1-021-example.mp3"
       },
@@ -437,6 +458,7 @@
       ],
       "example": {
         "ja": "あのかわいい少女は私の妹です。",
+        "romaji": "ano kawaii shoujo wa watashi no imouto desu.",
         "en": "That pretty girl is my sister.",
         "audio": "/audio/n1/vocab/n1-022-example.mp3"
       },
@@ -460,6 +482,7 @@
       ],
       "example": {
         "ja": "趣を説明することはできない。",
+        "romaji": "omomuki o setsumei suru koto wa dekinai.",
         "en": "There is no accounting for tastes.",
         "audio": "/audio/n1/vocab/n1-023-example.mp3"
       },
@@ -479,6 +502,7 @@
       ],
       "example": {
         "ja": "オンラインでお話しした方がよろしければそうします。",
+        "romaji": "onrain de ohanashi shita hou ga yoroshikereba sou shimasu.",
         "en": "If you need to go off-line, that is fine.",
         "audio": "/audio/n1/vocab/n1-024-example.mp3"
       },
@@ -497,6 +521,7 @@
       ],
       "example": {
         "ja": "その海峡に長い橋を建設中です。",
+        "romaji": "sono kaikyou ni nagai hashi o kensetsuchuu desu.",
         "en": "They are building a long bridge across the channel.",
         "audio": "/audio/n1/vocab/n1-025-example.mp3"
       },
@@ -518,6 +543,7 @@
       ],
       "example": {
         "ja": "時刻表が改訂された。",
+        "romaji": "jikokuhyou ga kaitei sareta.",
         "en": "The timetable has been revised.",
         "audio": "/audio/n1/vocab/n1-026-example.mp3"
       },
@@ -539,6 +565,7 @@
       ],
       "example": {
         "ja": "彼はその手紙を全員に回覧した。",
+        "romaji": "kare wa sono tegami o zen'in ni kairan shita.",
         "en": "He circulated the letter among the members.",
         "audio": "/audio/n1/vocab/n1-027-example.mp3"
       },
@@ -558,6 +585,7 @@
       ],
       "example": {
         "ja": "「道」という漢字の総画数は何画ですか。",
+        "romaji": "\"michi\" to iu kanji no soukakusuu wa nankaku desu ka.",
         "en": "How many strokes does the kanji for \"michi\" have?",
         "audio": "/audio/n1/vocab/n1-028-example.mp3"
       },
@@ -579,6 +607,7 @@
       ],
       "example": {
         "ja": "彼は勤勉によって賞を獲得した。",
+        "romaji": "kare wa kinben ni yotte shou o kakutoku shita.",
         "en": "He gained the prize by dint of hard work.",
         "audio": "/audio/n1/vocab/n1-029-example.mp3"
       },
@@ -599,6 +628,7 @@
       ],
       "example": {
         "ja": "少年が私に向かって駆けてきた。",
+        "romaji": "shounen ga watashi ni mukatte kakete kita.",
         "en": "A boy came running toward me.",
         "audio": "/audio/n1/vocab/n1-030-example.mp3"
       },
@@ -618,6 +648,7 @@
       ],
       "example": {
         "ja": "これは始末の難い問題だ。",
+        "romaji": "kore wa shimatsu no katai mondai da.",
         "en": "This is a difficult problem to solve.",
         "audio": "/audio/n1/vocab/n1-031-example.mp3"
       },
@@ -640,6 +671,7 @@
       ],
       "example": {
         "ja": "彼はがっくりひざをついた。",
+        "romaji": "kare wa gakkuri hiza o tsuita.",
         "en": "His knees gave way.",
         "audio": "/audio/n1/vocab/n1-032-example.mp3"
       },
@@ -658,6 +690,7 @@
       ],
       "example": {
         "ja": "君の予言どおりやつはうってきた。",
+        "romaji": "kimi no yogendoori yatsu wa utte kita.",
         "en": "He came out shooting, same as you said he would.",
         "audio": "/audio/n1/vocab/n1-033-example.mp3"
       },
@@ -680,6 +713,7 @@
       ],
       "example": {
         "ja": "去年のヒットした音楽は、みんな人気ドラマが絡んでいる。",
+        "romaji": "kyonen no hitto shita ongaku wa, minna ninki dorama ga karande iru.",
         "en": "Last year's pop hit was set off by a serial TV drama.",
         "audio": "/audio/n1/vocab/n1-034-example.mp3"
       },
@@ -701,6 +735,7 @@
       ],
       "example": {
         "ja": "私には彼のレジャー観が面白い。",
+        "romaji": "watashi ni wa kare no rejaakan ga omoshiroi.",
         "en": "I find his ideas about leisure interesting.",
         "audio": "/audio/n1/vocab/n1-035-example.mp3"
       },
@@ -722,6 +757,7 @@
       ],
       "example": {
         "ja": "彼は何でもお金に換算してしまう。",
+        "romaji": "kare wa nani demo okane ni kansan shite shimau.",
         "en": "He thinks of everything in terms of money.",
         "audio": "/audio/n1/vocab/n1-036-example.mp3"
       },
@@ -742,6 +778,7 @@
       ],
       "example": {
         "ja": "その式典は簡素だった。",
+        "romaji": "sono shikiten wa kanso datta.",
         "en": "The ceremony was simple.",
         "audio": "/audio/n1/vocab/n1-037-example.mp3"
       },
@@ -763,6 +800,7 @@
       ],
       "example": {
         "ja": "需給関係が緩和している。",
+        "romaji": "jukyuu kankei ga kanwa shite iru.",
         "en": "The supply-demand balance is relaxing.",
         "audio": "/audio/n1/vocab/n1-038-example.mp3"
       },
@@ -781,6 +819,7 @@
       ],
       "example": {
         "ja": "私は悲劇より喜劇の方が好きです。",
+        "romaji": "watashi wa higeki yori kigeki no hou ga suki desu.",
         "en": "I prefer comedy to tragedy.",
         "audio": "/audio/n1/vocab/n1-039-example.mp3"
       },
@@ -802,6 +841,7 @@
       ],
       "example": {
         "ja": "機長は気象訓示を受ける為に気象室へ行く。",
+        "romaji": "kichou wa kishou kunji o ukeru tame ni kishoushitsu e iku.",
         "en": "The captain will go to the meteorological office to get a weather briefing.",
         "audio": "/audio/n1/vocab/n1-040-example.mp3"
       },
@@ -822,6 +862,7 @@
       ],
       "example": {
         "ja": "彼女をここに来させよう。",
+        "romaji": "kanojo o koko ni kitasaseyou.",
         "en": "I'll have her come here.",
         "audio": "/audio/n1/vocab/n1-041-example.mp3"
       },
@@ -842,6 +883,7 @@
       ],
       "example": {
         "ja": "彼女はきまじめな気質である。",
+        "romaji": "kanojo wa kimajime na kishitsu dearu.",
         "en": "She is a serious person.",
         "audio": "/audio/n1/vocab/n1-042-example.mp3"
       },
@@ -862,6 +904,7 @@
       ],
       "example": {
         "ja": "君はその救済事業の資金を集めなければならない。",
+        "romaji": "kimi wa sono kyuusai jigyou no shikin o atsumenakereba naranai.",
         "en": "You have to raise funds for the relief work.",
         "audio": "/audio/n1/vocab/n1-043-example.mp3"
       },
@@ -884,6 +927,7 @@
       ],
       "example": {
         "ja": "私たちはその問題を彼らと協議した。",
+        "romaji": "watashitachi wa sono mondai o karera to kyougi shita.",
         "en": "We consulted them about the problem.",
         "audio": "/audio/n1/vocab/n1-044-example.mp3"
       },
@@ -905,6 +949,7 @@
       ],
       "example": {
         "ja": "企業経営で活躍するために必要となるのが多くの仲間と仕事を遂行するための協調精神です。",
+        "romaji": "kigyou keiei de katsuyaku suru tame ni hitsuyou to naru no ga ooku no nakama to shigoto o suikou suru tame no kyouchou seishin desu.",
         "en": "What you need to take part in business management is the team spirit to work with many colleagues.",
         "audio": "/audio/n1/vocab/n1-045-example.mp3"
       },
@@ -923,6 +968,7 @@
       ],
       "example": {
         "ja": "トムは小さな漁村に住んでいた。",
+        "romaji": "tomu wa chiisana gyoson ni sunde ita.",
         "en": "Tom lived in a small fishing village.",
         "audio": "/audio/n1/vocab/n1-046-example.mp3"
       },
@@ -944,6 +990,7 @@
       ],
       "example": {
         "ja": "予算は均衡がとれていなければならない。",
+        "romaji": "yosan wa kinkou ga torete inakereba naranai.",
         "en": "The budget must be balanced.",
         "audio": "/audio/n1/vocab/n1-047-example.mp3"
       },
@@ -965,6 +1012,7 @@
       ],
       "example": {
         "ja": "その食事で彼は空腹を満たした。",
+        "romaji": "sono shokuji de kare wa kuufuku o mitashita.",
         "en": "The meal satisfied his hunger.",
         "audio": "/audio/n1/vocab/n1-048-example.mp3"
       },
@@ -986,6 +1034,7 @@
       ],
       "example": {
         "ja": "トムは自分の感情をぐっと抑えた。",
+        "romaji": "tomu wa jibun no kanjou o gutto osaeta.",
         "en": "Tom got a grip on his emotions.",
         "audio": "/audio/n1/vocab/n1-049-example.mp3"
       },
@@ -1006,6 +1055,7 @@
       ],
       "example": {
         "ja": "どの羊の群にも黒い羊がいる。",
+        "romaji": "dono hitsuji no gun ni mo kuroi hitsuji ga iru.",
         "en": "There's a black sheep in every flock.",
         "audio": "/audio/n1/vocab/n1-050-example.mp3"
       },
@@ -1027,6 +1077,7 @@
       ],
       "example": {
         "ja": "ヨガはストレス軽減に役立つ。",
+        "romaji": "yoga wa sutoresu keigen ni yakudatsu.",
         "en": "Yoga can help lower stress.",
         "audio": "/audio/n1/vocab/n1-051-example.mp3"
       },
@@ -1046,6 +1097,7 @@
       ],
       "example": {
         "ja": "工場の廃棄物が私達の川を汚すことがある。",
+        "romaji": "koujou no haikibutsu ga watashitachi no kawa o kegasu koto ga aru.",
         "en": "Factory waste sometimes pollutes our rivers.",
         "audio": "/audio/n1/vocab/n1-052-example.mp3"
       },
@@ -1068,6 +1120,7 @@
       ],
       "example": {
         "ja": "水増し決算の噂で株価は上がりませんでした。",
+        "romaji": "mizumashi kessan no uwasa de kabuka wa agarimasen deshita.",
         "en": "The stock got creamed when they got wind of the dilution.",
         "audio": "/audio/n1/vocab/n1-053-example.mp3"
       },
@@ -1088,6 +1141,7 @@
       ],
       "example": {
         "ja": "私のシャツはまだ乾いていないの。",
+        "romaji": "watashi no shatsu wa mada kawaite inai no.",
         "en": "My shirt isn't dry yet.",
         "audio": "/audio/n1/vocab/n1-054-example.mp3"
       },
@@ -1110,6 +1164,7 @@
       ],
       "example": {
         "ja": "死亡により人口は減少しつつある。",
+        "romaji": "shibou ni yori jinkou wa genshou shitsutsu aru.",
         "en": "The population is dying off.",
         "audio": "/audio/n1/vocab/n1-055-example.mp3"
       },
@@ -1130,6 +1185,7 @@
       ],
       "example": {
         "ja": "彼は提案を受け入れて賢明だった。",
+        "romaji": "kare wa teian o ukeirete kenmei datta.",
         "en": "He did well to accept the offer.",
         "audio": "/audio/n1/vocab/n1-056-example.mp3"
       },
@@ -1149,6 +1205,7 @@
       ],
       "example": {
         "ja": "人の好意に付け込むのはいやだね。",
+        "romaji": "hito no koui ni tsukekomu no wa iya da ne.",
         "en": "I wouldn't like to cash in on other people's misfortunes.",
         "audio": "/audio/n1/vocab/n1-057-example.mp3"
       },
@@ -1167,6 +1224,7 @@
       ],
       "example": {
         "ja": "鉱業はチリの主要な収入源の一つである。",
+        "romaji": "kougyou wa chiri no shuyou na shuunyuugen no hitotsu dearu.",
         "en": "Mining is one of the main sources of wealth in Chile.",
         "audio": "/audio/n1/vocab/n1-058-example.mp3"
       },
@@ -1189,6 +1247,7 @@
       ],
       "example": {
         "ja": "彼の英語力は著しく向上した。",
+        "romaji": "kare no eigoryoku wa ichijirushiku koujou shita.",
         "en": "He has made remarkable progress in English.",
         "audio": "/audio/n1/vocab/n1-059-example.mp3"
       },
@@ -1210,6 +1269,7 @@
       ],
       "example": {
         "ja": "私はその品物を半額で購入した。",
+        "romaji": "watashi wa sono shinamono o hangaku de kounyuu shita.",
         "en": "I purchased the goods for half price.",
         "audio": "/audio/n1/vocab/n1-060-example.mp3"
       },
@@ -1231,6 +1291,7 @@
       ],
       "example": {
         "ja": "いつコーナーを曲がるかはむずかしい問題です。",
+        "romaji": "itsu koonaa o magaru ka wa muzukashii mondai desu.",
         "en": "When to turn the corner is a difficult problem.",
         "audio": "/audio/n1/vocab/n1-061-example.mp3"
       },
@@ -1252,6 +1313,7 @@
       ],
       "example": {
         "ja": "くつろげば、自信に満ちて心地もよくなります。",
+        "romaji": "kutsurogeba, jishin ni michite kokochi mo yoku narimasu.",
         "en": "If you are at ease, you are feeling confident and comfortable.",
         "audio": "/audio/n1/vocab/n1-062-example.mp3"
       },
@@ -1271,6 +1333,7 @@
       ],
       "example": {
         "ja": "人々はその孤児を哀れんだ。",
+        "romaji": "hitobito wa sono koji o awaren da.",
         "en": "People took pity on the orphan.",
         "audio": "/audio/n1/vocab/n1-063-example.mp3"
       },
@@ -1290,6 +1353,7 @@
       ],
       "example": {
         "ja": "骨董品を見る目には自信があります。",
+        "romaji": "kottouhin o miru me ni wa jishin ga arimasu.",
         "en": "I have a good eye for the value of antiques.",
         "audio": "/audio/n1/vocab/n1-064-example.mp3"
       },
@@ -1310,6 +1374,7 @@
       ],
       "example": {
         "ja": "愛情こまやかな老夫婦を見るのはいいものだ。",
+        "romaji": "aijou komayaka na roufuufu o miru no wa ii mono da.",
         "en": "It is pleasant to watch a loving old couple.",
         "audio": "/audio/n1/vocab/n1-065-example.mp3"
       },
@@ -1330,6 +1395,7 @@
       ],
       "example": {
         "ja": "「そっかぁ、アルクさんはワーウルフなんですね」「俺は混血だから変身したりはしねーよ」",
+        "romaji": "\"so kkaa, aruku-san wa waaurufu na n desu ne\"\"ore wa konketsu da kara henshin shitari hashi nee yo\"",
         "en": "\"Oh, right, you're a werewolf, aren't you?\" \"I'm mixed blood, so I don't transform or anything.\"",
         "audio": "/audio/n1/vocab/n1-066-example.mp3"
       },
@@ -1351,6 +1417,7 @@
       ],
       "example": {
         "ja": "私は君との再会を待ち望んでいる。",
+        "romaji": "watashi wa kimi to no saikai o machinozonde iru.",
         "en": "I am looking forward to seeing you again.",
         "audio": "/audio/n1/vocab/n1-067-example.mp3"
       },
@@ -1374,6 +1441,7 @@
       ],
       "example": {
         "ja": "音楽を頭の中で再生してみなさい。",
+        "romaji": "ongaku o atama no naka de saisei shite minasai.",
         "en": "Try to reproduce the music in your mind.",
         "audio": "/audio/n1/vocab/n1-068-example.mp3"
       },
@@ -1392,6 +1460,7 @@
       ],
       "example": {
         "ja": "差額はありますか。",
+        "romaji": "sagaku wa arimasu ka.",
         "en": "Is there a difference?",
         "audio": "/audio/n1/vocab/n1-069-example.mp3"
       },
@@ -1415,6 +1484,7 @@
       ],
       "example": {
         "ja": "時計が人間の行動を指図する。",
+        "romaji": "tokei ga ningen no koudou o sashizu suru.",
         "en": "The clock dictates man's movements.",
         "audio": "/audio/n1/vocab/n1-070-example.mp3"
       },
@@ -1436,6 +1506,7 @@
       ],
       "example": {
         "ja": "ぜひ雑談でもしにいらしてください。",
+        "romaji": "zehi zatsudan de mo shini irashite kudasai.",
         "en": "You must come and have a chat with us.",
         "audio": "/audio/n1/vocab/n1-071-example.mp3"
       },
@@ -1454,6 +1525,7 @@
       ],
       "example": {
         "ja": "酸は金属を含むものに作用する。",
+        "romaji": "san wa kinzoku o fukumu mono ni sayou suru.",
         "en": "Acid acts on things which contain metal.",
         "audio": "/audio/n1/vocab/n1-072-example.mp3"
       },
@@ -1474,6 +1546,7 @@
       ],
       "example": {
         "ja": "外国人は富士山を賛美する。",
+        "romaji": "gaikokujin wa fujisan o sanbi suru.",
         "en": "Foreigners admire Mt. Fuji.",
         "audio": "/audio/n1/vocab/n1-073-example.mp3"
       },
@@ -1494,6 +1567,7 @@
       ],
       "example": {
         "ja": "彼らは我々に服従を強いた。",
+        "romaji": "karera wa wareware ni fukujuu o shiita.",
         "en": "They enforced obedience upon us.",
         "audio": "/audio/n1/vocab/n1-074-example.mp3"
       },
@@ -1513,6 +1587,7 @@
       ],
       "example": {
         "ja": "彼はそのしきたりをよく知っている。",
+        "romaji": "kare wa sono shikitari o yoku shitte iru.",
         "en": "He is acquainted with the custom.",
         "audio": "/audio/n1/vocab/n1-075-example.mp3"
       },
@@ -1532,6 +1607,7 @@
       ],
       "example": {
         "ja": "彼はその連絡事項を電話で伝えてくれた。",
+        "romaji": "kare wa sono renraku jikou o denwa de tsutaete kureta.",
         "en": "He sent me the message by telephone.",
         "audio": "/audio/n1/vocab/n1-076-example.mp3"
       },
@@ -1550,6 +1626,7 @@
       ],
       "example": {
         "ja": "濡れたタオルから滴が垂れている。",
+        "romaji": "nureta taoru kara shizuku ga tarete iru.",
         "en": "Water is dripping from the wet towel.",
         "audio": "/audio/n1/vocab/n1-077-example.mp3"
       },
@@ -1573,6 +1650,7 @@
       ],
       "example": {
         "ja": "新しい服をどこで仕立てましたか。",
+        "romaji": "atarashii fuku o doko de shitatemashita ka.",
         "en": "Where did you have your new suit made?",
         "audio": "/audio/n1/vocab/n1-078-example.mp3"
       },
@@ -1593,6 +1671,7 @@
       ],
       "example": {
         "ja": "ドイツ人は質素な国民だ。",
+        "romaji": "doitsujin wa shisso na kokumin da.",
         "en": "Germans are a frugal people.",
         "audio": "/audio/n1/vocab/n1-079-example.mp3"
       },
@@ -1611,6 +1690,7 @@
       ],
       "example": {
         "ja": "誰かに私物を盗まれた。",
+        "romaji": "dare ka ni shibutsu o nusumareta.",
         "en": "Someone stole my belongings.",
         "audio": "/audio/n1/vocab/n1-080-example.mp3"
       },
@@ -1629,6 +1709,7 @@
       ],
       "example": {
         "ja": "彼らはジャズに夢中になっている。",
+        "romaji": "karera wa jazu ni muchuu ni natte iru.",
         "en": "They are crazy about jazz.",
         "audio": "/audio/n1/vocab/n1-081-example.mp3"
       },
@@ -1647,6 +1728,7 @@
       ],
       "example": {
         "ja": "旅行会社の収益が急増した。",
+        "romaji": "ryokou kaisha no shuueki ga kyuuzou shita.",
         "en": "Travel agencies' profits soared.",
         "audio": "/audio/n1/vocab/n1-082-example.mp3"
       },
@@ -1668,6 +1750,7 @@
       ],
       "example": {
         "ja": "名詞を修飾するものは、形容詞または形容詞相当語句です。",
+        "romaji": "meishi o shuushoku suru mono wa, keiyoushi mata wa keiyoushi soutou goku desu.",
         "en": "Things that modify nouns are adjectives or equivalent to adjectives.",
         "audio": "/audio/n1/vocab/n1-083-example.mp3"
       },
@@ -1686,6 +1769,7 @@
       ],
       "example": {
         "ja": "主権は人民にある。",
+        "romaji": "shuken wa jinmin ni aru.",
         "en": "Sovereignty resides in the people.",
         "audio": "/audio/n1/vocab/n1-084-example.mp3"
       },
@@ -1707,6 +1791,7 @@
       ],
       "example": {
         "ja": "どういった時事が公務員試験で出題されるのか。",
+        "romaji": "dou itta jiji ga koumuin shiken de shutsudai sareru no ka.",
         "en": "What sort of current affairs appear in the civil service examination?",
         "audio": "/audio/n1/vocab/n1-085-example.mp3"
       },
@@ -1727,6 +1812,7 @@
       ],
       "example": {
         "ja": "盲導犬は目の見えない人を助ける。",
+        "romaji": "moudouken wa me no mienai hito o tasukeru.",
         "en": "Guide dogs help blind people.",
         "audio": "/audio/n1/vocab/n1-086-example.mp3"
       },
@@ -1747,6 +1833,7 @@
       ],
       "example": {
         "ja": "彼は証言をするために召喚された。",
+        "romaji": "kare wa shougen o suru tame ni shoukan sareta.",
         "en": "He was called to give evidence.",
         "audio": "/audio/n1/vocab/n1-087-example.mp3"
       },
@@ -1765,6 +1852,7 @@
       ],
       "example": {
         "ja": "トムは小児科の先生じゃないよ。",
+        "romaji": "tomu wa shounika no sensei ja nai yo.",
         "en": "Tom isn't a pediatrician.",
         "audio": "/audio/n1/vocab/n1-088-example.mp3"
       },
@@ -1784,6 +1872,7 @@
       ],
       "example": {
         "ja": "その火事は職員が帰宅した後で起こった。",
+        "romaji": "sono kaji wa shokuin ga kitaku shita nochi de okotta.",
         "en": "The fire broke out after the staff went home.",
         "audio": "/audio/n1/vocab/n1-089-example.mp3"
       },
@@ -1804,6 +1893,7 @@
       ],
       "example": {
         "ja": "エレンはショックで真っ青だった。",
+        "romaji": "eren wa shokku de massao datta.",
         "en": "Ellen was white with shock.",
         "audio": "/audio/n1/vocab/n1-090-example.mp3"
       },
@@ -1824,6 +1914,7 @@
       ],
       "example": {
         "ja": "後学のために、この出来事を記しておきます。",
+        "romaji": "kougaku no tame ni, kono dekigoto o shirushite okimasu.",
         "en": "For future reference, I'm going to record this event.",
         "audio": "/audio/n1/vocab/n1-091-example.mp3"
       },
@@ -1842,6 +1933,7 @@
       ],
       "example": {
         "ja": "彼は会社にとって重要な人材だ。",
+        "romaji": "kare wa kaisha ni totte juuyou na jinzai da.",
         "en": "He is a valuable acquisition to our company.",
         "audio": "/audio/n1/vocab/n1-092-example.mp3"
       },
@@ -1863,6 +1955,7 @@
       ],
       "example": {
         "ja": "交渉はほとんど進展しなかった。",
+        "romaji": "koushou wa hotondo shinten shinakatta.",
         "en": "The negotiations made little progress.",
         "audio": "/audio/n1/vocab/n1-093-example.mp3"
       },
@@ -1884,6 +1977,7 @@
       ],
       "example": {
         "ja": "今はほとんどのトイレが水洗ですよ。",
+        "romaji": "ima wa hotondo no toire ga suisen desu yo.",
         "en": "Most toilets nowadays flush.",
         "audio": "/audio/n1/vocab/n1-094-example.mp3"
       },
@@ -1904,6 +1998,7 @@
       ],
       "example": {
         "ja": "カレンの裾が捲れている。",
+        "romaji": "karen no suso ga makurete iru.",
         "en": "Karen's skirt is riding up.",
         "audio": "/audio/n1/vocab/n1-095-example.mp3"
       },
@@ -1923,6 +2018,7 @@
       ],
       "example": {
         "ja": "どこでもスペースのある所にそれを置きなさい。",
+        "romaji": "doko demo supeesu no aru tokoro ni sore o okinasai.",
         "en": "Put it wherever there is room.",
         "audio": "/audio/n1/vocab/n1-096-example.mp3"
       },
@@ -1941,6 +2037,7 @@
       ],
       "example": {
         "ja": "最後には正義は勝つものだ。",
+        "romaji": "saigo ni wa seigi wa katsu mono da.",
         "en": "Justice will prevail in the end.",
         "audio": "/audio/n1/vocab/n1-097-example.mp3"
       },
@@ -1959,6 +2056,7 @@
       ],
       "example": {
         "ja": "君は聖書に手をのせて誓うべきだ。",
+        "romaji": "kimi wa seisho ni te o nosete chikau beki da.",
         "en": "You should swear on the Bible.",
         "audio": "/audio/n1/vocab/n1-098-example.mp3"
       },
@@ -1979,6 +2077,7 @@
       ],
       "example": {
         "ja": "彼はエベレストを征服した。",
+        "romaji": "kare wa eberesuto o seifuku shita.",
         "en": "He conquered Mt. Everest.",
         "audio": "/audio/n1/vocab/n1-099-example.mp3"
       },
@@ -1998,6 +2097,7 @@
       ],
       "example": {
         "ja": "彼はついに責務を果たした。",
+        "romaji": "kare wa tsuini sekimu o hatashita.",
         "en": "He performed duty at last.",
         "audio": "/audio/n1/vocab/n1-100-example.mp3"
       },
@@ -2018,6 +2118,7 @@
       ],
       "example": {
         "ja": "その学校は１６５０年に設立された。",
+        "romaji": "sono gakkou wa senroppyakugojuunen ni setsuritsu sareta.",
         "en": "The school was established in 1650.",
         "audio": "/audio/n1/vocab/n1-101-example.mp3"
       },
@@ -2038,6 +2139,7 @@
       ],
       "example": {
         "ja": "職員の選考に関する規則を次のように定める。",
+        "romaji": "shokuin no senkou ni kansuru kisoku o tsugi no you ni sadameru.",
         "en": "Rules in connection with staff selection are set as follows.",
         "audio": "/audio/n1/vocab/n1-102-example.mp3"
       },
@@ -2060,6 +2162,7 @@
       ],
       "example": {
         "ja": "部隊は全滅した。",
+        "romaji": "butai wa zenmetsu shita.",
         "en": "The troop was altogether destroyed.",
         "audio": "/audio/n1/vocab/n1-103-example.mp3"
       },
@@ -2081,6 +2184,7 @@
       ],
       "example": {
         "ja": "この問題は早急に手を打つ必要がある。",
+        "romaji": "kono mondai wa soukyuu ni te o utsu hitsuyou ga aru.",
         "en": "Something must be done immediately to deal with this problem.",
         "audio": "/audio/n1/vocab/n1-104-example.mp3"
       },
@@ -2102,6 +2206,7 @@
       ],
       "example": {
         "ja": "彼らは山で遭難した。",
+        "romaji": "karera wa yama de sounan shita.",
         "en": "They met with an accident in the mountains.",
         "audio": "/audio/n1/vocab/n1-105-example.mp3"
       },
@@ -2122,6 +2227,7 @@
       ],
       "example": {
         "ja": "法廷はその訴訟に判決を下した。",
+        "romaji": "houtei wa sono soshou ni hanketsu o kudashita.",
         "en": "The court judged the case.",
         "audio": "/audio/n1/vocab/n1-106-example.mp3"
       },
@@ -2143,6 +2249,7 @@
       ],
       "example": {
         "ja": "勉強から僕の気をそらさないでくれ。",
+        "romaji": "benkyou kara boku no ki o sorasanaide kure.",
         "en": "Don't distract me from studying.",
         "audio": "/audio/n1/vocab/n1-107-example.mp3"
       },
@@ -2162,6 +2269,7 @@
       ],
       "example": {
         "ja": "彼は体格が良い。",
+        "romaji": "kare wa taikaku ga yoi.",
         "en": "He's well built.",
         "audio": "/audio/n1/vocab/n1-108-example.mp3"
       },
@@ -2182,6 +2290,7 @@
       ],
       "example": {
         "ja": "私たちの申し出を断るとは大胆だ。",
+        "romaji": "watashitachi no moushide o kotowaru to wa daitan da.",
         "en": "It is bold of him to refuse our offer.",
         "audio": "/audio/n1/vocab/n1-109-example.mp3"
       },
@@ -2202,6 +2311,7 @@
       ],
       "example": {
         "ja": "PC内部のタイマー用ボタン電池が切れた。",
+        "romaji": "PC naibu no taimaayou botan denchi ga kireta.",
         "en": "The button battery in the PC's internal timer has gone flat.",
         "audio": "/audio/n1/vocab/n1-110-example.mp3"
       },
@@ -2222,6 +2332,7 @@
       ],
       "example": {
         "ja": "税制改革への圧力が高まっている。",
+        "romaji": "zeisei kaikaku e no atsuryoku ga takamatte iru.",
         "en": "The pressure for tax reform is growing.",
         "audio": "/audio/n1/vocab/n1-111-example.mp3"
       },
@@ -2243,6 +2354,7 @@
       ],
       "example": {
         "ja": "そのボートは大海を漂っていた。",
+        "romaji": "sono booto wa taikai o tadayotte ita.",
         "en": "The boat was drifting in the ocean.",
         "audio": "/audio/n1/vocab/n1-112-example.mp3"
       },
@@ -2263,6 +2375,7 @@
       ],
       "example": {
         "ja": "アメリカも本音と建前を使い分ける国だ。",
+        "romaji": "amerika mo honne to tatemae o tsukaiwakeru kuni da.",
         "en": "America is also a country that separates its public motives from its private ones.",
         "audio": "/audio/n1/vocab/n1-113-example.mp3"
       },
@@ -2282,6 +2395,7 @@
       ],
       "example": {
         "ja": "君が問題を解く容易さには驚くぜ。",
+        "romaji": "kimi ga mondai o toku tayasusa ni wa odoroku ze.",
         "en": "I'm amazed by the ease with which you solve the problem.",
         "audio": "/audio/n1/vocab/n1-114-example.mp3"
       },
@@ -2303,6 +2417,7 @@
       ],
       "example": {
         "ja": "私は彼が潔白だと断言した。",
+        "romaji": "watashi wa kare ga keppaku da to dangen shita.",
         "en": "I affirmed that he was innocent.",
         "audio": "/audio/n1/vocab/n1-115-example.mp3"
       },
@@ -2322,6 +2437,7 @@
       ],
       "example": {
         "ja": "畜生！バーミセリがもうないんだよ！",
+        "romaji": "chikushou! baamiseri ga mou nai n da yo!",
         "en": "Crap! We're out of vermicelli!",
         "audio": "/audio/n1/vocab/n1-116-example.mp3"
       },
@@ -2341,6 +2457,7 @@
       ],
       "example": {
         "ja": "山羽さんが茶の間の大きい盆に胡桃を盛った。",
+        "romaji": "yamawa-san ga chanoma no ookii bon ni kurumi o motta.",
         "en": "Mr Yamaha filled the big tray in his living room with walnuts.",
         "audio": "/audio/n1/vocab/n1-117-example.mp3"
       },
@@ -2359,6 +2476,7 @@
       ],
       "example": {
         "ja": "腸の具合が悪い。",
+        "romaji": "chou no guai ga warui.",
         "en": "I have trouble with my bowels.",
         "audio": "/audio/n1/vocab/n1-118-example.mp3"
       },
@@ -2380,6 +2498,7 @@
       ],
       "example": {
         "ja": "生卵はだめ。調理しないと。",
+        "romaji": "namatamago wa dame. chouri shinai to.",
         "en": "I can't eat a raw egg; it must be cooked.",
         "audio": "/audio/n1/vocab/n1-119-example.mp3"
       },
@@ -2401,6 +2520,7 @@
       ],
       "example": {
         "ja": "新しい毛皮のコートがウインドーに陳列されていた。",
+        "romaji": "atarashii kegawa no kooto ga uindoo ni chinretsu sarete ita.",
         "en": "The new fur coats were displayed in the window.",
         "audio": "/audio/n1/vocab/n1-120-example.mp3"
       },
@@ -2420,6 +2540,7 @@
       ],
       "example": {
         "ja": "彼は金の使い道に困っている。",
+        "romaji": "kare wa kin no tsukaimichi ni komatte iru.",
         "en": "He doesn't know what to do with his money.",
         "audio": "/audio/n1/vocab/n1-121-example.mp3"
       },
@@ -2441,6 +2562,7 @@
       ],
       "example": {
         "ja": "例外は作るべきではないと思います。",
+        "romaji": "reigai wa tsukuru beki de wa nai to omoimasu.",
         "en": "I insist that exceptions not be made.",
         "audio": "/audio/n1/vocab/n1-122-example.mp3"
       },
@@ -2462,6 +2584,7 @@
       ],
       "example": {
         "ja": "会社は退職者を募った。",
+        "romaji": "kaisha wa taishokusha o tsunotta.",
         "en": "The company appealed for people to take voluntary resignation.",
         "audio": "/audio/n1/vocab/n1-123-example.mp3"
       },
@@ -2482,6 +2605,7 @@
       ],
       "example": {
         "ja": "国会は、盗聴法案を巡ってまさに侃々諤々の体であった。",
+        "romaji": "kokkai wa, touchou houan o megutte masani kankangakugaku no karada deatta.",
         "en": "Parliament members had a raucous argument over the Wiretapping Law.",
         "audio": "/audio/n1/vocab/n1-124-example.mp3"
       },
@@ -2503,6 +2627,7 @@
       ],
       "example": {
         "ja": "そのデータは全く役に立たなかった。",
+        "romaji": "sono deeta wa mattaku yakunitatanakatta.",
         "en": "The data was completely useless.",
         "audio": "/audio/n1/vocab/n1-125-example.mp3"
       },
@@ -2521,6 +2646,7 @@
       ],
       "example": {
         "ja": "私は彼に手錠をかけた。",
+        "romaji": "watashi wa kare ni tejou o kaketa.",
         "en": "I put handcuffs on him.",
         "audio": "/audio/n1/vocab/n1-126-example.mp3"
       },
@@ -2540,6 +2666,7 @@
       ],
       "example": {
         "ja": "よい辞書を手元に置いておきなさい。",
+        "romaji": "yoi jisho o temoto ni oite okinasai.",
         "en": "Keep a good dictionary at hand.",
         "audio": "/audio/n1/vocab/n1-127-example.mp3"
       },
@@ -2559,6 +2686,7 @@
       ],
       "example": {
         "ja": "天国で愛しあえるまで待ってるよ。",
+        "romaji": "tengoku de aishi aeru made ma tteru yo.",
         "en": "I can wait to love in heaven.",
         "audio": "/audio/n1/vocab/n1-128-example.mp3"
       },
@@ -2581,6 +2709,7 @@
       ],
       "example": {
         "ja": "私達の生活様式はヨーロッパ文明の伝来以来変化してきた。",
+        "romaji": "watashitachi no seikatsu youshiki wa yooroppa bunmei no denrai irai henka shite kita.",
         "en": "Our mode of life has changed since the introduction of European civilization.",
         "audio": "/audio/n1/vocab/n1-129-example.mp3"
       },
@@ -2601,6 +2730,7 @@
       ],
       "example": {
         "ja": "キムはケンと同居している。",
+        "romaji": "kimu wa ken to doukyo shite iru.",
         "en": "Kim is living with Ken.",
         "audio": "/audio/n1/vocab/n1-130-example.mp3"
       },
@@ -2622,6 +2752,7 @@
       ],
       "example": {
         "ja": "水は１０メートルまで到達した。",
+        "romaji": "mizu wa juu meetoru made toutatsu shita.",
         "en": "The water rose to a level of 10 meters.",
         "audio": "/audio/n1/vocab/n1-131-example.mp3"
       },
@@ -2643,6 +2774,7 @@
       ],
       "example": {
         "ja": "どうやら食べ過ぎたみたいだ。",
+        "romaji": "douyara tabe sugita mitai da.",
         "en": "I'm afraid I've eaten too much.",
         "audio": "/audio/n1/vocab/n1-132-example.mp3"
       },
@@ -2664,6 +2796,7 @@
       ],
       "example": {
         "ja": "猫が柱でつめを研いでいた。",
+        "romaji": "neko ga hashira de tsume o toide ita.",
         "en": "A cat was sharpening its claws against a post.",
         "audio": "/audio/n1/vocab/n1-133-example.mp3"
       },
@@ -2686,6 +2819,7 @@
       ],
       "example": {
         "ja": "あと、戸締りよろしくな。",
+        "romaji": "ato, tojimari yoroshiku na.",
         "en": "I'll leave you to lock up.",
         "audio": "/audio/n1/vocab/n1-134-example.mp3"
       },
@@ -2706,6 +2840,7 @@
       ],
       "example": {
         "ja": "彼が私をとどまらせることにした。",
+        "romaji": "kare ga watashi o todomaraseru koto ni shita.",
         "en": "He chose to have me stay.",
         "audio": "/audio/n1/vocab/n1-135-example.mp3"
       },
@@ -2727,6 +2862,7 @@
       ],
       "example": {
         "ja": "「少しうちに寄っていかない？」「いいの？」「うち共働きで親は遅いの」",
+        "romaji": "\"sukoshi uchi ni yotte ikanai?\"\"ii no?\"\"uchi tomobataraki de oya wa osoi no\"",
         "en": "\"Want to drop round my place?\" \"Can I?\" \"My parents come home late as they both work.\"",
         "audio": "/audio/n1/vocab/n1-136-example.mp3"
       },
@@ -2748,6 +2884,7 @@
       ],
       "example": {
         "ja": "事件の原因を取り調べるために実情調査委員会が作られた。",
+        "romaji": "jiken no gen'in o torishiraberu tame ni jitsujou chousa iinkai ga tsukurareta.",
         "en": "A fact-finding committee was set up to determine the cause of the incident.",
         "audio": "/audio/n1/vocab/n1-137-example.mp3"
       },
@@ -2766,6 +2903,7 @@
       ],
       "example": {
         "ja": "内閣は辞職するそうだ。",
+        "romaji": "naikaku wa jishoku suru sou da.",
         "en": "They say the Cabinet will resign.",
         "audio": "/audio/n1/vocab/n1-138-example.mp3"
       },
@@ -2788,6 +2926,7 @@
       ],
       "example": {
         "ja": "私は新聞を投げ出した。",
+        "romaji": "watashi wa shinbun o nagedashita.",
         "en": "I threw down the newspaper.",
         "audio": "/audio/n1/vocab/n1-139-example.mp3"
       },
@@ -2806,6 +2945,7 @@
       ],
       "example": {
         "ja": "ナプキンで唇をきれいにしなさい。",
+        "romaji": "napukin de kuchibiru o kirei ni shinasai.",
         "en": "Clean your lips with the napkin.",
         "audio": "/audio/n1/vocab/n1-140-example.mp3"
       },
@@ -2825,6 +2965,7 @@
       ],
       "example": {
         "ja": "このクラスは３５名の生徒から成り立っている。",
+        "romaji": "kono kurasu wa sanjuugo mei no seito kara naritatte iru.",
         "en": "This class is made up of thirty-five pupils.",
         "audio": "/audio/n1/vocab/n1-141-example.mp3"
       },
@@ -2847,6 +2988,7 @@
       ],
       "example": {
         "ja": "通りは買い物客でにぎわっている。",
+        "romaji": "toori wa kaimono kyaku de nigiwatte iru.",
         "en": "The streets are alive with shoppers.",
         "audio": "/audio/n1/vocab/n1-142-example.mp3"
       },
@@ -2868,6 +3010,7 @@
       ],
       "example": {
         "ja": "テレビは創造力を鈍らせる力がある。",
+        "romaji": "terebi wa souzouryoku o niburaseru chikara ga aru.",
         "en": "Television can dull our creative power.",
         "audio": "/audio/n1/vocab/n1-143-example.mp3"
       },
@@ -2889,6 +3032,7 @@
       ],
       "example": {
         "ja": "は？グダグダ抜かすんじゃねぇ。それでもオトコか。",
+        "romaji": "wa? gudaguda nukasu n ja nee. sore demo otoko ka.",
         "en": "Huh? Don't be so whiny! And you call yourself a man!",
         "audio": "/audio/n1/vocab/n1-144-example.mp3"
       },
@@ -2908,6 +3052,7 @@
       ],
       "example": {
         "ja": "彼女はカップに熱湯を注いだ。",
+        "romaji": "kanojo wa kappu ni nettou o sosoi da.",
         "en": "She poured boiling water into the cup.",
         "audio": "/audio/n1/vocab/n1-145-example.mp3"
       },
@@ -2926,6 +3071,7 @@
       ],
       "example": {
         "ja": "冬に向けての燃料が不足している。",
+        "romaji": "fuyu ni mukete no nenryou ga fusoku shite iru.",
         "en": "We're running short of fuel for the winter.",
         "audio": "/audio/n1/vocab/n1-146-example.mp3"
       },
@@ -2949,6 +3095,7 @@
       ],
       "example": {
         "ja": "一人で原始林へ乗り込もうとは君はなんて勇ましいんだ。",
+        "romaji": "hitori de genshirin e norikomou to wa kimi wa nante isamashii n da.",
         "en": "How brave of you to go alone into the primaeval forest!",
         "audio": "/audio/n1/vocab/n1-147-example.mp3"
       },
@@ -2970,6 +3117,7 @@
       ],
       "example": {
         "ja": "暴力は排除しなければならない。",
+        "romaji": "bouryoku wa haijo shinakereba naranai.",
         "en": "We must do away with violence.",
         "audio": "/audio/n1/vocab/n1-148-example.mp3"
       },
@@ -2989,6 +3137,7 @@
       ],
       "example": {
         "ja": "ばかばかしいとしか言いようがない。",
+        "romaji": "bakabakashii to shika iiyou ga nai.",
         "en": "It is neither more nor less than absurd.",
         "audio": "/audio/n1/vocab/n1-149-example.mp3"
       },
@@ -3010,6 +3159,7 @@
       ],
       "example": {
         "ja": "猫は化けると言われる。",
+        "romaji": "neko wa bakeru to iwareru.",
         "en": "It is said that cats can change shape.",
         "audio": "/audio/n1/vocab/n1-150-example.mp3"
       },
@@ -3030,6 +3180,7 @@
       ],
       "example": {
         "ja": "彼はびっくりして裸足で外に飛び出した。",
+        "romaji": "kare wa bikkuri shite hadashi de soto ni tobidashita.",
         "en": "He was so startled that he ran outside barefoot.",
         "audio": "/audio/n1/vocab/n1-151-example.mp3"
       },
@@ -3051,6 +3202,7 @@
       ],
       "example": {
         "ja": "私達は疲れ果てるまで何時間も、その音楽に合わせて踊った。",
+        "romaji": "watashitachi wa tsukare hateru made nanjikan mo, sono ongaku ni awasete odotta.",
         "en": "We danced to the music for hours until we were all exhausted.",
         "audio": "/audio/n1/vocab/n1-152-example.mp3"
       },
@@ -3070,6 +3222,7 @@
       ],
       "example": {
         "ja": "張り紙を出した。",
+        "romaji": "harigami o dashita.",
         "en": "I put up a notice.",
         "audio": "/audio/n1/vocab/n1-153-example.mp3"
       },
@@ -3091,6 +3244,7 @@
       ],
       "example": {
         "ja": "今あまり繁盛していません。",
+        "romaji": "konamari hanjou shite imasen.",
         "en": "My business is slow right now.",
         "audio": "/audio/n1/vocab/n1-154-example.mp3"
       },
@@ -3112,6 +3266,7 @@
       ],
       "example": {
         "ja": "私は美を愛する人間である。",
+        "romaji": "watashi wa bi o aisuru ningen dearu.",
         "en": "I am a lover of the beautiful.",
         "audio": "/audio/n1/vocab/n1-155-example.mp3"
       },
@@ -3132,6 +3287,7 @@
       ],
       "example": {
         "ja": "学校をさぼるのは非行の第一段階である。",
+        "romaji": "gakkou o saboru no wa hikou no daiichi dankai dearu.",
         "en": "Cutting school is the first stage of delinquency.",
         "audio": "/audio/n1/vocab/n1-156-example.mp3"
       },
@@ -3152,6 +3308,7 @@
       ],
       "example": {
         "ja": "彼は私たちに水をひっかけた。",
+        "romaji": "kare wa watashitachi ni mizu o hikkaketa.",
         "en": "He dashed us with water.",
         "audio": "/audio/n1/vocab/n1-157-example.mp3"
       },
@@ -3171,6 +3328,7 @@
       ],
       "example": {
         "ja": "日向にあまり長くいてはいけません。",
+        "romaji": "hinata ni amari nagaku ite wa ikemasen.",
         "en": "Don't stay in the sun too long.",
         "audio": "/audio/n1/vocab/n1-158-example.mp3"
       },
@@ -3191,6 +3349,7 @@
       ],
       "example": {
         "ja": "古代人たちは地球は平たいと信じていた。",
+        "romaji": "kodaijintachi wa chikyuu wa hiratai to shinjite ita.",
         "en": "The ancients believed the earth was flat.",
         "audio": "/audio/n1/vocab/n1-159-example.mp3"
       },
@@ -3209,6 +3368,7 @@
       ],
       "example": {
         "ja": "電車はバスより頻繁に来ます。",
+        "romaji": "densha wa basu yori hinpan ni kimasu.",
         "en": "Trains come more often than buses.",
         "audio": "/audio/n1/vocab/n1-160-example.mp3"
       },
@@ -3229,6 +3389,7 @@
       ],
       "example": {
         "ja": "ブームは峠を越した。",
+        "romaji": "buumu wa touge o koshita.",
         "en": "The boom has peaked out.",
         "audio": "/audio/n1/vocab/n1-161-example.mp3"
       },
@@ -3250,6 +3411,7 @@
       ],
       "example": {
         "ja": "たくさん食べたので腹が膨れた。",
+        "romaji": "takusan tabeta no de hara ga fukureta.",
         "en": "I've had enough, so my stomach is full.",
         "audio": "/audio/n1/vocab/n1-162-example.mp3"
       },
@@ -3270,6 +3432,7 @@
       ],
       "example": {
         "ja": "彼らは銃で武装した。",
+        "romaji": "karera wa juu de busou shita.",
         "en": "They armed themselves with guns.",
         "audio": "/audio/n1/vocab/n1-163-example.mp3"
       },
@@ -3288,6 +3451,7 @@
       ],
       "example": {
         "ja": "不動産が高すぎるという意見に賛成だ。",
+        "romaji": "fudousan ga taka sugiru to iu iken ni sansei da.",
         "en": "I agree with the opinion that real estate is overpriced.",
         "audio": "/audio/n1/vocab/n1-164-example.mp3"
       },
@@ -3310,6 +3474,7 @@
       ],
       "example": {
         "ja": "彼は不良仲間とぐるになっていた。",
+        "romaji": "kare wa furyou nakama to guru ni natte ita.",
         "en": "He fell into bad company.",
         "audio": "/audio/n1/vocab/n1-165-example.mp3"
       },
@@ -3332,6 +3497,7 @@
       ],
       "example": {
         "ja": "間欠泉は２時間毎に湯を噴出する。",
+        "romaji": "kanketsusen wa nijikangoto ni yu o funshutsu suru.",
         "en": "The geyser sends up a column of hot water every two hours.",
         "audio": "/audio/n1/vocab/n1-166-example.mp3"
       },
@@ -3350,6 +3516,7 @@
       ],
       "example": {
         "ja": "兵士たちは足踏みをしていた。",
+        "romaji": "heishitachi wa ashibumi o shite ita.",
         "en": "The soldiers were marking time.",
         "audio": "/audio/n1/vocab/n1-167-example.mp3"
       },
@@ -3370,6 +3537,7 @@
       ],
       "example": {
         "ja": "彼女に弁償させたら？",
+        "romaji": "kanojo ni benshou sasetara?",
         "en": "Let her replace it.",
         "audio": "/audio/n1/vocab/n1-168-example.mp3"
       },
@@ -3391,6 +3559,7 @@
       ],
       "example": {
         "ja": "彼は他人の私事を妨害する。",
+        "romaji": "kare wa tanin no shiji o bougai suru.",
         "en": "He invades the privacy of others.",
         "audio": "/audio/n1/vocab/n1-169-example.mp3"
       },
@@ -3411,6 +3580,7 @@
       ],
       "example": {
         "ja": "彼は悲嘆に暮れてぼう然としていた。",
+        "romaji": "kare wa hitan ni kurete bouzen to shite ita.",
         "en": "He was blind with sorrow.",
         "audio": "/audio/n1/vocab/n1-170-example.mp3"
       },
@@ -3431,6 +3601,7 @@
       ],
       "example": {
         "ja": "私たちは、昨日、森に行き、２頭の鹿を捕獲した。",
+        "romaji": "watashitachi wa, kinou, mori ni iki, nitou no shika o hokaku shita.",
         "en": "We went hunting in the forest and caught two deer yesterday.",
         "audio": "/audio/n1/vocab/n1-171-example.mp3"
       },
@@ -3451,6 +3622,7 @@
       ],
       "example": {
         "ja": "空所を補充せよ。",
+        "romaji": "sorasho o hojuu seyo.",
         "en": "Fill in the blanks.",
         "audio": "/audio/n1/vocab/n1-172-example.mp3"
       },
@@ -3470,6 +3642,7 @@
       ],
       "example": {
         "ja": "息子の保育園の保母さんにクレームをつけたいと思っています。",
+        "romaji": "musuko no hoikuen no hobo-san ni kureemu o tsuketai to omotte imasu.",
         "en": "I'm thinking about complaining about my son's teacher at the kindergarten.",
         "audio": "/audio/n1/vocab/n1-173-example.mp3"
       },
@@ -3488,6 +3661,7 @@
       ],
       "example": {
         "ja": "ポンプはちゃんと動かなかった。",
+        "romaji": "ponpu wa chanto ugokanakatta.",
         "en": "The pump didn't work properly.",
         "audio": "/audio/n1/vocab/n1-174-example.mp3"
       },
@@ -3507,6 +3681,7 @@
       ],
       "example": {
         "ja": "これはちょっと紛らわしいな。",
+        "romaji": "kore wa chotto magirawashii na.",
         "en": "This is a bit confusing.",
         "audio": "/audio/n1/vocab/n1-175-example.mp3"
       },
@@ -3525,6 +3700,7 @@
       ],
       "example": {
         "ja": "彼は麻酔をかけられた。",
+        "romaji": "kare wa masui o kakerareta.",
         "en": "He was put under anesthesia.",
         "audio": "/audio/n1/vocab/n1-176-example.mp3"
       },
@@ -3544,6 +3720,7 @@
       ],
       "example": {
         "ja": "この組織はまとまりに欠けている。",
+        "romaji": "kono soshiki wa matomari ni kakete iru.",
         "en": "This organization lacks unity.",
         "audio": "/audio/n1/vocab/n1-177-example.mp3"
       },
@@ -3562,6 +3739,7 @@
       ],
       "example": {
         "ja": "彼は手荷物が三個あった。",
+        "romaji": "kare wa tenimotsu ga sanko atta.",
         "en": "He had three pieces of baggage.",
         "audio": "/audio/n1/vocab/n1-178-example.mp3"
       },
@@ -3580,6 +3758,7 @@
       ],
       "example": {
         "ja": "お風呂から上がって脱衣所に入る時は、タオルでしっかり水気を拭き取りましょう。",
+        "romaji": "ofuro kara agatte datsuisho ni hairu toki wa, taoru de shikkari mizuke o fukitorimashou.",
         "en": "When you get out of the bath, dry yourself off before going into the dressing room.",
         "audio": "/audio/n1/vocab/n1-179-example.mp3"
       },
@@ -3600,6 +3779,7 @@
       ],
       "example": {
         "ja": "特別価格の見積りです。",
+        "romaji": "tokubetsu kakaku no mitsumori desu.",
         "en": "We have quoted special prices.",
         "audio": "/audio/n1/vocab/n1-180-example.mp3"
       },
@@ -3619,6 +3799,7 @@
       ],
       "example": {
         "ja": "アジアにはたくさんの民族がいる。",
+        "romaji": "ajia ni wa takusan no minzoku ga iru.",
         "en": "There are many people in Asia.",
         "audio": "/audio/n1/vocab/n1-181-example.mp3"
       },
@@ -3640,6 +3821,7 @@
       ],
       "example": {
         "ja": "ロープを木に結び付けなさい。",
+        "romaji": "roopu o ki ni musubitsukenasai.",
         "en": "Fasten the rope to the tree.",
         "audio": "/audio/n1/vocab/n1-182-example.mp3"
       },
@@ -3658,6 +3840,7 @@
       ],
       "example": {
         "ja": "この会の名称はＥ．Ｓ．Ｓ．とする。",
+        "romaji": "kono kai no meishou waE.S.S. to suru.",
         "en": "This association shall be called the E.S.S.",
         "audio": "/audio/n1/vocab/n1-183-example.mp3"
       },
@@ -3677,6 +3860,7 @@
       ],
       "example": {
         "ja": "お祖父さまはお風邪を召していらっしゃいます。",
+        "romaji": "osofu-sama wa okaze o meshite irasshaimasu.",
         "en": "Grandfather has caught a cold.",
         "audio": "/audio/n1/vocab/n1-184-example.mp3"
       },
@@ -3697,6 +3881,7 @@
       ],
       "example": {
         "ja": "彼女はすべての申し込みを断った。",
+        "romaji": "kanojo wa subete no moushikomi o kotowatta.",
         "en": "She turned down every proposal.",
         "audio": "/audio/n1/vocab/n1-185-example.mp3"
       },
@@ -3718,6 +3903,7 @@
       ],
       "example": {
         "ja": "腰痛持ちです。",
+        "romaji": "youtsuu mochi desu.",
         "en": "I have back problems.",
         "audio": "/audio/n1/vocab/n1-186-example.mp3"
       },
@@ -3736,6 +3922,7 @@
       ],
       "example": {
         "ja": "スケートをするには強い腿の筋肉が必要である。",
+        "romaji": "sukeeto o suru ni wa tsuyoi momo no kinniku ga hitsuyou dearu.",
         "en": "You need to have strong thigh muscles to skate.",
         "audio": "/audio/n1/vocab/n1-187-example.mp3"
       },
@@ -3756,6 +3943,7 @@
       ],
       "example": {
         "ja": "英語は商業において役立つ。",
+        "romaji": "eigo wa shougyou ni oite yakudatsu.",
         "en": "English is useful in commerce.",
         "audio": "/audio/n1/vocab/n1-188-example.mp3"
       },
@@ -3776,6 +3964,7 @@
       ],
       "example": {
         "ja": "闇とは光がないことです。",
+        "romaji": "yami to wa hikari ga nai koto desu.",
         "en": "Darkness is the absence of light.",
         "audio": "/audio/n1/vocab/n1-189-example.mp3"
       },
@@ -3795,6 +3984,7 @@
       ],
       "example": {
         "ja": "夕暮れが谷間に迫っていた。",
+        "romaji": "yuugure ga tanima ni sematte ita.",
         "en": "Evening was closing in on the valley.",
         "audio": "/audio/n1/vocab/n1-190-example.mp3"
       },
@@ -3817,6 +4007,7 @@
       ],
       "example": {
         "ja": "強い円が経済を揺さぶっている。",
+        "romaji": "tsuyoi en ga keizai o yusabutte iru.",
         "en": "A strong yen is shaking the economy.",
         "audio": "/audio/n1/vocab/n1-191-example.mp3"
       },
@@ -3836,6 +4027,7 @@
       ],
       "example": {
         "ja": "この服装様式はパリに始まった。",
+        "romaji": "kono fukusou youshiki wa pari ni hajimatta.",
         "en": "This style of costume originated in Paris.",
         "audio": "/audio/n1/vocab/n1-192-example.mp3"
       },
@@ -3857,6 +4049,7 @@
       ],
       "example": {
         "ja": "その暴動は難なく抑圧された。",
+        "romaji": "sono boudou wa nannaku yokuatsu sareta.",
         "en": "The riot was suppressed without difficulty.",
         "audio": "/audio/n1/vocab/n1-193-example.mp3"
       },
@@ -3877,6 +4070,7 @@
       ],
       "example": {
         "ja": "彼は夜更かしをするようになった。",
+        "romaji": "kare wa yoru fukashi o suru you ni natta.",
         "en": "He fell into the habit of keeping late hours.",
         "audio": "/audio/n1/vocab/n1-194-example.mp3"
       },
@@ -3895,6 +4089,7 @@
       ],
       "example": {
         "ja": "彼女はそのローンに７％の利子を払った。",
+        "romaji": "kanojo wa sono roon ni nana paasento no rishi o haratta.",
         "en": "She paid seven percent interest on the loan.",
         "audio": "/audio/n1/vocab/n1-195-example.mp3"
       },
@@ -3914,6 +4109,7 @@
       ],
       "example": {
         "ja": "彼は良識ある人です。",
+        "romaji": "kare wa ryoushiki aru hito desu.",
         "en": "He is a person with good sense.",
         "audio": "/audio/n1/vocab/n1-196-example.mp3"
       },
@@ -3934,6 +4130,7 @@
       ],
       "example": {
         "ja": "彼は確かに利口ではあるが、冷淡でもある。",
+        "romaji": "kare wa tashika ni rikou de wa aru ga, reitan demo aru.",
         "en": "He is clever, no doubt, but he is cold, too.",
         "audio": "/audio/n1/vocab/n1-197-example.mp3"
       },
@@ -3952,6 +4149,7 @@
       ],
       "example": {
         "ja": "アメリカ人は連邦税と州税の両方を払っている。",
+        "romaji": "amerikajin wa renpou zei to shuu zei no ryouhou o haratte iru.",
         "en": "Americans pay both federal taxes and state taxes.",
         "audio": "/audio/n1/vocab/n1-198-example.mp3"
       },
@@ -3973,6 +4171,7 @@
       ],
       "example": {
         "ja": "彼はドア枠の下に立った。",
+        "romaji": "kare wa doawaku no shita ni tatta.",
         "en": "He stood under the door frame.",
         "audio": "/audio/n1/vocab/n1-199-example.mp3"
       },
@@ -3991,6 +4190,7 @@
       ],
       "example": {
         "ja": "いない者がいつも悪者になる。",
+        "romaji": "inai mono ga itsumo warumono ni naru.",
         "en": "The absent are always in the wrong.",
         "audio": "/audio/n1/vocab/n1-200-example.mp3"
       },

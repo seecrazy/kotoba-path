@@ -11,11 +11,13 @@
    "examples": [
     [
      "朝ごはんを食べてから、学校へ行きます。",
-     "吃完早饭后去学校。"
+     "吃完早饭后去学校。",
+     "asa gohan o tabete kara, gakkou e ikimasu."
     ],
     [
      "手を洗ってから、ごはんを食べます。",
-     "洗完手后吃饭。"
+     "洗完手后吃饭。",
+     "te o aratte kara, gohan o tabemasu."
     ]
    ],
    "blank": {
@@ -33,11 +35,13 @@
    "examples": [
     [
      "富士山に登ったことがあります。",
-     "我爬过富士山。"
+     "我爬过富士山。",
+     "fujisan ni nobotta koto ga arimasu."
     ],
     [
      "外国へ行ったことがない。",
-     "没出过国。"
+     "没出过国。",
+     "gaikoku e itta koto ga nai."
     ]
    ],
    "blank": {
@@ -55,11 +59,13 @@
    "examples": [
     [
      "早く寝たほうがいいですよ。",
-     "最好早点睡。"
+     "最好早点睡。",
+     "hayaku neta hou ga ii desu yo."
     ],
     [
      "分からないことは先生に聞いたほうがいいです。",
-     "不懂的地方最好问老师。"
+     "不懂的地方最好问老师。",
+     "wakaranai koto wa sensei ni kiita hou ga ii desu."
     ]
    ],
    "blank": {
@@ -77,11 +83,13 @@
    "examples": [
     [
      "今日は無理をしないほうがいいです。",
-     "今天最好不要勉强。"
+     "今天最好不要勉强。",
+     "kyou wa muri o shinai hou ga ii desu."
     ],
     [
      "夜遅くまで起きていないほうがいいです。",
-     "最好不要熬夜到很晚。"
+     "最好不要熬夜到很晚。",
+     "yoru osoku made okite inai hou ga ii desu."
     ]
    ],
    "blank": {
@@ -99,11 +107,13 @@
    "examples": [
     [
      "来年、日本へ行くつもりです。",
-     "打算明年去日本。"
+     "打算明年去日本。",
+     "rainen, nippon e iku tsumori desu."
     ],
     [
      "週末は家でゆっくり休むつもりです。",
-     "周末打算在家好好休息。"
+     "周末打算在家好好休息。",
+     "shuumatsu wa ie de yukkuri yasumu tsumori desu."
     ]
    ],
    "blank": {
@@ -121,11 +131,13 @@
    "examples": [
     [
      "会議は三時に始まる予定です。",
-     "会议预定三点开始。"
+     "会议预定三点开始。",
+     "kaigi wa sanji ni hajimaru yotei desu."
     ],
     [
      "来週、東京へ出張する予定です。",
-     "下周预定去东京出差。"
+     "下周预定去东京出差。",
+     "raishuu, toukyou e shutchou suru yotei desu."
     ]
    ],
    "blank": {
@@ -143,11 +155,13 @@
    "examples": [
     [
      "このケーキはおいしそうです。",
-     "这个蛋糕看起来很好吃。"
+     "这个蛋糕看起来很好吃。",
+     "kono keeki wa oishisou desu."
     ],
     [
      "空が暗いです。雨が降りそうですね。",
-     "天色暗，好像要下雨了。"
+     "天色暗，好像要下雨了。",
+     "sora ga kurai desu. ame ga orisou desu ne."
     ]
    ],
    "blank": {
@@ -165,11 +179,13 @@
    "examples": [
     [
      "明日は雨が降るそうです。",
-     "听说明天会下雨。"
+     "听说明天会下雨。",
+     "ashita wa ame ga furu sou desu."
     ],
     [
      "田中さんは来月結婚するそうです。",
-     "听说田中下个月结婚。"
+     "听说田中下个月结婚。",
+     "tanaka-san wa raigetsu kekkon suru sou desu."
     ]
    ],
    "blank": {
@@ -187,11 +203,13 @@
    "examples": [
     [
      "彼は来ないらしいです。",
-     "他好像不来了。"
+     "他好像不来了。",
+     "kare wa konai rashii desu."
     ],
     [
      "この店は週末は込むらしい。",
-     "这家店周末好像很挤。"
+     "这家店周末好像很挤。",
+     "kono mise wa shuumatsu wa komu rashii."
     ]
    ],
    "blank": {
@@ -209,11 +227,13 @@
    "examples": [
     [
      "外は雨が降っているみたいです。",
-     "外面好像在下雨。"
+     "外面好像在下雨。",
+     "soto wa ame ga futte iru mitai desu."
     ],
     [
      "この作文は間違いが多いみたいだ。",
-     "这篇作文好像错误很多。"
+     "这篇作文好像错误很多。",
+     "kono sakubun wa machigai ga ooi mitai da."
     ]
    ],
    "blank": {
@@ -231,11 +251,13 @@
    "examples": [
     [
      "音楽を聞きながら勉強します。",
-     "一边听音乐一边学习。"
+     "一边听音乐一边学习。",
+     "ongaku o kikinagara benkyou shimasu."
     ],
     [
      "歩きながら音楽を聞いています。",
-     "一边走路一边听音乐。"
+     "一边走路一边听音乐。",
+     "arukinagara ongaku o kiite imasu."
     ]
    ],
    "blank": {
@@ -253,11 +275,13 @@
    "examples": [
     [
      "この料理を食べてみてください。",
-     "请尝尝这道菜。"
+     "请尝尝这道菜。",
+     "kono ryouri o tabete mite kudasai."
     ],
     [
      "この服を着てみてもいいですか。",
-     "可以试穿这件衣服吗？"
+     "可以试穿这件衣服吗？",
+     "kono fuku o kite mite mo ii desu ka."
     ]
    ],
    "blank": {
@@ -275,11 +299,13 @@
    "examples": [
     [
      "出かける前に窓を閉めておきます。",
-     "出门前先把窗户关好。"
+     "出门前先把窗户关好。",
+     "dekakeru mae ni mado o shimete okimasu."
     ],
     [
      "ホテルの部屋を予約しておきました。",
-     "事先预订好了酒店房间。"
+     "事先预订好了酒店房间。",
+     "hoteru no heya o yoyaku shite okimashita."
     ]
    ],
    "blank": {
@@ -297,11 +323,13 @@
    "examples": [
     [
      "大切な書類をなくしてしまいました。",
-     "把重要的文件弄丢了。"
+     "把重要的文件弄丢了。",
+     "taisetsu na shorui o nakushite shimaimashita."
     ],
     [
      "電車に傘を忘れてしまいました。",
-     "把伞落在电车上了。"
+     "把伞落在电车上了。",
+     "densha ni kasa o wasurete shimaimashita."
     ]
    ],
    "blank": {
@@ -319,11 +347,13 @@
    "examples": [
     [
      "壁に地図が貼ってあります。",
-     "墙上贴着地图。"
+     "墙上贴着地图。",
+     "kabe ni chizu ga hatte arimasu."
     ],
     [
      "黒板に明日の予定が書いてあります。",
-     "黑板上写着明天的安排。"
+     "黑板上写着明天的安排。",
+     "kokuban ni ashita no yotei ga kaite arimasu."
     ]
    ],
    "blank": {
@@ -341,11 +371,13 @@
    "examples": [
     [
      "今から出かけるところです。",
-     "现在正要出门。"
+     "现在正要出门。",
+     "ima kara dekakeru tokoro desu."
     ],
     [
      "今、昼ごはんを食べているところです。",
-     "现在正在吃午饭。"
+     "现在正在吃午饭。",
+     "ima, hiru gohan o tabete iru tokoro desu."
     ]
    ],
    "blank": {
@@ -363,11 +395,13 @@
    "examples": [
     [
      "日本に来たばかりです。",
-     "我刚来日本。"
+     "我刚来日本。",
+     "nippon ni kita bakari desu."
     ],
     [
      "さっき昼ごはんを食べたばかりです。",
-     "刚刚吃过午饭。"
+     "刚刚吃过午饭。",
+     "sakki hiru gohan o tabeta bakari desu."
     ]
    ],
    "blank": {
@@ -385,11 +419,13 @@
    "examples": [
     [
      "ところで、明日の予定は何ですか。",
-     "顺便问一下，明天有什么安排？"
+     "顺便问一下，明天有什么安排？",
+     "tokoro de, ashita no yotei wa nani desu ka."
     ],
     [
      "ところで、田中さんは元気ですか。",
-     "对了，田中先生还好吗？"
+     "对了，田中先生还好吗？",
+     "tokoro de, tanaka-san wa genki desu ka."
     ]
    ],
    "blank": {
@@ -407,11 +443,13 @@
    "examples": [
     [
      "一生懸命勉強したのに、試験に落ちました。",
-     "明明拼命学习了，考试却没通过。"
+     "明明拼命学习了，考试却没通过。",
+     "isshoukenmei benkyou shita no ni, shiken ni ochimashita."
     ],
     [
      "薬を飲んだのに、熱が下がりません。",
-     "明明吃了药，烧却不退。"
+     "明明吃了药，烧却不退。",
+     "kusuri o non da no ni, netsu ga sagarimasen."
     ]
    ],
    "blank": {
@@ -429,11 +467,13 @@
    "examples": [
     [
      "雨が降っているので、出かけません。",
-     "因为在下雨，所以不出门。"
+     "因为在下雨，所以不出门。",
+     "ame ga futte iru no de, dekakemasen."
     ],
     [
      "今日は日曜日なので、店は休みです。",
-     "今天是周日，所以店休息。"
+     "今天是周日，所以店休息。",
+     "kyou wa nichiyoubi na no de, mise wa yasumi desu."
     ]
    ],
    "blank": {
@@ -451,11 +491,13 @@
    "examples": [
     [
      "家族のために働いています。",
-     "为了家人而工作。"
+     "为了家人而工作。",
+     "kazoku no tame ni hataraite imasu."
     ],
     [
      "健康のために、毎朝走っています。",
-     "为了健康，每天早上跑步。"
+     "为了健康，每天早上跑步。",
+     "kenkou no tame ni, maiasa hashitte imasu."
     ]
    ],
    "blank": {
@@ -473,11 +515,13 @@
    "examples": [
     [
      "忘れないようにメモします。",
-     "为了不忘而做笔记。"
+     "为了不忘而做笔记。",
+     "wasurenai you ni memo shimasu."
     ],
     [
      "後ろの席でも聞こえるように、大きい声で話します。",
-     "为了后排也能听见，大声说。"
+     "为了后排也能听见，大声说。",
+     "ushiro no seki demo kikoeru you ni, ookii koe de hanashimasu."
     ]
    ],
    "blank": {
@@ -495,11 +539,13 @@
    "examples": [
     [
      "日本語が話せるようになりました。",
-     "变得会说日语了。"
+     "变得会说日语了。",
+     "nihongo ga hanaseru you ni narimashita."
     ],
     [
      "以前は肉が嫌いでしたが、今は食べられるようになりました。",
-     "以前讨厌吃肉，现在能吃了。"
+     "以前讨厌吃肉，现在能吃了。",
+     "izen wa niku ga kirai deshita ga, ima wa taberareru you ni narimashita."
     ]
    ],
    "blank": {
@@ -517,11 +563,13 @@
    "examples": [
     [
      "毎日運動することにしました。",
-     "我决定每天运动。"
+     "我决定每天运动。",
+     "mainichi undou suru koto ni shimashita."
     ],
     [
      "健康のために、たばこをやめることにしました。",
-     "为了健康，决定戒烟。"
+     "为了健康，决定戒烟。",
+     "kenkou no tame ni, tabako o yameru koto ni shimashita."
     ]
    ],
    "blank": {
@@ -539,11 +587,13 @@
    "examples": [
     [
      "来月、大阪へ転勤することになりました。",
-     "定下来下个月调去大阪。"
+     "定下来下个月调去大阪。",
+     "raigetsu, oosaka e tenkin suru koto ni narimashita."
     ],
     [
      "来月から家賃が上がることになりました。",
-     "定下来下个月起房租上涨。"
+     "定下来下个月起房租上涨。",
+     "raigetsu kara yachin ga agaru koto ni narimashita."
     ]
    ],
    "blank": {
@@ -561,11 +611,13 @@
    "examples": [
     [
      "明日は雪かもしれない。",
-     "明天也许会下雪。"
+     "明天也许会下雪。",
+     "ashita wa yuki kamo shirenai."
     ],
     [
      "約束の時間に間に合わないかもしれない。",
-     "可能赶不上约定的时间。"
+     "可能赶不上约定的时间。",
+     "yakusoku no jikan ni maniawanai kamo shirenai."
     ]
    ],
    "blank": {
@@ -583,11 +635,13 @@
    "examples": [
     [
      "雨が降ったら、行きません。",
-     "如果下雨就不去。"
+     "如果下雨就不去。",
+     "ame ga futtara, ikimasen."
     ],
     [
      "時間があったら、映画を見に行きませんか。",
-     "如果有时间，一起去看电影吗？"
+     "如果有时间，一起去看电影吗？",
+     "jikan ga attara, eiga o mi ni ikimasen ka."
     ]
    ],
    "blank": {
@@ -605,11 +659,13 @@
    "examples": [
     [
      "母は弟に部屋を掃除させました。",
-     "妈妈让弟弟打扫房间。"
+     "妈妈让弟弟打扫房间。",
+     "haha wa otouto ni heya o souji sasemashita."
     ],
     [
      "先生は学生に文章を書かせました。",
-     "老师让学生写文章。"
+     "老师让学生写文章。",
+     "sensei wa gakusei ni bunshou o kakasemashita."
     ]
    ],
    "blank": {
@@ -627,11 +683,13 @@
    "examples": [
     [
      "この本は多くの人に読まれています。",
-     "这本书被很多人阅读。"
+     "这本书被很多人阅读。",
+     "kono hon wa ooku no hito ni yomarete imasu."
     ],
     [
      "私は先生にほめられました。",
-     "我被老师表扬了。"
+     "我被老师表扬了。",
+     "watashi wa sensei ni homeraremashita."
     ]
    ],
    "blank": {
@@ -649,11 +707,13 @@
    "examples": [
     [
      "お金があれば、旅行します。",
-     "如果有钱就去旅行。"
+     "如果有钱就去旅行。",
+     "okane ga areba, ryokou shimasu."
     ],
     [
      "明日、雨が降れば、試合は中止です。",
-     "明天下雨的话比赛就取消。"
+     "明天下雨的话比赛就取消。",
+     "ashita, ame ga fureba, shiai wa chuushi desu."
     ]
    ],
    "blank": {

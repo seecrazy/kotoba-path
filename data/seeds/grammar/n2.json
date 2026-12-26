@@ -11,11 +11,13 @@
    "examples": [
     [
      "人口の増加に伴って、住宅問題が深刻になった。",
-     "随着人口增加，住房问题变得严重。"
+     "随着人口增加，住房问题变得严重。",
+     "jinkou no zouka ni tomonatte, juutaku mondai ga shinkoku ni natta."
     ],
     [
      "経済の成長に伴って、人々の生活も豊かになった。",
-     "随着经济增长，人们的生活也富裕起来。"
+     "随着经济增长，人们的生活也富裕起来。",
+     "keizai no seichou ni tomonatte, hitobito no seikatsu mo yutaka ni natta."
     ]
    ],
    "blank": {
@@ -33,11 +35,13 @@
    "examples": [
     [
      "経験に応じて、給料を決める。",
-     "根据经验决定工资。"
+     "根据经验决定工资。",
+     "keiken ni oujite, kyuuryou o kimeru."
     ],
     [
      "客の要望に応じて、メニューを変えた。",
-     "根据客人的要求改了菜单。"
+     "根据客人的要求改了菜单。",
+     "kyaku no youbou ni oujite, menyuu o kaeta."
     ]
    ],
    "blank": {
@@ -55,11 +59,13 @@
    "examples": [
     [
      "川に沿って、道が続いている。",
-     "沿着河边有一条路。"
+     "沿着河边有一条路。",
+     "kawa ni sotte, michi ga tsuzuite iru."
     ],
     [
      "計画に沿って、工事を進めている。",
-     "按照计划推进工程。"
+     "按照计划推进工程。",
+     "keikaku ni sotte, kouji o susumete iru."
     ]
    ],
    "blank": {
@@ -77,11 +83,13 @@
    "examples": [
     [
      "事実に基づいて、判断すべきだ。",
-     "应该基于事实判断。"
+     "应该基于事实判断。",
+     "jijitsu ni motozuite, handan su beki da."
     ],
     [
      "データに基づいて、報告書を書いた。",
-     "基于数据写了报告。"
+     "基于数据写了报告。",
+     "deeta ni motozuite, houkokusho o kaita."
     ]
    ],
    "blank": {
@@ -99,11 +107,13 @@
    "examples": [
     [
      "環境問題をめぐって、議論が続いている。",
-     "围绕环境问题，讨论仍在继续。"
+     "围绕环境问题，讨论仍在继续。",
+     "kankyou mondai o megutte, giron ga tsuzuite iru."
     ],
     [
      "新しい法律をめぐって、賛成と反対の意見が分かれた。",
-     "围绕新法律，赞成和反对意见分歧。"
+     "围绕新法律，赞成和反对意见分歧。",
+     "atarashii houritsu o megutte, sansei to hantai no iken ga wakareta."
     ]
    ],
    "blank": {
@@ -121,11 +131,13 @@
    "examples": [
     [
      "十年にわたって、研究を続けてきた。",
-     "历经十年持续研究。"
+     "历经十年持续研究。",
+     "juunen ni watatte, kenkyuu o tsuzukete kita."
     ],
     [
      "この祭りは百年以上にわたって続いている。",
-     "这个节日持续了一百多年。"
+     "这个节日持续了一百多年。",
+     "kono matsuri wa hyakunen ijou ni watatte tsuzuite iru."
     ]
    ],
    "blank": {
@@ -143,11 +155,13 @@
    "examples": [
     [
      "交流を通じて、理解を深めた。",
-     "通过交流加深了理解。"
+     "通过交流加深了理解。",
+     "kouryuu o tsuujite, rikai o fukameta."
     ],
     [
      "友人を通じて、その仕事を紹介された。",
-     "通过朋友介绍了那份工作。"
+     "通过朋友介绍了那份工作。",
+     "yuujin o tsuujite, sono shigoto o shoukai sareta."
     ]
    ],
    "blank": {
@@ -165,11 +179,13 @@
    "examples": [
     [
      "参加者は学生に限ります。",
-     "参加者仅限学生。"
+     "参加者仅限学生。",
+     "sankasha wa gakusei ni kagirimasu."
     ],
     [
      "この割引は会員に限ります。",
-     "这个折扣仅限会员。"
+     "这个折扣仅限会员。",
+     "kono waribiki wa kaiin ni kagirimasu."
     ]
    ],
    "blank": {
@@ -187,11 +203,13 @@
    "examples": [
     [
      "うちの子に限って、そんなことをするはずがない。",
-     "偏偏我家孩子，不可能做那种事。"
+     "偏偏我家孩子，不可能做那种事。",
+     "uchi no ko ni kagitte, sonna koto o suru hazu ga nai."
     ],
     [
      "大事な試合の日に限って、風邪をひいてしまった。",
-     "偏偏在重要比赛那天感冒了。"
+     "偏偏在重要比赛那天感冒了。",
+     "daiji na shiai no hi ni kagitte, kaze o hiite shimatta."
     ]
    ],
    "blank": {
@@ -209,11 +227,13 @@
    "examples": [
     [
      "事故があったので、会議を中止せざるを得ない。",
-     "因为发生事故，不得不中止会议。"
+     "因为发生事故，不得不中止会议。",
+     "jiko ga atta no de, kaigi o chuushi sezaru o enai."
     ],
     [
      "約束の時間に遅れそうなので、タクシーを使わざるを得ない。",
-     "眼看要迟到，不得不坐出租车。"
+     "眼看要迟到，不得不坐出租车。",
+     "yakusoku no jikan ni okuresou na no de, takushii o tsukawazaru o enai."
     ]
    ],
    "blank": {
@@ -231,11 +251,13 @@
    "examples": [
     [
      "そんなに働いたら、体を壊しかねない。",
-     "那样工作的话，可能会搞坏身体。"
+     "那样工作的话，可能会搞坏身体。",
+     "sonnani hataraitara, karada o kowashi kanenai."
     ],
     [
      "そんなにスピードを出したら、事故を起こしかねない。",
-     "开那么快可能会出事故。"
+     "开那么快可能会出事故。",
+     "sonnani supiido o dashitara, jiko o okoshi kanenai."
     ]
    ],
    "blank": {
@@ -253,11 +275,13 @@
    "examples": [
     [
      "その質問にはお答えしかねます。",
-     "那个问题我难以回答。"
+     "那个问题我难以回答。",
+     "sono shitsumon ni wa okotae shi kanemasu."
     ],
     [
      "申し訳ありませんが、そのご要望には応じかねます。",
-     "抱歉，难以满足您的要求。"
+     "抱歉，难以满足您的要求。",
+     "moushiwake arimasen ga, sono goyoubou ni wa ouji kanemasu."
     ]
    ],
    "blank": {
@@ -275,11 +299,13 @@
    "examples": [
     [
      "誰でも間違え得る。",
-     "任何人都可能犯错。"
+     "任何人都可能犯错。",
+     "dare demo machigae eru."
     ],
     [
      "誰にでも失敗はあり得る。",
-     "谁都可能失败。"
+     "谁都可能失败。",
+     "dare ni demo shippai wa ari eru."
     ]
    ],
    "blank": {
@@ -297,11 +323,13 @@
    "examples": [
     [
      "地域の人口は減少しつつある。",
-     "地区人口正在减少。"
+     "地区人口正在减少。",
+     "chiiki no jinkou wa genshou shitsutsu aru."
     ],
     [
      "世界の気温は上がりつつある。",
-     "全球气温正在上升。"
+     "全球气温正在上升。",
+     "sekai no kion wa agaritsutsu aru."
     ]
    ],
    "blank": {
@@ -319,11 +347,13 @@
    "examples": [
     [
      "都市の人口が増える一方で、地方では減っている。",
-     "城市人口增加，另一方面地方却在减少。"
+     "城市人口增加，另一方面地方却在减少。",
+     "toshi no jinkou ga fueru ippou de, chihou de wa hette iru."
     ],
     [
      "この薬はよく効く一方で、眠くなることもある。",
-     "这药很有效，另一方面也会让人犯困。"
+     "这药很有效，另一方面也会让人犯困。",
+     "kono kusuri wa yoku kiku ippou de, nemuku naru koto mo aru."
     ]
    ],
    "blank": {
@@ -341,11 +371,13 @@
    "examples": [
     [
      "便利な反面、使い方が複雑だ。",
-     "虽然方便，但使用方法复杂。"
+     "虽然方便，但使用方法复杂。",
+     "benri na hanmen, tsukaikata ga fukuzatsu da."
     ],
     [
      "この機械は便利な反面、値段が高い。",
-     "这台机器虽然方便，但价格贵。"
+     "这台机器虽然方便，但价格贵。",
+     "kono kikai wa benri na hanmen, nedan ga takai."
     ]
    ],
    "blank": {
@@ -363,11 +395,13 @@
    "examples": [
     [
      "買ったものの、一度も使っていない。",
-     "虽然买了，却一次也没用过。"
+     "虽然买了，却一次也没用过。",
+     "katta mono no, ichido mo tsukatte inai."
     ],
     [
      "引き受けたものの、どう進めればいいか分からない。",
-     "虽然接下了，却不知如何推进。"
+     "虽然接下了，却不知如何推进。",
+     "hikiuketa mono no, dou susumereba ii ka wakaranai."
     ]
    ],
    "blank": {
@@ -385,11 +419,13 @@
    "examples": [
     [
      "高いからといって、品質がいいとは限らない。",
-     "虽说贵，未必质量就好。"
+     "虽说贵，未必质量就好。",
+     "takai kara to itte, hinshitsu ga ii to wa kagiranai."
     ],
     [
      "安いからといって、たくさん買う必要はない。",
-     "虽说便宜，也没必要买很多。"
+     "虽说便宜，也没必要买很多。",
+     "yasui kara to itte, takusan kau hitsuyou wa nai."
     ]
    ],
    "blank": {
@@ -407,11 +443,13 @@
    "examples": [
     [
      "有名な店がおいしいとは限らない。",
-     "有名的店未必好吃。"
+     "有名的店未必好吃。",
+     "yuumei na mise ga oishii to wa kagiranai."
     ],
     [
      "有名な人がみんな正しいとは限らない。",
-     "有名的人未必都正确。"
+     "有名的人未必都正确。",
+     "yuumei na hito ga minna tadashii to wa kagiranai."
     ]
    ],
    "blank": {
@@ -429,11 +467,13 @@
    "examples": [
     [
      "彼は大学生にしては、落ち着いている。",
-     "作为大学生，他显得很沉稳。"
+     "作为大学生，他显得很沉稳。",
+     "kare wa daigakusei ni shite wa, ochitsuite iru."
     ],
     [
      "この部屋は狭いにしては、家賃が高い。",
-     "这房间就面积而言租金偏高。"
+     "这房间就面积而言租金偏高。",
+     "kono heya wa semai ni shite wa, yachin ga takai."
     ]
    ],
    "blank": {
@@ -451,11 +491,13 @@
    "examples": [
     [
      "値段が高いわりに、味は普通だ。",
-     "价格虽高，味道却很普通。"
+     "价格虽高，味道却很普通。",
+     "nedan ga takai wari ni, aji wa futsuu da."
     ],
     [
      "この店は人気があるわりに、サービスがよくない。",
-     "这家店虽然人气高，服务却不怎么好。"
+     "这家店虽然人气高，服务却不怎么好。",
+     "kono mise wa ninki ga aru wari ni, saabisu ga yokunai."
     ]
    ],
    "blank": {
@@ -473,11 +515,13 @@
    "examples": [
     [
      "さすがプロだけあって、仕事が早い。",
-     "不愧是专业人士，工作效率很高。"
+     "不愧是专业人士，工作效率很高。",
+     "sasuga puro dake atte, shigoto ga hayai."
     ],
     [
      "彼女はモデルだけあって、姿勢がきれいだ。",
-     "不愧是模特，姿态很美。"
+     "不愧是模特，姿态很美。",
+     "kanojo wa moderu dake atte, shisei ga kirei da."
     ]
    ],
    "blank": {
@@ -495,11 +539,13 @@
    "examples": [
     [
      "台風が上陸する恐れがある。",
-     "台风有登陆的危险。"
+     "台风有登陆的危险。",
+     "taifuu ga jouriku suru osore ga aru."
     ],
     [
      "大雪で電車が遅れる恐れがある。",
-     "大雪可能导致电车晚点。"
+     "大雪可能导致电车晚点。",
+     "ooyuki de densha ga okureru osore ga aru."
     ]
    ],
    "blank": {
@@ -517,11 +563,13 @@
    "examples": [
     [
      "詳しいことが分かり次第、ご連絡します。",
-     "一旦了解详细情况就联系您。"
+     "一旦了解详细情况就联系您。",
+     "kuwashii koto ga wakari shidai, gorenraku shimasu."
     ],
     [
      "準備ができ次第、出発します。",
-     "一准备好就出发。"
+     "一准备好就出发。",
+     "junbi ga deki shidai, shuppatsu shimasu."
     ]
    ],
    "blank": {
@@ -539,11 +587,13 @@
    "examples": [
     [
      "内容を確認した上で、返事をします。",
-     "确认内容之后再回复。"
+     "确认内容之后再回复。",
+     "naiyou o kakunin shita ue de, henji o shimasu."
     ],
     [
      "よく考えた上で、決めたほうがいい。",
-     "最好充分考虑之后再决定。"
+     "最好充分考虑之后再决定。",
+     "yoku kangaeta ue de, kimeta hou ga ii."
     ]
    ],
    "blank": {
@@ -561,11 +611,13 @@
    "examples": [
     [
      "期待に反して、結果は失敗だった。",
-     "与期待相反，结果失败了。"
+     "与期待相反，结果失败了。",
+     "kitai ni hanshite, kekka wa shippai datta."
     ],
     [
      "予想に反して、客はほとんど来なかった。",
-     "与预想相反，客人几乎没来。"
+     "与预想相反，客人几乎没来。",
+     "yosou ni hanshite, kyaku wa hotondo konakatta."
     ]
    ],
    "blank": {
@@ -583,11 +635,13 @@
    "examples": [
     [
      "料金に加えて、手数料もかかる。",
-     "除了费用，还要花手续费。"
+     "除了费用，还要花手续费。",
+     "ryoukin ni kuwaete, tesuuryou mo kakaru."
     ],
     [
      "雨に加えて、風も強くなってきた。",
-     "除了雨，风也变大了。"
+     "除了雨，风也变大了。",
+     "ame ni kuwaete, kaze mo tsuyoku natte kita."
     ]
    ],
    "blank": {
@@ -605,11 +659,13 @@
    "examples": [
     [
      "今後の対応は、上司の判断次第だ。",
-     "今后的应对取决于上司的判断。"
+     "今后的应对取决于上司的判断。",
+     "kongo no taiou wa, joushi no handan shidai da."
     ],
     [
      "成功するかどうかは、君の努力次第だ。",
-     "能否成功取决于你的努力。"
+     "能否成功取决于你的努力。",
+     "seikou suru ka dou ka wa, kimi no doryoku shidai da."
     ]
    ],
    "blank": {
@@ -627,11 +683,13 @@
    "examples": [
     [
      "冬は風邪をひきがちだ。",
-     "冬天容易感冒。"
+     "冬天容易感冒。",
+     "fuyu wa kaze o hikigachi da."
     ],
     [
      "彼は遅刻がちなので、注意したほうがいい。",
-     "他经常迟到，最好提醒一下。"
+     "他经常迟到，最好提醒一下。",
+     "kare wa chikokugachi na no de, chuui shita hou ga ii."
     ]
    ],
    "blank": {
@@ -649,11 +707,13 @@
    "examples": [
     [
      "この部屋は少し子供っぽい。",
-     "这个房间有点孩子气。"
+     "这个房间有点孩子气。",
+     "kono heya wa sukoshi kodomoppoi."
     ],
     [
      "彼は忘れっぽくて困る。",
-     "他健忘，真让人头疼。"
+     "他健忘，真让人头疼。",
+     "kare wa wasureppokute komaru."
     ]
    ],
    "blank": {

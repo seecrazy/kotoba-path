@@ -13,6 +13,18 @@
         "それから、三つのルールを決めた。食事中はスマホを机の上に置かないこと。寝る三十分前には使わないこと。そして、一時間に一度、画面を見ない時間を作ることだ。最初は落ち着かず、何度も手を伸ばしそうになった。",
         "一週間続けると、本を読む時間が増え、夜もよく眠れるようになった。もちろん、スマホを全部やめる必要はない。大切なのは、自分で使う時間を選ぶことであって、道具に使われる時間を減らすことだと思う。"
       ],
+      "bodyZh": [
+        "智能手机是非常方便的工具。看地图、查电车时间、和朋友联系，一天里会用好多次。但是，回过神来，常常没什么事也在看屏幕。",
+        "上个月，和家人吃饭时，妈妈对我说：“你最近都没在听我说话呢。”那时，我手里拿着手机，妈妈的话只听了一半。我感到羞愧，同时也有些害怕。",
+        "从那以后，我定了三条规则。吃饭时不要把手机放在桌上。睡前30分钟不用。还有，每小时留出一段时间不看屏幕。起初心里不踏实，好几次都差点伸手去拿。",
+        "坚持一周后，看书的时间增加了，晚上也能睡好觉了。当然，没必要完全戒掉手机。重要的是自己选择使用的时间，减少被工具占用的时间。"
+      ],
+      "bodyRomaji": [
+        "sumaho wa totemo benri na dougu da. chizu o mitari, densha no jikan o shirabetari, tomodachi to renraku o tottari, ichinichi no uchi de nando mo tsukatte iru. shikashi, ki ga tsuku to, tokuni you mo nai no ni gamen o mite iru koto ga ooi.",
+        "sengetsu, kazoku to shokuji o shite iru toki, haha ni \"saikin, hanashi o kiite inai ne\" to iwareta. sono toki, watashi wa sumaho o te ni motta mama, haha no hanashi o hanbun shika kiite inakatta. hazukashii to doujini, sukoshi kowaku natta.",
+        "sore kara, mittsu no ruuru o kimeta. shokujichuu wa sumaho o tsukue no ue ni okanai koto. neru sanjuppun mae ni wa tsukawanai koto. soshite, ichijikan ni ichido, gamen o minai jikan o tsukuru koto da. saisho wa ochitsukazu, nando mo te o nobashisou ni natta.",
+        "isshuukan tsuzukeru to, hon o yomu jikan ga fue, yoru mo yoku nemureru you ni natta. mochiron, sumaho o zenbu yameru hitsuyou wa nai. taisetsu na no wa, jibun de tsukau jikan o erabu koto deatte, dougu ni tsukawareru jikan o herasu koto da to omou."
+      ],
       "charCount": 375,
       "audio": "/audio/n3/texts/n3-t01.mp3"
     },
@@ -36,6 +48,34 @@
         "先生：「それがいいですね。緊張しても、笑顔を忘れなければ大丈夫ですよ。」",
         "面接の日、林さんは練習した内容を思い出しながら、落ち着いて話すことができた。結果は一週間後に分かる予定だが、彼は「準備したことを出し切れた」と、前より自信を持っている。"
       ],
+      "bodyZh": [
+        "老师：“小林，下周的面试准备好了吗？”",
+        "林：“嗯，自我介绍姑且背下来了。但是被问到应聘动机时，不知道该怎么说才好。”",
+        "老师：“首先，说说为什么想在那家公司工作，举一个具体的理由比较好。比如，有没有因为他们的商品或服务而感动的经历？”",
+        "林：“其实我用过贵公司注重环保的商品，我也想从事那样的工作。”",
+        "老师：“那很好。还有，如果能说说自己入职后能做什么，会更有说服力。”",
+        "林：“明白了。我想说希望发挥摄影的爱好，从事传达商品魅力的工作。”",
+        "老师：“不错。说话时要注意看着对方的眼睛，慢慢说清楚。因为容易说得太快。”",
+        "林：“好的，我会注意。如果问有没有问题，问什么比较好？”",
+        "老师：“问关于培训的事，或者入职后的目标，应该能传达出你的热情。”",
+        "林：“谢谢。今天回去后，我会在家人面前练习。”",
+        "老师：“那很好。就算紧张，只要不忘微笑就没问题。”",
+        "面试那天，小林一边回想练习过的内容，一边沉着地说了出来。结果预计一周后知道，但他说“把准备好的都发挥出来了”，比之前更有自信。"
+      ],
+      "bodyRomaji": [
+        "sensei: \"hayashi-san, raishuu no mensetsu no junbi wa dekite imasu ka.\"",
+        "hayashi: \"hai, ichiou jiko shoukai wa oboemashita. demo, shibou douki o kikareta toki, nani to ieba ii ka wakarimasen.\"",
+        "sensei: \"mazu, naze sono kaisha de hatarakitai no ka, gutaiteki na riyuu o hitotsu hanasu to ii desu yo. tatoeba, shouhin ya saabisu de kandou shita keiken wa arimasen ka.\"",
+        "hayashi: \"jitsu wa, onsha no kankyou ni hairyo shita shouhin o tsukatta koto ga atte, watashi mo souiu shigoto ni kakawaritai to omoimashita.\"",
+        "sensei: \"sore wa ii desu ne. sore kara, jibun ga haittara nani ga dekiru kamo tsutaeru to, motto settokuryoku ga demasu.\"",
+        "hayashi: \"wakarimashita. shumi no shashin o ikashite, shouhin no miryoku o tsutaeru shigoto ga shitai to hanasou to omoimasu.\"",
+        "sensei: \"ii desu ne. hanasu toki wa, aite no me o mite, yukkuri hakkiri iu koto o ishiki shite kudasai. hayakuchi ni narigachi desu kara.\"",
+        "hayashi: \"hai, ki o tsukemasu. shitsumon ga nai ka kikaretara, nani o kikeba ii desu ka.\"",
+        "sensei: \"kenshuu ni tsuite ya, hataraki hajimete kara no mokuhyou ni tsuite kiku to, netsui ga tsutawarudeshou.\"",
+        "hayashi: \"arigatou gozaimasu. kyou kaettara, kazoku no mae de renshuu shite mimasu.\"",
+        "sensei: \"sore ga ii desu ne. kinchou shite mo, egao o wasurenakereba daijoubu desu yo.\"",
+        "mensetsu no hi, hayashi-san wa renshuu shita naiyou o omoidashinagara, ochitsuite hanasu koto ga dekita. kekka wa isshuukango ni wakaru yotei da ga, kare wa \"junbi shita koto o dashikireta\" to, mae yori jishin o motte iru."
+      ],
       "charCount": 580,
       "audio": "/audio/n3/texts/n3-t02.mp3"
     },
@@ -50,6 +90,18 @@
         "十年前には、シャッターを下ろしたままの店が目立つようになった。祖母は「このままでは商店街がなくなってしまう」とよくため息をついていた。私も、帰省するたびに、昔の活気が失われていくのを寂しく感じていた。",
         "変化が起きたのは、数年前に若い人たちが始めた取り組みだった。使われていない店を借りて、週末だけのカフェや本屋を開く。空き店舗で写真展や音楽会を開く。商店街の情報をSNSで丁寧に発信する。",
         "最初は反対する人もいたが、若い店主と昔からの店主が協力するうちに、商店街に再び家族連れの姿が見られるようになった。祖母は「店が続くかどうかは、人と人がつながるかどうかだね」と言った。地域を守るのは、便利さではなく、そこで生まれる関係なのかもしれない。"
+      ],
+      "bodyZh": [
+        "我老家附近有一条历史悠久的商店街。小时候，鱼店、书店、玩具店排列在一起，周末总是人声鼎沸。但是，大型购物中心建成后，客人渐渐减少了。",
+        "十年前，拉着卷帘门关着的店铺开始显眼起来。奶奶常常叹气说：“这样下去商店街会消失的。”我每次回老家，也感到昔日的活力正在消失，觉得很寂寞。",
+        "变化发生在几年前年轻人开始的一项举措。租下闲置的店铺，只在周末开咖啡馆和书店；在空店铺举办摄影展和音乐会；在社交媒体上用心发布商店街的信息。",
+        "起初也有人反对，但在年轻店主和老店主合作的过程中，商店街又能看到全家人的身影了。奶奶说：“店铺能不能延续下去，就看人和人能不能连接起来。”守护社区的不是便利，而是那里产生的人际关系也说不定。"
+      ],
+      "bodyRomaji": [
+        "watashi no jikka no chikaku ni wa, mukashi kara tsuzuku shoutengai ga aru. kodomo no koro wa, sakanaya ya hon'ya, omochaya ga narabi, shuumatsu ni naru to ooku no hito de nigiwatte ita. shikashi, oogata no shoppingu sentaa ga dekite kara, kyaku wa sukoshi zutsu hette itta.",
+        "juunen mae ni wa, shattaa o oroshita mama no mise ga medatsu you ni natta. sobo wa \"kono mama de wa shoutengai ga nakunatte shimau\" to yoku tameiki o tsuite ita. watashi mo, kisei suru tabi ni, mukashi no kakki ga ushinawarete iku no o sabishiku kanjite ita.",
+        "henka ga okita no wa, suunen mae ni wakai hitotachi ga hajimeta torikumi datta. tsukawarete inai mise o karite, shuumatsu dake no kafe ya hon'ya o hiraku. aki tenpo de shashinten ya ongakukai o hiraku. shoutengai no jouhou o SNS de teinei ni hasshin suru.",
+        "saisho wa hantai suru hito mo ita ga, wakai tenshu to mukashi kara no tenshu ga kyouryoku suru uchi ni, shoutengai ni futatabi kazokuzure no sugata ga mirareru you ni natta. sobo wa \"mise ga tsuzuku ka dou ka wa, hito to hito ga tsunagaru ka dou ka da ne\" to itta. chiiki o mamoru no wa, benrisa de wa naku, soko de umareru kankei na no kamo shirenai."
       ],
       "charCount": 419,
       "audio": "/audio/n3/texts/n3-t03.mp3"
@@ -74,6 +126,34 @@
         "グエン：「ありがとうございます。今日は相談してよかったです。」",
         "先輩のアドバイスを聞いて、グエンさんはまず週末の予定を立て直すことにした。また、次の授業で隣の席の人に自分から話しかけてみようと思っている。"
       ],
+      "bodyZh": [
+        "阮：“学长，现在能稍微帮我商量一下吗？”",
+        "学长：“当然。怎么了？看起来有点累啊。”",
+        "阮：“为了下个月的考试必须学习，可打工很忙，完全集中不了。而且和班里的同学也总说不到一块儿。”",
+        "学长：“那真辛苦。打工一周去几天？”",
+        "阮：“一周四天。我跟店长说希望能减少，但他说人手不够，不行。”",
+        "学长：“原来如此。首先，为了保证学习时间，试着把一天的安排写在纸上怎么样？想全部做到完美，反而会更累哦。”",
+        "阮：“是啊。其实在朋友面前，我也觉得必须说得好，所以很紧张。”",
+        "学长：“我一开始也是这样。不用太在意犯错。有不懂的词，当场问就好，也可以请对方慢慢说。”",
+        "阮：“原来可以那样说啊。心里稍微轻松了一些。”",
+        "学长：“嗯。然后，我们一起确认考试范围吧。不用全都一个人扛着。”",
+        "阮：“谢谢。今天来商量真是太好了。”",
+        "听了学长的建议，阮先生决定先重新安排周末的计划。另外，他打算下节课主动和邻座的人搭话。"
+      ],
+      "bodyRomaji": [
+        "guen: \"senpai, ima chotto soudan ni notte moraemasu ka.\"",
+        "senpai: \"mochiron. dou shita no. tsukarete iru mitai da ne.\"",
+        "guen: \"raigetsu no shiken ni mukete benkyou shinakereba naranai no ni, arubaito ga isogashikute, zenzen shuuchuu dekinai n desu. soreni, kurasu no tomodachi tomo, nakanaka hanashi ga awanakute.\"",
+        "senpai: \"sore wa tsurai ne. arubaito wa shuu ni nannichi haitte iru no.\"",
+        "guen: \"shuu ni yonnichi desu. tenchou ni herashite hoshii to tanon da no desu ga, hito ga tarinai kara muri da to iwaremashita.\"",
+        "senpai: \"naruhodo. mazu, benkyou no jikan o mamoru tame ni, ichinichi no yotei o kami ni kaite mitara dou ka na. zenbu o kanpeki ni shiyou to suru to, kaette tsukarete shimau yo.\"",
+        "guen: \"sou desu ne. jitsu wa, tomodachi no mae demo, jouzu ni hanasanakereba to omotte, kinchou shite shimau n desu.\"",
+        "senpai: \"watashi mo saisho wa sou datta yo. machigaeru koto o ki ni shi suginakute ii. wakaranai kotoba ga attara, sono ba de kiku to ii shi, yukkuri hanashite kure to tanonde mo ii n da yo.\"",
+        "guen: \"sonna kaze ni itte mo ii n desu ne. sukoshi ki ga raku ni narimashita.\"",
+        "senpai: \"un. sore kara, shiken no han'i o issho ni kakunin shiyou ka. zenbu hitori de kakaenakute ii kara ne.\"",
+        "guen: \"arigatou gozaimasu. kyou wa soudan shite yokatta desu.\"",
+        "senpai no adobaisu o kiite, guen-san wa mazu shuumatsu no yotei o tatenaosu koto ni shita. mata, tsugi no jugyou de tonari no seki no hito ni jibun kara hanashikakete miyou to omotte iru."
+      ],
       "charCount": 590,
       "audio": "/audio/n3/texts/n3-t04.mp3"
     },
@@ -88,6 +168,18 @@
         "最近は、ごみを減らす工夫をしている。買い物の時は、できるだけ包装の少ない商品を選び、マイバッグを持って行く。野菜の皮や食べ残しは、庭の小さな箱に入れて、肥料にする。生ごみの量が目に見えて減った。",
         "もちろん、一人が少し努力しても、社会全体の問題がすぐに解決するわけではない。しかし、自分の捨てた物がどこへ行き、どのように処理されるかを知ることは、暮らしを見直すきっかけになる。",
         "先月、町内の清掃活動に参加した。近所の子どもたちも一緒に、川沿いのごみを拾った。誰かが捨てた小さなごみが、思った以上にたくさんあった。きれいになった川を見て、地域の環境はみんなで作っていくものだと改めて感じた。"
+      ],
+      "bodyZh": [
+        "我居住的城市对扔垃圾的星期和地点有细致规定。可燃垃圾每周两次，塑料每周一次，瓶子和罐子每月两次。刚搬到这个城镇时，我不知道哪种垃圾放进哪个袋子，非常困惑。",
+        "最近，我在想办法减少垃圾。购物时尽量选择包装少的商品，带上环保袋。蔬菜皮和剩饭放进院子里的小箱子，做成肥料。厨余垃圾的量明显减少了。",
+        "当然，一个人稍微努力，并不能立刻解决整个社会的问题。但是，知道自己扔掉的东西去了哪里、如何处理，会成为重新审视生活的契机。",
+        "上个月，我参加了镇上的清扫活动。附近的孩子们也一起捡了河边的垃圾。有人扔掉的小垃圾比想象中多得多。看到变干净的河流，我再次感到，社区环境要靠大家共同维护。"
+      ],
+      "bodyRomaji": [
+        "watashi ga sunde iru shi de wa, gomi o dasu youbi to basho ga komakaku kimatte iru. moeru gomi wa shuu ni nikai, purasuchikku wa shuu ni ichikai, bin ya kan wa tsuki ni nikai da. hajimete kono machi ni hikkoshite kita toki, dono gomi o dono fukuro ni ireru no ka wakarazu, zuibun mayotta.",
+        "saikin wa, gomi o herasu kufuu o shite iru. kaimono no toki wa, dekirudake housou no sukunai shouhin o erabi, mai baggu o motte iku. yasai no kawa ya tabe nokoshi wa, niwa no chiisana hako ni irete, hiryou ni suru. namagomi no ryou ga me ni miete hetta.",
+        "mochiron, hitori ga sukoshi doryoku shite mo, shakai zentai no mondai ga sugu ni kaiketsu suru wake de wa nai. shikashi, jibun no suteta mono ga doko e iki, dono you ni shori sareru ka o shiru koto wa, kurashi o minaosu kikkake ni naru.",
+        "sengetsu, chounai no seisou katsudou ni sanka shita. kinjo no kodomotachi mo issho ni, kawazoi no gomi o hirotta. dare ka ga suteta chiisana gomi ga, omotta ijou ni takusan atta. kirei ni natta kawa o mite, chiiki no kankyou wa minna de tsukutte iku mono da to aratamete kanjita."
       ],
       "charCount": 398,
       "audio": "/audio/n3/texts/n3-t05.mp3"
@@ -112,6 +204,34 @@
         "佐藤：「ありがとうございます。これからよろしくお願いします。」",
         "週末、佐藤さんは田中さんと一緒に公園の掃除に参加した。掃除のあとにはお茶が出され、住民たちが自分の名前と顔を覚えていく時間になった。佐藤さんは、引っ越してきたばかりの不安が少し消えた気がした。"
       ],
+      "bodyZh": [
+        "佐藤：“打扰了。我是昨天搬到隔壁的佐藤。”",
+        "田中：“啊，你好。我是田中。请进。”",
+        "佐藤：“谢谢。行李还没整理好，就不进去了。这个，不成敬意，请收下。”",
+        "田中：“哎呀，不用这么客气。谢谢。”",
+        "佐藤：“这一带很安静，很适合居住呢。对了，垃圾应该扔到哪里？”",
+        "田中：“垃圾收集点在公寓后面。可燃垃圾是周一和周四，资源垃圾是周三。请在早上八点前扔。”",
+        "佐藤：“明白了。那个，有居委会活动吗？”",
+        "田中：“有的。每个月打扫一次公园。方便的话，下次要不要一起来？”",
+        "佐藤：“请一定让我参加。我还什么都不懂，能帮上忙就太好了。”",
+        "田中：“习惯之前是很不容易。有什么困难尽管说。”",
+        "佐藤：“谢谢。今后请多关照。”",
+        "周末，佐藤和田中一起参加了公园清扫。清扫结束后大家喝茶，成了居民们互相认识姓名和面孔的时间。佐藤觉得，刚搬来的不安稍微消散了一些。"
+      ],
+      "bodyRomaji": [
+        "satou: \"gomenkudasai. kinou, tonari ni hikkoshite kita satou to moushimasu.\"",
+        "tanaka: \"aa, konnichiwa. tanaka desu. douzo, oagari kudasai.\"",
+        "satou: \"arigatou gozaimasu. mada nimotsu no seiri ga owatte imasen no de, shitsurei shimasu. kore, tsumaranai mono desu ga, douzo.\"",
+        "tanaka: \"maa, ki o tsukawanakute mo ii no ni. arigatou gozaimasu.\"",
+        "satou: \"kono atari wa shizuka de sumi yasui desu ne. tokoro de, gomi wa doko ni daseba ii desu ka.\"",
+        "tanaka: \"shuusekisho wa kono manshon no ura desu. moeru gomi wa getsuyou to mokuyou, shigen gomi wa suiyoubi desu. asa hachiji made ni dashite kudasai ne.\"",
+        "satou: \"wakarimashita. ano, chounaikai no katsudou wa arimasu ka.\"",
+        "tanaka: \"arimasu yo. tsuki ni ichido, kouen no souji o shite imasu. yokattara, kondo issho ni kimasen ka.\"",
+        "satou: \"zehi sanka sasete kudasai. mada migi mo hidari mo wakaranai no de, tasukarimasu.\"",
+        "tanaka: \"nareru ma de wa taihen desu yo ne. nani ka komatta koto ga attara, enryonaku itte kudasai.\"",
+        "satou: \"arigatou gozaimasu. korekara yoroshiku onegai shimasu.\"",
+        "shuumatsu, satou-san wa tanaka-san to issho ni kouen no souji ni sanka shita. souji no ato ni wa ocha ga dasare, juumintachi ga jibun no namae to kao o oboete iku jikan ni natta. satou-san wa, hikkoshite kita bakari no fuan ga sukoshi kieta ki ga shita."
+      ],
       "charCount": 536,
       "audio": "/audio/n3/texts/n3-t06.mp3"
     },
@@ -126,6 +246,18 @@
         "転機は、ある週末に友だちから一冊の小説を借りたことだった。特に目的もなく読み始めたが、物語の中の人物が悩み、間違え、また歩き出す姿に、いつの間にか引き込まれていた。読み終わった時、何かを学んだというより、静かな気持ちになっていた。",
         "それからは、寝る前の三十分を読書の時間にしている。スマホを別の部屋に置き、お茶を入れて、紙の本を開く。眠くなれば、途中でもやめていいことにした。すると、読書が義務ではなく、一日の終わりの楽しみになった。",
         "本は、知らない世界へ連れて行ってくれる。しかし、役に立つかどうかだけで本を選ぶと、その広がりを見失ってしまう。これからは、面白そうだと思った本を、気楽に手に取りたいと思う。"
+      ],
+      "bodyZh": [
+        "我喜欢读书，但以前总是选“必须读的书”。对工作有用的书、名人的成功故事、热门新书。读的时候也想着必须学到点什么，反而常常感到疲惫。",
+        "转机是某个周末朋友借给我一本小说。我没什么目的地开始读，却被故事里的人物烦恼、犯错、又重新出发的样子不知不觉吸引住了。读完时，与其说学到了什么，不如说心里变得平静了。",
+        "从那以后，我把睡前30分钟定为阅读时间。把手机放到另一个房间，泡好茶，翻开纸质书。困了的话，中途停下也没关系。于是，读书不再是义务，而成了每天结束时的乐趣。",
+        "书会带我们去未知的世界。但是，如果只以有没有用来选书，就会失去那份广阔。今后我想轻松地拿起那些觉得有趣的书。"
+      ],
+      "bodyRomaji": [
+        "hon o yomu koto wa suki da ga, izen wa \"yomanakereba naranai hon\" bakari erande ita. shigoto ni yakudatsu hon, yuumei na hito no seikoudan, wadai ni natte iru shinkan. yonde iru ma mo, nani ka o enakereba naranai to omoi, kaette tsukarete shimau koto ga atta.",
+        "tenki wa, aru shuumatsu ni tomodachi kara issatsu no shousetsu o karita koto datta. tokuni mokuteki mo naku yomi hajimeta ga, monogatari no naka no jinbutsu ga nayami, machigae, mata aruki dasu sugata ni, itsunomanika hikikomarete ita. yomi owatta toki, nani ka o manan da to iu yori, shizuka na kimochi ni natte ita.",
+        "sore kara wa, neru mae no sanjuppun o dokusho no jikan ni shite iru. sumaho o betsu no heya ni oki, ocha o irete, kami no hon o hiraku. nemuku nareba, tochuu demo yamete ii koto ni shita. suruto, dokusho ga gimu de wa naku, ichinichi no owari no tanoshimi ni natta.",
+        "hon wa, shiranai sekai e tsurete itte kureru. shikashi, yakunitatsu ka dou ka dake de hon o erabu to, sono hirogari o miushinatte shimau. korekara wa, omoshirosou da to omotta hon o, kiraku ni te ni toritai to omou."
       ],
       "charCount": 408,
       "audio": "/audio/n3/texts/n3-t07.mp3"
@@ -149,6 +281,32 @@
         "店長：「助かるよ。問題に気づいてくれてありがとう。」",
         "翌週のミーティングでは、王さんの提案をもとに新しいシフトの作り方が話し合われた。新人からも「安心して働ける」という声が上がり、店の雰囲気は前より明るくなった。"
       ],
+      "bodyZh": [
+        "王：“店长，您有时间吗？我想商量一下下个月的排班。”",
+        "店长：“啊，小王。怎么了？”",
+        "王：“最近新人小林经常一个人收银，好像很为难。他说遇到不懂的事，也没有人可以问。”",
+        "店长：“是吗。因为人手不够，我还以为没办法，原来也有这样的问题啊。”",
+        "王：“是的。而且工作集中在周末，想平日休息的人和在周末工作的人，希望好像对不上。”",
+        "店长：“原来如此。小王你觉得怎样做比较好？”",
+        "王：“首先，新人最初两周和前辈一起排班怎么样？然后，把申请调休的时间提前一些，会更容易调整。”",
+        "店长：“好主意。下周会议上向大家提议吧。小王也来讲解一下？”",
+        "王：“明白了。我会简单整理一下资料。”",
+        "店长：“太好了。谢谢你发现问题。”",
+        "第二周的会议上，以王的提议为基础讨论了新的排班方式。新人也说“可以安心工作了”，店里的气氛比之前更明朗了。"
+      ],
+      "bodyRomaji": [
+        "ou: \"tenchou, chotto ojikan arimasu ka. raigetsu no shifuto ni tsuite soudan shitai koto ga aru n desu.\"",
+        "tenchou: \"aa, ou-san. dou shita no.\"",
+        "ou: \"saikin, shinjin no hayashi-san ga, hitori de reji ni hairu koto ga ookute, komatte iru mitai desu. wakaranai koto ga atte mo, kikeru hito ga inai to itte imashita.\"",
+        "tenchou: \"sou ka. hito ga tarinai kara, shikata nai to omotte ita kedo, souiu mondai mo atta n da ne.\"",
+        "ou: \"hai. soreni, shuumatsu ni shigoto ga shuuchuu shite ite, heijitsu ni yasumitai hito to, shuumatsu ni hatarakitai hito no kibou ga atte inai ki ga shimasu.\"",
+        "tenchou: \"naruhodo. ou-san wa dou sureba ii to omou.\"",
+        "ou: \"mazu, shinjin ni wa saisho no nishuukan, senpai to issho ni shifuto ni haitte morau no wa dou deshou ka. sore kara, kibou kyuu o dasu kikan o mousukoshi hayame ni settei suru to, chousei shi yasui to omoimasu.\"",
+        "tenchou: \"ii kangae da ne. raishuu no miitingu de, minna ni teian shite miyou. ou-san mo setsumei shite kureru?\"",
+        "ou: \"wakarimashita. shiryou o kantan ni matomete okimasu.\"",
+        "tenchou: \"tasukaru yo. mondai ni kizuite kurete arigatou.\"",
+        "yokushuu no miitingu de wa, ou-san no teian o moto ni atarashii shifuto no tsukurikata ga hanashiawareta. shinjin kara mo \"anshin shite hatarakeru\" to iu koe ga agari, mise no fun'iki wa mae yori akaruku natta."
+      ],
       "charCount": 522,
       "audio": "/audio/n3/texts/n3-t08.mp3"
     },
@@ -164,6 +322,18 @@
         "そこで、私たちのチームでは、週に一度は全員が出社する日を決め、それ以外は自由に選べるようにした。会議も短くし、必要な時だけ集まることにした。さらに、雑談のための時間をオンラインで設けたところ、意外にこれが役立った。",
         "働く場所や時間を自分で選べることは、確かに自由だ。しかし、その自由を生かすには、相手の状況を想像し、情報を共有する努力が欠かせない。効率だけを求めず、チームの関係を育てる時間も大切にしたい。"
       ],
+      "bodyZh": [
+        "几年前，我们公司还理所当然地每天同一时间去公司，在固定座位工作。但是，以传染病为契机，居家办公普及开来，关于工作方式的看法发生了很大变化。",
+        "居家办公有减少通勤时间、容易营造专注环境等优点。另一方面，也产生了难以看到同事的状态、不方便随口商量的问题。对于刚入职的员工来说，不安似乎尤其大。",
+        "因此，我们团队决定每周指定一天全员到公司，其余时间自由选择。会议也缩短，只在需要时集中。另外，还设置了线上闲聊的时间，意外地很有用。",
+        "能自己选择工作地点和时间，确实很自由。但是，要发挥这种自由，需要想象对方的情况、共享信息的努力。不要只追求效率，也要珍惜培养团队关系的时间。"
+      ],
+      "bodyRomaji": [
+        "suunen mae made, watashi no kaisha de wa mainichi onaji jikan ni shussha shi, kimatta seki de shigoto o suru no ga atarimae datta. shikashi, kansenshou o kikkake ni zaitaku kinmu ga hirogari, hatarakikata ni tsuite no kangaekata ga ookiku kawatta.",
+        "zaitaku kinmu ni wa, tsuukin no jikan ga heru, shuuchuu shi yasui kankyou o tsukureru to itta riten ga aru. ippou de, douryou no yousu ga mie nikuku, chottoshita soudan ga shi nikui to iu mondai mo umareta. nyuusha shita bakari no shain ni totte wa, tokuni fuan ga ookikatta you da.",
+        "soko de, watashitachi no chiimu de wa, shuu ni ichido wa zen'in ga shussha suru hi o kime, sore igai wa jiyuu ni eraberu you ni shita. kaigi mo mijikaku shi, hitsuyou na toki dake atsumaru koto ni shita. sarani, zatsudan no tame no jikan o onrain de mouketa tokoro, igai ni kore ga yakudatta.",
+        "hataraku basho ya jikan o jibun de eraberu koto wa, tashika ni jiyuu da. shikashi, sono jiyuu o ikasu ni wa, aite no joukyou o souzou shi, jouhou o kyouyuu suru doryoku ga kakasenai. kouritsu dake o motomezu, chiimu no kankei o sodateru jikan mo taisetsu ni shitai."
+      ],
       "charCount": 396,
       "audio": "/audio/n3/texts/n3-t09.mp3"
     },
@@ -178,6 +348,18 @@
         "背中を押してくれたのは、日本語の先生の言葉だった。「上手に話す必要はありません。あなたが伝えたいことを、自分の言葉で話せばいいんです」。私は思い切って申し込んだ。",
         "テーマは「私を変えた出会い」にした。原稿を書いては直し、先生に添削してもらった。発音が難しい言葉には印を付け、毎朝、駅まで歩きながら声に出して練習した。家族に聞いてもらうと、最初は笑われたが、だんだん「前より分かりやすい」と言われるようになった。",
         "大会の日、舞台に上がると、客席が思ったより広く見えて、足が震えた。途中で言葉に詰まったが、ゆっくり息をして続けた。話し終えた時、大きな拍手が聞こえ、私は思わず笑顔になった。賞は取れなかったが、挑戦しなければ分からなかったことがたくさんあると気づいた。"
+      ],
+      "bodyZh": [
+        "我得知市国际交流协会要为外国人举办日语演讲比赛。我学了大约两年日语，但不擅长在人前说话。报名表放在眼前，我犹豫了好几天。",
+        "推我一把的是日语老师的话：“不需要说得多好。只要用你自己的话，把你想说的说出来就好。”我下定决心报了名。",
+        "主题定为“改变我的相遇”。我写了稿子又改，请老师批改。难发音的词做上记号，每天早上一边走去车站一边出声练习。说给家人听时，起初被笑了，但渐渐地他们开始说“比以前容易理解了”。",
+        "比赛当天，站上舞台，观众席看起来比想象中宽阔，我的腿在发抖。中途卡住了词，但我慢慢呼吸继续说了下去。说完时，听到热烈的掌声，我不由得笑了。虽然没有获奖，但我意识到，有很多事情不挑战就不会知道。"
+      ],
+      "bodyRomaji": [
+        "shi no kokusai kouryuu kyoukai ga, gaikokujin no tame no nihongo supiichi taikai o hiraku koto o shitta. watashi wa ninen hodo nihongo o benkyou shite ita ga, hitomae de hanasu no wa nigate datta. oubo youshi o me no mae ni oite, nannichi mo mayotta.",
+        "senaka o oshite kureta no wa, nihongo no sensei no kotoba datta. \"jouzu ni hanasu hitsuyou wa arimasen. anata ga tsutaetai koto o, jibun no kotoba de hanaseba ii n desu\". watashi wa omoikitte moushikon da.",
+        "teema wa \"watashi o kaeta deai\" ni shita. genkou o kaite wa naoshi, sensei ni tensaku shite moratta. hatsuon ga muzukashii kotoba ni wa shirushi o tsuke, maiasa, eki made arukinagara koe ni dashite renshuu shita. kazoku ni kiite morau to, saisho wa warawareta ga, dandan \"mae yori wakari yasui\" to iwareru you ni natta.",
+        "taikai no hi, butai ni agaru to, kyakuseki ga omotta yori hiroku miete, ashi ga furueta. tochuu de kotoba ni tsumatta ga, yukkuri iki o shite tsuzuketa. hanashi oeta toki, ookina hakushu ga kikoe, watashi wa omowazu egao ni natta. shou wa torenakatta ga, chousen shinakereba wakaranakatta koto ga takusan aru to kizuita."
       ],
       "charCount": 416,
       "audio": "/audio/n3/texts/n3-t10.mp3"

@@ -11,11 +11,13 @@
    "examples": [
     [
      "わたしは学生です。",
-     "我是学生。"
+     "我是学生。",
+     "watashi wa gakusei desu."
     ],
     [
      "田中さんは会社員です。",
-     "田中先生是公司职员。"
+     "田中先生是公司职员。",
+     "tanaka-san wa kaishain desu."
     ]
    ],
    "blank": {
@@ -33,11 +35,13 @@
    "examples": [
     [
      "わたしは先生ではありません。",
-     "我不是老师。"
+     "我不是老师。",
+     "watashi wa sensei de wa arimasen."
     ],
     [
      "これは私の傘ではありません。",
-     "这不是我的伞。"
+     "这不是我的伞。",
+     "kore wa watashi no kasa de wa arimasen."
     ]
    ],
    "blank": {
@@ -55,11 +59,13 @@
    "examples": [
     [
      "あなたは学生ですか。",
-     "你是学生吗？"
+     "你是学生吗？",
+     "anata wa gakusei desu ka."
     ],
     [
      "毎日日本語を勉強しますか。",
-     "你每天学日语吗？"
+     "你每天学日语吗？",
+     "mainichi nihongo o benkyou shimasu ka."
     ]
    ],
    "blank": {
@@ -77,11 +83,13 @@
    "examples": [
     [
      "田中さんは学生です。李さんも学生です。",
-     "田中先生是学生，李先生也是学生。"
+     "田中先生是学生，李先生也是学生。",
+     "tanaka-san wa gakusei desu. ri-san mo gakusei desu."
     ],
     [
      "私も日本語を勉強しています。",
-     "我也在学日语。"
+     "我也在学日语。",
+     "watashi mo nihongo o benkyou shite imasu."
     ]
    ],
    "blank": {
@@ -99,11 +107,13 @@
    "examples": [
     [
      "これはわたしの本です。",
-     "这是我的书。"
+     "这是我的书。",
+     "kore wa watashi no hon desu."
     ],
     [
      "あれは友だちの車です。",
-     "那是朋友的车。"
+     "那是朋友的车。",
+     "are wa tomodachi no kuruma desu."
     ]
    ],
    "blank": {
@@ -121,11 +131,13 @@
    "examples": [
     [
      "これは本です。",
-     "这是书。"
+     "这是书。",
+     "kore wa hon desu."
     ],
     [
      "それは何ですか。",
-     "那是什么？"
+     "那是什么？",
+     "sore wa nani desu ka."
     ]
    ],
    "blank": {
@@ -143,11 +155,13 @@
    "examples": [
     [
      "ここは教室です。",
-     "这里是教室。"
+     "这里是教室。",
+     "koko wa kyoushitsu desu."
     ],
     [
      "あそこが私たちの学校です。",
-     "那里是我们的学校。"
+     "那里是我们的学校。",
+     "asoko ga watashitachi no gakkou desu."
     ]
    ],
    "blank": {
@@ -165,11 +179,13 @@
    "examples": [
     [
      "教室に学生がいます。",
-     "教室里有学生。"
+     "教室里有学生。",
+     "kyoushitsu ni gakusei ga imasu."
     ],
     [
      "冷蔵庫に牛乳があります。",
-     "冰箱里有牛奶。"
+     "冰箱里有牛奶。",
+     "reizouko ni gyuunyuu ga arimasu."
     ]
    ],
    "blank": {
@@ -187,11 +203,13 @@
    "examples": [
     [
      "毎朝パンを食べます。",
-     "每天早上吃面包。"
+     "每天早上吃面包。",
+     "maiasa pan o tabemasu."
     ],
     [
      "昨日、手紙を書きました。",
-     "昨天写了信。"
+     "昨天写了信。",
+     "kinou, tegami o kakimashita."
     ]
    ],
    "blank": {
@@ -209,11 +227,13 @@
    "examples": [
     [
      "七時に起きます。",
-     "七点起床。"
+     "七点起床。",
+     "nanaji ni okimasu."
     ],
     [
      "日曜日に友だちに会います。",
-     "星期天去见朋友。"
+     "星期天去见朋友。",
+     "nichiyoubi ni tomodachi ni aimasu."
     ]
    ],
    "blank": {
@@ -231,11 +251,13 @@
    "examples": [
     [
      "学校へ行きます。",
-     "去学校。"
+     "去学校。",
+     "gakkou e ikimasu."
     ],
     [
      "来年、日本へ行きたいです。",
-     "明年想去日本。"
+     "明年想去日本。",
+     "rainen, nippon e ikitai desu."
     ]
    ],
    "blank": {
@@ -253,11 +275,13 @@
    "examples": [
     [
      "図書館で勉強します。",
-     "在图书馆学习。"
+     "在图书馆学习。",
+     "toshokan de benkyou shimasu."
     ],
     [
      "レストランで昼ごはんを食べます。",
-     "在餐厅吃午饭。"
+     "在餐厅吃午饭。",
+     "resutoran de hiru gohan o tabemasu."
     ]
    ],
    "blank": {
@@ -275,11 +299,13 @@
    "examples": [
     [
      "わたしは友だちと映画を見ます。",
-     "我和朋友一起看电影。"
+     "我和朋友一起看电影。",
+     "watashi wa tomodachi to eiga o mimasu."
     ],
     [
      "家族と一緒に写真を撮りました。",
-     "和家人一起拍了照。"
+     "和家人一起拍了照。",
+     "kazoku to issho ni shashin o torimashita."
     ]
    ],
    "blank": {
@@ -297,11 +323,13 @@
    "examples": [
     [
      "机の上に本やペンがあります。",
-     "桌上有书和笔等。"
+     "桌上有书和笔等。",
+     "tsukue no ue ni hon ya pen ga arimasu."
     ],
     [
      "かばんの中に本やノートがあります。",
-     "包里有书和笔记本等。"
+     "包里有书和笔记本等。",
+     "kaban no naka ni hon ya nooto ga arimasu."
     ]
    ],
    "blank": {
@@ -319,11 +347,13 @@
    "examples": [
     [
      "授業は九時から始まります。",
-     "课程九点开始。"
+     "课程九点开始。",
+     "jugyou wa kyuuji kara hajimarimasu."
     ],
     [
      "この店は十時から開いています。",
-     "这家店从十点开始营业。"
+     "这家店从十点开始营业。",
+     "kono mise wa juuji kara hiraite imasu."
     ]
    ],
    "blank": {
@@ -341,11 +371,13 @@
    "examples": [
     [
      "駅まで歩きます。",
-     "走到车站。"
+     "走到车站。",
+     "eki made arukimasu."
     ],
     [
      "このバスは駅まで行きます。",
-     "这辆公交开到车站。"
+     "这辆公交开到车站。",
+     "kono basu wa eki made ikimasu."
     ]
    ],
    "blank": {
@@ -363,11 +395,13 @@
    "examples": [
     [
      "今日は昨日より寒いです。",
-     "今天比昨天冷。"
+     "今天比昨天冷。",
+     "kyou wa kinou yori samui desu."
     ],
     [
      "東京は大阪より大きいです。",
-     "东京比大阪大。"
+     "东京比大阪大。",
+     "toukyou wa oosaka yori ookii desu."
     ]
    ],
    "blank": {
@@ -385,11 +419,13 @@
    "examples": [
     [
      "今日は昨日ほど寒くないです。",
-     "今天没有昨天那么冷。"
+     "今天没有昨天那么冷。",
+     "kyou wa kinou hodo samukunai desu."
     ],
     [
      "今日は昨日ほど暑くないです。",
-     "今天没有昨天那么热。"
+     "今天没有昨天那么热。",
+     "kyou wa kinou hodo atsukunai desu."
     ]
    ],
    "blank": {
@@ -407,11 +443,13 @@
    "examples": [
     [
      "この本は高くないです。",
-     "这本书不贵。"
+     "这本书不贵。",
+     "kono hon wa takakunai desu."
     ],
     [
      "この映画はおもしろくないです。",
-     "这部电影没意思。"
+     "这部电影没意思。",
+     "kono eiga wa omoshirokunai desu."
     ]
    ],
    "blank": {
@@ -429,11 +467,13 @@
    "examples": [
     [
      "この部屋は静かじゃないです。",
-     "这个房间不安静。"
+     "这个房间不安静。",
+     "kono heya wa shizuka ja nai desu."
     ],
     [
      "この町はにぎやかじゃないです。",
-     "这个小镇不热闹。"
+     "这个小镇不热闹。",
+     "kono machi wa nigiyaka ja nai desu."
     ]
    ],
    "blank": {
@@ -451,11 +491,13 @@
    "examples": [
     [
      "昨日は寒かったです。",
-     "昨天很冷。"
+     "昨天很冷。",
+     "kinou wa samukatta desu."
     ],
     [
      "昨日のテストは難しかったです。",
-     "昨天的考试很难。"
+     "昨天的考试很难。",
+     "kinou no tesuto wa muzukashikatta desu."
     ]
    ],
    "blank": {
@@ -473,11 +515,13 @@
    "examples": [
     [
      "昔、ここは静かだった。",
-     "以前这里很安静。"
+     "以前这里很安静。",
+     "mukashi, koko wa shizuka datta."
     ],
     [
      "子供のころ、この家は静かだった。",
-     "小时候，这个家很安静。"
+     "小时候，这个家很安静。",
+     "kodomo no koro, kono ie wa shizuka datta."
     ]
    ],
    "blank": {
@@ -495,11 +539,13 @@
    "examples": [
     [
      "ここに名前を書いてください。",
-     "请在这里写名字。"
+     "请在这里写名字。",
+     "koko ni namae o kaite kudasai."
     ],
     [
      "ゆっくり話してください。",
-     "请慢慢说。"
+     "请慢慢说。",
+     "yukkuri hanashite kudasai."
     ]
    ],
    "blank": {
@@ -517,11 +563,13 @@
    "examples": [
     [
      "今、本を読んでいます。",
-     "现在正在看书。"
+     "现在正在看书。",
+     "ima, hon o yonde imasu."
     ],
     [
      "母は今、料理を作っています。",
-     "妈妈现在正在做饭。"
+     "妈妈现在正在做饭。",
+     "haha wa ima, ryouri o tsukutte imasu."
     ]
    ],
    "blank": {
@@ -539,11 +587,13 @@
    "examples": [
     [
      "写真を撮ってもいいですか。",
-     "可以拍照吗？"
+     "可以拍照吗？",
+     "shashin o totte mo ii desu ka."
     ],
     [
      "ここに座ってもいいですか。",
-     "可以坐这里吗？"
+     "可以坐这里吗？",
+     "koko ni suwatte mo ii desu ka."
     ]
    ],
    "blank": {
@@ -561,11 +611,13 @@
    "examples": [
     [
      "ここでたばこを吸ってはいけません。",
-     "这里不可以吸烟。"
+     "这里不可以吸烟。",
+     "koko de tabako o sutte wa ikemasen."
     ],
     [
      "図書館で大きい声で話してはいけません。",
-     "不可以在图书馆大声说话。"
+     "不可以在图书馆大声说话。",
+     "toshokan de ookii koe de hanashite wa ikemasen."
     ]
    ],
    "blank": {
@@ -583,11 +635,13 @@
    "examples": [
     [
      "ここで写真を撮らないでください。",
-     "请不要在这里拍照。"
+     "请不要在这里拍照。",
+     "koko de shashin o toranaide kudasai."
     ],
     [
      "危ないですから、触らないでください。",
-     "很危险，请不要碰。"
+     "很危险，请不要碰。",
+     "abunai desu kara, sawaranaide kudasai."
     ]
    ],
    "blank": {
@@ -605,11 +659,13 @@
    "examples": [
     [
      "明日までに返さなければなりません。",
-     "必须在明天之前归还。"
+     "必须在明天之前归还。",
+     "ashita made ni kaesanakereba narimasen."
     ],
     [
      "毎日、漢字を覚えなければなりません。",
-     "必须每天记汉字。"
+     "必须每天记汉字。",
+     "mainichi, kanji o oboenakereba narimasen."
     ]
    ],
    "blank": {
@@ -627,11 +683,13 @@
    "examples": [
     [
      "この店は安いですが、おいしいです。",
-     "这家店虽然便宜，但很好吃。"
+     "这家店虽然便宜，但很好吃。",
+     "kono mise wa yasui desu ga, oishii desu."
     ],
     [
      "この部屋は狭いですが、明るいです。",
-     "这个房间虽小但明亮。"
+     "这个房间虽小但明亮。",
+     "kono heya wa semai desu ga, akarui desu."
     ]
    ],
    "blank": {
@@ -649,11 +707,13 @@
    "examples": [
     [
      "この料理はおいしいですね。",
-     "这道菜很好吃呢。"
+     "这道菜很好吃呢。",
+     "kono ryouri wa oishii desu ne."
     ],
     [
      "明日は朝が早いですよ。",
-     "明天要早起哦。"
+     "明天要早起哦。",
+     "ashita wa asa ga hayai desu yo."
     ]
    ],
    "blank": {

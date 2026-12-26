@@ -13,6 +13,18 @@
         "特に危険なのは、AIの答えを疑わずに受け入れてしまうことである。もっともらしい文章でも、事実と異なる場合がある。だからこそ、複数の情報源を確認し、自分の言葉で説明できるかどうかを確かめる習慣が必要だ。",
         "技術は便利になるためにある。しかし、便利さに慣れるあまり、考えることをやめてしまえば、私たちは道具に振り回される。AIを使いこなすとは、任せる部分と自分で考える部分を、意識的に選び続けることではないだろうか。"
       ],
+      "bodyZh": [
+        "随着生成式AI在职场普及，我常听到“人的工作会消失吗”的讨论。确实，资料摘要、翻译、简单代码编写等AI能在短时间内完成的工作正在增加。",
+        "然而，能交给AI的部分越多，人应该做什么就越清楚。首先，设定这项工作的目的是什么。其次，判断得出的结果是否真的正确、对谁有益。然后，承担最终责任。",
+        "尤其危险的是不加怀疑地接受AI的答案。看似合理的文章，也可能与事实不符。正因如此，需要养成确认多个信息源、检验自己能否用自己的话解释的习惯。",
+        "技术是为了方便而存在。但是，如果过于习惯方便而停止思考，我们就会被工具牵着走。所谓驾驭AI，或许就是持续有意识地选择哪些部分交给它、哪些部分自己思考。"
+      ],
+      "bodyRomaji": [
+        "seisei AI ga shokuba ni hirogaru ni tsurete, \"ningen no shigoto wa naku naru no ka\" to iu giron o yoku mimi ni suru. tashika ni, shiryou no youyaku ya hon'yaku, kantan na koodo no sakusei nado, AI ga tanjikan de konaseru sagyou wa fuete iru.",
+        "shikashi, AI ni makaserareru bubun ga fueru hodo, ningen ga nani o su beki ka ga hakkiri shite kuru. mazu, nani no tame ni sono shigoto o suru no ka to iu mokuteki o settei suru koto. tsugini, dete kita kekka ga hontouni tadashii ka, dare ni totte nozomashii ka o handan suru koto. soshite, saishuuteki na sekinin o hikiukeru koto da.",
+        "tokuni kiken na no wa, AI no kotae o utagawazu ni ukeirete shimau koto dearu. mottomo rashii bunshou de mo, jijitsu to kotonaru baai ga aru. dakarakoso, fukusuu no jouhougen o kakunin shi, jibun no kotoba de setsumei dekiru ka dou ka o tashikameru shuukan ga hitsuyou da.",
+        "gijutsu wa benri ni naru tame ni aru. shikashi, benrisa ni nareru amari, kangaeru koto o yamete shimaeba, watashitachi wa dougu ni furimawasareru. AI o tsukaikonasu to wa, makaseru bubun to jibun de kangaeru bubun o, ishikiteki ni erabi tsuzukeru koto de wa naidarou ka."
+      ],
       "charCount": 418,
       "audio": "/audio/n2/texts/n2-t01.mp3"
     },
@@ -28,6 +40,18 @@
         "もちろん、体験の内容を考え、安全に案内するには手間がかかる。住民の負担が大きくなりすぎれば、長く続けることはできない。だから、一部の人だけに任せるのではなく、若い人や移住者も含めて分担する仕組みが必要だ。",
         "観光は、外から人を呼ぶだけでなく、自分たちの町を見直す機会にもなる。にぎわいを追うあまり、住みやすさを失っては本末転倒だ。訪れる人と住む人が、互いに心地よく過ごせる形を探っていきたい。"
       ],
+      "bodyZh": [
+        "我的故乡是被山和海环绕的小镇，但最近年轻旅行者的身影增多了。契机是SNS上介绍了小镇的风景。然而，追求照片中美丽景色而来的游客增多后，垃圾和交通问题也容易发生。",
+        "于是，当地人开始更重视“让游客体验小镇的生活”，而不是“增加游客”。他们准备了帮农家干活、和渔夫一起乘船、在古民居吃饭等在别处体验不到的项目。",
+        "当然，设计体验内容、安全地引导游客很费工夫。如果居民的负担过重，就无法长久持续。因此，不能只交给一部分人，而需要包括年轻人和移居者在内的分担机制。",
+        "旅游不仅能从外面吸引人，也能成为重新审视自己小镇的机会。过度追求热闹而失去宜居性，就本末倒置了。希望探索一种游客和居民都能舒适相处的形式。"
+      ],
+      "bodyRomaji": [
+        "watashi no kokyou wa yama to umi ni kakomareta chiisana machi da ga, saikin, wakai ryokousha no sugata ga fuete kita. kikkake wa, SNS de machi no fuukei ga shoukai sareta koto datta. shikashi, shashin ni utsuru utsukushii keshiki dake o motomete otozureru kankou kyaku ga fueru to, gomi ya koutsuu no mondai mo oki yasuku naru.",
+        "soko de, jimoto no hitotachi wa \"kankou kyaku o fuyasu koto\" yori mo \"machi no kurashi o taiken shite morau koto\" o taisetsu ni shi hajimeta. nouka no tetsudai, ryoushi to no funatabi, furui ie de no shokuji nado, sono tochi de shika dekinai taiken o youi shite iru.",
+        "mochiron, taiken no naiyou o kangae, anzen ni annai suru ni wa tema ga kakaru. juumin no futan ga ookiku nari sugireba, nagaku tsuzukeru koto wa dekinai. dakara, ichibu no hito dake ni makaseru no de wa naku, wakai hito ya ijuusha mo fukumete buntan suru shikumi ga hitsuyou da.",
+        "kankou wa, soto kara hito o yobu dake denaku, jibuntachi no machi o minaosu kikai ni mo naru. nigiwai o ou amari, sumi yasusa o ushinatte wa honmatsutentou da. otozureru hito to sumu hito ga, tagaini kokochiyoku sugoseru katachi o sagutte ikitai."
+      ],
       "charCount": 402,
       "audio": "/audio/n2/texts/n2-t02.mp3"
     },
@@ -42,6 +66,18 @@
         "最近は、賞味期限が近い商品を割引して売る店や、規格外の野菜を加工品にする企業が増えてきた。消費者にとっても、安く買えて環境にもよいのだから、悪いことばかりではない。ただし、割引につられて必要以上に買ってしまえば、結局捨てることになりかねない。",
         "家庭でできることは意外に多い。冷蔵庫の中を定期的に確認し、買い物の前に何が必要かをメモする。野菜は使い切れる分だけ買い、余ったらスープや炒め物に変える。期限表示は「消費期限」と「賞味期限」の違いを理解して判断する。",
         "食品ロスは、一人の努力だけでは解決しない。企業の商習慣や自治体の回収の仕組みも変えていく必要がある。しかし、毎日の買い物や料理の仕方を見直すことは、すぐに始められる第一歩だろう。"
+      ],
+      "bodyZh": [
+        "在日本，大量还能吃的食品被丢弃。这就是所谓的食品浪费问题。超市会处理卖剩下的商品，家庭中也会出现过期食品和剩饭。其背景在于外观标准、过量库存，以及“太可惜了”的意识与行动之间的落差。",
+        "最近，给临近赏味期限的商品打折出售的店铺、把规格外蔬菜加工成产品的企业增多了。对消费者来说既能便宜买到又对环境好，并不全是坏事。不过，如果被折扣吸引而买得超过需要，结果还是可能扔掉。",
+        "家庭能做的事意外地多。定期检查冰箱，购物前把需要的东西记下来。蔬菜只买能用完的量，剩下就做成汤或炒菜。对期限标识要理解“消费期限”和“赏味期限”的区别再判断。",
+        "食品浪费仅靠一个人的努力无法解决。企业的商业习惯和地方政府回收机制也需要改变。但是，重新审视每天的购物和烹饪方式，是马上就能迈出的第一步。"
+      ],
+      "bodyRomaji": [
+        "nippon de wa, mada taberareru shokuhin ga tairyou ni suterarete iru. iwayuru shokuhin rosu no mondai da. suupaa de wa urenokori o shobun shi, katei de wa shoumi kigengire ya tabe nokoshi ga deru. sono haikei ni wa, mitame no kijun ya kajou na zaiko, soshite \"mottainai\" to iu ishiki to koudou no zure ga aru.",
+        "saikin wa, shoumi kigen ga chikai shouhin o waribiki shite uru mise ya, kikakugai no yasai o kakouhin ni suru kigyou ga fuete kita. shouhisha ni totte mo, yasuku kaete kankyou ni mo yoi no da kara, warui koto bakari de wa nai. tadashi, waribiki ni tsurarete hitsuyou ijou ni katte shimaeba, kekkyoku suteru koto ni nari kanenai.",
+        "katei de dekiru koto wa igai ni ooi. reizouko no naka o teikiteki ni kakunin shi, kaimono no mae ni nani ga hitsuyou ka o memo suru. yasai wa tsukai kirerubun dake kai, amattara suupu ya itamebutsu ni kaeru. kigen hyouji wa \"shouhi kigen\" to \"shoumi kigen\" no chigai o rikai shite handan suru.",
+        "shokuhin rosu wa, hitori no doryoku dake de wa kaiketsu shinai. kigyou no shou shuukan ya jichitai no kaishuu no shikumi mo kaete iku hitsuyou ga aru. shikashi, mainichi no kaimono ya ryouri no shikata o minaosu koto wa, sugu ni hajimerareru daiippo darou."
       ],
       "charCount": 436,
       "audio": "/audio/n2/texts/n2-t03.mp3"
@@ -65,6 +101,32 @@
         "王：「次の授業で、先生にもこの意見を伝えてみようよ。」",
         "三人は、オンラインと対面の長所を生かす方法について、さらに話し合いを続けた。"
       ],
+      "bodyZh": [
+        "李：“线上课不用通勤，很方便呢。还能回看录像，也很有帮助。”",
+        "田中：“确实如此，但在家常常集中不了注意力。不知不觉就看手机，老师的话也听不进去。”",
+        "李：“我懂。面对面时，看到周围人很认真，自己也会觉得必须努力，但一个人的话就做不到呢。”",
+        "王：“而且，课间和朋友说话的机会减少了，也很寂寞。即使有问题，在聊天区问也有点抵触。”",
+        "田中：“那完全恢复面对面比较好吗？”",
+        "李：“我觉得不是。我认为讲课在线上听，练习和小组作业面对面做更好。”",
+        "王：“好主意。还有，哪怕每周一次，也安排大家聚在一起学习的时间怎么样？”",
+        "田中：“那样的话应该能坚持下去。总之，不是二选一，而是根据目的组合使用。”",
+        "李：“对对。既要发挥便利，也要有意识地创造与人接触的时间，否则大学生活会变得乏味。”",
+        "王：“下次上课，我们也把这个意见告诉老师吧。”",
+        "三人继续讨论了如何发挥线上与面对面的长处。"
+      ],
+      "bodyRomaji": [
+        "ri: \"onrain jugyou tte, tsuugaku jikan ga iranai kara benri da yo ne. rokuga o minaoseru no mo tasukaru.\"",
+        "tanaka: \"tashika ni sou da kedo, ie da to shuuchuu dekinai koto ga ooi n da. tsui sumaho o mite shimau shi, sensei no hanashi ga mimi ni hairi nikui.\"",
+        "ri: \"wakaru. taimen no toki wa, mawari ga shinken da kara jibun mo yaranakya tte omoeta kedo, hitori da to sou wa ikanai yo ne.\"",
+        "ou: \"soreni, yasumi jikan ni tomodachi to hanasu kikai ga hetta no mo sabishii. shitsumon ga atte mo, chatto de kiku no wa sukoshi teikou ga aru.\"",
+        "tanaka: \"jaa, kanzen ni taimen ni modosu no ga ii no ka na.\"",
+        "ri: \"sore wa chigau to omou. watashi wa, kougi wa onrain de kiite, enshuu ya guruupu waaku wa taimen de yaru hou ga ii to omou.\"",
+        "ou: \"ii an da ne. sore kara, shuu ni ichido dake demo, minna de atsumatte benkyou suru jikan o tsukuru no wa dou.\"",
+        "tanaka: \"sore nara tsuzukeraresou da. you wa, dochira ka ippou ni kimeru no de wa naku, mokuteki ni awasete kumiawaseru koto da ne.\"",
+        "ri: \"sou sou. benrisa o ikashitsutsu, hito to kakawaru jikan mo ishiki shite tsukuranai to, daigaku seikatsu ga ajike nakunarisou.\"",
+        "ou: \"tsugi no jugyou de, sensei ni mo kono iken o tsutaete miyou yo.\"",
+        "sannin wa, onrain to taimen no chousho o ikasu houhou ni tsuite, sarani hanashiai o tsuzuketa."
+      ],
       "charCount": 504,
       "audio": "/audio/n2/texts/n2-t04.mp3"
     },
@@ -79,6 +141,18 @@
         "しかし、木を植えればそれで終わりではない。水やりや剪定、落ち葉の掃除など、維持には人手と費用がかかる。管理が行き届かなければ、倒木や虫の被害が心配になる。また、日差しを遮る木が多すぎるという意見や、落ち葉が店の前を汚すという不満が出ることもある。",
         "大切なのは、緑を「あればよいもの」と考えるのではなく、まちづくりの一部として位置づけることだ。住民が植栽の場所や種類を話し合いに参加し、企業が管理を支え、学校が環境教育に生かす。そうした関わりが、緑を長く守る力になる。",
         "便利で効率的な街づくりは大切だが、それだけでは人の心は豊かにならない。歩いて心地よい、季節を感じられる街をどう作るか。小さな緑の工夫の積み重ねが、住み続けたいと思える地域をつくるのだろう。"
+      ],
+      "bodyZh": [
+        "城市生活需要多少绿色呢？即使在高楼林立的街区，看到公园和行道树，人也会感到安心。绿色还能缓解气温上升、净化空气、在灾害时成为避难场所。",
+        "但是，种树并不是结束。浇水、修剪、清扫落叶等维护需要人力和费用。如果管理不到位，会担心树木倒伏和虫害。也有人认为遮挡阳光的树太多，或者抱怨落叶弄脏店前。",
+        "重要的是不把绿色看作“有就好”的东西，而是定位为城市建设的一部分。居民参与讨论种植地点和种类，企业支持管理，学校用于环境教育。这样的参与会成为长期守护绿色的力量。",
+        "便利高效的城市建设很重要，但仅凭这些人的心灵不会丰富。如何建设步行舒适、能感受四季的城市？小小绿化举措的积累，大概能造就让人想一直住下去的地区。"
+      ],
+      "bodyRomaji": [
+        "toshi no kurashi ni, midori wa dono kurai hitsuyou darou ka. kousou biru ga narabu machi de mo, kouen ya gairoju o miru to, hito wa hotto shita kimochi ni naru. midori ni wa, kion no joushou o yawarageru, kuuki o kirei ni suru, saigaiji no hinan basho ni naru to itta hataraki mo aru.",
+        "shikashi, ki o uereba sore de owari de wa nai. mizu yari ya sentei, ochiba no souji nado, iji ni wa hitode to hiyou ga kakaru. kanri ga ikitodokanakereba, touboku ya mushi no higai ga shinpai ni naru. mata, hizashi o saegiru ki ga oo sugiru to iu iken ya, ochiba ga mise no mae o kegasu to iu fuman ga deru koto mo aru.",
+        "taisetsu na no wa, midori o \"areba yoi mono\" to kangaeru no de wa naku, machizukuri no ichibu to shite ichizukeru koto da. juumin ga shokusai no basho ya shurui o hanashiai ni sanka shi, kigyou ga kanri o sasae, gakkou ga kankyou kyouiku ni ikasu. soushita kakawari ga, midori o nagaku mamoru chikara ni naru.",
+        "benri de kouritsuteki na machizukuri wa taisetsu da ga, sore dake de wajin no kokoro wa yutaka ni naranai. aruite kokochiyoi, kisetsu o kanjirareru machi o dou tsukuru ka. chiisana midori no kufuu no tsumikasane ga, sumi tsuzuketai to omoeru chiiki o tsukuru no darou."
       ],
       "charCount": 430,
       "audio": "/audio/n2/texts/n2-t05.mp3"
@@ -102,6 +176,32 @@
         "先輩：「それが現実的だね。焦って決めるより、選択肢を増やしてから判断したほうがいいよ。」",
         "健太は、転職を「逃げるため」ではなく「次にやりたいことを実現するため」に考えるようになった。"
       ],
+      "bodyZh": [
+        "健太：“前辈，我在犹豫要不要辞掉现在的公司，换一份工作。”",
+        "前辈：“真突然啊。发生了什么吗？”",
+        "健太：“我对工作内容没有不满。但是加班多，几乎挤不出自己的时间。忍不住想这样下去好吗。”",
+        "前辈：“原来如此。如果辞职的理由只是‘现在很辛苦’，跳槽后可能还会遇到同样的问题。首先，具体想想下一家公司想做什么怎么样？”",
+        "健太：“其实我以前就对商品企划的工作感兴趣。在现在的部门很难参与。”",
+        "前辈：“那最好整理一下如何发挥至今为止的经验。即使不直接和企划相关，倾听顾客意见的经验和数字管理的经验应该也能派上用场。”",
+        "健太：“但是，面试时总不能说‘讨厌加班’吧。”",
+        "前辈：“看怎么说。积极地表达成‘想在更能成长的环境中做出成果’比较好。另外，如果要在职期间找工作，要彻底管理日程，别影响工作。”",
+        "健太：“明白了。不是突然辞职，先在公司内部谈谈调动。”",
+        "前辈：“那比较现实。比起匆忙决定，增加选项之后再判断更好。”",
+        "健太开始把跳槽当作“为了实现接下来想做的事”，而不是“为了逃避”。"
+      ],
+      "bodyRomaji": [
+        "kenta: \"senpai, ima no kaisha o yamete, betsu no shigoto ni tsukou ka mayotte iru n desu.\"",
+        "senpai: \"totsuzen da ne. nani ka atta no.\"",
+        "kenta: \"shigoto naiyou ni wa fuman wa nai n desu. demo, zangyou ga ookute, jibun no jikan ga hotondo torenai n desu. kono mama de ii no ka to omotte shimatte.\"",
+        "senpai: \"naruhodo. yametai riyuu ga \"ima ga tsurai kara\" dake da to, tenshokusaki de mo onaji mondai ni butsukaru kamo shirenai yo. mazu, tsugi no kaisha de nani o shitai no ka, gutaiteki ni kangaete mitara dou ka na.\"",
+        "kenta: \"jitsu wa, mae kara shouhin kikaku no shigoto ni kyoumi ga aru n desu. ima no busho de wa, nakanaka kakaware nakute.\"",
+        "senpai: \"sorenara, kore made no keiken o dou ikaseru ka o seiri suru to ii. kikaku no shigoto ni chokketsu shinakute mo, kyaku no koe o kiita keiken ya, suuji o kanri shita keiken wa yakunitatsu hazu da.\"",
+        "kenta: \"demo, mensetsu de \"zangyou ga iya datta\" to wa ienai desu yo ne.\"",
+        "senpai: \"iikata shidai da yo. \"yori seichou dekiru kankyou de, seika o dashitai\" to maemuki ni tsutaeru hou ga ii. sore kara, zaishokuchuu ni tenshoku katsudou o surunara, shigoto ni shishou ga denai you sukejuuru kanri o tettei shite.\"",
+        "kenta: \"wakarimashita. ikinari yameru no de wa naku, mazu wa shanai de idou no soudan mo shite mimasu.\"",
+        "senpai: \"sore ga genjitsuteki da ne. asette kimeru yori, sentakushi o fuyashite kara handan shita hou ga ii yo.\"",
+        "kenta wa, tenshoku o \"nigeru tame\" de wa naku \"tsugini yaritai koto o jitsugen suru tame\" ni kangaeru you ni natta."
+      ],
       "charCount": 580,
       "audio": "/audio/n2/texts/n2-t06.mp3"
     },
@@ -116,6 +216,18 @@
         "特に注意が必要なのは、健康や食品に関する情報だ。「これを食べれば病気が治る」「この習慣は危険だ」といった強い言葉の見出しは、思わず開きたくなる。しかし、中身を読むと、根拠が乏しかったり、一部の研究結果を誇張していたりすることが少なくない。",
         "大事なのは、すぐに信じたり、否定したりしないことだ。誰が発信しているのか、元の研究や公的機関の発表はあるのか、複数の信頼できる情報源で確認できるかを確かめる。SNSでは、感情的な投稿ほど広がりやすいという性質も知っておきたい。",
         "情報が溢れる時代だからこそ、自分の判断を他人や機械に任せきりにしないことが求められる。面倒でも立ち止まって考える習慣が、誤った情報に振り回されないための土台になる。"
+      ],
+      "bodyZh": [
+        "用智能手机看新闻时，我们接触到的信息可能比自己以为的更偏颇。因为系统会根据搜索记录和浏览时间，优先显示看起来感兴趣的文章。即使是同一件事，不同的人看到的信息也不同。",
+        "尤其需要注意的是关于健康和食品的信息。“吃这个就能治好病”“这个习惯很危险”这类措辞强烈的标题，会让人忍不住点开。但读内容会发现，不少时候依据不足，或夸大了部分研究结果。",
+        "重要的是不要马上相信或否定。要确认是谁发布的、有没有原始研究或公共机构的发布、能否用多个可靠的信息源核实。在SNS上，也要知道情绪化的帖子更容易传播这一性质。",
+        "正因为处在信息泛滥的时代，才不能把自己的判断完全交给他人或机器。即使麻烦，停下来思考的习惯，会成为不被错误信息牵着走的基础。"
+      ],
+      "bodyRomaji": [
+        "sumaato fon de nyuusu o yomu toki, watashitachi wa jibun ga omotte iru ijou ni, katayotta jouhou ni furete iru kamo shirenai. kensaku rireki ya etsuran jikan ni awasete, kyoumi ga arisou na kiji ga yuusenteki ni hyouji sareru kara da. onaji dekigoto de mo, hito ni yotte me ni suru jouhou ga kotonaru.",
+        "tokuni chuui ga hitsuyou na no wa, kenkou ya shokuhin ni kansuru jouhou da. \"kore o tabereba byouki ga naoru\"\"kono shuukan wa kiken da\" to itta tsuyoi kotoba no midashi wa, omowazu hirakitaku naru. shikashi, nakami o yomu to, konkyo ga toboshikattari, ichibu no kenkyuu kekka o kochou shite itari suru koto ga sukunakunai.",
+        "daiji na no wa, sugu ni shinjitari, hitei shitari shinai koto da. dare ga hasshin shite iru no ka, moto no kenkyuu ya kouteki kikan no happyou wa aru no ka, fukusuu no shinrai dekiru jouhougen de kakunin dekiru ka o tashikameru. SNS de wa, kanjouteki na toukou hodo hirogari yasui to iu seishitsu mo shitte okitai.",
+        "jouhou ga afureru jidai da kara koso, jibun no handan o tanin ya kikai ni makase kiri ni shinai koto ga motomerareru. mendou demo tachidomatte kangaeru shuukan ga, ayamatta jouhou ni furimawasarenai tame no dodai ni naru."
       ],
       "charCount": 428,
       "audio": "/audio/n2/texts/n2-t07.mp3"
@@ -132,6 +244,18 @@
         "次第に、私は「教える」ことばかり考えていた自分に気づいた。大切なのは、子どもが何につまずいているのかを聞き、小さな成功を積み重ねられるよう手伝うことだった。ある子が初めて自分から質問してきた日、私は成績の数字以上にうれしかった。",
         "ボランティアは、特別なことをする場ではない。決まった時間に通い、相手と向き合い続けること自体に意味がある。就職して忙しくなっても、できる範囲で続けていきたいと思っている。"
       ],
+      "bodyZh": [
+        "上大学后，我参加了社区的学习支援志愿活动。每周一次在公民馆教孩子们学习。契机是我高中时也曾受到补习班老师的帮助。",
+        "起初我以为只要认真教不懂的地方，孩子们的成绩马上就会提高。但现实没那么简单。有无法持续集中的孩子、忘记作业的孩子、比起学习更想玩的孩子。有时教过的内容下一周就忘了。",
+        "渐渐地，我意识到自己一直在考虑“教”。重要的是倾听孩子卡在哪里，帮助他们积累小小的成功。某个孩子第一次主动提问的那天，我的高兴超过了成绩数字。",
+        "志愿活动并不是做什么特别的事。在固定时间前去，持续面对对方，本身就有意义。即使工作后变忙，我也想尽可能继续下去。"
+      ],
+      "bodyRomaji": [
+        "daigaku ni haitte kara, watashi wa chiiki no gakushuu shien borantia ni sanka shite iru. shuu ni ichido, kouminkan de kodomotachi ni benkyou o oshieru katsudou da. kikkake wa, jibun mo koukou jidai ni juku no sensei ni tasukerareta koto datta.",
+        "saisho wa, wakaranai tokoro o teinei ni oshiereba, kodomotachi no seiseki wa sugu ni agaru to omotte ita. shikashi, genjitsu wa sou amakunakatta. shuuchuu ga tsuzukanai ko, shukudai o wasureru ko, benkyou yori asobi taiko mo iru. oshieta naiyou o tsugi no shuu ni wa wasurete iru koto mo atta.",
+        "shidaini, watashi wa \"oshieru\" koto bakari kangaete ita jibun ni kizuita. taisetsu na no wa, kodomo ga nani ni tsumazuite iru no ka o kiki, chiisana seikou o tsumikasanerareru you tetsudau koto datta. aru ko ga hajimete jibun kara shitsumon shite kita hi, watashi wa seiseki no suuji ijou ni ureshikatta.",
+        "borantia wa, tokubetsu na koto o suru ba de wa nai. kimatta jikan ni kayoi, aite to mukiai tsuzukeru koto jitai ni imi ga aru. shuushoku shite isogashiku natte mo, dekiru han'i de tsuzukete ikitai to omotte iru."
+      ],
       "charCount": 398,
       "audio": "/audio/n2/texts/n2-t08.mp3"
     },
@@ -146,6 +270,18 @@
         "しかし、移住した人のすべてが幸せに暮らせるわけではない。想像していたより仕事が見つからない、車がないと生活できない、病院が遠い、地域の付き合いになじめないといった声も聞かれる。特に、移住者と地元の人との間には、長年培われた習慣の違いから、微妙な距離が生まれることがある。",
         "こうした問題を防ぐには、移住前に地域の暮らしを十分に体験してもらうこと、仕事や住まいだけでなく、医療や子育ての情報も丁寧に伝えることが欠かせない。また、受け入れる側も、移住者に地域のやり方を一方的に押しつけるのではなく、新しい考えを取り入れる柔軟さが求められる。",
         "地方に人を呼ぶことは、地域を維持するための大切な手段だ。だが、数字だけを追うのではなく、移住した人がそこで長く暮らし続けられるかどうかに目を向けるべきだろう。"
+      ],
+      "bodyZh": [
+        "据说这几年从城市移居地方的人增加了。背景是远程办公普及，越来越多人可以不受地点限制工作，还有房租便宜、向往被自然环绕的生活。移居咨询会上也常见到一家人的身影。",
+        "但是，并非所有移居者都能幸福地生活。也能听到工作比想象中难找、没有车就无法生活、医院太远、无法融入当地交往等声音。尤其移居者和当地人之间，可能因为长年形成的习惯差异而产生微妙的距离。",
+        "为防止这些问题，移居前充分体验当地生活，以及不仅介绍工作和住房，还认真提供医疗、育儿信息，都不可或缺。另一方面，接纳方也需要灵活性，不是单方面把当地做法强加给移居者，而是吸收新的想法。",
+        "吸引人到地方是维持地区的重要手段。但不该只追求数字，而应关注移居者能否在那里长期生活下去。"
+      ],
+      "bodyRomaji": [
+        "koko suunen, toshi kara chihou e ijuu suru wakamono ga fuete iru to iu. terewaaku no fukyuu de, basho o erabazu ni hatarakeru hito ga fueta koto ya, yachin no yasusa, shizen ni kakomareta kurashi e no akogare ga haikei ni aru. ijuu soudankai ni wa, kazokuzure no sugata mo medatsu.",
+        "shikashi, ijuu shita hito no subete ga shiawase ni kuraseru wake de wa nai. souzou shite ita yori shigoto ga mitsukaranai, kuruma ga nai to seikatsu dekinai, byouin ga tooi, chiiki no tsukiai ni najimenai to itta koe mo kikareru. tokuni, ijuusha to jimoto no hito to no ma ni wa, naganen tsuchikawareta shuukan no chigai kara, bimyou na kyori ga umareru koto ga aru.",
+        "koushita mondai o fusegu ni wa, ijuu mae ni chiiki no kurashi o juubun ni taiken shite morau koto, shigoto ya sumai dake denaku, iryou ya kosodate no jouhou mo teinei ni tsutaeru koto ga kakasenai. mata, ukeireru gawa mo, ijuusha ni chiiki no yarikata o ippouteki ni oshitsukeru no de wa naku, atarashii kangae o toriireru juunansa ga motomerareru.",
+        "chihou ni hito o yobu koto wa, chiiki o iji suru tame no taisetsu na shudan da. daga, suuji dake o ou no de wa naku, ijuu shita hito ga soko de nagaku kurashi tsuzukerareru ka dou kanime o mukeru bekidarou."
       ],
       "charCount": 448,
       "audio": "/audio/n2/texts/n2-t09.mp3"
@@ -168,6 +304,32 @@
         "山田：「ありがとうございます。お互いにとって無理のない形にしたいので、来週までに条件をすり合わせましょう。」",
         "取引先：「承知しました。では、改めて書面でご提案いたします。」",
         "山田は、一方的に値下げを求めるのではなく、契約期間や支払い条件を含めて交渉することで、相手との関係を保ちながら自社の負担を減らそうと考えた。"
+      ],
+      "bodyZh": [
+        "山田：“关于今天的报价，比之前高了一成左右。能告诉我理由吗？”",
+        "供应商：“原材料涨价和运输费增加持续存在，不得已调整了价格。”",
+        "山田：“情况我理解。但我们公司的预算也已确定，这样很难下单。”",
+        "供应商：“如果增加数量，或许还能再降一些。”",
+        "山田：“如果签年度合同，可以期待稳定的订单。作为交换，单价降低5%可以吗？”",
+        "供应商：“5%比较困难，但如果是三年合同，最多降3%可以讨论。”",
+        "山田：“明白了。那么也请让我们商量一下付款条件。现在是月末结算、次月末付款，可以改成次次月末吗？”",
+        "供应商：“需要公司内部确认，但考虑到和贵公司的长期交易，会积极考虑。”",
+        "山田：“谢谢。我们希望做成双方都不勉强的形式，下周之前把条件协调好吧。”",
+        "供应商：“知道了。那么我会重新提交书面方案。”",
+        "山田认为，不是单方面要求降价，而是把合同期限和付款条件纳入谈判，可以在维持关系的同时减轻自家公司的负担。"
+      ],
+      "bodyRomaji": [
+        "yamada: \"honjitsu no mitsumori ni tsuite desu ga, izen yori ichiwari hodo takaku natte imasu. riyuu o oshiete itadakemasu ka.\"",
+        "torihikisaki: \"genryou no neagari to yusouhi no zouka ga tsuzuite orimashite, yamuoezu kakaku o kaitei shimashita.\"",
+        "yamada: \"jijou wa rikai shimasu. tada, tousha to shite mo yosan ga kimatte iru no de, kono mama de wa hatchuu ga muzukashii no desu.\"",
+        "torihikisaki: \"suuryou o fuyashite itadakereba, mousukoshi sagerareru kamo shiremasen.\"",
+        "yamada: \"nenkan no keiyaku ni sureba, antei shita chuumon ga mikomemasu. sono kawari ni, tanka o gopaasento sageru koto wa kanou deshou ka.\"",
+        "torihikisaki: \"gopaasento wa kibishii desu ga, sannen keiyaku deareba, sanpaasento made no nesage nara kentou dekimasu.\"",
+        "yamada: \"wakarimashita. sore de wa, shiharai jouken mo sukoshi soudan sasete kudasai. genzai wa tsuki matsujime no yokugetsumatsu harai desu ga, yokuyokugetsumatsu ni shite itadaku koto wa dekimasu ka.\"",
+        "torihikisaki: \"shanai de kakunin ga hitsuyou desu ga, onsha to no nagai torihiki o kangaereba, maemuki ni kentou itashimasu.\"",
+        "yamada: \"arigatou gozaimasu. otagai ni totte muri no nai katachi ni shitai no de, raishuu made ni jouken o suri awasemashou.\"",
+        "torihikisaki: \"shouchi shimashita. de wa, aratamete shomen de goteian itashimasu.\"",
+        "yamada wa, ippouteki ni nesage o motomeru no de wa naku, keiyaku kikan ya shiharai jouken o fukumete koushou suru koto de, aite to no kankei o tamochinagara jisha no futan o herasou to kangaeta."
       ],
       "charCount": 563,
       "audio": "/audio/n2/texts/n2-t10.mp3"

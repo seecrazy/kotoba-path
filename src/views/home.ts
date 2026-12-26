@@ -54,6 +54,7 @@ export function renderHome(): string {
         <p class="daily-meaning">${esc(daily.item.zh.join('；'))}</p>
         <div class="daily-example">
           <p>${esc(daily.item.example.ja)}</p>
+          <p class="daily-romaji">${esc(daily.item.example.romaji)}</p>
           ${daily.item.example.en ? `<p class="en">${esc(daily.item.example.en)}</p>` : ''}
           <div class="daily-example-foot">
             ${audioButton(daily.item.example.audio, '播放例句')}
@@ -90,7 +91,7 @@ export function renderHome(): string {
         <h1>言之道 <span class="hero-latin">Kotoba Path</span></h1>
         <p class="hero-lead">
           把日语学习拆成一条清晰的路：<strong>五十音 → N5 → N4 → N3 → N2 → N1</strong>。
-          每个词条、例句与课文都配有日语女声音频，边听边读、边练边记，一步一步走稳。
+          每个词条、例句与课文都配有日语女声音频；课文附逐段中文翻译，例句与课文可切换查看罗马音，边听边读、边练边记，一步一步走稳。
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#/kana/hiragana/seion">从五十音开始 ${icons.arrow}</a>
@@ -160,7 +161,7 @@ export function renderHome(): string {
         <article class="feature">
           <span class="feature-no">01</span>
           <h3>听音跟读，逐条音频</h3>
-          <p>五十音读「假名＋例词」，词汇读单词与例句，语法读两条例句，课文支持整篇朗读。音色统一为日语女声 Nanami，适合反复模仿语调。</p>
+          <p>五十音读「假名＋例词」，词汇读单词与例句，语法读两条例句，课文支持整篇朗读。音色统一为日语女声 Nanami；课文附逐段中文翻译，词汇与语法例句可一键显示罗马音，适合反复模仿语调。</p>
         </article>
         <article class="feature">
           <span class="feature-no">02</span>

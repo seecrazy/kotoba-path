@@ -130,7 +130,12 @@ function toRomaji(reading) {
       continue;
     }
     if (SINGLES[ch]) {
-      out += SINGLES[ch];
+      if (ch === 'ん') {
+        const next = s[i + 1] || '';
+        out += /[あいうえおやゆよ]/.test(next) ? "n'" : 'n';
+      } else {
+        out += SINGLES[ch];
+      }
       i += 1;
       continue;
     }
@@ -142,7 +147,7 @@ function toRomaji(reading) {
     }
     i += 1;
   }
-  return (out || 'n').toLowerCase().replace(/[^a-z]/g, '') || 'n';
+  return (out || 'n').toLowerCase().replace(/[^a-z']/g, '') || 'n';
 }
 
 function mulberry32(seed) {
@@ -314,7 +319,7 @@ function buildVocab(lv) {
   for (let b = 0; b < batches; b++) {
     for (const raw of seed.items.slice(b * batchSize, (b + 1) * batchSize)) {
       const id = `${lv}-${pad(items.length + 1, 3)}`;
-      const example = { ja: raw.example.ja };
+      const example = { ja: raw.example.ja, romaji: raw.example.romaji };
       if (raw.example.zh) example.zh = raw.example.zh;
       if (raw.example.en) example.en = raw.example.en;
       example.audio = `/audio/${lv}/vocab/${id}-example.mp3`;
@@ -355,9 +360,10 @@ function buildGrammar(lv) {
         meaning: raw.meaning,
         note: raw.note,
         focus: raw.focus,
-        examples: raw.examples.map(([ja, zh], i) => ({
+        examples: raw.examples.map(([ja, zh, romaji], i) => ({
           ja,
           zh,
+          romaji,
           audio: `/audio/${lv}/grammar/${id}-ex${i + 1}.mp3`,
         })),
         cloze: { sentence: raw.blank.s, answer: raw.blank.a },
@@ -381,6 +387,14 @@ function buildTexts(lv) {
     for (const raw of seed.items.slice(b * batchSize, (b + 1) * batchSize)) {
       const id = raw.id || `${lv}-t${pad(items.length + 1, 2)}`;
       const body = raw.paragraphs.map((p) => p.trim()).filter(Boolean);
+      const bodyZh = (raw.paragraphsZh || []).map((p) => p.trim());
+      const bodyRomaji = (raw.paragraphsRomaji || []).map((p) => p.trim());
+      if (body.length !== raw.paragraphs.length) {
+        throw new Error(`${id}《${raw.title}》存在空段落，无法对齐译文与罗马音`);
+      }
+      if (bodyZh.length !== body.length || bodyRomaji.length !== body.length) {
+        throw new Error(`${id}《${raw.title}》译文/罗马音段数与正文不一致（${bodyZh.length}/${bodyRomaji.length}/${body.length}）`);
+      }
       const charCount = nonWhitespaceLength(body.join(''));
       if (charCount < minChars) {
         throw new Error(`${id}《${raw.title}》仅 ${charCount} 字，未达到 ${minChars} 字下限`);
@@ -392,6 +406,8 @@ function buildTexts(lv) {
         type: raw.type,
         summaryZh: raw.summaryZh,
         body,
+        bodyZh,
+        bodyRomaji,
         charCount,
         audio: `/audio/${lv}/texts/${id}.mp3`,
       });

@@ -12,11 +12,13 @@
         {
           "ja": "わたしは学生です。",
           "zh": "我是学生。",
+          "romaji": "watashi wa gakusei desu.",
           "audio": "/audio/n5/grammar/n5-g01-ex1.mp3"
         },
         {
           "ja": "田中さんは会社員です。",
           "zh": "田中先生是公司职员。",
+          "romaji": "tanaka-san wa kaishain desu.",
           "audio": "/audio/n5/grammar/n5-g01-ex2.mp3"
         }
       ],
@@ -36,11 +38,13 @@
         {
           "ja": "わたしは先生ではありません。",
           "zh": "我不是老师。",
+          "romaji": "watashi wa sensei de wa arimasen.",
           "audio": "/audio/n5/grammar/n5-g02-ex1.mp3"
         },
         {
           "ja": "これは私の傘ではありません。",
           "zh": "这不是我的伞。",
+          "romaji": "kore wa watashi no kasa de wa arimasen.",
           "audio": "/audio/n5/grammar/n5-g02-ex2.mp3"
         }
       ],
@@ -60,11 +64,13 @@
         {
           "ja": "あなたは学生ですか。",
           "zh": "你是学生吗？",
+          "romaji": "anata wa gakusei desu ka.",
           "audio": "/audio/n5/grammar/n5-g03-ex1.mp3"
         },
         {
           "ja": "毎日日本語を勉強しますか。",
           "zh": "你每天学日语吗？",
+          "romaji": "mainichi nihongo o benkyou shimasu ka.",
           "audio": "/audio/n5/grammar/n5-g03-ex2.mp3"
         }
       ],
@@ -84,11 +90,13 @@
         {
           "ja": "田中さんは学生です。李さんも学生です。",
           "zh": "田中先生是学生，李先生也是学生。",
+          "romaji": "tanaka-san wa gakusei desu. ri-san mo gakusei desu.",
           "audio": "/audio/n5/grammar/n5-g04-ex1.mp3"
         },
         {
           "ja": "私も日本語を勉強しています。",
           "zh": "我也在学日语。",
+          "romaji": "watashi mo nihongo o benkyou shite imasu.",
           "audio": "/audio/n5/grammar/n5-g04-ex2.mp3"
         }
       ],
@@ -108,11 +116,13 @@
         {
           "ja": "これはわたしの本です。",
           "zh": "这是我的书。",
+          "romaji": "kore wa watashi no hon desu.",
           "audio": "/audio/n5/grammar/n5-g05-ex1.mp3"
         },
         {
           "ja": "あれは友だちの車です。",
           "zh": "那是朋友的车。",
+          "romaji": "are wa tomodachi no kuruma desu.",
           "audio": "/audio/n5/grammar/n5-g05-ex2.mp3"
         }
       ],
@@ -132,11 +142,13 @@
         {
           "ja": "これは本です。",
           "zh": "这是书。",
+          "romaji": "kore wa hon desu.",
           "audio": "/audio/n5/grammar/n5-g06-ex1.mp3"
         },
         {
           "ja": "それは何ですか。",
           "zh": "那是什么？",
+          "romaji": "sore wa nani desu ka.",
           "audio": "/audio/n5/grammar/n5-g06-ex2.mp3"
         }
       ],
@@ -156,11 +168,13 @@
         {
           "ja": "ここは教室です。",
           "zh": "这里是教室。",
+          "romaji": "koko wa kyoushitsu desu.",
           "audio": "/audio/n5/grammar/n5-g07-ex1.mp3"
         },
         {
           "ja": "あそこが私たちの学校です。",
           "zh": "那里是我们的学校。",
+          "romaji": "asoko ga watashitachi no gakkou desu.",
           "audio": "/audio/n5/grammar/n5-g07-ex2.mp3"
         }
       ],
@@ -180,11 +194,13 @@
         {
           "ja": "教室に学生がいます。",
           "zh": "教室里有学生。",
+          "romaji": "kyoushitsu ni gakusei ga imasu.",
           "audio": "/audio/n5/grammar/n5-g08-ex1.mp3"
         },
         {
           "ja": "冷蔵庫に牛乳があります。",
           "zh": "冰箱里有牛奶。",
+          "romaji": "reizouko ni gyuunyuu ga arimasu.",
           "audio": "/audio/n5/grammar/n5-g08-ex2.mp3"
         }
       ],
@@ -204,11 +220,13 @@
         {
           "ja": "毎朝パンを食べます。",
           "zh": "每天早上吃面包。",
+          "romaji": "maiasa pan o tabemasu.",
           "audio": "/audio/n5/grammar/n5-g09-ex1.mp3"
         },
         {
           "ja": "昨日、手紙を書きました。",
           "zh": "昨天写了信。",
+          "romaji": "kinou, tegami o kakimashita.",
           "audio": "/audio/n5/grammar/n5-g09-ex2.mp3"
         }
       ],
@@ -228,11 +246,13 @@
         {
           "ja": "七時に起きます。",
           "zh": "七点起床。",
+          "romaji": "nanaji ni okimasu.",
           "audio": "/audio/n5/grammar/n5-g10-ex1.mp3"
         },
         {
           "ja": "日曜日に友だちに会います。",
           "zh": "星期天去见朋友。",
+          "romaji": "nichiyoubi ni tomodachi ni aimasu.",
           "audio": "/audio/n5/grammar/n5-g10-ex2.mp3"
         }
       ],
@@ -252,11 +272,13 @@
         {
           "ja": "学校へ行きます。",
           "zh": "去学校。",
+          "romaji": "gakkou e ikimasu.",
           "audio": "/audio/n5/grammar/n5-g11-ex1.mp3"
         },
         {
           "ja": "来年、日本へ行きたいです。",
           "zh": "明年想去日本。",
+          "romaji": "rainen, nippon e ikitai desu.",
           "audio": "/audio/n5/grammar/n5-g11-ex2.mp3"
         }
       ],
@@ -276,11 +298,13 @@
         {
           "ja": "図書館で勉強します。",
           "zh": "在图书馆学习。",
+          "romaji": "toshokan de benkyou shimasu.",
           "audio": "/audio/n5/grammar/n5-g12-ex1.mp3"
         },
         {
           "ja": "レストランで昼ごはんを食べます。",
           "zh": "在餐厅吃午饭。",
+          "romaji": "resutoran de hiru gohan o tabemasu.",
           "audio": "/audio/n5/grammar/n5-g12-ex2.mp3"
         }
       ],
@@ -300,11 +324,13 @@
         {
           "ja": "わたしは友だちと映画を見ます。",
           "zh": "我和朋友一起看电影。",
+          "romaji": "watashi wa tomodachi to eiga o mimasu.",
           "audio": "/audio/n5/grammar/n5-g13-ex1.mp3"
         },
         {
           "ja": "家族と一緒に写真を撮りました。",
           "zh": "和家人一起拍了照。",
+          "romaji": "kazoku to issho ni shashin o torimashita.",
           "audio": "/audio/n5/grammar/n5-g13-ex2.mp3"
         }
       ],
@@ -324,11 +350,13 @@
         {
           "ja": "机の上に本やペンがあります。",
           "zh": "桌上有书和笔等。",
+          "romaji": "tsukue no ue ni hon ya pen ga arimasu.",
           "audio": "/audio/n5/grammar/n5-g14-ex1.mp3"
         },
         {
           "ja": "かばんの中に本やノートがあります。",
           "zh": "包里有书和笔记本等。",
+          "romaji": "kaban no naka ni hon ya nooto ga arimasu.",
           "audio": "/audio/n5/grammar/n5-g14-ex2.mp3"
         }
       ],
@@ -348,11 +376,13 @@
         {
           "ja": "授業は九時から始まります。",
           "zh": "课程九点开始。",
+          "romaji": "jugyou wa kyuuji kara hajimarimasu.",
           "audio": "/audio/n5/grammar/n5-g15-ex1.mp3"
         },
         {
           "ja": "この店は十時から開いています。",
           "zh": "这家店从十点开始营业。",
+          "romaji": "kono mise wa juuji kara hiraite imasu.",
           "audio": "/audio/n5/grammar/n5-g15-ex2.mp3"
         }
       ],
@@ -372,11 +402,13 @@
         {
           "ja": "駅まで歩きます。",
           "zh": "走到车站。",
+          "romaji": "eki made arukimasu.",
           "audio": "/audio/n5/grammar/n5-g16-ex1.mp3"
         },
         {
           "ja": "このバスは駅まで行きます。",
           "zh": "这辆公交开到车站。",
+          "romaji": "kono basu wa eki made ikimasu.",
           "audio": "/audio/n5/grammar/n5-g16-ex2.mp3"
         }
       ],
@@ -396,11 +428,13 @@
         {
           "ja": "今日は昨日より寒いです。",
           "zh": "今天比昨天冷。",
+          "romaji": "kyou wa kinou yori samui desu.",
           "audio": "/audio/n5/grammar/n5-g17-ex1.mp3"
         },
         {
           "ja": "東京は大阪より大きいです。",
           "zh": "东京比大阪大。",
+          "romaji": "toukyou wa oosaka yori ookii desu.",
           "audio": "/audio/n5/grammar/n5-g17-ex2.mp3"
         }
       ],
@@ -420,11 +454,13 @@
         {
           "ja": "今日は昨日ほど寒くないです。",
           "zh": "今天没有昨天那么冷。",
+          "romaji": "kyou wa kinou hodo samukunai desu.",
           "audio": "/audio/n5/grammar/n5-g18-ex1.mp3"
         },
         {
           "ja": "今日は昨日ほど暑くないです。",
           "zh": "今天没有昨天那么热。",
+          "romaji": "kyou wa kinou hodo atsukunai desu.",
           "audio": "/audio/n5/grammar/n5-g18-ex2.mp3"
         }
       ],
@@ -444,11 +480,13 @@
         {
           "ja": "この本は高くないです。",
           "zh": "这本书不贵。",
+          "romaji": "kono hon wa takakunai desu.",
           "audio": "/audio/n5/grammar/n5-g19-ex1.mp3"
         },
         {
           "ja": "この映画はおもしろくないです。",
           "zh": "这部电影没意思。",
+          "romaji": "kono eiga wa omoshirokunai desu.",
           "audio": "/audio/n5/grammar/n5-g19-ex2.mp3"
         }
       ],
@@ -468,11 +506,13 @@
         {
           "ja": "この部屋は静かじゃないです。",
           "zh": "这个房间不安静。",
+          "romaji": "kono heya wa shizuka ja nai desu.",
           "audio": "/audio/n5/grammar/n5-g20-ex1.mp3"
         },
         {
           "ja": "この町はにぎやかじゃないです。",
           "zh": "这个小镇不热闹。",
+          "romaji": "kono machi wa nigiyaka ja nai desu.",
           "audio": "/audio/n5/grammar/n5-g20-ex2.mp3"
         }
       ],
@@ -492,11 +532,13 @@
         {
           "ja": "昨日は寒かったです。",
           "zh": "昨天很冷。",
+          "romaji": "kinou wa samukatta desu.",
           "audio": "/audio/n5/grammar/n5-g21-ex1.mp3"
         },
         {
           "ja": "昨日のテストは難しかったです。",
           "zh": "昨天的考试很难。",
+          "romaji": "kinou no tesuto wa muzukashikatta desu.",
           "audio": "/audio/n5/grammar/n5-g21-ex2.mp3"
         }
       ],
@@ -516,11 +558,13 @@
         {
           "ja": "昔、ここは静かだった。",
           "zh": "以前这里很安静。",
+          "romaji": "mukashi, koko wa shizuka datta.",
           "audio": "/audio/n5/grammar/n5-g22-ex1.mp3"
         },
         {
           "ja": "子供のころ、この家は静かだった。",
           "zh": "小时候，这个家很安静。",
+          "romaji": "kodomo no koro, kono ie wa shizuka datta.",
           "audio": "/audio/n5/grammar/n5-g22-ex2.mp3"
         }
       ],
@@ -540,11 +584,13 @@
         {
           "ja": "ここに名前を書いてください。",
           "zh": "请在这里写名字。",
+          "romaji": "koko ni namae o kaite kudasai.",
           "audio": "/audio/n5/grammar/n5-g23-ex1.mp3"
         },
         {
           "ja": "ゆっくり話してください。",
           "zh": "请慢慢说。",
+          "romaji": "yukkuri hanashite kudasai.",
           "audio": "/audio/n5/grammar/n5-g23-ex2.mp3"
         }
       ],
@@ -564,11 +610,13 @@
         {
           "ja": "今、本を読んでいます。",
           "zh": "现在正在看书。",
+          "romaji": "ima, hon o yonde imasu.",
           "audio": "/audio/n5/grammar/n5-g24-ex1.mp3"
         },
         {
           "ja": "母は今、料理を作っています。",
           "zh": "妈妈现在正在做饭。",
+          "romaji": "haha wa ima, ryouri o tsukutte imasu.",
           "audio": "/audio/n5/grammar/n5-g24-ex2.mp3"
         }
       ],
@@ -588,11 +636,13 @@
         {
           "ja": "写真を撮ってもいいですか。",
           "zh": "可以拍照吗？",
+          "romaji": "shashin o totte mo ii desu ka.",
           "audio": "/audio/n5/grammar/n5-g25-ex1.mp3"
         },
         {
           "ja": "ここに座ってもいいですか。",
           "zh": "可以坐这里吗？",
+          "romaji": "koko ni suwatte mo ii desu ka.",
           "audio": "/audio/n5/grammar/n5-g25-ex2.mp3"
         }
       ],
@@ -612,11 +662,13 @@
         {
           "ja": "ここでたばこを吸ってはいけません。",
           "zh": "这里不可以吸烟。",
+          "romaji": "koko de tabako o sutte wa ikemasen.",
           "audio": "/audio/n5/grammar/n5-g26-ex1.mp3"
         },
         {
           "ja": "図書館で大きい声で話してはいけません。",
           "zh": "不可以在图书馆大声说话。",
+          "romaji": "toshokan de ookii koe de hanashite wa ikemasen.",
           "audio": "/audio/n5/grammar/n5-g26-ex2.mp3"
         }
       ],
@@ -636,11 +688,13 @@
         {
           "ja": "ここで写真を撮らないでください。",
           "zh": "请不要在这里拍照。",
+          "romaji": "koko de shashin o toranaide kudasai.",
           "audio": "/audio/n5/grammar/n5-g27-ex1.mp3"
         },
         {
           "ja": "危ないですから、触らないでください。",
           "zh": "很危险，请不要碰。",
+          "romaji": "abunai desu kara, sawaranaide kudasai.",
           "audio": "/audio/n5/grammar/n5-g27-ex2.mp3"
         }
       ],
@@ -660,11 +714,13 @@
         {
           "ja": "明日までに返さなければなりません。",
           "zh": "必须在明天之前归还。",
+          "romaji": "ashita made ni kaesanakereba narimasen.",
           "audio": "/audio/n5/grammar/n5-g28-ex1.mp3"
         },
         {
           "ja": "毎日、漢字を覚えなければなりません。",
           "zh": "必须每天记汉字。",
+          "romaji": "mainichi, kanji o oboenakereba narimasen.",
           "audio": "/audio/n5/grammar/n5-g28-ex2.mp3"
         }
       ],
@@ -684,11 +740,13 @@
         {
           "ja": "この店は安いですが、おいしいです。",
           "zh": "这家店虽然便宜，但很好吃。",
+          "romaji": "kono mise wa yasui desu ga, oishii desu.",
           "audio": "/audio/n5/grammar/n5-g29-ex1.mp3"
         },
         {
           "ja": "この部屋は狭いですが、明るいです。",
           "zh": "这个房间虽小但明亮。",
+          "romaji": "kono heya wa semai desu ga, akarui desu.",
           "audio": "/audio/n5/grammar/n5-g29-ex2.mp3"
         }
       ],
@@ -708,11 +766,13 @@
         {
           "ja": "この料理はおいしいですね。",
           "zh": "这道菜很好吃呢。",
+          "romaji": "kono ryouri wa oishii desu ne.",
           "audio": "/audio/n5/grammar/n5-g30-ex1.mp3"
         },
         {
           "ja": "明日は朝が早いですよ。",
           "zh": "明天要早起哦。",
+          "romaji": "ashita wa asa ga hayai desu yo.",
           "audio": "/audio/n5/grammar/n5-g30-ex2.mp3"
         }
       ],

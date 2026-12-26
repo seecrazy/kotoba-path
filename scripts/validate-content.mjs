@@ -54,6 +54,19 @@ function referenceAudio(relPath, label) {
   }
   if (!audioRefs.has(relPath)) audioRefs.set(relPath, label);
 }
+function isPureRomaji(value) {
+  return (
+    typeof value === 'string' &&
+    value.trim().length > 0 &&
+    value === value.trim() &&
+    !/\s{2,}/.test(value) &&
+    /[A-Za-z]/.test(value) &&
+    !/[\u3040-\u30ff\u4e00-\u9fff0-9０-９]/.test(value)
+  );
+}
+function isChineseText(value) {
+  return typeof value === 'string' && value.trim().length > 0 && /[\u4e00-\u9fff]/.test(value);
+}
 
 const ajv = new Ajv2020({ allErrors: true, strict: false });
 const schemaFiles = {
@@ -128,6 +141,10 @@ for (const lv of levelsToCheck) {
   const lvTarget = targets.levels[lv];
   const title = lv.toUpperCase();
   const dir = path.join(DATA, lv);
+  let romajiExpected = 0;
+  let romajiValid = 0;
+  let textParagraphs = 0;
+  let textZhValid = 0;
 
   // 词汇
   const vocabFile = path.join(dir, 'vocab.json');
@@ -146,6 +163,9 @@ for (const lv of levelsToCheck) {
       if (!item.kana && !item.word && !item.reading) fail(`${title} 词汇字段缺失：${item.id}`);
       referenceAudio(item.audio, `${title} 词汇 ${item.id} 单词`);
       referenceAudio(item.example?.audio, `${title} 词汇 ${item.id} 例句`);
+      romajiExpected += 1;
+      if (isPureRomaji(item.example?.romaji)) romajiValid += 1;
+      else fail(`${title} 词汇 ${item.id} 例句罗马音缺失或非法：${JSON.stringify(item.example?.romaji)}`);
     }
   }
 
@@ -166,6 +186,9 @@ for (const lv of levelsToCheck) {
       if (!item.cloze?.sentence?.includes('____')) fail(`${title} 语法 ${item.id} 缺少 cloze`);
       for (const [i, ex] of (item.examples || []).entries()) {
         referenceAudio(ex.audio, `${title} 语法 ${item.id} 例句 ${i + 1}`);
+        romajiExpected += 1;
+        if (isPureRomaji(ex.romaji)) romajiValid += 1;
+        else fail(`${title} 语法 ${item.id} 例句 ${i + 1} 罗马音缺失或非法：${JSON.stringify(ex.romaji)}`);
       }
     }
   }
@@ -189,7 +212,42 @@ for (const lv of levelsToCheck) {
         fail(`${title} 课文 ${item.id} charCount=${item.charCount} 与实际 ${actual} 不一致`);
       }
       referenceAudio(item.audio, `${title} 课文 ${item.id}`);
+      const paragraphCount = (item.body || []).length;
+      textParagraphs += paragraphCount;
+      if (!Array.isArray(item.bodyZh) || item.bodyZh.length !== paragraphCount) {
+        fail(`${title} 课文 ${item.id} 译文段数与正文不一致（${item.bodyZh?.length ?? 0}/${paragraphCount}）`);
+      } else {
+        for (const [i, zh] of item.bodyZh.entries()) {
+          if (isChineseText(zh)) textZhValid += 1;
+          else fail(`${title} 课文 ${item.id} 第 ${i + 1} 段缺少中文译文`);
+        }
+      }
+      romajiExpected += paragraphCount;
+      if (!Array.isArray(item.bodyRomaji) || item.bodyRomaji.length !== paragraphCount) {
+        fail(`${title} 课文 ${item.id} 罗马音段数与正文不一致（${item.bodyRomaji?.length ?? 0}/${paragraphCount}）`);
+      } else {
+        for (const [i, romaji] of item.bodyRomaji.entries()) {
+          if (isPureRomaji(romaji)) romajiValid += 1;
+          else fail(`${title} 课文 ${item.id} 第 ${i + 1} 段罗马音缺失或非法：${JSON.stringify(romaji)}`);
+        }
+      }
     }
+    addRow(
+      title,
+      '课文译文·逐段',
+      textParagraphs,
+      textZhValid,
+      textParagraphs > 0 && textZhValid === textParagraphs,
+      textParagraphs > 0 ? `共 ${textParagraphs} 段` : '',
+    );
+    addRow(
+      title,
+      '罗马音·例句与课文',
+      romajiExpected,
+      romajiValid,
+      romajiExpected > 0 && romajiValid === romajiExpected,
+      '词汇例句 / 语法例句 / 课文逐段',
+    );
   }
 
   // 练习

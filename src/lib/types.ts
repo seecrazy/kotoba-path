@@ -52,13 +52,14 @@ export interface VocabItem {
   romaji: string;
   pos: string[];
   zh: string[];
-  example: { ja: string; zh?: string; en?: string; audio: string };
+  example: { ja: string; romaji: string; zh?: string; en?: string; audio: string };
   audio: string;
 }
 
 export interface GrammarExample {
   ja: string;
   zh: string;
+  romaji: string;
   audio: string;
 }
 
@@ -80,6 +81,8 @@ export interface TextItem {
   type: '会話' | '文章';
   summaryZh: string;
   body: string[];
+  bodyZh: string[];
+  bodyRomaji: string[];
   charCount: number;
   audio: string;
 }

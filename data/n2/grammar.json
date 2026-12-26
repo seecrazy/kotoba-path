@@ -12,11 +12,13 @@
         {
           "ja": "人口の増加に伴って、住宅問題が深刻になった。",
           "zh": "随着人口增加，住房问题变得严重。",
+          "romaji": "jinkou no zouka ni tomonatte, juutaku mondai ga shinkoku ni natta.",
           "audio": "/audio/n2/grammar/n2-g01-ex1.mp3"
         },
         {
           "ja": "経済の成長に伴って、人々の生活も豊かになった。",
           "zh": "随着经济增长，人们的生活也富裕起来。",
+          "romaji": "keizai no seichou ni tomonatte, hitobito no seikatsu mo yutaka ni natta.",
           "audio": "/audio/n2/grammar/n2-g01-ex2.mp3"
         }
       ],
@@ -36,11 +38,13 @@
         {
           "ja": "経験に応じて、給料を決める。",
           "zh": "根据经验决定工资。",
+          "romaji": "keiken ni oujite, kyuuryou o kimeru.",
           "audio": "/audio/n2/grammar/n2-g02-ex1.mp3"
         },
         {
           "ja": "客の要望に応じて、メニューを変えた。",
           "zh": "根据客人的要求改了菜单。",
+          "romaji": "kyaku no youbou ni oujite, menyuu o kaeta.",
           "audio": "/audio/n2/grammar/n2-g02-ex2.mp3"
         }
       ],
@@ -60,11 +64,13 @@
         {
           "ja": "川に沿って、道が続いている。",
           "zh": "沿着河边有一条路。",
+          "romaji": "kawa ni sotte, michi ga tsuzuite iru.",
           "audio": "/audio/n2/grammar/n2-g03-ex1.mp3"
         },
         {
           "ja": "計画に沿って、工事を進めている。",
           "zh": "按照计划推进工程。",
+          "romaji": "keikaku ni sotte, kouji o susumete iru.",
           "audio": "/audio/n2/grammar/n2-g03-ex2.mp3"
         }
       ],
@@ -84,11 +90,13 @@
         {
           "ja": "事実に基づいて、判断すべきだ。",
           "zh": "应该基于事实判断。",
+          "romaji": "jijitsu ni motozuite, handan su beki da.",
           "audio": "/audio/n2/grammar/n2-g04-ex1.mp3"
         },
         {
           "ja": "データに基づいて、報告書を書いた。",
           "zh": "基于数据写了报告。",
+          "romaji": "deeta ni motozuite, houkokusho o kaita.",
           "audio": "/audio/n2/grammar/n2-g04-ex2.mp3"
         }
       ],
@@ -108,11 +116,13 @@
         {
           "ja": "環境問題をめぐって、議論が続いている。",
           "zh": "围绕环境问题，讨论仍在继续。",
+          "romaji": "kankyou mondai o megutte, giron ga tsuzuite iru.",
           "audio": "/audio/n2/grammar/n2-g05-ex1.mp3"
         },
         {
           "ja": "新しい法律をめぐって、賛成と反対の意見が分かれた。",
           "zh": "围绕新法律，赞成和反对意见分歧。",
+          "romaji": "atarashii houritsu o megutte, sansei to hantai no iken ga wakareta.",
           "audio": "/audio/n2/grammar/n2-g05-ex2.mp3"
         }
       ],
@@ -132,11 +142,13 @@
         {
           "ja": "十年にわたって、研究を続けてきた。",
           "zh": "历经十年持续研究。",
+          "romaji": "juunen ni watatte, kenkyuu o tsuzukete kita.",
           "audio": "/audio/n2/grammar/n2-g06-ex1.mp3"
         },
         {
           "ja": "この祭りは百年以上にわたって続いている。",
           "zh": "这个节日持续了一百多年。",
+          "romaji": "kono matsuri wa hyakunen ijou ni watatte tsuzuite iru.",
           "audio": "/audio/n2/grammar/n2-g06-ex2.mp3"
         }
       ],
@@ -156,11 +168,13 @@
         {
           "ja": "交流を通じて、理解を深めた。",
           "zh": "通过交流加深了理解。",
+          "romaji": "kouryuu o tsuujite, rikai o fukameta.",
           "audio": "/audio/n2/grammar/n2-g07-ex1.mp3"
         },
         {
           "ja": "友人を通じて、その仕事を紹介された。",
           "zh": "通过朋友介绍了那份工作。",
+          "romaji": "yuujin o tsuujite, sono shigoto o shoukai sareta.",
           "audio": "/audio/n2/grammar/n2-g07-ex2.mp3"
         }
       ],
@@ -180,11 +194,13 @@
         {
           "ja": "参加者は学生に限ります。",
           "zh": "参加者仅限学生。",
+          "romaji": "sankasha wa gakusei ni kagirimasu.",
           "audio": "/audio/n2/grammar/n2-g08-ex1.mp3"
         },
         {
           "ja": "この割引は会員に限ります。",
           "zh": "这个折扣仅限会员。",
+          "romaji": "kono waribiki wa kaiin ni kagirimasu.",
           "audio": "/audio/n2/grammar/n2-g08-ex2.mp3"
         }
       ],
@@ -204,11 +220,13 @@
         {
           "ja": "うちの子に限って、そんなことをするはずがない。",
           "zh": "偏偏我家孩子，不可能做那种事。",
+          "romaji": "uchi no ko ni kagitte, sonna koto o suru hazu ga nai.",
           "audio": "/audio/n2/grammar/n2-g09-ex1.mp3"
         },
         {
           "ja": "大事な試合の日に限って、風邪をひいてしまった。",
           "zh": "偏偏在重要比赛那天感冒了。",
+          "romaji": "daiji na shiai no hi ni kagitte, kaze o hiite shimatta.",
           "audio": "/audio/n2/grammar/n2-g09-ex2.mp3"
         }
       ],
@@ -228,11 +246,13 @@
         {
           "ja": "事故があったので、会議を中止せざるを得ない。",
           "zh": "因为发生事故，不得不中止会议。",
+          "romaji": "jiko ga atta no de, kaigi o chuushi sezaru o enai.",
           "audio": "/audio/n2/grammar/n2-g10-ex1.mp3"
         },
         {
           "ja": "約束の時間に遅れそうなので、タクシーを使わざるを得ない。",
           "zh": "眼看要迟到，不得不坐出租车。",
+          "romaji": "yakusoku no jikan ni okuresou na no de, takushii o tsukawazaru o enai.",
           "audio": "/audio/n2/grammar/n2-g10-ex2.mp3"
         }
       ],
@@ -252,11 +272,13 @@
         {
           "ja": "そんなに働いたら、体を壊しかねない。",
           "zh": "那样工作的话，可能会搞坏身体。",
+          "romaji": "sonnani hataraitara, karada o kowashi kanenai.",
           "audio": "/audio/n2/grammar/n2-g11-ex1.mp3"
         },
         {
           "ja": "そんなにスピードを出したら、事故を起こしかねない。",
           "zh": "开那么快可能会出事故。",
+          "romaji": "sonnani supiido o dashitara, jiko o okoshi kanenai.",
           "audio": "/audio/n2/grammar/n2-g11-ex2.mp3"
         }
       ],
@@ -276,11 +298,13 @@
         {
           "ja": "その質問にはお答えしかねます。",
           "zh": "那个问题我难以回答。",
+          "romaji": "sono shitsumon ni wa okotae shi kanemasu.",
           "audio": "/audio/n2/grammar/n2-g12-ex1.mp3"
         },
         {
           "ja": "申し訳ありませんが、そのご要望には応じかねます。",
           "zh": "抱歉，难以满足您的要求。",
+          "romaji": "moushiwake arimasen ga, sono goyoubou ni wa ouji kanemasu.",
           "audio": "/audio/n2/grammar/n2-g12-ex2.mp3"
         }
       ],
@@ -300,11 +324,13 @@
         {
           "ja": "誰でも間違え得る。",
           "zh": "任何人都可能犯错。",
+          "romaji": "dare demo machigae eru.",
           "audio": "/audio/n2/grammar/n2-g13-ex1.mp3"
         },
         {
           "ja": "誰にでも失敗はあり得る。",
           "zh": "谁都可能失败。",
+          "romaji": "dare ni demo shippai wa ari eru.",
           "audio": "/audio/n2/grammar/n2-g13-ex2.mp3"
         }
       ],
@@ -324,11 +350,13 @@
         {
           "ja": "地域の人口は減少しつつある。",
           "zh": "地区人口正在减少。",
+          "romaji": "chiiki no jinkou wa genshou shitsutsu aru.",
           "audio": "/audio/n2/grammar/n2-g14-ex1.mp3"
         },
         {
           "ja": "世界の気温は上がりつつある。",
           "zh": "全球气温正在上升。",
+          "romaji": "sekai no kion wa agaritsutsu aru.",
           "audio": "/audio/n2/grammar/n2-g14-ex2.mp3"
         }
       ],
@@ -348,11 +376,13 @@
         {
           "ja": "都市の人口が増える一方で、地方では減っている。",
           "zh": "城市人口增加，另一方面地方却在减少。",
+          "romaji": "toshi no jinkou ga fueru ippou de, chihou de wa hette iru.",
           "audio": "/audio/n2/grammar/n2-g15-ex1.mp3"
         },
         {
           "ja": "この薬はよく効く一方で、眠くなることもある。",
           "zh": "这药很有效，另一方面也会让人犯困。",
+          "romaji": "kono kusuri wa yoku kiku ippou de, nemuku naru koto mo aru.",
           "audio": "/audio/n2/grammar/n2-g15-ex2.mp3"
         }
       ],
@@ -372,11 +402,13 @@
         {
           "ja": "便利な反面、使い方が複雑だ。",
           "zh": "虽然方便，但使用方法复杂。",
+          "romaji": "benri na hanmen, tsukaikata ga fukuzatsu da.",
           "audio": "/audio/n2/grammar/n2-g16-ex1.mp3"
         },
         {
           "ja": "この機械は便利な反面、値段が高い。",
           "zh": "这台机器虽然方便，但价格贵。",
+          "romaji": "kono kikai wa benri na hanmen, nedan ga takai.",
           "audio": "/audio/n2/grammar/n2-g16-ex2.mp3"
         }
       ],
@@ -396,11 +428,13 @@
         {
           "ja": "買ったものの、一度も使っていない。",
           "zh": "虽然买了，却一次也没用过。",
+          "romaji": "katta mono no, ichido mo tsukatte inai.",
           "audio": "/audio/n2/grammar/n2-g17-ex1.mp3"
         },
         {
           "ja": "引き受けたものの、どう進めればいいか分からない。",
           "zh": "虽然接下了，却不知如何推进。",
+          "romaji": "hikiuketa mono no, dou susumereba ii ka wakaranai.",
           "audio": "/audio/n2/grammar/n2-g17-ex2.mp3"
         }
       ],
@@ -420,11 +454,13 @@
         {
           "ja": "高いからといって、品質がいいとは限らない。",
           "zh": "虽说贵，未必质量就好。",
+          "romaji": "takai kara to itte, hinshitsu ga ii to wa kagiranai.",
           "audio": "/audio/n2/grammar/n2-g18-ex1.mp3"
         },
         {
           "ja": "安いからといって、たくさん買う必要はない。",
           "zh": "虽说便宜，也没必要买很多。",
+          "romaji": "yasui kara to itte, takusan kau hitsuyou wa nai.",
           "audio": "/audio/n2/grammar/n2-g18-ex2.mp3"
         }
       ],
@@ -444,11 +480,13 @@
         {
           "ja": "有名な店がおいしいとは限らない。",
           "zh": "有名的店未必好吃。",
+          "romaji": "yuumei na mise ga oishii to wa kagiranai.",
           "audio": "/audio/n2/grammar/n2-g19-ex1.mp3"
         },
         {
           "ja": "有名な人がみんな正しいとは限らない。",
           "zh": "有名的人未必都正确。",
+          "romaji": "yuumei na hito ga minna tadashii to wa kagiranai.",
           "audio": "/audio/n2/grammar/n2-g19-ex2.mp3"
         }
       ],
@@ -468,11 +506,13 @@
         {
           "ja": "彼は大学生にしては、落ち着いている。",
           "zh": "作为大学生，他显得很沉稳。",
+          "romaji": "kare wa daigakusei ni shite wa, ochitsuite iru.",
           "audio": "/audio/n2/grammar/n2-g20-ex1.mp3"
         },
         {
           "ja": "この部屋は狭いにしては、家賃が高い。",
           "zh": "这房间就面积而言租金偏高。",
+          "romaji": "kono heya wa semai ni shite wa, yachin ga takai.",
           "audio": "/audio/n2/grammar/n2-g20-ex2.mp3"
         }
       ],
@@ -492,11 +532,13 @@
         {
           "ja": "値段が高いわりに、味は普通だ。",
           "zh": "价格虽高，味道却很普通。",
+          "romaji": "nedan ga takai wari ni, aji wa futsuu da.",
           "audio": "/audio/n2/grammar/n2-g21-ex1.mp3"
         },
         {
           "ja": "この店は人気があるわりに、サービスがよくない。",
           "zh": "这家店虽然人气高，服务却不怎么好。",
+          "romaji": "kono mise wa ninki ga aru wari ni, saabisu ga yokunai.",
           "audio": "/audio/n2/grammar/n2-g21-ex2.mp3"
         }
       ],
@@ -516,11 +558,13 @@
         {
           "ja": "さすがプロだけあって、仕事が早い。",
           "zh": "不愧是专业人士，工作效率很高。",
+          "romaji": "sasuga puro dake atte, shigoto ga hayai.",
           "audio": "/audio/n2/grammar/n2-g22-ex1.mp3"
         },
         {
           "ja": "彼女はモデルだけあって、姿勢がきれいだ。",
           "zh": "不愧是模特，姿态很美。",
+          "romaji": "kanojo wa moderu dake atte, shisei ga kirei da.",
           "audio": "/audio/n2/grammar/n2-g22-ex2.mp3"
         }
       ],
@@ -540,11 +584,13 @@
         {
           "ja": "台風が上陸する恐れがある。",
           "zh": "台风有登陆的危险。",
+          "romaji": "taifuu ga jouriku suru osore ga aru.",
           "audio": "/audio/n2/grammar/n2-g23-ex1.mp3"
         },
         {
           "ja": "大雪で電車が遅れる恐れがある。",
           "zh": "大雪可能导致电车晚点。",
+          "romaji": "ooyuki de densha ga okureru osore ga aru.",
           "audio": "/audio/n2/grammar/n2-g23-ex2.mp3"
         }
       ],
@@ -564,11 +610,13 @@
         {
           "ja": "詳しいことが分かり次第、ご連絡します。",
           "zh": "一旦了解详细情况就联系您。",
+          "romaji": "kuwashii koto ga wakari shidai, gorenraku shimasu.",
           "audio": "/audio/n2/grammar/n2-g24-ex1.mp3"
         },
         {
           "ja": "準備ができ次第、出発します。",
           "zh": "一准备好就出发。",
+          "romaji": "junbi ga deki shidai, shuppatsu shimasu.",
           "audio": "/audio/n2/grammar/n2-g24-ex2.mp3"
         }
       ],
@@ -588,11 +636,13 @@
         {
           "ja": "内容を確認した上で、返事をします。",
           "zh": "确认内容之后再回复。",
+          "romaji": "naiyou o kakunin shita ue de, henji o shimasu.",
           "audio": "/audio/n2/grammar/n2-g25-ex1.mp3"
         },
         {
           "ja": "よく考えた上で、決めたほうがいい。",
           "zh": "最好充分考虑之后再决定。",
+          "romaji": "yoku kangaeta ue de, kimeta hou ga ii.",
           "audio": "/audio/n2/grammar/n2-g25-ex2.mp3"
         }
       ],
@@ -612,11 +662,13 @@
         {
           "ja": "期待に反して、結果は失敗だった。",
           "zh": "与期待相反，结果失败了。",
+          "romaji": "kitai ni hanshite, kekka wa shippai datta.",
           "audio": "/audio/n2/grammar/n2-g26-ex1.mp3"
         },
         {
           "ja": "予想に反して、客はほとんど来なかった。",
           "zh": "与预想相反，客人几乎没来。",
+          "romaji": "yosou ni hanshite, kyaku wa hotondo konakatta.",
           "audio": "/audio/n2/grammar/n2-g26-ex2.mp3"
         }
       ],
@@ -636,11 +688,13 @@
         {
           "ja": "料金に加えて、手数料もかかる。",
           "zh": "除了费用，还要花手续费。",
+          "romaji": "ryoukin ni kuwaete, tesuuryou mo kakaru.",
           "audio": "/audio/n2/grammar/n2-g27-ex1.mp3"
         },
         {
           "ja": "雨に加えて、風も強くなってきた。",
           "zh": "除了雨，风也变大了。",
+          "romaji": "ame ni kuwaete, kaze mo tsuyoku natte kita.",
           "audio": "/audio/n2/grammar/n2-g27-ex2.mp3"
         }
       ],
@@ -660,11 +714,13 @@
         {
           "ja": "今後の対応は、上司の判断次第だ。",
           "zh": "今后的应对取决于上司的判断。",
+          "romaji": "kongo no taiou wa, joushi no handan shidai da.",
           "audio": "/audio/n2/grammar/n2-g28-ex1.mp3"
         },
         {
           "ja": "成功するかどうかは、君の努力次第だ。",
           "zh": "能否成功取决于你的努力。",
+          "romaji": "seikou suru ka dou ka wa, kimi no doryoku shidai da.",
           "audio": "/audio/n2/grammar/n2-g28-ex2.mp3"
         }
       ],
@@ -684,11 +740,13 @@
         {
           "ja": "冬は風邪をひきがちだ。",
           "zh": "冬天容易感冒。",
+          "romaji": "fuyu wa kaze o hikigachi da.",
           "audio": "/audio/n2/grammar/n2-g29-ex1.mp3"
         },
         {
           "ja": "彼は遅刻がちなので、注意したほうがいい。",
           "zh": "他经常迟到，最好提醒一下。",
+          "romaji": "kare wa chikokugachi na no de, chuui shita hou ga ii.",
           "audio": "/audio/n2/grammar/n2-g29-ex2.mp3"
         }
       ],
@@ -708,11 +766,13 @@
         {
           "ja": "この部屋は少し子供っぽい。",
           "zh": "这个房间有点孩子气。",
+          "romaji": "kono heya wa sukoshi kodomoppoi.",
           "audio": "/audio/n2/grammar/n2-g30-ex1.mp3"
         },
         {
           "ja": "彼は忘れっぽくて困る。",
           "zh": "他健忘，真让人头疼。",
+          "romaji": "kare wa wasureppokute komaru.",
           "audio": "/audio/n2/grammar/n2-g30-ex2.mp3"
         }
       ],

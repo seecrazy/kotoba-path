@@ -31,10 +31,11 @@
           },
           "example": {
             "type": "object",
-            "required": ["ja", "audio"],
+            "required": ["ja", "romaji", "audio"],
             "additionalProperties": false,
             "properties": {
               "ja": { "type": "string", "minLength": 6 },
+              "romaji": { "type": "string", "minLength": 3 },
               "zh": { "type": "string" },
               "en": { "type": "string" },
               "audio": { "type": "string", "pattern": "^/audio/[A-Za-z0-9_./-]+\\.mp3$" }

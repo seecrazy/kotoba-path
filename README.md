@@ -1,6 +1,6 @@
 # 言之道 · Kotoba Path
 
-> 从五十音到 JLPT N1 的纯静态日语学习站点 —— Vite + TypeScript，无后端、无需登录，所有词条、例句与课文均配有 MP3 朗读。
+> 从五十音到 JLPT N1 的纯静态日语学习站点 —— Vite + TypeScript，无后端、无需登录，所有词条、例句与课文均配有 MP3 朗读；全部课文附逐段中文翻译，例句与课文可切换查看罗马音。
 
 [![Vite](https://img.shields.io/badge/Vite-7.x-646CFF?logo=vite&logoColor=white)](https://vite.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -11,7 +11,7 @@
 **言之道 Kotoba Path** 是一条清晰的日语学习路径：**五十音 → N5 → N4 → N3 → N2 → N1**。它不是题库拼盘，而是一个「学 → 读 → 练」闭环的自学站点：
 
 - 在**五十音**阶段打好假名基础：平/片假名 208 条，配例词、笔顺 SVG、朗读音频，以及看/读/听三类专项测验。
-- 在 **N5–N1** 阶段逐级进阶：每级 200 个词汇、30 个语法点、10 篇课文、50 道练习，全部内容配套音频，可听音跟读、搜索筛选、标记掌握、即时判分与解析。
+- 在 **N5–N1** 阶段逐级进阶：每级 200 个词汇、30 个语法点、10 篇课文、50 道练习，全部内容配套音频，可听音跟读、搜索筛选、标记掌握、即时判分与解析；课文提供逐段中文翻译，词汇例句、语法例句与课文正文均可切换查看罗马音。
 - 学习进度只保存在浏览器 `localStorage` 中，不上传到任何服务器；站点构建为纯静态文件，可直接部署到 GitHub Pages。
 
 > 设计文档见 [docs/DESIGN.md](docs/DESIGN.md)，模块交付记录见 [docs/PROGRESS.md](docs/PROGRESS.md)，交接说明与收尾自检见 [docs/HANDOFF.md](docs/HANDOFF.md)。
@@ -35,27 +35,27 @@ https://<your-github-username>.github.io/kotoba-path/
 | ![首页](docs/screenshots/home.png) | ![五十音表](docs/screenshots/kana.png) |
 | **五十音 · 片假名拗音** | **五十音 · 专项测验** |
 | ![片假名拗音](docs/screenshots/kana-yoon.png) | ![五十音测验](docs/screenshots/quiz.png) |
-| **N5 · 词汇（搜索 / 筛选 / 掌握标记）** | **N5 · 语法（接续、释义、例句与填空）** |
+| **N5 · 词汇（开启例句罗马音）** | **N5 · 语法（接续、释义、例句与罗马音）** |
 | ![N5 词汇](docs/screenshots/vocab.png) | ![N5 语法](docs/screenshots/grammar.png) |
-| **N3 · 课文列表** | **课文阅读（会话气泡与整篇音频）** |
+| **N3 · 课文列表** | **课文阅读（逐段中文翻译与罗马音）** |
 | ![课文列表](docs/screenshots/texts.png) | ![课文阅读](docs/screenshots/reader.png) |
-| **N5 · 练习（选择 / 填空 / 排序）** | **移动端 · 首页** |
-| ![练习](docs/screenshots/practice.png) | ![移动端首页](docs/screenshots/mobile-home.png) |
+| **移动端 · 课文阅读（译文 / 罗马音开关）** | **N5 · 练习（选择 / 填空 / 排序）** |
+| ![移动端课文阅读](docs/screenshots/mobile-reader.png) | ![练习](docs/screenshots/practice.png) |
 
-移动端五十音表见 [`docs/screenshots/mobile-kana.png`](docs/screenshots/mobile-kana.png)。截图由 Playwright 在 `vite preview` 产物上实际访问生成，位于 `docs/screenshots/`。
+移动端首页见 [`docs/screenshots/mobile-home.png`](docs/screenshots/mobile-home.png)，移动端五十音表见 [`docs/screenshots/mobile-kana.png`](docs/screenshots/mobile-kana.png)。截图由 Playwright 在 `vite preview` 产物上实际访问生成，共 12 张，位于 `docs/screenshots/`。
 
 ## 功能特性
 
 - **五十音完整体系**：平假名与片假名各 104 条（清音 46、浊音 20、半浊音 5、拗音 33），按清音 / 浊音 / 拗音分 Tab 展示；每条含罗马音、例词（汉字或写法、读音、中文释义）、朗读音频与 KanjiVG 笔顺 SVG。拗音拆分展示两个组成假名，并附字形要点说明。
 - **102 道专项测验**：看假名选读音 36 题、看读音选假名 34 题、听音选假名 32 题；选项经同音假名排重（如 じ/ぢ、ず/づ），前端每轮随机抽 10 题，即时反馈、计分、错题回顾，并记录本机最佳成绩。
 - **五级 JLPT 内容**：N5–N1 每级 200 词汇、30 语法点、10 篇课文、50 道练习；支持跨模块内容联动（如语法重点词高亮、课文上下篇切换）。
-- **词汇模块**：按假名、汉字、中文释义、罗马音搜索；按词性筛选；仅看未掌握；分页浏览；单词与例句逐条音频；一键标记 / 取消掌握，首页与级别页进度条同步。
-- **语法模块**：展示句型、接续、中文释义、补充说明与 2 条例句（日文 + 中文 + 音频），例句重点词高亮，附「语法填空」折叠答案；支持关键词搜索与索引快速跳转（带闪烁定位）。
-- **课文阅读器**：每级 10 篇原创日文（会話 / 文章），每篇非空白字符数 ≥ 300；会话以气泡呈现，文章首字下沉；支持整篇朗读、三档字号调节、摘要折叠、上一篇 / 下一篇切换。
+- **词汇模块**：按假名、汉字、中文释义、罗马音搜索；按词性筛选；仅看未掌握；分页浏览；单词与例句逐条音频；工具栏「罗马音」开关可显示 / 隐藏全部例句罗马音；一键标记 / 取消掌握，首页与级别页进度条同步。
+- **语法模块**：展示句型、接续、中文释义、补充说明与 2 条例句（日文 + 罗马音 + 中文 + 音频），例句重点词高亮，工具栏「罗马音」开关可显示 / 隐藏例句罗马音，附「语法填空」折叠答案；支持关键词搜索与索引快速跳转（带闪烁定位）。
+- **课文阅读器**：每级 10 篇原创日文（会話 / 文章），每篇非空白字符数 ≥ 300；全部 50 篇课文提供逐段中文翻译与全文罗马音，阅读器内置「中文翻译」「罗马音」开关（默认显示译文、隐藏罗马音，偏好保存在本机）；会话以气泡呈现，文章首字下沉；支持整篇朗读、字号调节、摘要折叠、上一篇 / 下一篇切换。
 - **练习系统**：每级 50 题（20 题选择、15 题语法填空、15 题句子排序），可按题型筛选；排序题点击词块拼句并可撤回；逐题判分、显示解析，结束后给出成绩环、错题回顾与本机最佳记录；另提供「答案速览」按题型查看全部答案与解析。
 - **全站音频**：2558 个非空 MP3（61.8 MB），统一日语女声 `ja-JP-NanamiNeural`；全局互斥播放、播放中按钮动效、失败提示 toast、切页自动停止。
-- **纯静态与本地化**：Hash 路由适配 GitHub Pages 子路径；进度保存于 `localStorage`（`kotoba-path-progress-v1`）；无后端、无第三方运行时依赖；响应式布局覆盖桌面与手机。
-- **可复现的内容流水线**：种子 JSON → 分批生成 → JSON Schema 校验 → 写入 `data/`；验收脚本检查数量、Schema、字数、笔顺 SVG 与 MP3 引用，任一项不达标以 exit 1 退出。
+- **纯静态与本地化**：Hash 路由适配 GitHub Pages 子路径；进度保存于 `localStorage`（`kotoba-path-progress-v1`），翻译 / 罗马音开关偏好保存于 `kotoba-path-display-v1`；无后端、无第三方运行时依赖；响应式布局覆盖桌面与手机。
+- **可复现的内容流水线**：种子 JSON → 分批生成 → JSON Schema 校验 → 写入 `data/`；验收脚本检查数量、Schema、字数、逐段中文翻译、罗马音、笔顺 SVG 与 MP3 引用，任一项不达标以 exit 1 退出。
 
 ## 技术栈
 
@@ -68,7 +68,7 @@ https://<your-github-username>.github.io/kotoba-path/
 | 内容生成 | Node ESM 脚本 + tiny-segmenter | 读取种子分批生成、拆句排序、固定种子可复现 |
 | 音频合成 | Python 3 + edge-tts 7.x | 并发合成、失败重试、临时文件原子替换、已存在跳过 |
 | 笔顺图 | KanjiVG（SVG） | 148 个假名 / 拗音部件 SVG，静态存放于 `public/strokes/` |
-| 本地存储 | `localStorage` | 词汇掌握列表、五十音测验成绩、各级练习记录 |
+| 本地存储 | `localStorage` | 词汇掌握列表、五十音测验成绩、各级练习记录、翻译 / 罗马音显示偏好 |
 | 部署 | GitHub Actions + GitHub Pages | 构建前校验内容，自动解析子路径并发布 `dist/` |
 
 ## 目录结构
@@ -137,7 +137,7 @@ npm run preview
 
 ```bash
 npm run content    # 种子 → 分批生成 → Schema 校验 → 写入 data/
-npm run validate   # 全量验收数量、Schema、字数、笔顺 SVG 与 MP3（不达标 exit 1）
+npm run validate   # 全量验收数量、Schema、字数、翻译、罗马音、笔顺 SVG 与 MP3（不达标 exit 1）
 npm run audio      # 用 edge-tts 补齐缺失音频（已存在且 ≥200B 自动跳过）
 npm run check      # 等价于 npm run validate && npm run build
 ```
@@ -147,7 +147,7 @@ npm run check      # 等价于 npm run validate && npm run build
 可选的端到端冒烟测试（需要 `npm run preview -- --port 4173` 运行中，且安装 `pip install playwright && playwright install chromium`）：
 
 ```bash
-python3 scripts/smoke-test.py   # 120 项断言：五十音/测验/词汇/语法/课文/练习/重置进度
+python3 scripts/smoke-test.py   # 159 项断言：首页/五十音/测验/词汇/语法/课文（含译文与罗马音开关）/练习/重置进度
 ```
 
 ### 内容流水线用法
@@ -171,7 +171,7 @@ node scripts/generate-audio.mjs --module n5 --concurrency 10
 node scripts/generate-audio.mjs --limit 20
 ```
 
-验收脚本会输出表格化报告（计划数 / 完成数 / 状态 / 备注）与音频合计大小；数量不足、Schema 不符、课文不足 300 字、笔顺 SVG 缺失或 MP3 缺失 / 小于 200 字节时以 **exit 1** 退出。
+验收脚本会输出表格化报告（计划数 / 完成数 / 状态 / 备注）与音频合计大小；数量不足、Schema 不符、课文不足 300 字或缺逐段译文 / 罗马音、笔顺 SVG 缺失或 MP3 缺失 / 小于 200 字节时以 **exit 1** 退出。
 
 ## 内容体系数量统计
 
@@ -209,9 +209,11 @@ node scripts/generate-audio.mjs --limit 20
 | 语法点（含例句） | 150（300 句） |
 | 课文 | 50 篇（每篇 ≥ 300 字） |
 | 练习题 | 250 |
+| 课文逐段中文翻译 | 352 段（N5 91 / N4 76 / N3 71 / N2 61 / N1 53） |
+| 例句与课文罗马音 | 1652 条（词汇例句 1000 + 语法例句 300 + 课文段落 352） |
 | **MP3 音频** | **2558 个，共 61.8 MB** |
 
-音频数量核算：五十音 208 条 + N5–N1 每级（词汇单词 200 + 词汇例句 200 + 语法例句 60 + 课文全文 10 = 470）= 208 + 2350 = **2558**。`npm run validate` 全量验收共 40 项指标全部达标。
+音频数量核算：五十音 208 条 + N5–N1 每级（词汇单词 200 + 词汇例句 200 + 语法例句 60 + 课文全文 10 = 470）= 208 + 2350 = **2558**。`npm run validate` 全量验收共 50 项指标全部达标（其中新增 5 级逐段译文与罗马音指标）。
 
 ## 音频生成说明
 

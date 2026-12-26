@@ -24,6 +24,7 @@ export function renderAbout(): string {
             <li><strong>五十音</strong>：平假名 / 片假名各 ${levelTotals.kanaItems / 2} 条（清音、浊音、半浊音、拗音），配套笔顺 SVG 与 ${levelTotals.kanaQuiz} 道专项测验。</li>
             <li><strong>N5–N1</strong>：每级 ${levelTotals.vocab / 5} 个词汇、${levelTotals.grammar / 5} 个语法点、${levelTotals.texts / 5} 篇课文（每篇 ≥ 300 字）、${levelTotals.exercises / 5} 道练习。</li>
             <li><strong>音频</strong>：合计 ${audioTotal.toLocaleString('en-US')} 个 MP3，覆盖五十音、词汇单词与例句、语法例句、课文全文。</li>
+            <li><strong>辅助文本</strong>：全部 50 篇课文均配逐段中文翻译；词汇例句、语法例句与课文正文支持切换显示罗马音，开关偏好保存在本机。</li>
           </ul>
         </article>
 
@@ -33,7 +34,7 @@ export function renderAbout(): string {
             <li><strong>前端</strong>：Vite + TypeScript（无框架），Hash 路由适配 GitHub Pages 静态托管。</li>
             <li><strong>数据</strong>：JSON Schema（Ajv 2020）约束五类内容，<code>npm run content</code> 生成、<code>npm run validate</code> 验收。</li>
             <li><strong>音频</strong>：Node 脚本收集文本 → Python <code>edge-tts</code> 并发合成 → 已存在自动跳过、失败自动重试。</li>
-            <li><strong>进度</strong>：仅使用浏览器 <code>localStorage</code>，不会上传到任何服务器。</li>
+            <li><strong>进度与偏好</strong>：仅使用浏览器 <code>localStorage</code>（学习进度 <code>kotoba-path-progress-v1</code>、显示偏好 <code>kotoba-path-display-v1</code>），不会上传到任何服务器。</li>
           </ul>
         </article>
 

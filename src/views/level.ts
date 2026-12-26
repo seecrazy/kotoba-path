@@ -1,6 +1,6 @@
 import { levelData, LEVEL_META } from '../lib/data';
 import { audioButton, audioButtonWithText, esc, icons } from '../lib/dom';
-import { loadProgress, toggleVocabMastered } from '../lib/storage';
+import { loadDisplayPrefs, loadProgress, saveDisplayPrefs, toggleVocabMastered } from '../lib/storage';
 import { boldFocus, clozeHtml, pct, posLabel } from '../lib/text';
 import type { GrammarItem, LevelId, TextItem, VocabItem } from '../lib/types';
 import type { LevelTab } from '../lib/router';
@@ -64,8 +64,9 @@ function levelNav(level: LevelId, tab: LevelTab, textId?: string): string {
 function renderVocabShell(level: LevelId): string {
   const items = levelData[level].vocab;
   const posList = [...new Set(items.flatMap((x) => x.pos))];
+  const prefs = loadDisplayPrefs();
   return `
-    <div class="vocab" data-vocab-root>
+    <div class="vocab${prefs.romaji ? '' : ' is-romaji-hidden'}" data-vocab-root>
       <div class="toolbar">
         <label class="search-box">
           <span class="search-icon">${icons.search}</span>
@@ -82,6 +83,7 @@ function renderVocabShell(level: LevelId): string {
           <input type="checkbox" data-vocab-unmastered />
           <span>只看未掌握</span>
         </label>
+        <button type="button" class="toggle-btn" data-vocab-romaji aria-pressed="${prefs.romaji}" title="${prefs.romaji ? '隐藏例句罗马音' : '显示例句罗马音'}">罗马音</button>
         <span class="toolbar-count" data-vocab-count></span>
       </div>
       <div data-vocab-results></div>
@@ -107,6 +109,7 @@ function vocabCard(item: VocabItem, mastered: boolean): string {
             ? `<div class="vocab-example">
                 <div class="example-text">
                   <p class="example-ja">${esc(item.example.ja)}</p>
+                  <p class="example-romaji">${esc(item.example.romaji)}</p>
                   ${item.example.zh ? `<p class="example-zh">${esc(item.example.zh)}</p>` : ''}
                   ${item.example.en ? `<p class="example-en">${esc(item.example.en)}</p>` : ''}
                 </div>
@@ -133,6 +136,8 @@ function mountVocab(root: HTMLElement, level: LevelId): void {
   const searchElEl = root.querySelector<HTMLInputElement>('[data-vocab-search]');
   const posElEl = root.querySelector<HTMLSelectElement>('[data-vocab-pos]');
   const unmasteredElEl = root.querySelector<HTMLInputElement>('[data-vocab-unmastered]');
+  const vocabRoot = root.querySelector<HTMLElement>('[data-vocab-root]');
+  const romajiBtn = root.querySelector<HTMLButtonElement>('[data-vocab-romaji]');
   if (!resultsEl || !paginationEl || !countElEl || !searchElEl || !posElEl || !unmasteredElEl) return;
   const results: HTMLElement = resultsEl;
   const pagination: HTMLElement = paginationEl;
@@ -234,18 +239,30 @@ function mountVocab(root: HTMLElement, level: LevelId): void {
     page = 1;
     renderResults();
   });
+  if (vocabRoot && romajiBtn) {
+    romajiBtn.addEventListener('click', () => {
+      const prefs = loadDisplayPrefs();
+      prefs.romaji = !prefs.romaji;
+      saveDisplayPrefs(prefs);
+      vocabRoot.classList.toggle('is-romaji-hidden', !prefs.romaji);
+      romajiBtn.setAttribute('aria-pressed', String(prefs.romaji));
+      romajiBtn.title = prefs.romaji ? '隐藏例句罗马音' : '显示例句罗马音';
+    });
+  }
   renderResults();
 }
 
 /* ------------------------------ 语法 ------------------------------ */
 function renderGrammarShell(level: LevelId): string {
+  const prefs = loadDisplayPrefs();
   return `
-    <div class="grammar" data-grammar-root>
+    <div class="grammar${prefs.romaji ? '' : ' is-romaji-hidden'}" data-grammar-root>
       <div class="toolbar">
         <label class="search-box">
           <span class="search-icon">${icons.search}</span>
           <input type="search" placeholder="搜索语法句型、中文释义或说明…" data-grammar-search autocomplete="off" />
         </label>
+        <button type="button" class="toggle-btn" data-grammar-romaji aria-pressed="${prefs.romaji}" title="${prefs.romaji ? '隐藏例句罗马音' : '显示例句罗马音'}">罗马音</button>
         <span class="toolbar-count" data-grammar-count></span>
       </div>
       <div data-grammar-results></div>
@@ -276,6 +293,7 @@ function grammarCard(g: GrammarItem, index: number): string {
             <span class="ex-no">例 ${i + 1}</span>
             <div class="ex-body">
               <p class="ex-ja">${boldFocus(ex.ja, g.focus)}</p>
+              <p class="ex-romaji">${esc(ex.romaji)}</p>
               <p class="ex-zh">${esc(ex.zh)}</p>
             </div>
             ${audioButton(ex.audio, `播放例句 ${i + 1}`)}
@@ -296,6 +314,8 @@ function mountGrammar(root: HTMLElement, level: LevelId): void {
   const resultsEl = root.querySelector<HTMLElement>('[data-grammar-results]');
   const countElEl = root.querySelector<HTMLElement>('[data-grammar-count]');
   const searchElEl = root.querySelector<HTMLInputElement>('[data-grammar-search]');
+  const grammarRoot = root.querySelector<HTMLElement>('[data-grammar-root]');
+  const romajiBtn = root.querySelector<HTMLButtonElement>('[data-grammar-romaji]');
   if (!resultsEl || !countElEl || !searchElEl) return;
   const results: HTMLElement = resultsEl;
   const countEl: HTMLElement = countElEl;
@@ -305,7 +325,7 @@ function mountGrammar(root: HTMLElement, level: LevelId): void {
     const q = searchEl!.value.trim().toLowerCase();
     const list = all.filter((g) => {
       if (!q) return true;
-      return [g.pattern, g.meaning, g.note, g.formation, ...g.examples.flatMap((e) => [e.ja, e.zh])]
+      return [g.pattern, g.meaning, g.note, g.formation, ...g.examples.flatMap((e) => [e.ja, e.zh, e.romaji])]
         .join(' ')
         .toLowerCase()
         .includes(q);
@@ -333,6 +353,16 @@ function mountGrammar(root: HTMLElement, level: LevelId): void {
     });
   }
   searchEl.addEventListener('input', renderList);
+  if (grammarRoot && romajiBtn) {
+    romajiBtn.addEventListener('click', () => {
+      const prefs = loadDisplayPrefs();
+      prefs.romaji = !prefs.romaji;
+      saveDisplayPrefs(prefs);
+      grammarRoot.classList.toggle('is-romaji-hidden', !prefs.romaji);
+      romajiBtn.setAttribute('aria-pressed', String(prefs.romaji));
+      romajiBtn.title = prefs.romaji ? '隐藏例句罗马音' : '显示例句罗马音';
+    });
+  }
   renderList();
 }
 
@@ -361,36 +391,57 @@ function renderTextsList(level: LevelId): string {
   const dialogues = items.filter((t) => t.type === '会話').length;
   return `
     <div class="texts">
-      <p class="texts-intro">共 ${items.length} 篇：${dialogues} 篇会话、${items.length - dialogues} 篇文章，每篇不少于 300 字，均配整篇朗读音频与中文摘要。</p>
+      <p class="texts-intro">共 ${items.length} 篇：${dialogues} 篇会话、${items.length - dialogues} 篇文章，每篇不少于 300 字，均配整篇朗读音频、逐段中文翻译、全文罗马音与中文摘要。</p>
       <div class="text-grid">${items.map((t, i) => textCard(t, i, level)).join('')}</div>
     </div>
   `;
 }
 
 /* ------------------------------ 课文详情 ------------------------------ */
-function dialogueHtml(body: string[]): string {
+function dialogueHtml(body: string[], bodyZh: string[], bodyRomaji: string[]): string {
   return body
-    .map((line) => {
+    .map((line, i) => {
+      const zh = bodyZh[i] ?? '';
+      const romaji = bodyRomaji[i] ?? '';
       const m = line.match(/^([^：:」]{1,10})[：:](.+)$/);
       if (m) {
         const speaker = m[1].trim();
         const content = m[2].trim();
+        const zhMatch = zh.match(/^([^：:]{1,10})[：:](.+)$/);
+        const zhContent = zhMatch ? zhMatch[2].trim() : zh;
+        const romajiContent = romaji.replace(/^[^:]{1,24}:\s*/, '') || romaji;
         return `
           <div class="dialogue-line">
             <span class="dialogue-avatar" aria-hidden="true">${esc(speaker.slice(0, 1))}</span>
             <div class="dialogue-bubble">
               <span class="dialogue-speaker">${esc(speaker)}</span>
-              <p>${esc(content)}</p>
+              <p class="dialogue-ja">${esc(content)}</p>
+              <p class="dialogue-romaji reader-romaji">${esc(romajiContent)}</p>
+              <p class="dialogue-zh reader-zh">${esc(zhContent)}</p>
             </div>
           </div>`;
       }
-      return `<p class="dialogue-narration">${esc(line)}</p>`;
+      return `
+        <div class="dialogue-narration">
+          <p class="dialogue-narration-ja">${esc(line)}</p>
+          <p class="dialogue-romaji reader-romaji">${esc(romaji)}</p>
+          <p class="dialogue-zh reader-zh">${esc(zh)}</p>
+        </div>`;
     })
     .join('');
 }
 
-function essayHtml(body: string[]): string {
-  return body.map((p) => `<p class="essay-para">${esc(p)}</p>`).join('');
+function essayHtml(body: string[], bodyZh: string[], bodyRomaji: string[]): string {
+  return body
+    .map(
+      (p, i) => `
+        <div class="essay-block">
+          <p class="essay-para">${esc(p)}</p>
+          <p class="essay-para-romaji reader-romaji">${esc(bodyRomaji[i] ?? '')}</p>
+          <p class="essay-para-zh reader-zh">${esc(bodyZh[i] ?? '')}</p>
+        </div>`,
+    )
+    .join('');
 }
 
 function renderTextDetail(level: LevelId, textId: string): string {
@@ -407,8 +458,9 @@ function renderTextDetail(level: LevelId, textId: string): string {
   const item = items[idx];
   const prev = idx > 0 ? items[idx - 1] : null;
   const next = idx < items.length - 1 ? items[idx + 1] : null;
+  const prefs = loadDisplayPrefs();
   return `
-    <article class="reader" data-reader>
+    <article class="reader${prefs.translation ? '' : ' is-translation-hidden'}${prefs.romaji ? '' : ' is-romaji-hidden'}" data-reader>
       <header class="reader-head">
         <div class="reader-meta">
           <span class="text-type text-type--${item.type === '会話' ? 'dialog' : 'essay'}">${esc(item.type)}</span>
@@ -418,6 +470,10 @@ function renderTextDetail(level: LevelId, textId: string): string {
         <p class="reader-title-zh">${esc(item.titleZh)}</p>
         <div class="reader-tools">
           ${audioButtonWithText(item.audio, '播放全文朗读', 'audio-btn--lg')}
+          <div class="reader-toggles" role="group" aria-label="显示或隐藏辅助文本">
+            <button type="button" class="toggle-btn" data-reader-translation aria-pressed="${prefs.translation}" title="${prefs.translation ? '隐藏中文翻译' : '显示中文翻译'}">中文翻译</button>
+            <button type="button" class="toggle-btn" data-reader-romaji aria-pressed="${prefs.romaji}" title="${prefs.romaji ? '隐藏罗马音' : '显示罗马音'}">罗马音</button>
+          </div>
           <div class="reader-font" role="group" aria-label="调整正文字号">
             <button type="button" class="font-btn" data-reader-font="dec" aria-label="缩小字号">A−</button>
             <button type="button" class="font-btn" data-reader-font="reset" aria-label="重置字号">A</button>
@@ -430,7 +486,7 @@ function renderTextDetail(level: LevelId, textId: string): string {
         <p>${esc(item.summaryZh)}</p>
       </details>
       <div class="reader-body ${item.type === '会話' ? 'reader-body--dialog' : 'reader-body--essay'}" data-reader-body>
-        ${item.type === '会話' ? dialogueHtml(item.body) : essayHtml(item.body)}
+        ${item.type === '会話' ? dialogueHtml(item.body, item.bodyZh, item.bodyRomaji) : essayHtml(item.body, item.bodyZh, item.bodyRomaji)}
       </div>
       <footer class="reader-foot">
         ${
@@ -449,8 +505,36 @@ function renderTextDetail(level: LevelId, textId: string): string {
 }
 
 function mountReader(root: HTMLElement): void {
+  const reader = root.querySelector<HTMLElement>('[data-reader]');
   const body = root.querySelector<HTMLElement>('[data-reader-body]');
-  if (!body) return;
+  if (!reader || !body) return;
+  const prefs = loadDisplayPrefs();
+  const syncToggles = () => {
+    reader.classList.toggle('is-translation-hidden', !prefs.translation);
+    reader.classList.toggle('is-romaji-hidden', !prefs.romaji);
+    const translationBtn = reader.querySelector<HTMLButtonElement>('[data-reader-translation]');
+    const romajiBtn = reader.querySelector<HTMLButtonElement>('[data-reader-romaji]');
+    if (translationBtn) {
+      translationBtn.setAttribute('aria-pressed', String(prefs.translation));
+      translationBtn.title = prefs.translation ? '隐藏中文翻译' : '显示中文翻译';
+    }
+    if (romajiBtn) {
+      romajiBtn.setAttribute('aria-pressed', String(prefs.romaji));
+      romajiBtn.title = prefs.romaji ? '隐藏罗马音' : '显示罗马音';
+    }
+  };
+  reader.querySelector<HTMLButtonElement>('[data-reader-translation]')?.addEventListener('click', () => {
+    prefs.translation = !prefs.translation;
+    saveDisplayPrefs(prefs);
+    syncToggles();
+  });
+  reader.querySelector<HTMLButtonElement>('[data-reader-romaji]')?.addEventListener('click', () => {
+    prefs.romaji = !prefs.romaji;
+    saveDisplayPrefs(prefs);
+    syncToggles();
+  });
+  syncToggles();
+
   const sizes = [1.05, 1.15, 1.28, 1.42, 1.58];
   let sizeIdx = 0;
   const apply = () => {

@@ -15,7 +15,8 @@
    ],
    "example": {
     "ja": "あ、上書きしちゃった。",
-    "en": "Uh oh, I saved over it."
+    "en": "Uh oh, I saved over it.",
+    "romaji": "a, uwagaki shi chatta."
    }
   },
   {
@@ -32,7 +33,8 @@
    ],
    "example": {
     "ja": "二人の間がしっくり行かない。",
-    "en": "They don't get along together."
+    "en": "They don't get along together.",
+    "romaji": "futari no ma ga shikkuri ikanai."
    }
   },
   {
@@ -50,7 +52,8 @@
    ],
    "example": {
     "ja": "やがて雨は上がると思う。",
-    "en": "I hope it will clear up soon."
+    "en": "I hope it will clear up soon.",
+    "romaji": "yagate ame wa agaru to omou."
    }
   },
   {
@@ -66,7 +69,8 @@
    ],
    "example": {
     "ja": "彼女は服にアクセサリーを付けている。",
-    "en": "She is wearing accessories."
+    "en": "She is wearing accessories.",
+    "romaji": "kanojo wa fuku ni akusesarii o tsukete iru."
    }
   },
   {
@@ -83,7 +87,8 @@
    ],
    "example": {
     "ja": "あしたは一日中ひまです。",
-    "en": "I'll be free all day tomorrow."
+    "en": "I'll be free all day tomorrow.",
+    "romaji": "ashita wa ichinichijuu hima desu."
    }
   },
   {
@@ -100,7 +105,8 @@
    ],
    "example": {
     "ja": "ケンは古いコインを集めている。",
-    "en": "Ken collects old coins."
+    "en": "Ken collects old coins.",
+    "romaji": "ken wa furui koin o atsumete iru."
    }
   },
   {
@@ -115,7 +121,8 @@
    ],
    "example": {
     "ja": "私は去年の秋にアメリカにいった。",
-    "en": "I went to America last fall."
+    "en": "I went to America last fall.",
+    "romaji": "watashi wa kyonen no aki ni amerika ni itta."
    }
   },
   {
@@ -134,7 +141,8 @@
    ],
    "example": {
     "ja": "あいつに仕事を任せておけば安心だ。",
-    "en": "You can trust him with any job."
+    "en": "You can trust him with any job.",
+    "romaji": "aitsu ni shigoto o makasete okeba anshin da."
    }
   },
   {
@@ -153,7 +161,8 @@
    ],
    "example": {
     "ja": "私をあちこちに案内してください。",
-    "en": "Please show me around."
+    "en": "Please show me around.",
+    "romaji": "watashi o achikochi ni annai shite kudasai."
    }
   },
   {
@@ -168,7 +177,8 @@
    ],
    "example": {
     "ja": "二人の医者が医学の話をしていた。",
-    "en": "Two doctors were talking shop."
+    "en": "Two doctors were talking shop.",
+    "romaji": "futari no isha ga igaku no hanashi o shite ita."
    }
   },
   {
@@ -184,7 +194,8 @@
    ],
    "example": {
     "ja": "私にはこの石は持ち上がらない。",
-    "en": "I cannot lift this stone."
+    "en": "I cannot lift this stone.",
+    "romaji": "watashi ni wa kono ishi wa mochiagaranai."
    }
   },
   {
@@ -202,7 +213,8 @@
    ],
    "example": {
     "ja": "水を少しもってきてくれ——急いで。",
-    "en": "Bring me some water, and be quick about it."
+    "en": "Bring me some water, and be quick about it.",
+    "romaji": "mizu o sukoshi motte kite kure — isoide."
    }
   },
   {
@@ -220,7 +232,8 @@
    ],
    "example": {
     "ja": "今後はもっと一生懸命勉強しなさい。",
-    "en": "Study harder from now on."
+    "en": "Study harder from now on.",
+    "romaji": "kongo wa motto isshoukenmei benkyou shinasai."
    }
   },
   {
@@ -237,7 +250,8 @@
    ],
    "example": {
     "ja": "一週間以内にその仕事を終えるでしょう。",
-    "en": "I'll finish the work in a week or less."
+    "en": "I'll finish the work in a week or less.",
+    "romaji": "isshuukan inai ni sono shigoto o oerudeshou."
    }
   },
   {
@@ -255,7 +269,8 @@
    ],
    "example": {
     "ja": "私は庭にバラを植えた。",
-    "en": "I planted roses in the garden."
+    "en": "I planted roses in the garden.",
+    "romaji": "watashi wa niwa ni bara o ueta."
    }
   },
   {
@@ -273,7 +288,8 @@
    ],
    "example": {
     "ja": "入学試験を受けるつもりですか。",
-    "en": "Are you going to take the entrance examination?"
+    "en": "Are you going to take the entrance examination?",
+    "romaji": "nyuugaku shiken o ukeru tsumori desu ka."
    }
   },
   {
@@ -290,7 +306,8 @@
    ],
    "example": {
     "ja": "来週はうちへいらしゃいませんか。",
-    "en": "Won't you come and see me next week?"
+    "en": "Won't you come and see me next week?",
+    "romaji": "raishuu wa uchi e irasha imasen ka."
    }
   },
   {
@@ -308,7 +325,8 @@
    ],
    "example": {
     "ja": "その写真は空から写されたものである。",
-    "en": "The picture was taken from the air."
+    "en": "The picture was taken from the air.",
+    "romaji": "sono shashin wa sora kara utsusareta mono dearu."
    }
   },
   {
@@ -325,7 +343,8 @@
    ],
    "example": {
     "ja": "それはあまりにもうますぎる話だ。",
-    "en": "That's too good a story to be true."
+    "en": "That's too good a story to be true.",
+    "romaji": "sore wa amarini mo uma sugiru hanashi da."
    }
   },
   {
@@ -341,7 +360,8 @@
    ],
    "example": {
     "ja": "あなたに再会できてうれしい。",
-    "en": "I am pleased to see you again."
+    "en": "I am pleased to see you again.",
+    "romaji": "anata ni saikai dekite ureshii."
    }
   },
   {
@@ -358,7 +378,8 @@
    ],
    "example": {
     "ja": "その運動をして若返った。",
-    "en": "The exercise took years off me."
+    "en": "The exercise took years off me.",
+    "romaji": "sono undou o shite wakagaetta."
    }
   },
   {
@@ -374,7 +395,8 @@
    ],
    "example": {
     "ja": "これとあれの中から選んで下さい。",
-    "en": "Choose between this and that."
+    "en": "Choose between this and that.",
+    "romaji": "kore to are no naka kara erande kudasai."
    }
   },
   {
@@ -390,7 +412,8 @@
    ],
    "example": {
     "ja": "心からお祝いを申し上げます。",
-    "en": "I offer you my hearty congratulations."
+    "en": "I offer you my hearty congratulations.",
+    "romaji": "kokorokara oiwai o moushiagemasu."
    }
   },
   {
@@ -407,7 +430,8 @@
    ],
    "example": {
     "ja": "この車のエンジンはおかしい。",
-    "en": "Something is wrong with the engine of this car."
+    "en": "Something is wrong with the engine of this car.",
+    "romaji": "kono kuruma no enjin wa okashii."
    }
   },
   {
@@ -422,7 +446,8 @@
    ],
    "example": {
     "ja": "デパートの屋上にアドバルーンが上がっている。",
-    "en": "There is an advertising balloon flying above the department store."
+    "en": "There is an advertising balloon flying above the department store.",
+    "romaji": "depaato no okujou ni adobaruun ga agatte iru."
    }
   },
   {
@@ -439,7 +464,8 @@
    ],
    "example": {
     "ja": "電車はほとんど一時間遅れだった。",
-    "en": "The train was almost an hour behind time."
+    "en": "The train was almost an hour behind time.",
+    "romaji": "densha wa hotondo ichijikan okure datta."
    }
   },
   {
@@ -457,7 +483,8 @@
    ],
    "example": {
     "ja": "父は私のことを怒っているんです。",
-    "en": "Father is angry with me."
+    "en": "Father is angry with me.",
+    "romaji": "chichi wa watashi no koto o okotte iru n desu."
    }
   },
   {
@@ -474,7 +501,8 @@
    ],
    "example": {
     "ja": "サーバーが落ちていた。",
-    "en": "The server was down."
+    "en": "The server was down.",
+    "romaji": "saabaa ga ochite ita."
    }
   },
   {
@@ -489,7 +517,8 @@
    ],
    "example": {
     "ja": "あの店でおつりをごまかされた。",
-    "en": "They short-changed me at that store."
+    "en": "They short-changed me at that store.",
+    "romaji": "ano mise de otsuri o gomakasareta."
    }
   },
   {
@@ -505,7 +534,8 @@
    ],
    "example": {
     "ja": "私は彼女は踊りが上手だと思います。",
-    "en": "I think she is a good dancer."
+    "en": "I think she is a good dancer.",
+    "romaji": "watashi wa kanojo wa odori ga jouzu da to omoimasu."
    }
   },
   {
@@ -521,7 +551,8 @@
    ],
    "example": {
     "ja": "そのお祭りを見たいのですが。",
-    "en": "I would like to see the festival."
+    "en": "I would like to see the festival.",
+    "romaji": "sono omatsuri o mitai no desu ga."
    }
   },
   {
@@ -538,7 +569,8 @@
    ],
    "example": {
     "ja": "私はその地名を思い出せなかった。",
-    "en": "I couldn't think of the name of the place."
+    "en": "I couldn't think of the name of the place.",
+    "romaji": "watashi wa sono chimei o omoidasenakatta."
    }
   },
   {
@@ -553,7 +585,8 @@
    ],
    "example": {
     "ja": "表に出ようか。",
-    "en": "Shall we take this outside?"
+    "en": "Shall we take this outside?",
+    "romaji": "hyou ni deyou ka."
    }
   },
   {
@@ -570,7 +603,8 @@
    ],
    "example": {
     "ja": "ケンが木から下りてきた。",
-    "en": "Ken climbed down from the tree."
+    "en": "Ken climbed down from the tree.",
+    "romaji": "ken ga ki kara orite kita."
    }
   },
   {
@@ -587,7 +621,8 @@
    ],
    "example": {
     "ja": "医者は彼の折れた足をついだ。",
-    "en": "The doctor set his broken leg."
+    "en": "The doctor set his broken leg.",
+    "romaji": "isha wa kare no oreta ashi o tsui da."
    }
   },
   {
@@ -605,7 +640,8 @@
    ],
    "example": {
     "ja": "会議に彼は現れましたか。",
-    "en": "Did he show up at the meeting?"
+    "en": "Did he show up at the meeting?",
+    "romaji": "kaigi ni kare wa arawaremashita ka."
    }
   },
   {
@@ -623,7 +659,8 @@
    ],
    "example": {
     "ja": "その作家は会話を書くのがうまい。",
-    "en": "The writer is very good at a dialog."
+    "en": "The writer is very good at a dialog.",
+    "romaji": "sono sakka wa kaiwa o kaku no ga umai."
    }
   },
   {
@@ -638,7 +675,8 @@
    ],
    "example": {
     "ja": "天文学は天体の科学である。",
-    "en": "Astronomy is the science of heavenly bodies."
+    "en": "Astronomy is the science of heavenly bodies.",
+    "romaji": "tenmongaku wa tentai no kagaku dearu."
    }
   },
   {
@@ -653,7 +691,8 @@
    ],
    "example": {
     "ja": "その火事はおととい発生した。",
-    "en": "A fire broke out the day before yesterday."
+    "en": "A fire broke out the day before yesterday.",
+    "romaji": "sono kaji wa ototoi hassei shita."
    }
   },
   {
@@ -668,7 +707,8 @@
    ],
    "example": {
     "ja": "このステーキは堅すぎる。",
-    "en": "This steak is too tough."
+    "en": "This steak is too tough.",
+    "romaji": "kono suteeki wa kata sugiru."
    }
   },
   {
@@ -684,7 +724,8 @@
    ],
    "example": {
     "ja": "私は課長に任命された。",
-    "en": "I was appointed to section chief."
+    "en": "I was appointed to section chief.",
+    "romaji": "watashi wa kachou ni ninmei sareta."
    }
   },
   {
@@ -701,7 +742,8 @@
    ],
    "example": {
     "ja": "家内は今、夕食の支度をしている。",
-    "en": "My wife is preparing dinner right now."
+    "en": "My wife is preparing dinner right now.",
+    "romaji": "kanai wa ima, yuushoku no shitaku o shite iru."
    }
   },
   {
@@ -717,7 +759,8 @@
    ],
    "example": {
     "ja": "問題は彼女が来るかどうかである。",
-    "en": "The point is whether she will come or not."
+    "en": "The point is whether she will come or not.",
+    "romaji": "mondai wa kanojo ga kuru ka dou ka dearu."
    }
   },
   {
@@ -734,7 +777,8 @@
    ],
    "example": {
     "ja": "噛むと痛いですか。",
-    "en": "Does it hurt when you chew?"
+    "en": "Does it hurt when you chew?",
+    "romaji": "kamu to itai desu ka."
    }
   },
   {
@@ -751,7 +795,8 @@
    ],
    "example": {
     "ja": "彼のスイングは実に見事だ。",
-    "en": "He has a perfect swing."
+    "en": "He has a perfect swing.",
+    "romaji": "kare no suingu wa jitsuni migoto da."
    }
   },
   {
@@ -768,7 +813,8 @@
    ],
    "example": {
     "ja": "その代わりにトランプをしようよ。",
-    "en": "Let's play cards instead."
+    "en": "Let's play cards instead.",
+    "romaji": "sono kawari ni toranpu o shiyou yo."
    }
   },
   {
@@ -785,7 +831,8 @@
    ],
    "example": {
     "ja": "私はそのこととは何の関係もない。",
-    "en": "I am not concerned with the matter."
+    "en": "I am not concerned with the matter.",
+    "romaji": "watashi wa sono koto to wa nani no kankei mo nai."
    }
   },
   {
@@ -803,7 +850,8 @@
    ],
    "example": {
     "ja": "彼は気が多いやつだ。",
-    "en": "He's interested in many things."
+    "en": "He's interested in many things.",
+    "romaji": "kare wa ki ga ooi yatsu da."
    }
   },
   {
@@ -820,7 +868,8 @@
    ],
    "example": {
     "ja": "車が家の前に止まる音が聞こえた。",
-    "en": "I heard a car stop in front of the house."
+    "en": "I heard a car stop in front of the house.",
+    "romaji": "kuruma ga ie no mae ni tomaru oto ga kikoeta."
    }
   },
   {
@@ -836,7 +885,8 @@
    ],
    "example": {
     "ja": "秋は読書にもってこいの季節だ。",
-    "en": "Fall is a good season for reading."
+    "en": "Fall is a good season for reading.",
+    "romaji": "aki wa dokusho ni mottekoi no kisetsu da."
    }
   },
   {
@@ -853,7 +903,8 @@
    ],
    "example": {
     "ja": "父は私にはとても厳しい。",
-    "en": "My father is very strict with me."
+    "en": "My father is very strict with me.",
+    "romaji": "chichi wa watashi ni wa totemo kibishii."
    }
   },
   {
@@ -868,7 +919,8 @@
    ],
    "example": {
     "ja": "私は君にいくら借りがありますか。",
-    "en": "How much do I owe you?"
+    "en": "How much do I owe you?",
+    "romaji": "watashi wa kimi ni ikura kari ga arimasu ka."
    }
   },
   {
@@ -883,7 +935,8 @@
    ],
    "example": {
     "ja": "母はいつも家で着物を着ている。",
-    "en": "My mother always wears a kimono at home."
+    "en": "My mother always wears a kimono at home.",
+    "romaji": "haha wa itsumo ie de kimono o kite iru."
    }
   },
   {
@@ -900,7 +953,8 @@
    ],
    "example": {
     "ja": "急行の料金は幾らですか。",
-    "en": "How much is the express?"
+    "en": "How much is the express?",
+    "romaji": "kyuukou no ryoukin wa ikura desu ka."
    }
   },
   {
@@ -918,7 +972,8 @@
    ],
    "example": {
     "ja": "競争は本来悪いものではない。",
-    "en": "Competition is not by nature evil."
+    "en": "Competition is not by nature evil.",
+    "romaji": "kyousou wa honrai warui mono de wa nai."
    }
   },
   {
@@ -936,7 +991,8 @@
    ],
    "example": {
     "ja": "時計の具合が悪い。",
-    "en": "Something is the matter with my watch."
+    "en": "Something is the matter with my watch.",
+    "romaji": "tokei no guai ga warui."
    }
   },
   {
@@ -952,7 +1008,8 @@
    ],
    "example": {
     "ja": "月には草が生えて無い。",
-    "en": "There is no grass on the moon."
+    "en": "There is no grass on the moon.",
+    "romaji": "tsuki ni wa kusa ga haete nai."
    }
   },
   {
@@ -967,7 +1024,8 @@
    ],
    "example": {
     "ja": "雲がだんだん黒くなっています。",
-    "en": "The clouds are getting darker."
+    "en": "The clouds are getting darker.",
+    "romaji": "kumo ga dandan kuroku natte imasu."
    }
   },
   {
@@ -983,7 +1041,8 @@
    ],
    "example": {
     "ja": "体は茶色の毛をしていた。",
-    "en": "His body was covered with brown fur."
+    "en": "His body was covered with brown fur.",
+    "romaji": "karada wa chairo no ke o shite ita."
    }
   },
   {
@@ -998,7 +1057,8 @@
    ],
    "example": {
     "ja": "その国は経済の急成長で有名だ。",
-    "en": "The country is famous for the rapid growth of its economy."
+    "en": "The country is famous for the rapid growth of its economy.",
+    "romaji": "sono kuni wa keizai no kyuuseichou de yuumei da."
    }
   },
   {
@@ -1016,7 +1076,8 @@
    ],
    "example": {
     "ja": "特定の食べ物を食べた後に、胸やけがするのですか？",
-    "en": "Do you get heartburn after eating certain foods?"
+    "en": "Do you get heartburn after eating certain foods?",
+    "romaji": "tokutei no tabemono o tabeta nochi ni, mune yake ga suru no desu ka?"
    }
   },
   {
@@ -1034,7 +1095,8 @@
    ],
    "example": {
     "ja": "私は下宿を探していました。",
-    "en": "I was on the hunt for lodgings."
+    "en": "I was on the hunt for lodgings.",
+    "romaji": "watashi wa geshuku o sagashite imashita."
    }
   },
   {
@@ -1051,7 +1113,8 @@
    ],
    "example": {
     "ja": "火事の原因が明らかになった。",
-    "en": "The cause of the fire was known."
+    "en": "The cause of the fire was known.",
+    "romaji": "kaji no gen'in ga akiraka ni natta."
    }
   },
   {
@@ -1066,7 +1129,8 @@
    ],
    "example": {
     "ja": "私たちはその研究室を利用した。",
-    "en": "We have made use of the laboratory."
+    "en": "We have made use of the laboratory.",
+    "romaji": "watashitachi wa sono kenkyuushitsu o riyou shita."
    }
   },
   {
@@ -1082,7 +1146,8 @@
    ],
    "example": {
     "ja": "私は東京の郊外に住んでいる。",
-    "en": "I live on the outskirts of Tokyo."
+    "en": "I live on the outskirts of Tokyo.",
+    "romaji": "watashi wa toukyou no kougai ni sunde iru."
    }
   },
   {
@@ -1097,7 +1162,8 @@
    ],
    "example": {
     "ja": "高校を出るとすぐ、私は上京した。",
-    "en": "On leaving high school, I went to Tokyo."
+    "en": "On leaving high school, I went to Tokyo.",
+    "romaji": "koukou o deru to sugu, watashi wa joukyou shita."
    }
   },
   {
@@ -1113,7 +1179,8 @@
    ],
    "example": {
     "ja": "交通に注意しなければいけない。",
-    "en": "You must take care driving."
+    "en": "You must take care driving.",
+    "romaji": "koutsuu ni chuui shinakereba ikenai."
    }
   },
   {
@@ -1128,7 +1195,8 @@
    ],
    "example": {
     "ja": "私は公務員です。",
-    "en": "I'm a government worker."
+    "en": "I'm a government worker.",
+    "romaji": "watashi wa koumuin desu."
    }
   },
   {
@@ -1144,7 +1212,8 @@
    ],
    "example": {
     "ja": "あなたのご主人は食事にうるさいのかな？",
-    "en": "Is your husband a picky eater?"
+    "en": "Is your husband a picky eater?",
+    "romaji": "anata no goshujin wa shokuji ni urusai no ka na?"
    }
   },
   {
@@ -1160,7 +1229,8 @@
    ],
    "example": {
     "ja": "それの正しいこたえを教えてくれ。",
-    "en": "Tell me the right answer to it."
+    "en": "Tell me the right answer to it.",
+    "romaji": "sore no tadashii kotae o oshiete kure."
    }
   },
   {
@@ -1175,7 +1245,8 @@
    ],
    "example": {
     "ja": "小鳥たちが木の上でないていた。",
-    "en": "Birds were singing up in the tree."
+    "en": "Birds were singing up in the tree.",
+    "romaji": "kotoritachi ga ki no ue denaite ita."
    }
   },
   {
@@ -1191,7 +1262,8 @@
    ],
    "example": {
     "ja": "彼はひどく金に細かい。",
-    "en": "He is very careful with his money."
+    "en": "He is very careful with his money.",
+    "romaji": "kare wa hidoku kin ni komakai."
    }
   },
   {
@@ -1206,7 +1278,8 @@
    ],
    "example": {
     "ja": "日本人は米を食べて生きている。",
-    "en": "The Japanese live on rice."
+    "en": "The Japanese live on rice.",
+    "romaji": "nipponjin wa kome o tabete ikite iru."
    }
   },
   {
@@ -1223,7 +1296,8 @@
    ],
    "example": {
     "ja": "その事が彼のすべての夢を壊した。",
-    "en": "That destroyed all his dreams."
+    "en": "That destroyed all his dreams.",
+    "romaji": "sono koto ga kare no subete no yume o kowashita."
    }
   },
   {
@@ -1240,7 +1314,8 @@
    ],
    "example": {
     "ja": "試験は今度の月曜日に始まります。",
-    "en": "The examination begins next Monday."
+    "en": "The examination begins next Monday.",
+    "romaji": "shiken wa kondo no getsuyoubi ni hajimarimasu."
    }
   },
   {
@@ -1257,7 +1332,8 @@
    ],
    "example": {
     "ja": "母は最近まで入院していました。",
-    "en": "My mother has been in the hospital until recently."
+    "en": "My mother has been in the hospital until recently.",
+    "romaji": "haha wa saikin made nyuuin shite imashita."
    }
   },
   {
@@ -1272,7 +1348,8 @@
    ],
    "example": {
     "ja": "昔はその坂はとてもさびしかった。",
-    "en": "In old times the slope was very lonely."
+    "en": "In old times the slope was very lonely.",
+    "romaji": "mukashi wa sono saka wa totemo sabishikatta."
    }
   },
   {
@@ -1289,7 +1366,8 @@
    ],
    "example": {
     "ja": "彼はまだ元気盛んだ。",
-    "en": "He is still full of energy."
+    "en": "He is still full of energy.",
+    "romaji": "kare wa mada genki sakan da."
    }
   },
   {
@@ -1305,7 +1383,8 @@
    ],
    "example": {
     "ja": "さっき電話が鳴ってたよね？",
-    "en": "The telephone was just ringing, wasn't it?"
+    "en": "The telephone was just ringing, wasn't it?",
+    "romaji": "sakki denwa ga na tteta yo ne?"
    }
   },
   {
@@ -1321,7 +1400,8 @@
    ],
    "example": {
     "ja": "再来週の木曜日はどう？",
-    "en": "How about two weeks from Thursday?"
+    "en": "How about two weeks from Thursday?",
+    "romaji": "saraishuu no mokuyoubi wa dou?"
    }
   },
   {
@@ -1339,7 +1419,8 @@
    ],
    "example": {
     "ja": "ぼくのカメラに触らないでくれ。",
-    "en": "Leave my camera alone."
+    "en": "Leave my camera alone.",
+    "romaji": "boku no kamera ni sawaranaide kure."
    }
   },
   {
@@ -1357,7 +1438,8 @@
    ],
    "example": {
     "ja": "お伺いできないのが残念です。",
-    "en": "I regret to say I can't come."
+    "en": "I regret to say I can't come.",
+    "romaji": "oukagai dekinai no ga zannen desu."
    }
   },
   {
@@ -1374,7 +1456,8 @@
    ],
    "example": {
     "ja": "その試合は何時に始まりますか。",
-    "en": "What time does the game start?"
+    "en": "What time does the game start?",
+    "romaji": "sono shiai wa nanji ni hajimarimasu ka."
    }
   },
   {
@@ -1392,7 +1475,8 @@
    ],
    "example": {
     "ja": "試験は今度の月曜日に始まります。",
-    "en": "The examination begins next Monday."
+    "en": "The examination begins next Monday.",
+    "romaji": "shiken wa kondo no getsuyoubi ni hajimarimasu."
    }
   },
   {
@@ -1407,7 +1491,8 @@
    ],
    "example": {
     "ja": "大学時代に私は英字新聞をとっていた。",
-    "en": "I took an English newspaper when I was in college."
+    "en": "I took an English newspaper when I was in college.",
+    "romaji": "daigaku jidai ni watashi wa eiji shinbun o totte ita."
    }
   },
   {
@@ -1428,7 +1513,8 @@
    ],
    "example": {
     "ja": "君にはもっとしっかり仕事をしてもらいたい。",
-    "en": "I want you to work harder."
+    "en": "I want you to work harder.",
+    "romaji": "kimi ni wa motto shikkari shigoto o shite moraitai."
    }
   },
   {
@@ -1444,7 +1530,8 @@
    ],
    "example": {
     "ja": "これらの品物は非売品です。",
-    "en": "These articles are not for sale."
+    "en": "These articles are not for sale.",
+    "romaji": "korera no shinamono wa hibaihin desu."
    }
   },
   {
@@ -1459,7 +1546,8 @@
    ],
    "example": {
     "ja": "怒った市民たちは直ちに行動を起こした。",
-    "en": "The angry citizens took action immediately."
+    "en": "The angry citizens took action immediately.",
+    "romaji": "okotta shimintachi wa tadachini koudou o okoshita."
    }
   },
   {
@@ -1475,7 +1563,8 @@
    ],
    "example": {
     "ja": "この会社の社長は誰ですか。",
-    "en": "Who is the boss of this company?"
+    "en": "Who is the boss of this company?",
+    "romaji": "kono kaisha no shachou wa dare desu ka."
    }
   },
   {
@@ -1491,7 +1580,8 @@
    ],
    "example": {
     "ja": "その習慣は中国で始まった。",
-    "en": "The custom originated in China."
+    "en": "The custom originated in China.",
+    "romaji": "sono shuukan wa chuugoku de hajimatta."
    }
   },
   {
@@ -1507,7 +1597,8 @@
    ],
    "example": {
     "ja": "飲み水を十分用意しておきなさい。",
-    "en": "Have a good supply of drinking water."
+    "en": "Have a good supply of drinking water.",
+    "romaji": "nomisui o juubun youi shite okinasai."
    }
   },
   {
@@ -1523,7 +1614,8 @@
    ],
    "example": {
     "ja": "趣味については話しましたか？",
-    "en": "Did you talk about your hobby?"
+    "en": "Did you talk about your hobby?",
+    "romaji": "shumi ni tsuite wa hanashimashita ka?"
    }
   },
   {
@@ -1538,7 +1630,8 @@
    ],
    "example": {
     "ja": "私は名古屋の小学校に通った。",
-    "en": "I went to elementary school in Nagoya."
+    "en": "I went to elementary school in Nagoya.",
+    "romaji": "watashi wa nagoya no shougakkou ni tootta."
    }
   },
   {
@@ -1557,7 +1650,8 @@
    ],
    "example": {
     "ja": "よろしい。お申し出は承知しました。",
-    "en": "All right. I'll accept your offer."
+    "en": "All right. I'll accept your offer.",
+    "romaji": "yoroshii. omoushide wa shouchi shimashita."
    }
   },
   {
@@ -1572,7 +1666,8 @@
    ],
    "example": {
     "ja": "あの店では良質の食料品を売っている。",
-    "en": "They sell good foods at that shop."
+    "en": "They sell good foods at that shop.",
+    "romaji": "ano mise de wa ryoushitsu no shokuryouhin o utte iru."
    }
   },
   {
@@ -1589,7 +1684,8 @@
    ],
    "example": {
     "ja": "家は買う前によく調べるべきだ。",
-    "en": "You should go over a house before buying it."
+    "en": "You should go over a house before buying it.",
+    "romaji": "ie wa kau mae ni yoku shiraberu beki da."
    }
   },
   {
@@ -1607,7 +1703,8 @@
    ],
    "example": {
     "ja": "心配してくれる人がいて幸せだ。",
-    "en": "I'm so lucky to have someone who cares."
+    "en": "I'm so lucky to have someone who cares.",
+    "romaji": "shinpai shite kureru hito ga ite shiawase da."
    }
   },
   {
@@ -1622,7 +1719,8 @@
    ],
    "example": {
     "ja": "たいていの日本人は水道の水を飲みます。",
-    "en": "Most Japanese drink water from the tap."
+    "en": "Most Japanese drink water from the tap.",
+    "romaji": "taitei no nipponjin wa suidou no mizu o nomimasu."
    }
   },
   {
@@ -1637,7 +1735,8 @@
    ],
    "example": {
     "ja": "スーツを着て彼は目立っていた。",
-    "en": "He was conspicuous in his suit."
+    "en": "He was conspicuous in his suit.",
+    "romaji": "suutsu o kite kare wa medatte ita."
    }
   },
   {
@@ -1654,7 +1753,8 @@
    ],
    "example": {
     "ja": "どの車両がすいていますか。",
-    "en": "Which car is less crowded?"
+    "en": "Which car is less crowded?",
+    "romaji": "dono sharyou ga suite imasu ka."
    }
   },
   {
@@ -1673,7 +1773,8 @@
    ],
    "example": {
     "ja": "英語の勉強は進んでいますか？",
-    "en": "How are you getting along with your English study?"
+    "en": "How are you getting along with your English study?",
+    "romaji": "eigo no benkyou wa susunde imasu ka?"
    }
   },
   {
@@ -1688,7 +1789,8 @@
    ],
    "example": {
     "ja": "ステーキの焼き方はどうなさいますか。",
-    "en": "How would you like your steak?"
+    "en": "How would you like your steak?",
+    "romaji": "suteeki no yakikata wa dou nasaimasu ka."
    }
   },
   {
@@ -1704,7 +1806,8 @@
    ],
    "example": {
     "ja": "ガラスは砂から作られる。",
-    "en": "Glass is made from sand."
+    "en": "Glass is made from sand.",
+    "romaji": "garasu wa suna kara tsukurareru."
    }
   },
   {
@@ -1721,7 +1824,8 @@
    ],
    "example": {
     "ja": "隅のテーブルがいいのですが。",
-    "en": "Could we have a table in the corner?"
+    "en": "Could we have a table in the corner?",
+    "romaji": "sumi no teeburu ga ii no desu ga."
    }
   },
   {
@@ -1740,7 +1844,8 @@
    ],
    "example": {
     "ja": "父親は家族の生活をまかなう。",
-    "en": "A father provides for his family."
+    "en": "A father provides for his family.",
+    "romaji": "chichioya wa kazoku no seikatsu o makanau."
    }
   },
   {
@@ -1756,7 +1861,8 @@
    ],
    "example": {
     "ja": "彼は西洋文化が好きだ。",
-    "en": "He likes Western culture."
+    "en": "He likes Western culture.",
+    "romaji": "kare wa seiyou bunka ga suki da."
    }
   },
   {
@@ -1774,7 +1880,8 @@
    ],
    "example": {
     "ja": "あなたはそれをどう説明しますか。",
-    "en": "How do you account for that?"
+    "en": "How do you account for that?",
+    "romaji": "anata wa sore o dou setsumei shimasu ka."
    }
   },
   {
@@ -1792,7 +1899,8 @@
    ],
    "example": {
     "ja": "あなたはペットの世話ができない。",
-    "en": "You can't care for pets."
+    "en": "You can't care for pets.",
+    "romaji": "anata wa petto no sewa ga dekinai."
    }
   },
   {
@@ -1809,7 +1917,8 @@
    ],
    "example": {
     "ja": "戦争が起こらなければいいと思う。",
-    "en": "I hope war doesn't break out."
+    "en": "I hope war doesn't break out.",
+    "romaji": "sensou ga okoranakereba ii to omou."
    }
   },
   {
@@ -1827,7 +1936,8 @@
    ],
    "example": {
     "ja": "集まってそのことを相談しよう。",
-    "en": "Let's get together and talk about the matter."
+    "en": "Let's get together and talk about the matter.",
+    "romaji": "atsumatte sono koto o soudan shiyou."
    }
   },
   {
@@ -1843,7 +1953,8 @@
    ],
    "example": {
     "ja": "祖父が死んで10年になります。",
-    "en": "It is ten years since my grandfather died."
+    "en": "It is ten years since my grandfather died.",
+    "romaji": "sofu ga shinde juunen ni narimasu."
    }
   },
   {
@@ -1858,7 +1969,8 @@
    ],
    "example": {
     "ja": "それにもっと水をたしなさい。",
-    "en": "Add more water to it."
+    "en": "Add more water to it.",
+    "romaji": "soreni motto mizu o tashinasai."
    }
   },
   {
@@ -1874,7 +1986,8 @@
    ],
    "example": {
     "ja": "どうしてそんなことが起こったの？",
-    "en": "How did such a thing come about?"
+    "en": "How did such a thing come about?",
+    "romaji": "doushite sonna koto ga okotta no?"
    }
   },
   {
@@ -1889,7 +2002,8 @@
    ],
    "example": {
     "ja": "その大学生は工学を学んでいます。",
-    "en": "That college student is studying engineering."
+    "en": "That college student is studying engineering.",
+    "romaji": "sono daigakusei wa kougaku o manande imasu."
    }
   },
   {
@@ -1907,7 +2021,8 @@
    ],
    "example": {
     "ja": "夜はたいていの人が寝る時である。",
-    "en": "Night is when most people go to bed."
+    "en": "Night is when most people go to bed.",
+    "romaji": "yoru wa taitei no hito ga neru toki dearu."
    }
   },
   {
@@ -1922,7 +2037,8 @@
    ],
    "example": {
     "ja": "台風のため学校が休みになった。",
-    "en": "We had no school on account of the typhoon."
+    "en": "We had no school on account of the typhoon.",
+    "romaji": "taifuu no tame gakkou ga yasumi ni natta."
    }
   },
   {
@@ -1940,7 +2056,8 @@
    ],
    "example": {
     "ja": "彼が間違っているのは確かです。",
-    "en": "It is certain that he is wrong."
+    "en": "It is certain that he is wrong.",
+    "romaji": "kare ga machigatte iru no wa tashika desu."
    }
   },
   {
@@ -1957,7 +2074,8 @@
    ],
    "example": {
     "ja": "出かけている間にだれか訪ねてきた。",
-    "en": "Somebody came to see me while I was out."
+    "en": "Somebody came to see me while I was out.",
+    "romaji": "dekakete iru ma ni dare ka tazunete kita."
    }
   },
   {
@@ -1974,7 +2092,8 @@
    ],
    "example": {
     "ja": "この寺院は７８０年に建てられた。",
-    "en": "This temple dates back to 780."
+    "en": "This temple dates back to 780.",
+    "romaji": "kono jiin wa nanahyakuhachijuunen ni taterareta."
    }
   },
   {
@@ -1992,7 +2111,8 @@
    ],
    "example": {
     "ja": "水泳が私の楽しみの１つです。",
-    "en": "Swimming is one thing I enjoy."
+    "en": "Swimming is one thing I enjoy.",
+    "romaji": "suiei ga watashi no tanoshimi no hitotsu desu."
    }
   },
   {
@@ -2009,7 +2129,8 @@
    ],
    "example": {
     "ja": "それは、おまえの声をよく聞くためだよ。",
-    "en": "It is in order to hear your voice well."
+    "en": "It is in order to hear your voice well.",
+    "romaji": "sore wa, omae no koe o yoku kiku tame da yo."
    }
   },
   {
@@ -2025,7 +2146,8 @@
    ],
    "example": {
     "ja": "男性の方は上着を着用してください。",
-    "en": "Jackets are requested for men."
+    "en": "Jackets are requested for men.",
+    "romaji": "dansei no hou wa uwagi o chakuyou shite kudasai."
    }
   },
   {
@@ -2044,7 +2166,8 @@
    ],
    "example": {
     "ja": "私は仕事を一つ終えるごとにリストの上でチェックする。",
-    "en": "I check off each task on my list as soon as I complete it."
+    "en": "I check off each task on my list as soon as I complete it.",
+    "romaji": "watashi wa shigoto o hitotsu oeru goto ni risuto no ue de chekku suru."
    }
   },
   {
@@ -2059,7 +2182,8 @@
    ],
    "example": {
     "ja": "あら、あなたのところの娘のはるちゃんはとても陽気ですね。",
-    "en": "Oh, your daughter Haru is very cheerful."
+    "en": "Oh, your daughter Haru is very cheerful.",
+    "romaji": "ara, anata no tokoro no musume no haru-chan wa totemo youki desu ne."
    }
   },
   {
@@ -2077,7 +2201,8 @@
    ],
    "example": {
     "ja": "注射をしましょう。",
-    "en": "I'll give you a shot."
+    "en": "I'll give you a shot.",
+    "romaji": "chuusha o shimashou."
    }
   },
   {
@@ -2095,7 +2220,8 @@
    ],
    "example": {
     "ja": "その男は少年の手をつかまえた。",
-    "en": "The man took the boy by the hand."
+    "en": "The man took the boy by the hand.",
+    "romaji": "sono otoko wa shounen no te o tsukamaeta."
    }
   },
   {
@@ -2114,7 +2240,8 @@
    ],
    "example": {
     "ja": "彼女は汚れた皿を流しに浸けた。",
-    "en": "She put the dirty dishes in the sink."
+    "en": "She put the dirty dishes in the sink.",
+    "romaji": "kanojo wa yogoreta sara o nagashi ni tsuketa."
    }
   },
   {
@@ -2131,7 +2258,8 @@
    ],
    "example": {
     "ja": "ケンはその歌を歌い続けた。",
-    "en": "Ken kept on singing that song."
+    "en": "Ken kept on singing that song.",
+    "romaji": "ken wa sono uta o utai tsuzuketa."
    }
   },
   {
@@ -2148,7 +2276,8 @@
    ],
    "example": {
     "ja": "思っていたほど魚は釣れなかった。",
-    "en": "I could not catch as many fish as I had expected."
+    "en": "I could not catch as many fish as I had expected.",
+    "romaji": "omotte ita hodo sakana wa tsurenakatta."
    }
   },
   {
@@ -2164,7 +2293,8 @@
    ],
    "example": {
     "ja": "このテキストは初心者向きにできている。",
-    "en": "This text is aimed at beginners."
+    "en": "This text is aimed at beginners.",
+    "romaji": "kono tekisuto wa shoshinshamuki ni dekite iru."
    }
   },
   {
@@ -2181,7 +2311,8 @@
    ],
    "example": {
     "ja": "手伝ってくれてどうもありがとう。",
-    "en": "Thank you for your help."
+    "en": "Thank you for your help.",
+    "romaji": "tetsudatte kurete doumo arigatou."
    }
   },
   {
@@ -2197,7 +2328,8 @@
    ],
    "example": {
     "ja": "以前はちょうどここにお寺があった。",
-    "en": "There used to be a temple right here."
+    "en": "There used to be a temple right here.",
+    "romaji": "izen wa choudo koko ni otera ga atta."
    }
   },
   {
@@ -2212,7 +2344,8 @@
    ],
    "example": {
     "ja": "天気予報が当たったよ。",
-    "en": "The weather forecast was right."
+    "en": "The weather forecast was right.",
+    "romaji": "tenki yohou ga atatta yo."
    }
   },
   {
@@ -2227,7 +2360,8 @@
    ],
    "example": {
     "ja": "私は近いうちにその展覧会を見に行くつもりだ。",
-    "en": "I am going to visit the art exhibition one of these days."
+    "en": "I am going to visit the art exhibition one of these days.",
+    "romaji": "watashi wa chikai uchi ni sono tenrankai o mi ni iku tsumori da."
    }
   },
   {
@@ -2242,7 +2376,8 @@
    ],
    "example": {
     "ja": "私たちは動物園でサルをみました。",
-    "en": "We saw the monkey at the zoo."
+    "en": "We saw the monkey at the zoo.",
+    "romaji": "watashitachi wa doubutsuen de saru o mimashita."
    }
   },
   {
@@ -2257,7 +2392,8 @@
    ],
    "example": {
     "ja": "私は音楽、特にロックが大好きだ。",
-    "en": "I love music, especially rock."
+    "en": "I love music, especially rock.",
+    "romaji": "watashi wa ongaku, tokuni rokku ga daisuki da."
    }
   },
   {
@@ -2275,7 +2411,8 @@
    ],
    "example": {
     "ja": "途中であきらめるな。",
-    "en": "Don't give up halfway."
+    "en": "Don't give up halfway.",
+    "romaji": "tochuu de akirameru na."
    }
   },
   {
@@ -2292,7 +2429,8 @@
    ],
    "example": {
     "ja": "私は先週おじの家に泊まりました。",
-    "en": "I stayed with my uncle last week."
+    "en": "I stayed with my uncle last week.",
+    "romaji": "watashi wa senshuu oji no ie ni tomarimashita."
    }
   },
   {
@@ -2308,7 +2446,8 @@
    ],
    "example": {
     "ja": "泥棒はこっそり家に入った。",
-    "en": "The thief slipped into the house."
+    "en": "The thief slipped into the house.",
+    "romaji": "dorobou wa kossori ie ni haitta."
    }
   },
   {
@@ -2325,7 +2464,8 @@
    ],
    "example": {
     "ja": "治るのにしばらくかかりますね。",
-    "en": "It will take a while to go away."
+    "en": "It will take a while to go away.",
+    "romaji": "naoru no ni shibaraku kakarimasu ne."
    }
   },
   {
@@ -2342,7 +2482,8 @@
    ],
    "example": {
     "ja": "ビルは何時間も泣き続けた。",
-    "en": "Bill kept on crying for hours."
+    "en": "Bill kept on crying for hours.",
+    "romaji": "biru wa nanjikan mo naki tsuzuketa."
    }
   },
   {
@@ -2360,7 +2501,8 @@
    ],
    "example": {
     "ja": "その子は犬に石を投げた。",
-    "en": "That child threw a stone at the dog."
+    "en": "That child threw a stone at the dog.",
+    "romaji": "sono ko wa inu ni ishi o nageta."
    }
   },
   {
@@ -2376,7 +2518,8 @@
    ],
    "example": {
     "ja": "ああ、なるほど！",
-    "en": "Ah, gotcha!"
+    "en": "Ah, gotcha!",
+    "romaji": "aa, naruhodo!"
    }
   },
   {
@@ -2392,7 +2535,8 @@
    ],
    "example": {
     "ja": "このビールは苦い。",
-    "en": "This beer tastes bitter."
+    "en": "This beer tastes bitter.",
+    "romaji": "kono biiru wa nigai."
    }
   },
   {
@@ -2407,7 +2551,8 @@
    ],
    "example": {
     "ja": "彼女はそのことを日記に書いた。",
-    "en": "She wrote about it in her diary."
+    "en": "She wrote about it in her diary.",
+    "romaji": "kanojo wa sono koto o nikki ni kaita."
    }
   },
   {
@@ -2424,7 +2569,8 @@
    ],
    "example": {
     "ja": "私も似た話を聞いたことがある。",
-    "en": "I also heard a similar story."
+    "en": "I also heard a similar story.",
+    "romaji": "watashi mo nita hanashi o kiita koto ga aru."
    }
   },
   {
@@ -2442,7 +2588,8 @@
    ],
    "example": {
     "ja": "私は家にペンキを塗ってもらった。",
-    "en": "I had my house painted."
+    "en": "I had my house painted.",
+    "romaji": "watashi wa ie ni penki o nutte moratta."
    }
   },
   {
@@ -2457,7 +2604,8 @@
    ],
    "example": {
     "ja": "１０２゜Ｆの熱があります。",
-    "en": "I have a fever of 102 degrees."
+    "en": "I have a fever of 102 degrees.",
+    "romaji": "hyakunidoefu no netsu ga arimasu."
    }
   },
   {
@@ -2473,7 +2621,8 @@
    ],
    "example": {
     "ja": "コーヒーを飲むと眠くならない。",
-    "en": "Coffee keeps me awake."
+    "en": "Coffee keeps me awake.",
+    "romaji": "koohii o nomu to nemuku naranai."
    }
   },
   {
@@ -2488,7 +2637,8 @@
    ],
    "example": {
     "ja": "のどがヒリヒリします。",
-    "en": "My throat burns."
+    "en": "My throat burns.",
+    "romaji": "nodo ga hirihiri shimasu."
    }
   },
   {
@@ -2504,7 +2654,8 @@
    ],
    "example": {
     "ja": "システムが作動しない場合がある。",
-    "en": "There are cases where the system doesn't go."
+    "en": "There are cases where the system doesn't go.",
+    "romaji": "shisutemu ga sadou shinai baai ga aru."
    }
   },
   {
@@ -2521,7 +2672,8 @@
    ],
    "example": {
     "ja": "パスポートを拝見できますか。",
-    "en": "May I see your passport, please?"
+    "en": "May I see your passport, please?",
+    "romaji": "pasupooto o haiken dekimasu ka."
    }
   },
   {
@@ -2537,7 +2689,8 @@
    ],
    "example": {
     "ja": "いつゴルフを始めたのですか。",
-    "en": "When did you begin playing golf?"
+    "en": "When did you begin playing golf?",
+    "romaji": "itsu gorufu o hajimeta no desu ka."
    }
   },
   {
@@ -2553,7 +2706,8 @@
    ],
    "example": {
     "ja": "私は恥ずかしくてそれができない。",
-    "en": "I am too ashamed to do it."
+    "en": "I am too ashamed to do it.",
+    "romaji": "watashi wa hazukashikute sore ga dekinai."
    }
   },
   {
@@ -2570,7 +2724,8 @@
    ],
    "example": {
     "ja": "私はまだはっきりとは知らない。",
-    "en": "I don't know for certain yet."
+    "en": "I don't know for certain yet.",
+    "romaji": "watashi wa mada hakkiri to wa shiranai."
    }
   },
   {
@@ -2586,7 +2741,8 @@
    ],
    "example": {
     "ja": "払えるかどうか分からないざます。",
-    "en": "I'm not sure I can afford it."
+    "en": "I'm not sure I can afford it.",
+    "romaji": "haraeru ka dou ka wakara na iza masu."
    }
   },
   {
@@ -2601,7 +2757,8 @@
    ],
    "example": {
     "ja": "私はハンドバッグをひったくられた。",
-    "en": "I was robbed of my purse."
+    "en": "I was robbed of my purse.",
+    "romaji": "watashi wa handobaggu o hittakurareta."
    }
   },
   {
@@ -2618,7 +2775,8 @@
    ],
    "example": {
     "ja": "冷えたビールがあればたまらないね。",
-    "en": "A cold beer would hit the spot!"
+    "en": "A cold beer would hit the spot!",
+    "romaji": "hieta biiru ga areba tamaranai ne."
    }
   },
   {
@@ -2633,7 +2791,8 @@
    ],
    "example": {
     "ja": "それは引き出しに入れておきました。",
-    "en": "I put it in the drawer."
+    "en": "I put it in the drawer.",
+    "romaji": "sore wa hikidashi ni irete okimashita."
    }
   },
   {
@@ -2648,7 +2807,8 @@
    ],
    "example": {
     "ja": "その島の飛行場は、今では草がぼうぼうだ。",
-    "en": "The airfield on the island is now covered with weeds."
+    "en": "The airfield on the island is now covered with weeds.",
+    "romaji": "sono shima no hikoujou wa, ima de wa kusa ga boubou da."
    }
   },
   {
@@ -2664,7 +2824,8 @@
    ],
    "example": {
     "ja": "車を運転することは非常に楽しい。",
-    "en": "It is a lot of fun to drive a car."
+    "en": "It is a lot of fun to drive a car.",
+    "romaji": "kuruma o unten suru koto wa hijou ni tanoshii."
    }
   },
   {
@@ -2680,7 +2841,8 @@
    ],
    "example": {
     "ja": "必要なら、すぐにまいりましょう。",
-    "en": "If necessary, I will come soon."
+    "en": "If necessary, I will come soon.",
+    "romaji": "hitsuyou nara, sugu ni mairimashou."
    }
   },
   {
@@ -2696,7 +2858,8 @@
    ],
    "example": {
     "ja": "昼間、友人が私に会いに来た。",
-    "en": "A friend of mine came to see me during the day."
+    "en": "A friend of mine came to see me during the day.",
+    "romaji": "hiruma, yuujin ga watashi ni ai ni kita."
    }
   },
   {
@@ -2713,7 +2876,8 @@
    ],
    "example": {
     "ja": "ＦＡＸで地図を送っていただけませんか。",
-    "en": "Could you send me a map by facsimile?"
+    "en": "Could you send me a map by facsimile?",
+    "romaji": "fakkusu de chizu o okutte ita dake masen ka."
    }
   },
   {
@@ -2729,7 +2893,8 @@
    ],
    "example": {
     "ja": "どのぐらい複雑なのだろうか。",
-    "en": "How complex?"
+    "en": "How complex?",
+    "romaji": "dono gurai fukuzatsu na no darou ka."
    }
   },
   {
@@ -2744,7 +2909,8 @@
    ],
    "example": {
     "ja": "私たちはぶどうをたくさん手に入れた。",
-    "en": "We got many grapes."
+    "en": "We got many grapes.",
+    "romaji": "watashitachi wa budou o takusan te ni ireta."
    }
   },
   {
@@ -2760,7 +2926,8 @@
    ],
    "example": {
     "ja": "船は３時に出ることになっている。",
-    "en": "The ship is sailing at three."
+    "en": "The ship is sailing at three.",
+    "romaji": "fune wa sanji ni deru koto ni natte iru."
    }
   },
   {
@@ -2776,7 +2943,8 @@
    ],
    "example": {
     "ja": "その上雨が降り出している。",
-    "en": "Besides, it's starting to rain."
+    "en": "Besides, it's starting to rain.",
+    "romaji": "sono ue ame ga furidashite iru."
    }
   },
   {
@@ -2791,7 +2959,8 @@
    ],
    "example": {
     "ja": "彼女はスペイン文学に明るいです。",
-    "en": "She is well versed in Spanish literature."
+    "en": "She is well versed in Spanish literature.",
+    "romaji": "kanojo wa supein bungaku ni akarui desu."
    }
   },
   {
@@ -2807,7 +2976,8 @@
    ],
    "example": {
     "ja": "電話はベルによって発明された。",
-    "en": "The telephone was invented by Bell."
+    "en": "The telephone was invented by Bell.",
+    "romaji": "denwa wa beru ni yotte hatsumei sareta."
    }
   },
   {
@@ -2824,7 +2994,8 @@
    ],
    "example": {
     "ja": "イギリス人はそのころ茶の貿易を始めた。",
-    "en": "The English entered into the tea trade at that time."
+    "en": "The English entered into the tea trade at that time.",
+    "romaji": "igirisujin wa sono koro cha no boueki o hajimeta."
    }
   },
   {
@@ -2839,7 +3010,8 @@
    ],
    "example": {
     "ja": "僕をかもだと思っているんだろう。",
-    "en": "You take me for a sucker, don't you?"
+    "en": "You take me for a sucker, don't you?",
+    "romaji": "boku o kamo da to omotte iru n darou."
    }
   },
   {
@@ -2855,7 +3027,8 @@
    ],
    "example": {
     "ja": "用意がほとんど出来ていなかった。",
-    "en": "I was hardly prepared."
+    "en": "I was hardly prepared.",
+    "romaji": "youi ga hotondo dekite inakatta."
    }
   },
   {
@@ -2872,7 +3045,8 @@
    ],
    "example": {
     "ja": "３対０で彼には負けています。",
-    "en": "He's beating me, three to zip."
+    "en": "He's beating me, three to zip.",
+    "romaji": "san tai zero de kare ni wa makete imasu."
    }
   },
   {
@@ -2888,7 +3062,8 @@
    ],
    "example": {
     "ja": "紅茶またはコーヒーはいかが？",
-    "en": "Would you like some tea or coffee?"
+    "en": "Would you like some tea or coffee?",
+    "romaji": "koucha mata wakoohii wa ikaga?"
    }
   },
   {
@@ -2904,7 +3079,8 @@
    ],
    "example": {
     "ja": "周りを見渡しなさい。",
-    "en": "Look about you."
+    "en": "Look about you.",
+    "romaji": "mawari o miwatashinasai."
    }
   },
   {
@@ -2920,7 +3096,8 @@
    ],
    "example": {
     "ja": "トラックが道の真ん中に止まっていた。",
-    "en": "A truck was standing in the middle of the road."
+    "en": "A truck was standing in the middle of the road.",
+    "romaji": "torakku ga michi no mannaka ni tomatte ita."
    }
   },
   {
@@ -2935,7 +3112,8 @@
    ],
    "example": {
     "ja": "この電子辞書は携帯しやすいところが味噌です。",
-    "en": "The good thing about this electronic dictionary is that it's easy to carry."
+    "en": "The good thing about this electronic dictionary is that it's easy to carry.",
+    "romaji": "kono denshi jisho wa keitai shi yasui tokoroga miso desu."
    }
   },
   {
@@ -2953,7 +3131,8 @@
    ],
    "example": {
     "ja": "父は皆で電車を待とうといった。",
-    "en": "My father insisted on our waiting for the train."
+    "en": "My father insisted on our waiting for the train.",
+    "romaji": "chichi wa mina de densha o matou to itta."
    }
   },
   {
@@ -2969,7 +3148,8 @@
    ],
    "example": {
     "ja": "６時にホテルに車で迎えて下さい。",
-    "en": "Please pick me up at the hotel at six o'clock."
+    "en": "Please pick me up at the hotel at six o'clock.",
+    "romaji": "rokuji ni hoteru ni kuruma de mukaete kudasai."
    }
   },
   {
@@ -2984,7 +3164,8 @@
    ],
    "example": {
     "ja": "私はヘレンカートライトの娘です。",
-    "en": "I'm Helen Cartwright's daughter."
+    "en": "I'm Helen Cartwright's daughter.",
+    "romaji": "watashi wa herenkaatoraito no musume desu."
    }
   },
   {
@@ -3001,7 +3182,8 @@
    ],
    "example": {
     "ja": "これは珍しい種類の魚です。",
-    "en": "This is a strange kind of fish."
+    "en": "This is a strange kind of fish.",
+    "romaji": "kore wa mezurashii shurui no sakana desu."
    }
   },
   {
@@ -3018,7 +3200,8 @@
    ],
    "example": {
     "ja": "この車はもうすぐスクラップだ。",
-    "en": "This car will soon have to go for scrap."
+    "en": "This car will soon have to go for scrap.",
+    "romaji": "kono kuruma wa mousugu sukurappu da."
    }
   },
   {
@@ -3036,7 +3219,8 @@
    ],
    "example": {
     "ja": "もっともやさしい問題から始めた方がいい。",
-    "en": "You had better begin with easier questions."
+    "en": "You had better begin with easier questions.",
+    "romaji": "mottomo yasashii mondai kara hajimeta hou ga ii."
    }
   },
   {
@@ -3053,7 +3237,8 @@
    ],
    "example": {
     "ja": "新しいスーツを仕立ててもらった。",
-    "en": "I had a new suit made."
+    "en": "I had a new suit made.",
+    "romaji": "atarashii suutsu o shitatete moratta."
    }
   },
   {
@@ -3071,7 +3256,8 @@
    ],
    "example": {
     "ja": "約束どおりにピアノをひいた。",
-    "en": "She played the piano as promised."
+    "en": "She played the piano as promised.",
+    "romaji": "yakusokudoori ni piano o hiita."
    }
   },
   {
@@ -3087,7 +3273,8 @@
    ],
    "example": {
     "ja": "母は優しい目で私を見た。",
-    "en": "My mother gazed at me fondly."
+    "en": "My mother gazed at me fondly.",
+    "romaji": "haha wa yasashii me de watashi o mita."
    }
   },
   {
@@ -3104,7 +3291,8 @@
    ],
    "example": {
     "ja": "やっぱり何とかやってのけたね。",
-    "en": "You managed it after all."
+    "en": "You managed it after all.",
+    "romaji": "yappari nantoka yatte noketa ne."
    }
   },
   {
@@ -3122,7 +3310,8 @@
    ],
    "example": {
     "ja": "ドル安は輸出にはずみをつけています。",
-    "en": "The cheap dollar is charging up exports."
+    "en": "The cheap dollar is charging up exports.",
+    "romaji": "doruyasu wa yushutsu ni hazumi o tsukete imasu."
    }
   },
   {
@@ -3138,7 +3327,8 @@
    ],
    "example": {
     "ja": "この指輪をある場所で買った。",
-    "en": "I bought this ring at a certain place."
+    "en": "I bought this ring at a certain place.",
+    "romaji": "kono yubiwa o aru basho de katta."
    }
   },
   {
@@ -3153,7 +3343,8 @@
    ],
    "example": {
     "ja": "何の用でここに来たのですか。",
-    "en": "What has brought you here?"
+    "en": "What has brought you here?",
+    "romaji": "nani no you de koko ni kita no desu ka."
    }
   },
   {
@@ -3170,7 +3361,8 @@
    ],
    "example": {
     "ja": "この部屋の空気は汚れている。",
-    "en": "The air in this room is foul."
+    "en": "The air in this room is foul.",
+    "romaji": "kono heya no kuuki wa yogorete iru."
    }
   },
   {
@@ -3187,7 +3379,8 @@
    ],
    "example": {
     "ja": "前もって予約しなければならない。",
-    "en": "You have to make reservations in advance."
+    "en": "You have to make reservations in advance.",
+    "romaji": "maemotte yoyaku shinakereba naranai."
    }
   },
   {
@@ -3203,7 +3396,8 @@
    ],
    "example": {
     "ja": "あなたに頼んでもよろしいですか。",
-    "en": "May I request a favour of you?"
+    "en": "May I request a favour of you?",
+    "romaji": "anata ni tanonde mo yoroshii desu ka."
    }
   },
   {
@@ -3221,7 +3415,8 @@
    ],
    "example": {
     "ja": "両方いいようにはできない。",
-    "en": "You can't have your cake and eat it too."
+    "en": "You can't have your cake and eat it too.",
+    "romaji": "ryouhou ii you ni wa dekinai."
    }
   },
   {
@@ -3239,7 +3434,8 @@
    ],
    "example": {
     "ja": "冷房が効きすぎているのですが。",
-    "en": "How do I fix the air-conditioner?"
+    "en": "How do I fix the air-conditioner?",
+    "romaji": "reibou ga kiki sugite iru no desu ga."
    }
   },
   {
@@ -3256,7 +3452,8 @@
    ],
    "example": {
     "ja": "ここに来た時は、必ず連絡してね。",
-    "en": "Please get in touch with me when you are here."
+    "en": "Please get in touch with me when you are here.",
+    "romaji": "koko ni kita toki wa, kanarazu renraku shite ne."
    }
   },
   {
@@ -3273,7 +3470,8 @@
    ],
    "example": {
     "ja": "トムとナンシーは先月別れた。",
-    "en": "Tom and Nancy broke up last month."
+    "en": "Tom and Nancy broke up last month.",
+    "romaji": "tomu to nanshii wa sengetsu wakareta."
    }
   },
   {
@@ -3288,7 +3486,8 @@
    ],
    "example": {
     "ja": "妹はせっかちだからよく忘れ物をする。",
-    "en": "My sister is always in such a hurry that she often leaves things behind."
+    "en": "My sister is always in such a hurry that she often leaves things behind.",
+    "romaji": "imouto wa sekkachi da kara yoku wasuremono o suru."
    }
   },
   {
@@ -3306,7 +3505,8 @@
    ],
    "example": {
     "ja": "プラスチックは割れにくい。",
-    "en": "Plastic does not break easily."
+    "en": "Plastic does not break easily.",
+    "romaji": "purasuchikku wa ware nikui."
    }
   }
  ]

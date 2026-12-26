@@ -12,11 +12,13 @@
         {
           "ja": "朝ごはんを食べてから、学校へ行きます。",
           "zh": "吃完早饭后去学校。",
+          "romaji": "asa gohan o tabete kara, gakkou e ikimasu.",
           "audio": "/audio/n4/grammar/n4-g01-ex1.mp3"
         },
         {
           "ja": "手を洗ってから、ごはんを食べます。",
           "zh": "洗完手后吃饭。",
+          "romaji": "te o aratte kara, gohan o tabemasu.",
           "audio": "/audio/n4/grammar/n4-g01-ex2.mp3"
         }
       ],
@@ -36,11 +38,13 @@
         {
           "ja": "富士山に登ったことがあります。",
           "zh": "我爬过富士山。",
+          "romaji": "fujisan ni nobotta koto ga arimasu.",
           "audio": "/audio/n4/grammar/n4-g02-ex1.mp3"
         },
         {
           "ja": "外国へ行ったことがない。",
           "zh": "没出过国。",
+          "romaji": "gaikoku e itta koto ga nai.",
           "audio": "/audio/n4/grammar/n4-g02-ex2.mp3"
         }
       ],
@@ -60,11 +64,13 @@
         {
           "ja": "早く寝たほうがいいですよ。",
           "zh": "最好早点睡。",
+          "romaji": "hayaku neta hou ga ii desu yo.",
           "audio": "/audio/n4/grammar/n4-g03-ex1.mp3"
         },
         {
           "ja": "分からないことは先生に聞いたほうがいいです。",
           "zh": "不懂的地方最好问老师。",
+          "romaji": "wakaranai koto wa sensei ni kiita hou ga ii desu.",
           "audio": "/audio/n4/grammar/n4-g03-ex2.mp3"
         }
       ],
@@ -84,11 +90,13 @@
         {
           "ja": "今日は無理をしないほうがいいです。",
           "zh": "今天最好不要勉强。",
+          "romaji": "kyou wa muri o shinai hou ga ii desu.",
           "audio": "/audio/n4/grammar/n4-g04-ex1.mp3"
         },
         {
           "ja": "夜遅くまで起きていないほうがいいです。",
           "zh": "最好不要熬夜到很晚。",
+          "romaji": "yoru osoku made okite inai hou ga ii desu.",
           "audio": "/audio/n4/grammar/n4-g04-ex2.mp3"
         }
       ],
@@ -108,11 +116,13 @@
         {
           "ja": "来年、日本へ行くつもりです。",
           "zh": "打算明年去日本。",
+          "romaji": "rainen, nippon e iku tsumori desu.",
           "audio": "/audio/n4/grammar/n4-g05-ex1.mp3"
         },
         {
           "ja": "週末は家でゆっくり休むつもりです。",
           "zh": "周末打算在家好好休息。",
+          "romaji": "shuumatsu wa ie de yukkuri yasumu tsumori desu.",
           "audio": "/audio/n4/grammar/n4-g05-ex2.mp3"
         }
       ],
@@ -132,11 +142,13 @@
         {
           "ja": "会議は三時に始まる予定です。",
           "zh": "会议预定三点开始。",
+          "romaji": "kaigi wa sanji ni hajimaru yotei desu.",
           "audio": "/audio/n4/grammar/n4-g06-ex1.mp3"
         },
         {
           "ja": "来週、東京へ出張する予定です。",
           "zh": "下周预定去东京出差。",
+          "romaji": "raishuu, toukyou e shutchou suru yotei desu.",
           "audio": "/audio/n4/grammar/n4-g06-ex2.mp3"
         }
       ],
@@ -156,11 +168,13 @@
         {
           "ja": "このケーキはおいしそうです。",
           "zh": "这个蛋糕看起来很好吃。",
+          "romaji": "kono keeki wa oishisou desu.",
           "audio": "/audio/n4/grammar/n4-g07-ex1.mp3"
         },
         {
           "ja": "空が暗いです。雨が降りそうですね。",
           "zh": "天色暗，好像要下雨了。",
+          "romaji": "sora ga kurai desu. ame ga orisou desu ne.",
           "audio": "/audio/n4/grammar/n4-g07-ex2.mp3"
         }
       ],
@@ -180,11 +194,13 @@
         {
           "ja": "明日は雨が降るそうです。",
           "zh": "听说明天会下雨。",
+          "romaji": "ashita wa ame ga furu sou desu.",
           "audio": "/audio/n4/grammar/n4-g08-ex1.mp3"
         },
         {
           "ja": "田中さんは来月結婚するそうです。",
           "zh": "听说田中下个月结婚。",
+          "romaji": "tanaka-san wa raigetsu kekkon suru sou desu.",
           "audio": "/audio/n4/grammar/n4-g08-ex2.mp3"
         }
       ],
@@ -204,11 +220,13 @@
         {
           "ja": "彼は来ないらしいです。",
           "zh": "他好像不来了。",
+          "romaji": "kare wa konai rashii desu.",
           "audio": "/audio/n4/grammar/n4-g09-ex1.mp3"
         },
         {
           "ja": "この店は週末は込むらしい。",
           "zh": "这家店周末好像很挤。",
+          "romaji": "kono mise wa shuumatsu wa komu rashii.",
           "audio": "/audio/n4/grammar/n4-g09-ex2.mp3"
         }
       ],
@@ -228,11 +246,13 @@
         {
           "ja": "外は雨が降っているみたいです。",
           "zh": "外面好像在下雨。",
+          "romaji": "soto wa ame ga futte iru mitai desu.",
           "audio": "/audio/n4/grammar/n4-g10-ex1.mp3"
         },
         {
           "ja": "この作文は間違いが多いみたいだ。",
           "zh": "这篇作文好像错误很多。",
+          "romaji": "kono sakubun wa machigai ga ooi mitai da.",
           "audio": "/audio/n4/grammar/n4-g10-ex2.mp3"
         }
       ],
@@ -252,11 +272,13 @@
         {
           "ja": "音楽を聞きながら勉強します。",
           "zh": "一边听音乐一边学习。",
+          "romaji": "ongaku o kikinagara benkyou shimasu.",
           "audio": "/audio/n4/grammar/n4-g11-ex1.mp3"
         },
         {
           "ja": "歩きながら音楽を聞いています。",
           "zh": "一边走路一边听音乐。",
+          "romaji": "arukinagara ongaku o kiite imasu.",
           "audio": "/audio/n4/grammar/n4-g11-ex2.mp3"
         }
       ],
@@ -276,11 +298,13 @@
         {
           "ja": "この料理を食べてみてください。",
           "zh": "请尝尝这道菜。",
+          "romaji": "kono ryouri o tabete mite kudasai.",
           "audio": "/audio/n4/grammar/n4-g12-ex1.mp3"
         },
         {
           "ja": "この服を着てみてもいいですか。",
           "zh": "可以试穿这件衣服吗？",
+          "romaji": "kono fuku o kite mite mo ii desu ka.",
           "audio": "/audio/n4/grammar/n4-g12-ex2.mp3"
         }
       ],
@@ -300,11 +324,13 @@
         {
           "ja": "出かける前に窓を閉めておきます。",
           "zh": "出门前先把窗户关好。",
+          "romaji": "dekakeru mae ni mado o shimete okimasu.",
           "audio": "/audio/n4/grammar/n4-g13-ex1.mp3"
         },
         {
           "ja": "ホテルの部屋を予約しておきました。",
           "zh": "事先预订好了酒店房间。",
+          "romaji": "hoteru no heya o yoyaku shite okimashita.",
           "audio": "/audio/n4/grammar/n4-g13-ex2.mp3"
         }
       ],
@@ -324,11 +350,13 @@
         {
           "ja": "大切な書類をなくしてしまいました。",
           "zh": "把重要的文件弄丢了。",
+          "romaji": "taisetsu na shorui o nakushite shimaimashita.",
           "audio": "/audio/n4/grammar/n4-g14-ex1.mp3"
         },
         {
           "ja": "電車に傘を忘れてしまいました。",
           "zh": "把伞落在电车上了。",
+          "romaji": "densha ni kasa o wasurete shimaimashita.",
           "audio": "/audio/n4/grammar/n4-g14-ex2.mp3"
         }
       ],
@@ -348,11 +376,13 @@
         {
           "ja": "壁に地図が貼ってあります。",
           "zh": "墙上贴着地图。",
+          "romaji": "kabe ni chizu ga hatte arimasu.",
           "audio": "/audio/n4/grammar/n4-g15-ex1.mp3"
         },
         {
           "ja": "黒板に明日の予定が書いてあります。",
           "zh": "黑板上写着明天的安排。",
+          "romaji": "kokuban ni ashita no yotei ga kaite arimasu.",
           "audio": "/audio/n4/grammar/n4-g15-ex2.mp3"
         }
       ],
@@ -372,11 +402,13 @@
         {
           "ja": "今から出かけるところです。",
           "zh": "现在正要出门。",
+          "romaji": "ima kara dekakeru tokoro desu.",
           "audio": "/audio/n4/grammar/n4-g16-ex1.mp3"
         },
         {
           "ja": "今、昼ごはんを食べているところです。",
           "zh": "现在正在吃午饭。",
+          "romaji": "ima, hiru gohan o tabete iru tokoro desu.",
           "audio": "/audio/n4/grammar/n4-g16-ex2.mp3"
         }
       ],
@@ -396,11 +428,13 @@
         {
           "ja": "日本に来たばかりです。",
           "zh": "我刚来日本。",
+          "romaji": "nippon ni kita bakari desu.",
           "audio": "/audio/n4/grammar/n4-g17-ex1.mp3"
         },
         {
           "ja": "さっき昼ごはんを食べたばかりです。",
           "zh": "刚刚吃过午饭。",
+          "romaji": "sakki hiru gohan o tabeta bakari desu.",
           "audio": "/audio/n4/grammar/n4-g17-ex2.mp3"
         }
       ],
@@ -420,11 +454,13 @@
         {
           "ja": "ところで、明日の予定は何ですか。",
           "zh": "顺便问一下，明天有什么安排？",
+          "romaji": "tokoro de, ashita no yotei wa nani desu ka.",
           "audio": "/audio/n4/grammar/n4-g18-ex1.mp3"
         },
         {
           "ja": "ところで、田中さんは元気ですか。",
           "zh": "对了，田中先生还好吗？",
+          "romaji": "tokoro de, tanaka-san wa genki desu ka.",
           "audio": "/audio/n4/grammar/n4-g18-ex2.mp3"
         }
       ],
@@ -444,11 +480,13 @@
         {
           "ja": "一生懸命勉強したのに、試験に落ちました。",
           "zh": "明明拼命学习了，考试却没通过。",
+          "romaji": "isshoukenmei benkyou shita no ni, shiken ni ochimashita.",
           "audio": "/audio/n4/grammar/n4-g19-ex1.mp3"
         },
         {
           "ja": "薬を飲んだのに、熱が下がりません。",
           "zh": "明明吃了药，烧却不退。",
+          "romaji": "kusuri o non da no ni, netsu ga sagarimasen.",
           "audio": "/audio/n4/grammar/n4-g19-ex2.mp3"
         }
       ],
@@ -468,11 +506,13 @@
         {
           "ja": "雨が降っているので、出かけません。",
           "zh": "因为在下雨，所以不出门。",
+          "romaji": "ame ga futte iru no de, dekakemasen.",
           "audio": "/audio/n4/grammar/n4-g20-ex1.mp3"
         },
         {
           "ja": "今日は日曜日なので、店は休みです。",
           "zh": "今天是周日，所以店休息。",
+          "romaji": "kyou wa nichiyoubi na no de, mise wa yasumi desu.",
           "audio": "/audio/n4/grammar/n4-g20-ex2.mp3"
         }
       ],
@@ -492,11 +532,13 @@
         {
           "ja": "家族のために働いています。",
           "zh": "为了家人而工作。",
+          "romaji": "kazoku no tame ni hataraite imasu.",
           "audio": "/audio/n4/grammar/n4-g21-ex1.mp3"
         },
         {
           "ja": "健康のために、毎朝走っています。",
           "zh": "为了健康，每天早上跑步。",
+          "romaji": "kenkou no tame ni, maiasa hashitte imasu.",
           "audio": "/audio/n4/grammar/n4-g21-ex2.mp3"
         }
       ],
@@ -516,11 +558,13 @@
         {
           "ja": "忘れないようにメモします。",
           "zh": "为了不忘而做笔记。",
+          "romaji": "wasurenai you ni memo shimasu.",
           "audio": "/audio/n4/grammar/n4-g22-ex1.mp3"
         },
         {
           "ja": "後ろの席でも聞こえるように、大きい声で話します。",
           "zh": "为了后排也能听见，大声说。",
+          "romaji": "ushiro no seki demo kikoeru you ni, ookii koe de hanashimasu.",
           "audio": "/audio/n4/grammar/n4-g22-ex2.mp3"
         }
       ],
@@ -540,11 +584,13 @@
         {
           "ja": "日本語が話せるようになりました。",
           "zh": "变得会说日语了。",
+          "romaji": "nihongo ga hanaseru you ni narimashita.",
           "audio": "/audio/n4/grammar/n4-g23-ex1.mp3"
         },
         {
           "ja": "以前は肉が嫌いでしたが、今は食べられるようになりました。",
           "zh": "以前讨厌吃肉，现在能吃了。",
+          "romaji": "izen wa niku ga kirai deshita ga, ima wa taberareru you ni narimashita.",
           "audio": "/audio/n4/grammar/n4-g23-ex2.mp3"
         }
       ],
@@ -564,11 +610,13 @@
         {
           "ja": "毎日運動することにしました。",
           "zh": "我决定每天运动。",
+          "romaji": "mainichi undou suru koto ni shimashita.",
           "audio": "/audio/n4/grammar/n4-g24-ex1.mp3"
         },
         {
           "ja": "健康のために、たばこをやめることにしました。",
           "zh": "为了健康，决定戒烟。",
+          "romaji": "kenkou no tame ni, tabako o yameru koto ni shimashita.",
           "audio": "/audio/n4/grammar/n4-g24-ex2.mp3"
         }
       ],
@@ -588,11 +636,13 @@
         {
           "ja": "来月、大阪へ転勤することになりました。",
           "zh": "定下来下个月调去大阪。",
+          "romaji": "raigetsu, oosaka e tenkin suru koto ni narimashita.",
           "audio": "/audio/n4/grammar/n4-g25-ex1.mp3"
         },
         {
           "ja": "来月から家賃が上がることになりました。",
           "zh": "定下来下个月起房租上涨。",
+          "romaji": "raigetsu kara yachin ga agaru koto ni narimashita.",
           "audio": "/audio/n4/grammar/n4-g25-ex2.mp3"
         }
       ],
@@ -612,11 +662,13 @@
         {
           "ja": "明日は雪かもしれない。",
           "zh": "明天也许会下雪。",
+          "romaji": "ashita wa yuki kamo shirenai.",
           "audio": "/audio/n4/grammar/n4-g26-ex1.mp3"
         },
         {
           "ja": "約束の時間に間に合わないかもしれない。",
           "zh": "可能赶不上约定的时间。",
+          "romaji": "yakusoku no jikan ni maniawanai kamo shirenai.",
           "audio": "/audio/n4/grammar/n4-g26-ex2.mp3"
         }
       ],
@@ -636,11 +688,13 @@
         {
           "ja": "雨が降ったら、行きません。",
           "zh": "如果下雨就不去。",
+          "romaji": "ame ga futtara, ikimasen.",
           "audio": "/audio/n4/grammar/n4-g27-ex1.mp3"
         },
         {
           "ja": "時間があったら、映画を見に行きませんか。",
           "zh": "如果有时间，一起去看电影吗？",
+          "romaji": "jikan ga attara, eiga o mi ni ikimasen ka.",
           "audio": "/audio/n4/grammar/n4-g27-ex2.mp3"
         }
       ],
@@ -660,11 +714,13 @@
         {
           "ja": "母は弟に部屋を掃除させました。",
           "zh": "妈妈让弟弟打扫房间。",
+          "romaji": "haha wa otouto ni heya o souji sasemashita.",
           "audio": "/audio/n4/grammar/n4-g28-ex1.mp3"
         },
         {
           "ja": "先生は学生に文章を書かせました。",
           "zh": "老师让学生写文章。",
+          "romaji": "sensei wa gakusei ni bunshou o kakasemashita.",
           "audio": "/audio/n4/grammar/n4-g28-ex2.mp3"
         }
       ],
@@ -684,11 +740,13 @@
         {
           "ja": "この本は多くの人に読まれています。",
           "zh": "这本书被很多人阅读。",
+          "romaji": "kono hon wa ooku no hito ni yomarete imasu.",
           "audio": "/audio/n4/grammar/n4-g29-ex1.mp3"
         },
         {
           "ja": "私は先生にほめられました。",
           "zh": "我被老师表扬了。",
+          "romaji": "watashi wa sensei ni homeraremashita.",
           "audio": "/audio/n4/grammar/n4-g29-ex2.mp3"
         }
       ],
@@ -708,11 +766,13 @@
         {
           "ja": "お金があれば、旅行します。",
           "zh": "如果有钱就去旅行。",
+          "romaji": "okane ga areba, ryokou shimasu.",
           "audio": "/audio/n4/grammar/n4-g30-ex1.mp3"
         },
         {
           "ja": "明日、雨が降れば、試合は中止です。",
           "zh": "明天下雨的话比赛就取消。",
+          "romaji": "ashita, ame ga fureba, shiai wa chuushi desu.",
           "audio": "/audio/n4/grammar/n4-g30-ex2.mp3"
         }
       ],

@@ -27,11 +27,12 @@
             "maxItems": 2,
             "items": {
               "type": "object",
-              "required": ["ja", "zh", "audio"],
+              "required": ["ja", "zh", "romaji", "audio"],
               "additionalProperties": false,
               "properties": {
                 "ja": { "type": "string", "minLength": 4 },
                 "zh": { "type": "string", "minLength": 2 },
+                "romaji": { "type": "string", "minLength": 3 },
                 "audio": { "type": "string", "pattern": "^/audio/[A-Za-z0-9_./-]+\\.mp3$" }
               }
             }

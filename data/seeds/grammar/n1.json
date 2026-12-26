@@ -11,11 +11,13 @@
    "examples": [
     [
      "小学生に至るまで、この曲を知っている。",
-     "甚至连小学生都知道这首歌。"
+     "甚至连小学生都知道这首歌。",
+     "shougakusei ni itaru made, kono kyoku o shitte iru."
     ],
     [
      "海外に至るまで、彼の作品は知られている。",
-     "甚至到海外，他的作品都很有名。"
+     "甚至到海外，他的作品都很有名。",
+     "kaigai ni itaru made, kare no sakuhin wa shirarete iru."
     ]
    ],
    "blank": {
@@ -33,11 +35,13 @@
    "examples": [
     [
      "社長に至っては、会議に一度も来ていない。",
-     "至于社长，一次会议都没来过。"
+     "至于社长，一次会议都没来过。",
+     "shachou ni itatte wa, kaigi ni ichido mo kite inai."
     ],
     [
      "幹部に至っては、問題を全く理解していなかった。",
-     "至于干部，完全不理解问题。"
+     "至于干部，完全不理解问题。",
+     "kanbu ni itatte wa, mondai o mattaku rikai shite inakatta."
     ]
    ],
    "blank": {
@@ -55,11 +59,13 @@
    "examples": [
     [
      "東京公演を皮切りに、全国ツアーが始まる。",
-     "以东京公演为开端，全国巡演开始。"
+     "以东京公演为开端，全国巡演开始。",
+     "toukyou kouen o kawakiri ni, zenkoku tsuaa ga hajimaru."
     ],
     [
      "新曲の発表を皮切りに、イベントが次々と開かれた。",
-     "以新歌发布为开端，活动接连举行。"
+     "以新歌发布为开端，活动接连举行。",
+     "shinkyoku no happyou o kawakiri ni, ibento ga tsugitsugi to hirakareta."
     ]
    ],
    "blank": {
@@ -77,11 +83,13 @@
    "examples": [
     [
      "この川を境に、県が変わる。",
-     "以这条河为界，县境发生变化。"
+     "以这条河为界，县境发生变化。",
+     "kono kawa o sakai ni, ken ga kawaru."
     ],
     [
      "あの事故を境に、彼の人生は変わった。",
-     "以那场事故为界，他的人生改变了。"
+     "以那场事故为界，他的人生改变了。",
+     "ano jiko o sakai ni, kare no jinsei wa kawatta."
     ]
    ],
    "blank": {
@@ -99,11 +107,13 @@
    "examples": [
     [
      "大雨で、大会は中止を余儀なくされた。",
-     "因大雨，大会被迫中止。"
+     "因大雨，大会被迫中止。",
+     "ooame de, taikai wa chuushi o yoginaku sareta."
     ],
     [
      "不景気で、多くの店が閉店を余儀なくされた。",
-     "由于不景气，许多店被迫关门。"
+     "由于不景气，许多店被迫关门。",
+     "fukeiki de, ooku no mise ga heiten o yoginaku sareta."
     ]
    ],
    "blank": {
@@ -121,11 +131,13 @@
    "examples": [
     [
      "その映像は見るに堪えない。",
-     "那画面让人不忍直视。"
+     "那画面让人不忍直视。",
+     "sono eizou wa miru ni kotaenai."
     ],
     [
      "彼の態度は到底許すに堪えない。",
-     "他的态度实在无法容忍。"
+     "他的态度实在无法容忍。",
+     "kare no taido wa toutei yurusu ni kotaenai."
     ]
    ],
    "blank": {
@@ -143,11 +155,13 @@
    "examples": [
     [
      "彼は信頼するに足る人物だ。",
-     "他是值得信赖的人。"
+     "他是值得信赖的人。",
+     "kare wa shinrai suru ni taru jinbutsu da."
     ],
     [
      "この小説は読むに足る価値がある。",
-     "这本小说有值得阅读的价值。"
+     "这本小说有值得阅读的价值。",
+     "kono shousetsu wa yomu ni taru kachi ga aru."
     ]
    ],
    "blank": {
@@ -165,11 +179,13 @@
    "examples": [
     [
      "この作品は賞に値する。",
-     "这部作品值得获奖。"
+     "这部作品值得获奖。",
+     "kono sakuhin wa shou ni ataisuru."
     ],
     [
      "彼の努力は高く評価するに値する。",
-     "他的努力值得高度评价。"
+     "他的努力值得高度评价。",
+     "kare no doryoku wa takaku hyouka suru ni ataisuru."
     ]
    ],
    "blank": {
@@ -187,11 +203,13 @@
    "examples": [
     [
      "合格するべく、毎日勉強している。",
-     "为了合格，每天学习。"
+     "为了合格，每天学习。",
+     "goukaku surubeku, mainichi benkyou shite iru."
     ],
     [
      "自分の夢を実現すべく、彼は会社を辞めた。",
-     "为了实现梦想，他辞了职。"
+     "为了实现梦想，他辞了职。",
+     "jibun no yume o jitsugen subeku, kare wa kaisha o yameta."
     ]
    ],
    "blank": {
@@ -209,11 +227,13 @@
    "examples": [
     [
      "家族を守らんがため、必死に働いた。",
-     "为了保护家人，拼命工作。"
+     "为了保护家人，拼命工作。",
+     "kazoku o mamora n ga tame, hisshi ni hataraita."
     ],
     [
      "真実を明らかにせんがため、取材を続けた。",
-     "为了查明真相，持续采访。"
+     "为了查明真相，持续采访。",
+     "shinjitsu o akiraka ni sen ga tame, shuzai o tsuzuketa."
     ]
    ],
    "blank": {
@@ -231,11 +251,13 @@
    "examples": [
     [
      "学生にあるまじき行為だ。",
-     "这是学生不该有的行为。"
+     "这是学生不该有的行为。",
+     "gakusei ni arumajiki koui da."
     ],
     [
      "政治家にあるまじき発言だと批判された。",
-     "被批评为政治家不该有的言论。"
+     "被批评为政治家不该有的言论。",
+     "seijika ni arumajiki hatsugen da to hihan sareta."
     ]
    ],
    "blank": {
@@ -253,11 +275,13 @@
    "examples": [
     [
      "彼の発言は議論を呼ばずにはおかない。",
-     "他的发言必然会引起争论。"
+     "他的发言必然会引起争论。",
+     "kare no hatsugen wa giron o yobazu ni wa okanai."
     ],
     [
      "彼の作品は見る者に感動を与えずにはおかない。",
-     "他的作品必然让观者感动。"
+     "他的作品必然让观者感动。",
+     "kare no sakuhin wa miru mono ni kandou o ataezu ni wa okanai."
     ]
    ],
    "blank": {
@@ -275,11 +299,13 @@
    "examples": [
     [
      "皆様のご健康を願ってやみません。",
-     "衷心祝愿各位健康。"
+     "衷心祝愿各位健康。",
+     "minasama no gokenkou o negatte yamimasen."
     ],
     [
      "平和が続くことを祈ってやまない。",
-     "衷心祈愿和平持续。"
+     "衷心祈愿和平持续。",
+     "heiwa ga tsuzuku koto o inotte yamanai."
     ]
    ],
    "blank": {
@@ -297,11 +323,13 @@
    "examples": [
     [
      "引き受けたが最後、最後までやらなければならない。",
-     "一旦接下，就必须做到最后。"
+     "一旦接下，就必须做到最后。",
+     "hikiuketa ga saigo, saigo made yaranakereba naranai."
     ],
     [
      "あの映画を見たが最後、涙が止まらなかった。",
-     "一看那部电影，眼泪就止不住。"
+     "一看那部电影，眼泪就止不住。",
+     "ano eiga o mita ga saigo, namida ga tomaranakatta."
     ]
    ],
    "blank": {
@@ -319,11 +347,13 @@
    "examples": [
     [
      "社長ともなると、責任も大きい。",
-     "一旦当上社长，责任也很大。"
+     "一旦当上社长，责任也很大。",
+     "shachou to mo naru to, sekinin mo ookii."
     ],
     [
      "一国の首相ともなると、自由な時間はほとんどない。",
-     "一旦当上国家首相，几乎没自由时间。"
+     "一旦当上国家首相，几乎没自由时间。",
+     "ichikoku no shushou to mo naru to, jiyuu na jikan wa hotondo nai."
     ]
    ],
    "blank": {
@@ -341,11 +371,13 @@
    "examples": [
     [
      "連休とあって、駅は混雑していた。",
-     "因为是连休，车站很拥挤。"
+     "因为是连休，车站很拥挤。",
+     "renkyuu to atte, eki wa konzatsu shite ita."
     ],
     [
      "人気歌手の来日とあって、空港はファンでいっぱいだ。",
-     "因为人气歌手来日，机场挤满粉丝。"
+     "因为人气歌手来日，机场挤满粉丝。",
+     "ninki kashu no rainichi to atte, kuukou wa fan de ippai da."
     ]
    ],
    "blank": {
@@ -363,11 +395,13 @@
    "examples": [
     [
      "彼は今がチャンスとばかりに、手を挙げた。",
-     "他仿佛在说现在正是机会，举起了手。"
+     "他仿佛在说现在正是机会，举起了手。",
+     "kare wa ima ga chansu to bakari ni, te o ageta."
     ],
     [
      "彼女は待っていましたとばかりに、ドアを開けた。",
-     "她仿佛在说“等你很久了”，打开了门。"
+     "她仿佛在说“等你很久了”，打开了门。",
+     "kanojo wa matte imashita to bakari ni, doa o aketa."
     ]
    ],
    "blank": {
@@ -385,11 +419,13 @@
    "examples": [
     [
      "ベルが鳴るが早いか、学生たちは教室を出た。",
-     "铃声刚一响，学生们就出了教室。"
+     "铃声刚一响，学生们就出了教室。",
+     "beru ga naru ga hayai ka, gakuseitachi wa kyoushitsu o deta."
     ],
     [
      "料理が出るが早いか、子供たちは食べ始めた。",
-     "菜刚端上来，孩子们就开吃了。"
+     "菜刚端上来，孩子们就开吃了。",
+     "ryouri ga deru ga hayai ka, kodomotachi wa tabe hajimeta."
     ]
    ],
    "blank": {
@@ -407,11 +443,13 @@
    "examples": [
     [
      "ドアが開くや否や、犬が飛び出した。",
-     "门刚一开，狗就冲了出去。"
+     "门刚一开，狗就冲了出去。",
+     "doa ga hiraku ya ina ya, inu ga tobidashita."
     ],
     [
      "彼は席に着くや否や、仕事を始めた。",
-     "他一坐到座位上就开始工作。"
+     "他一坐到座位上就开始工作。",
+     "kare wa seki ni tsuku ya ina ya, shigoto o hajimeta."
     ]
    ],
    "blank": {
@@ -429,11 +467,13 @@
    "examples": [
     [
      "掃除するそばから、子供が散らかす。",
-     "刚打扫完，孩子就弄乱。"
+     "刚打扫完，孩子就弄乱。",
+     "souji suru soba kara, kodomo ga chirakasu."
     ],
     [
      "英語を覚えるそばから、忘れてしまう。",
-     "刚记住英语就忘了。"
+     "刚记住英语就忘了。",
+     "eigo o oboeru soba kara, wasurete shimau."
     ]
    ],
    "blank": {
@@ -451,11 +491,13 @@
    "examples": [
     [
      "家に帰るなり、ソファに倒れ込んだ。",
-     "刚一回家就倒在了沙发上。"
+     "刚一回家就倒在了沙发上。",
+     "ie ni kaeru nari, sofa ni taorekon da."
     ],
     [
      "彼女は部屋に入るなり、泣き出した。",
-     "她一进房间就哭了起来。"
+     "她一进房间就哭了起来。",
+     "kanojo wa heya ni hairu nari, naki dashita."
     ]
    ],
    "blank": {
@@ -473,11 +515,13 @@
    "examples": [
     [
      "散歩がてら、買い物に行った。",
-     "散步时顺便去买了东西。"
+     "散步时顺便去买了东西。",
+     "sanpo ga tera, kaimono ni itta."
     ],
     [
      "旅行がてら、昔の友人を訪ねた。",
-     "旅行时顺便拜访了老朋友。"
+     "旅行时顺便拜访了老朋友。",
+     "ryokou ga tera, mukashi no yuujin o tazuneta."
     ]
    ],
    "blank": {
@@ -495,11 +539,13 @@
    "examples": [
     [
      "彼は働くかたわら、小説を書いている。",
-     "他一边工作一边写小说。"
+     "他一边工作一边写小说。",
+     "kare wa hataraku katawara, shousetsu o kaite iru."
     ],
     [
      "母は家事をするかたわら、仕事も続けている。",
-     "妈妈一边做家务，一边继续工作。"
+     "妈妈一边做家务，一边继续工作。",
+     "haha wa kaji o suru katawara, shigoto mo tsuzukete iru."
     ]
    ],
    "blank": {
@@ -517,11 +563,13 @@
    "examples": [
     [
      "悪いと知りつつも、やめられない。",
-     "虽然知道不好，却戒不掉。"
+     "虽然知道不好，却戒不掉。",
+     "warui to shiritsutsu mo, yamerarenai."
     ],
     [
      "体に悪いと知りつつも、甘い物を食べてしまう。",
-     "明知对身体不好，还是吃甜食。"
+     "明知对身体不好，还是吃甜食。",
+     "karada ni warui to shiritsutsu mo, amai mono o tabete shimau."
     ]
    ],
    "blank": {
@@ -539,11 +587,13 @@
    "examples": [
     [
      "一言言ってくれればよかったものを。",
-     "要是跟我说一声就好了。"
+     "要是跟我说一声就好了。",
+     "hitokoto itte kurereba yokatta mono o."
     ],
     [
      "もっと早く連絡してくれればよかったものを。",
-     "要是早点联系我就好了。"
+     "要是早点联系我就好了。",
+     "motto hayaku renraku shite kurereba yokatta mono o."
     ]
    ],
    "blank": {
@@ -561,11 +611,13 @@
    "examples": [
     [
      "本日の営業をもって、閉店させていただきます。",
-     "以今日营业结束为界，本店将关闭。"
+     "以今日营业结束为界，本店将关闭。",
+     "honjitsu no eigyou o motte, heiten sasete itadakimasu."
     ],
     [
      "誠意をもって対応いたします。",
-     "我们将以诚意应对。"
+     "我们将以诚意应对。",
+     "seii o motte taiou itashimasu."
     ]
    ],
    "blank": {
@@ -583,11 +635,13 @@
    "examples": [
     [
      "健康であればこそ、仕事も楽しめる。",
-     "正因为健康，才能享受工作。"
+     "正因为健康，才能享受工作。",
+     "kenkou deareba koso, shigoto mo tanoshimeru."
     ],
     [
      "厳しい指導があればこそ、選手は成長できた。",
-     "正因为有严格指导，选手才能成长。"
+     "正因为有严格指导，选手才能成长。",
+     "kibishii shidou ga areba koso, senshu wa seichou dekita."
     ]
    ],
    "blank": {
@@ -605,11 +659,13 @@
    "examples": [
     [
      "漢字はおろか、ひらがなも読めない。",
-     "别说汉字，连平假名也不会读。"
+     "别说汉字，连平假名也不会读。",
+     "kanji wa oroka, hira ga na mo yomenai."
     ],
     [
      "海外はおろか、県の外にも出たことがない。",
-     "别说国外，连县外都没去过。"
+     "别说国外，连县外都没去过。",
+     "kaigai wa oroka, ken no soto ni mo deta koto ga nai."
     ]
    ],
    "blank": {
@@ -627,11 +683,13 @@
    "examples": [
     [
      "急な用事ができたゆえ、出席できません。",
-     "因为突然有事，无法出席。"
+     "因为突然有事，无法出席。",
+     "kyuu na youji ga dekita yue, shusseki dekimasen."
     ],
     [
      "大雨ゆえ、試合は延期された。",
-     "由于大雨，比赛延期。"
+     "由于大雨，比赛延期。",
+     "ooameyue, shiai wa enki sareta."
     ]
    ],
    "blank": {
@@ -649,11 +707,13 @@
    "examples": [
     [
      "医者の忠告をよそに、彼は酒を飲み続けた。",
-     "不顾医生的劝告，他继续喝酒。"
+     "不顾医生的劝告，他继续喝酒。",
+     "isha no chuukoku o yoso ni, kare wa sake o nomi tsuzuketa."
     ],
     [
      "周りの心配をよそに、彼女は一人で旅立った。",
-     "不顾周围人的担心，她独自踏上旅途。"
+     "不顾周围人的担心，她独自踏上旅途。",
+     "mawari no shinpai o yoso ni, kanojo wa hitori de tabidatta."
     ]
    ],
    "blank": {

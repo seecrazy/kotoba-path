@@ -12,6 +12,20 @@
     "昼休みは友だちと食堂でごはんを食べます。食堂のカレーは安くておいしいです。午後は体育の授業がいちばん好きです。",
     "放課後は図書館で宿題をします。図書館は静かで、本がたくさんありますから、勉強しやすいです。五時に家へ帰ります。",
     "夜は家族と一緒に晩ごはんを食べます。それから、少しテレビを見て、十一時に寝ます。日曜日は学校が休みですから、家でゆっくり休みます。"
+   ],
+   "paragraphsZh": [
+    "我每天早上六点半起床。洗脸之后吃早饭。早饭是面包、鸡蛋和牛奶。七点半出门，坐电车去学校。",
+    "学校从九点到三点。上午学习日语、数学和英语。日语课上，因为老师慢慢地说，我渐渐地能听懂了。",
+    "午休时和朋友在食堂吃饭。食堂的咖喱又便宜又好吃。下午我最喜欢体育课。",
+    "放学后在图书馆做作业。图书馆很安静，又有很多书，所以很容易学习。五点回家。",
+    "晚上和家人一起吃晚饭。然后看一会儿电视，十一点睡觉。星期天学校放假，所以在家好好休息。"
+   ],
+   "paragraphsRomaji": [
+    "watashi wa maiasa rokujihan ni okimasu. kao o aratte kara, asa gohan o tabemasu. asa gohan wa pan to tamago to gyuunyuu desu. nanajihan ni ie o dete, densha de gakkou e ikimasu.",
+    "gakkou wa kyuuji kara sanji made desu. gozenchuu wa nihongo to suugaku to eigo o benkyou shimasu. nihongo no jugyou de wa, sensei ga yukkuri hanashite kureru no de, dandan kikoeru you ni narimashita.",
+    "hiruyasumi wa tomodachi to shokudou de gohan o tabemasu. shokudou no karee wa yasukute oishii desu. gogo wa taiiku no jugyou ga ichiban suki desu.",
+    "houkago wa toshokan de shukudai o shimasu. toshokan wa shizuka de, hon ga takusan arimasu kara, benkyou shi yasui desu. goji ni ie e kaerimasu.",
+    "yoru wa kazoku to issho ni ban gohan o tabemasu. sore kara, sukoshi terebi o mite, juu ichiji ni nemasu. nichiyoubi wa gakkou ga yasumi desu kara, ie de yukkuri yasumimasu."
    ]
   },
   {
@@ -32,6 +46,34 @@
     "店員：「ありがとうございます。レシートは要りますか。」",
     "田中：「いいえ、大丈夫です。ありがとうございました。」",
     "田中さんは学校の近くのコンビニで昼ごはんを買いました。店は小さいですが、おにぎりやパンや飲み物がたくさんあります。店員さんはとても親切でした。田中さんは店を出て、近くの公園のベンチで食べました。天気がよかったですから、外で食べるごはんはとてもおいしかったです。"
+   ],
+   "paragraphsZh": [
+    "田中：“不好意思，这个饭团多少钱？”",
+    "店员：“一个一百二十日元。”",
+    "田中：“那请给我两个那个，还有那个面包。”",
+    "店员：“好的，明白了。要喝点什么吗？”",
+    "田中：“请给我一瓶热茶。”",
+    "店员：“一共五百日元。”",
+    "田中：“五百日元是吧。可以用卡吗？”",
+    "店员：“不好意思，只收现金。”",
+    "田中：“知道了。给，五百日元。”",
+    "店员：“谢谢。需要小票吗？”",
+    "田中：“不用了，没关系。谢谢。”",
+    "田中先生在学校附近的便利店买了午饭。店虽然小，但有很多饭团、面包和饮料。店员非常亲切。田中先生走出店，在附近公园的长椅上吃了。因为天气很好，在外面吃的饭非常好吃。"
+   ],
+   "paragraphsRomaji": [
+    "tanaka: \"sumimasen, kono onigiri wa ikura desu ka.\"",
+    "ten'in: \"hitotsu hyaku nijuu en desu.\"",
+    "tanaka: \"jaa, sore o futatsu to, ano pan mo kudasai.\"",
+    "ten'in: \"hai, kashikomarimashita. onomimono wa ikaga desu ka.\"",
+    "tanaka: \"atatakai ocha o ippon kudasai.\"",
+    "ten'in: \"zenbu de gohyaku en desu.\"",
+    "tanaka: \"gohyaku en desu ne. kaado wa tsukaemasu ka.\"",
+    "ten'in: \"sumimasen, genkin dake desu.\"",
+    "tanaka: \"wakarimashita. hai, gohyaku en.\"",
+    "ten'in: \"arigatou gozaimasu. reshiito wa irimasu ka.\"",
+    "tanaka: \"iie, daijoubu desu. arigatou gozaimashita.\"",
+    "tanaka-san wa gakkou no chikaku no konbini de hiru gohan o kaimashita. mise wa chiisai desu ga, onigiri ya pan ya nomimono ga takusan arimasu. ten'in-san wa totemo shinsetsu deshita. tanaka-san wa mise o dete, chikaku no kouen no benchi de tabemashita. tenki ga yokatta desu kara, soto de taberu gohan wa totemo oishikatta desu."
    ]
   },
   {
@@ -45,6 +87,20 @@
     "母は小学校の先生です。明るくて、話すのが好きです。母は花が大好きで、家の前にたくさんの花を植えています。",
     "妹は高校生です。スポーツが得意で、毎日学校のあとで走っています。でも、勉強はあまり好きではありません。わたしは妹に英語を教えています。",
     "猫のミルクは三歳です。白くて、とてもかわいいです。夜はわたしのベッドの上で寝ます。わたしたちはミルクと一緒に、テレビを見たり、話したりします。家族といると、いつも安心します。"
+   ],
+   "paragraphsZh": [
+    "我家有四口人加一只猫。爸爸、妈妈、妹妹和我，还有猫“牛奶”。",
+    "爸爸是公司职员。每天早上早起，七点出门。工作很忙，但星期天总是在家。爸爸擅长做饭，星期天的午饭由爸爸来做。",
+    "妈妈是小学老师。性格开朗，喜欢说话。妈妈非常喜欢花，在家门前种了很多花。",
+    "妹妹是高中生。擅长运动，每天放学后跑步。不过，她不太喜欢学习。我教妹妹英语。",
+    "猫“牛奶”三岁了。白色的，非常可爱。晚上睡在我的床上。我们和牛奶一起看电视、聊天。和家人在一起，总是很安心。"
+   ],
+   "paragraphsRomaji": [
+    "watashi no kazoku wa yonnin to ippiki desu. chichi to haha to imouto to watashi, sore kara neko no miruku desu.",
+    "chichi wa kaishain desu. maiasa hayaku okite, nanaji ni ie o demasu. shigoto wa isogashii desu ga, nichiyoubi wa itsumo ie ni imasu. chichi wa ryouri ga jouzu de, nichiyoubi no hiru gohan wa chichi ga tsukurimasu.",
+    "haha wa shougakkou no sensei desu. akarukute, hanasu no ga suki desu. haha wa hana ga daisuki de, ie no mae ni takusan no hana o uete imasu.",
+    "imouto wa koukousei desu. supootsu ga tokui de, mainichi gakkou no ato de hashitte imasu. demo, benkyou wa amari suki de wa arimasen. watashi wa imouto ni eigo o oshiete imasu.",
+    "neko no miruku wa sansai desu. shirokute, totemo kawaii desu. yoru wa watashi no beddo no ue de nemasu. watashitachi wa miruku to issho ni, terebi o mitari, hanashitari shimasu. kazoku to iru to, itsumo anshin shimasu."
    ]
   },
   {
@@ -66,6 +122,36 @@
     "母：「それでは、黒い帽子もください。全部でいくらですか。」",
     "店員：「五千二百円です。」",
     "買い物のあと、二人はデパートのレストランで昼ごはんを食べました。美咲は買ったばかりの白いシャツを家で着てみました。少し大きかったですが、母は「よく似合う」と言いました。"
+   ],
+   "paragraphsZh": [
+    "妈妈：“今天要买什么？”",
+    "美咲：“我想要在学校穿的白衬衫。”",
+    "妈妈：“那我们去百货商店吧。今天是星期天，人很多呢。”",
+    "美咲：“啊，那家店有蓝衬衫。真可爱。”",
+    "店员：“欢迎光临。那边的衬衫是三千日元。”",
+    "美咲：“有点贵呢。有别的颜色吗？”",
+    "店员：“有白色、黑色和粉色。”",
+    "美咲：“那请给我一件白色的。”",
+    "妈妈：“我也想给爸爸买礼物。那顶帽子怎么样？”",
+    "美咲：“不错呢。爸爸喜欢黑色哦。”",
+    "妈妈：“那就也请给我一顶黑帽子。一共多少钱？”",
+    "店员：“五千二百日元。”",
+    "买完东西后，两人在百货商店的餐厅吃了午饭。美咲在家试穿了刚买的白衬衫。虽然有点大，但妈妈说“很合适”。"
+   ],
+   "paragraphsRomaji": [
+    "haha: \"kyou wa nani o kaimasu ka.\"",
+    "misaki: \"gakkou de kiru shiroi shatsu ga hoshii desu.\"",
+    "haha: \"jaa, depaato e ikimashou. kyou wa nichiyoubi desu kara, hito ga ooi desu ne.\"",
+    "misaki: \"a, ano mise ni aoi shatsu ga arimasu yo. kawaii desu ne.\"",
+    "ten'in: \"irasshaimase. sochira no shatsu wa sanzen en desu.\"",
+    "misaki: \"chotto takai desu ne. hoka no iro wa arimasu ka.\"",
+    "ten'in: \"shiro to kuro to pinku ga gozaimasu.\"",
+    "misaki: \"jaa, shiroi no o ichimai kudasai.\"",
+    "haha: \"watashi mo tousan no purezento o kaitai desu. ano boushi wa dou desu ka.\"",
+    "misaki: \"ii desu ne. otousan wa kuro ga suki desu yo.\"",
+    "haha: \"sore de wa, kuroi boushi mo kudasai. zenbu de ikura desu ka.\"",
+    "ten'in: \"gosen nihyaku en desu.\"",
+    "kaimono no ato, futari wa depaato no resutoran de hiru gohan o tabemashita. misaki wa katta bakari no shiroi shatsu o ie de kite mimashita. sukoshi ookikatta desu ga, haha wa \"yoku niau\" to iimashita."
    ]
   },
   {
@@ -79,6 +165,20 @@
     "学校の近くに公園があります。公園は広くて、木がたくさんあります。天気がいい日は、昼休みに友だちと公園で話します。",
     "駅の反対側にラーメン屋があります。その店のラーメンはあまり高くないですが、とてもおいしいです。いつも人が多いですから、わたしは 十二時より早く行きます。",
     "コンビニも二つあります。学校で使うペンやノートを買うのにとても便利です。学校の近くは静かで、住みやすい所だと思います。"
+   ],
+   "paragraphsZh": [
+    "我的学校离车站很近。步行大约五分钟。学校前面有一条大路，也有很多公交车经过。",
+    "学校旁边有一家小书店。这里有日语书、词典和杂志。我每周去这家书店两次。店里的人很和善，总是告诉我推荐的书。",
+    "学校附近有一个公园。公园很宽敞，有很多树。天气好的日子，午休时和朋友在公园聊天。",
+    "车站对面有一家拉面店。那家店的拉面不太贵，但非常好吃。因为总是人很多，所以我比十二点更早去。",
+    "还有两家便利店。买学校用的笔和笔记本非常方便。学校附近很安静，我觉得是适合居住的地方。"
+   ],
+   "paragraphsRomaji": [
+    "watashi no gakkou wa eki kara chikai desu. aruite gofun gurai desu. gakkou no mae ni wa ookii michi ga atte, basu mo takusan kayotte imasu.",
+    "gakkou no tonari ni chiisai hon'ya ga arimasu. koko ni wa nihongo no hon ya jisho ya zasshi ga arimasu. watashi wa shuu ni nikai, kono hon'ya e ikimasu. mise no hito wa yasashikute, itsumo osusume no hon o oshiete kuremasu.",
+    "gakkou no chikaku ni kouen ga arimasu. kouen wa hirokute, ki ga takusan arimasu. tenki ga ii hi wa, hiruyasumi ni tomodachi to kouen de hanashimasu.",
+    "eki no hantaigawa ni raamenya ga arimasu. sono mise no raamen wa amari takakunai desu ga, totemo oishii desu. itsumo hito ga ooi desu kara, watashi wa juu niji yori hayaku ikimasu.",
+    "konbini mo futatsu arimasu. gakkou de tsukau pen ya nooto o kau no ni totemo benri desu. gakkou no chikaku wa shizuka de, sumi yasui tokoro da to omoimasu."
    ]
   },
   {
@@ -103,6 +203,42 @@
     "鈴木：「じゃあ、いちごのケーキを一つください。写真を撮ってもいいですか。」",
     "店員：「はい、どうぞ。お撮りしましょうか。」",
     "二人は店員さんに写真を撮ってもらいました。料理も店の人もとてもよかったので、また来たいと言っていました。"
+   ],
+   "paragraphsZh": [
+    "店员：“您决定好点餐了吗？”",
+    "健太：“不好意思，这个意面是什么味道？”",
+    "店员：“是番茄奶酪意面，有点辣。”",
+    "健太：“那请给我那个。铃木呢？”",
+    "铃木：“我要蘑菇披萨。另外请再给我一份沙拉。”",
+    "店员：“饮料要什么呢？”",
+    "健太：“我要咖啡，铃木呢？”",
+    "铃木：“我也要咖啡。”",
+    "店员：“好的，明白了。请稍等。”",
+    "（菜上来了。）",
+    "铃木：“哇，披萨好大啊。看起来很好吃。”",
+    "健太：“意面也很好吃哦。虽然有点辣。”",
+    "店员：“让您久等了。要甜点吗？”",
+    "铃木：“那请给我一份草莓蛋糕。可以拍照吗？”",
+    "店员：“好的，请便。要我帮您拍吗？”",
+    "两人请店员帮他们拍了照。因为菜和店里的人都很不错，他们说还想再来。"
+   ],
+   "paragraphsRomaji": [
+    "ten'in: \"gochuumon wa okimari desu ka.\"",
+    "kenta: \"sumimasen, kono pasuta wa donna aji desu ka.\"",
+    "ten'in: \"tomato to chiizu no pasuta de, sukoshi tsurai desu.\"",
+    "kenta: \"jaa, sore o kudasai. suzuki-san wa?\"",
+    "suzuki: \"watashi wa kinoko no piza ni shimasu. sore to, sarada mo hitotsu kudasai.\"",
+    "ten'in: \"onomimono wa nani ni nasaimasu ka.\"",
+    "kenta: \"watashi wa koohii de, suzuki-san wa?\"",
+    "suzuki: \"watashi mo koohii o onegai shimasu.\"",
+    "ten'in: \"kashikomarimashita. shoushou omachi kudasai.\"",
+    "(ryouri ga kimashita.)",
+    "suzuki: \"waa, piza ga ookii desu ne. oishisou.\"",
+    "kenta: \"pasuta mo oishii desu yo. chotto tsurai kedo.\"",
+    "ten'in: \"omatase shimashita. dezaato wa ikaga desu ka.\"",
+    "suzuki: \"jaa, ichigo no keeki o hitotsu kudasai. shashin o totte mo ii desu ka.\"",
+    "ten'in: \"hai, douzo. otori shimashou ka.\"",
+    "futari wa ten'in-san ni shashin o totte moraimashita. ryouri mo mise no hito mo totemo yokatta no de, mata kitai to itte imashita."
    ]
   },
   {
@@ -116,6 +252,20 @@
     "夏は六月から八月までです。とても暑くて、雨の日も多いです。学校は夏休みになります。子どもたちは海や山へ行って、楽しい時間を過ごします。夜には花火を見ることもできます。",
     "秋は九月から十一月までです。涼しくて、空が青くて高いです。山の木は赤や黄色になって、とてもきれいです。秋はごはんやりんごや魚がおいしい季節です。",
     "冬は十二月から二月までです。寒くて、北の地方ではたくさん雪が降ります。人々は温泉に入ったり、鍋を食べたりします。わたしの家では、冬に家族みんなでみかんを食べます。"
+   ],
+   "paragraphsZh": [
+    "日本有春、夏、秋、冬四个季节。每个季节都有不同的乐趣。",
+    "春天从三月到五月。天气渐渐变暖，樱花美丽地绽放。人们去公园，一边赏花一边吃便当。我最喜欢春天的樱花。",
+    "夏天从六月到八月。非常热，雨天也很多。学校放暑假。孩子们去海边或山里，度过快乐的时光。晚上还可以看烟花。",
+    "秋天从九月到十一月。凉爽，天空又蓝又高。山上的树变成红色和黄色，非常美丽。秋天是米饭、苹果和鱼好吃的季节。",
+    "冬天从十二月到二月。寒冷，北方地区下很多雪。人们泡温泉、吃火锅。在我家，冬天全家人一起吃橘子。"
+   ],
+   "paragraphsRomaji": [
+    "nippon ni wa haru, natsu, aki, fuyu no yottsu no kisetsu ga arimasu. sorezore no kisetsu ni chigau tanoshimi ga arimasu.",
+    "haru wa sangatsu kara gogatsu made desu. dandan atatakaku natte, sakura ga kirei ni sakimasu. hitobito wa kouen e itte, hana o minagara obentou o tabemasu. watashi wa haru no sakura ga ichiban suki desu.",
+    "natsu wa rokugatsu kara hachigatsu made desu. totemo atsukute, ame no hi mo ooi desu. gakkou wa natsuyasumi ni narimasu. kodomotachi wa umi ya yama e itte, tanoshii jikan o sugoshimasu. yoru ni wa hanabi o miru koto mo dekimasu.",
+    "aki wa kugatsu kara juuichigatsu made desu. suzushikute, sora ga aokute takai desu. yama no ki wa aka ya kiiro ni natte, totemo kirei desu. aki wa gohan ya ringo ya sakana ga oishii kisetsu desu.",
+    "fuyu wa juunigatsu kara nigatsu made desu. samukute, kita no chihou de wa takusan yuki ga orimasu. hitobito wa onsen ni haittari, nabe o tabetari shimasu. watashi no ie de wa, fuyu ni kazoku minna de mikan o tabemasu."
    ]
   },
   {
@@ -136,6 +286,34 @@
     "係の人：「入口の横の箱に入れてください。遅れると、一週間借りられなくなりますから、気をつけてくださいね。」",
     "ミラー：「はい、気をつけます。親切に教えてくれて、ありがとうございました。」",
     "ミラーさんは日本語の会話の本と漢字の練習帳を借りました。図書館は静かで、勉強するのにとてもいい所です。これから毎週来ようと思っています。"
+   ],
+   "paragraphsZh": [
+    "米勒：“不好意思，我想借书。”",
+    "工作人员：“好的。您有图书馆的卡吗？”",
+    "米勒：“没有，还没有。”",
+    "工作人员：“那么，请在这里填写姓名和住址。留学生还需要学生证。”",
+    "米勒：“知道了。这样就可以了么？”",
+    "工作人员：“是的，可以。一次最多五本，可以借两周。”",
+    "米勒：“适合学习日语的书在哪里？”",
+    "工作人员：“在那边书架上。初级书和词典在二楼哦。”",
+    "米勒：“谢谢。这本书还的时候，要拿到哪里去？”",
+    "工作人员：“请放进入口旁边的箱子里。如果逾期，就会有一周不能借书，请注意哦。”",
+    "米勒：“好的，我会注意的。谢谢您亲切地告诉我。”",
+    "米勒先生借了日语会话书和汉字练习册。图书馆很安静，是非常适合学习的地方。他打算今后每周都来。"
+   ],
+   "paragraphsRomaji": [
+    "miraa: \"sumimasen, hon o karitai no desu ga.\"",
+    "kakari no hito: \"hai. toshokan no kaado wa omochi desu ka.\"",
+    "miraa: \"iie, mada motte imasen.\"",
+    "kakari no hito: \"de wa, koko ni namae to juusho o kaite kudasai. ryuugakusei no hou wa gakuseishou mo hitsuyou desu.\"",
+    "miraa: \"wakarimashita. kore de ii desu ka.\"",
+    "kakari no hito: \"hai, kekkou desu. ichido ni gosatsu made, nishuukan kariru koto ga dekimasu.\"",
+    "miraa: \"nihongo no benkyou ni ii hon wa doko ni arimasu ka.\"",
+    "kakari no hito: \"achira no tana ni arimasu. shokyuu no hon to jisho wa nikai desu yo.\"",
+    "miraa: \"arigatou gozaimasu. kono hon wa kaesu toki, doko ni motte ikimasu ka.\"",
+    "kakari no hito: \"iriguchi no yoko no hako ni irete kudasai. okureru to, isshuukan karirarenaku narimasu kara, ki o tsukete kudasai ne.\"",
+    "miraa: \"hai, ki o tsukemasu. shinsetsu ni oshiete kurete, arigatou gozaimashita.\"",
+    "miraa-san wa nihongo no kaiwa no hon to kanji no renshuuchou o karimashita. toshokan wa shizuka de, benkyou suru no ni totemo iisho desu. korekara maishuu koyou to omotte imasu."
    ]
   },
   {
@@ -149,6 +327,20 @@
     "写真を撮る時、わたしはいつも「だれが、どこで、何をしているか」を考えます。きれいな物だけでなく、人の笑顔や小さい発見も大切にしています。",
     "写真はスマホでも撮れますが、わたしはカメラを使うほうが好きです。カメラを持つと、いつもの道でも新しい物が見つかります。",
     "今度の日曜日は、友だちと海へ行く予定です。海の写真をたくさん撮って、家族に見せたいです。写真は、わたしの毎日を少し楽しくしてくれます。"
+   ],
+   "paragraphsZh": [
+    "我的爱好是拍照。高中的时候，爸爸给了我一台旧相机。从那以后，我去各种地方拍照。",
+    "我喜欢拍城镇的景色、花和天空。早晨的光线和傍晚的色彩每天都有点不同，所以很有趣。我也经常给朋友拍照。",
+    "拍照时，我总是会想“谁、在哪里、在做什么”。不仅是美丽的东西，人们的笑容和小小的发现我也很珍惜。",
+    "照片用手机也能拍，但我更喜欢用相机。拿着相机，即使是平时走的路也能发现新东西。",
+    "这个星期天，我计划和朋友去海边。我想拍很多海边的照片，给家人看。照片让我的每一天变得稍微快乐一些。"
+   ],
+   "paragraphsRomaji": [
+    "watashi no shumi wa shashin o toru koto desu. koukou no toki ni chichi kara furui kamera o moraimashita. sore kara, iroiro na tokoro e itte, shashin o totte imasu.",
+    "watashi wa machi no keshiki ya hana ya sora no shashin ga suki desu. asa no hikari ya yuugata no iro wa, mainichi sukoshi zutsu chigaimasu kara, omoshiroi desu. tomodachi no shashin mo yoku torimasu.",
+    "shashin o toru toki, watashi wa itsumo \"dare ga, doko de, nani o shite iru ka\" o kangaemasu. kirei na mono dake denaku, hito no egao ya chiisai hakken mo taisetsu ni shite imasu.",
+    "shashin wa sumaho de mo toremasu ga, watashi wa kamera o tsukau hou ga suki desu. kamera o motsu to, itsumo no michi demo atarashii mono ga mitsukarimasu.",
+    "kondo no nichiyoubi wa, tomodachi to umi e iku yotei desu. umi no shashin o takusan totte, kazoku ni misetai desu. shashin wa, watashi no mainichi o sukoshi tanoshiku shite kuremasu."
    ]
   },
   {
@@ -170,6 +362,36 @@
     "佐藤：「何か困ったことがあったら、言ってくださいね。」",
     "健太：「ありがとうございます。佐藤さん、よかったら一緒にピザを食べませんか。」",
     "みんなでピザを食べながら、新しい部屋の話をしました。佐藤さんは近くのおいしい店を教えてくれました。健太さんは「いい所に引っ越してきた」と、とてもうれしそうでした。"
+   ],
+   "paragraphsZh": [
+    "健太：“小李，今天谢谢你来帮忙。”",
+    "李：“哪里，不用客气。这是什么？好重啊。”",
+    "健太：“是书。因为我喜欢书，所以箱子有五箱。”",
+    "李：“居然有五箱！那坐电梯吧。”",
+    "健太：“这间公寓离车站近，很方便哦。不过有点旧。”",
+    "李：“房间很明亮，不错呢。从窗户能看到公园。”",
+    "健太：“嗯。厨房也稍微宽敞一些。我在这里做饭。”",
+    "（住在隔壁的人来了。）",
+    "佐藤：“你好。我是昨天搬到隔壁的佐藤。”",
+    "健太：“初次见面，我是健太。请多关照。”",
+    "佐藤：“如果有什么困难，就告诉我吧。”",
+    "健太：“谢谢。佐藤，方便的话要不要一起吃披萨？”",
+    "大家一边吃披萨，一边聊新房间的事。佐藤告诉了他们附近好吃的店。健太说“搬来了一个好地方”，看起来非常高兴。"
+   ],
+   "paragraphsRomaji": [
+    "kenta: \"ri-san, kyou wa tetsudatte kurete arigatou.\"",
+    "ri: \"iie, douitashimashite. kore wa nani desu ka. omoi desu ne.\"",
+    "kenta: \"hon desu. watashi wa hon ga suki desu kara, hako ga itsutsu mo arimasu.\"",
+    "ri: \"itsutsu mo! jaa, erebeetaa o tsukaimashou.\"",
+    "kenta: \"kono apaato wa eki kara chikakute, benri desu yo. demo, sukoshi furui desu.\"",
+    "ri: \"heya wa akarukute ii desu ne. mado kara kouen ga miemasu.\"",
+    "kenta: \"ee. daidokoro mo sukoshi hiroi desu. koko de ryouri o tsukurimasu.\"",
+    "(tonari ni sumu hito ga kimashita.)",
+    "satou: \"konnichiwa. kinou to nari ni hikkoshite kita satou desu.\"",
+    "kenta: \"hajimemashite, kenta desu. yoroshiku onegai shimasu.\"",
+    "satou: \"nani ka komatta koto ga attara, itte kudasai ne.\"",
+    "kenta: \"arigatou gozaimasu. satou-san, yokattara issho ni piza o tabemasen ka.\"",
+    "minna de piza o tabenagara, atarashii heya no hanashi o shimashita. satou-san wa chikaku no oishii mise o oshiete kuremashita. kenta-san wa \"ii tokoro ni hikkoshite kita\" to, totemo ureshisou deshita."
    ]
   }
  ]
