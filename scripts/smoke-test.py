@@ -20,6 +20,9 @@ BASE = "http://localhost:4173/kotoba-path/"
 ROOT = Path(__file__).resolve().parent.parent / "data"
 ex = json.loads((ROOT / "n5" / "exercises.json").read_text(encoding="utf-8"))["items"]
 texts = json.loads((ROOT / "n5" / "texts.json").read_text(encoding="utf-8"))["items"]
+kana = json.loads((ROOT / "kana.json").read_text(encoding="utf-8"))
+kana_items = [item for script in kana["scripts"] for item in script["items"]]
+hira_seion = [item for item in kana_items if item["script"] == "hiragana" and item["group"] == "seion"]
 orders = [x for x in ex if x["type"] == "order"]
 order_map = {frozenset(x["options"]): x for x in orders}
 errors = []
@@ -71,10 +74,43 @@ with sync_playwright() as p:
     page.wait_for_timeout(300)
     check("#/kana/hiragana/seion" in page.url, "home CTA navigates to kana")
 
+    # 五十音例词：逐假名罗马音标注（平假名清音全部 46 行）
+    check(page.locator(".kana-row").count() == len(hira_seion), "kana seion rows match data")
+    example_rubies = page.evaluate(
+        """() => [...document.querySelectorAll('.kana-row')].map((row) => ({
+          id: row.dataset.kanaId,
+          word: [...row.querySelectorAll('.ex-word .ex-ruby')]
+            .map((ruby) => [...ruby.childNodes].filter((n) => n.nodeType === 3).map((n) => n.textContent).join(''))
+            .join(''),
+          romaji: [...row.querySelectorAll('.ex-word .ex-ruby rt')].map((rt) => rt.textContent),
+          zh: row.querySelector('.ex-zh')?.textContent ?? '',
+        }))"""
+    )
+    expected_examples = [
+        {
+            "id": item["id"],
+            "word": item["example"]["word"],
+            "romaji": [c["romaji"] for c in item["example"]["chunks"]],
+            "zh": item["example"]["zh"],
+        }
+        for item in hira_seion
+    ]
+    check(example_rubies == expected_examples, "every kana example renders per-kana romaji rubies")
+    check(
+        sum(len(x["romaji"]) for x in example_rubies) == sum(len(item["example"]["chunks"]) for item in hira_seion),
+        "kana example ruby count matches chunk data",
+    )
+
     # 笔顺弹窗与 SVG 加载
+    first_chunks = hira_seion[0]["example"]["chunks"]
     page.locator(".stroke-open").first.click()
     page.wait_for_timeout(250)
     check(page.locator("dialog[open]").count() == 1, "stroke dialog opens")
+    check(page.locator("dialog .ex-ruby").count() == len(first_chunks), "stroke dialog example ruby count matches")
+    check(
+        page.locator("dialog .ex-ruby rt").all_text_contents() == [c["romaji"] for c in first_chunks],
+        "stroke dialog example shows per-kana romaji",
+    )
     page.locator("[data-stroke-close]").click()
     page.wait_for_timeout(150)
     check(page.locator("dialog[open]").count() == 0, "stroke dialog closes")

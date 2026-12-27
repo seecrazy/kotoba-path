@@ -4,10 +4,17 @@ export type KanaGroup = 'seion' | 'dakuon' | 'handakuon' | 'yoon';
 export type KanaTab = 'seion' | 'dakuon' | 'yoon' | 'quiz';
 export type QuizMode = 'kana-to-romaji' | 'romaji-to-kana' | 'listening';
 
+export interface KanaExampleChunk {
+  kana: string;
+  romaji: string;
+}
+
 export interface KanaExample {
   word: string;
   reading: string;
+  romaji: string;
   zh: string;
+  chunks: KanaExampleChunk[];
 }
 
 export interface KanaItem {

@@ -99,6 +99,9 @@ if (includeKana) {
   } else {
     const kana = readJSON(file);
     schemaCheck('kana', kana, 'data/kana.json');
+    let exampleTotal = 0;
+    let exampleRomajiOk = 0;
+    let exampleChunkTotal = 0;
     for (const script of kana.scripts || []) {
       const counts = { seion: 0, dakuon: 0, handakuon: 0, yoon: 0 };
       for (const item of script.items || []) {
@@ -110,6 +113,26 @@ if (includeKana) {
             fail(`缺少笔顺 SVG：public/strokes/${cp}.svg（${item.kana}）`);
           }
         }
+        exampleTotal += 1;
+        const ex = item.example || {};
+        const chunks = Array.isArray(ex.chunks) ? ex.chunks : [];
+        exampleChunkTotal += chunks.length;
+        const exampleOk =
+          chunks.length > 0 &&
+          chunks.every(
+            (c) =>
+              c &&
+              typeof c.kana === 'string' &&
+              c.kana.length > 0 &&
+              typeof c.romaji === 'string' &&
+              /^[a-z']+$/.test(c.romaji),
+          ) &&
+          chunks.map((c) => c.kana).join('') === ex.word &&
+          chunks.map((c) => c.romaji).join('') === ex.romaji &&
+          typeof ex.romaji === 'string' &&
+          /^[a-z']+$/.test(ex.romaji);
+        if (exampleOk) exampleRomajiOk += 1;
+        else fail(`五十音例词罗马音标注非法：${script.id}/${item.id}（${ex.word || '?'}）`);
       }
       const label = script.id === 'hiragana' ? '平假名' : '片假名';
       const total = (script.items || []).length;
@@ -119,6 +142,14 @@ if (includeKana) {
       addRow('五十音', `${label}·拗音`, targets.kana.yoonPerScript, counts.yoon, counts.yoon >= targets.kana.yoonPerScript);
       addRow('五十音', `${label}合计`, targets.kana.perScript, total, total >= targets.kana.perScript);
     }
+    addRow(
+      '五十音',
+      '例词罗马音标注',
+      targets.kana.items,
+      exampleRomajiOk,
+      exampleTotal >= targets.kana.items && exampleRomajiOk === exampleTotal,
+      `共 ${exampleChunkTotal} 个读音块`,
+    );
     const quiz = kana.quiz || [];
     const modeCounts = { 'kana-to-romaji': 0, 'romaji-to-kana': 0, listening: 0 };
     for (const q of quiz) {

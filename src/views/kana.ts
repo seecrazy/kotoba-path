@@ -2,7 +2,7 @@ import { getKanaItems, kanaData } from '../lib/data';
 import { assetUrl, audioButton, esc, icons } from '../lib/dom';
 import { loadProgress, recordKanaQuiz } from '../lib/storage';
 import { KANA_GROUP_META } from '../lib/text';
-import type { KanaGroup, KanaItem, KanaQuizItem, KanaScript, KanaTab, QuizMode } from '../lib/types';
+import type { KanaExample, KanaGroup, KanaItem, KanaQuizItem, KanaScript, KanaTab, QuizMode } from '../lib/types';
 
 const GROUP_TABS: { id: KanaTab; label: string; hint: string }[] = [
   { id: 'seion', label: '清音', hint: '46 音' },
@@ -46,6 +46,13 @@ function strokeThumbs(item: KanaItem): string {
     .join('');
 }
 
+function exampleRuby(example: KanaExample): string {
+  const chunks = example.chunks
+    .map((chunk) => `<ruby class="ex-ruby">${esc(chunk.kana)}<rt>${esc(chunk.romaji)}</rt></ruby>`)
+    .join('');
+  return `<span class="ex-word" title="${esc(example.word)}（${esc(example.romaji)}）">${chunks}</span>`;
+}
+
 function itemRow(item: KanaItem): string {
   const groupBadge =
     item.group === 'handakuon' || item.group === 'dakuon'
@@ -60,8 +67,7 @@ function itemRow(item: KanaItem): string {
         <span class="romaji">${esc(item.romaji)}</span>
       </div>
       <div class="kana-cell kana-cell--example" role="cell">
-        <span class="ex-word">${esc(item.example.word)}</span>
-        <span class="ex-reading">${esc(item.example.reading)}</span>
+        ${exampleRuby(item.example)}
         <span class="ex-zh">${esc(item.example.zh)}</span>
       </div>
       <div class="kana-cell kana-cell--stroke" role="cell">
@@ -100,7 +106,7 @@ function renderKanaList(script: KanaScript, tab: KanaTab): string {
   return `
     <div class="kana-panel-head">
       <p class="kana-panel-title">${script === 'hiragana' ? '平假名' : '片假名'} · ${GROUP_TABS.find((t) => t.id === tab)?.label} <span class="muted">共 ${items.length} 条（${summary}）</span></p>
-      <p class="kana-tip">点击播放「假名＋例词」音频；点击笔顺缩略图查看放大笔顺与书写要点。</p>
+      <p class="kana-tip">例词下方小字为逐假名罗马音标注；点击播放「假名＋例词」音频；点击笔顺缩略图查看放大笔顺与书写要点。</p>
     </div>
     <div class="kana-table" role="table" aria-label="${script === 'hiragana' ? '平假名' : '片假名'}${GROUP_TABS.find((t) => t.id === tab)?.label}表" style="${isYoon ? '--kana-cols: 1.1fr 0.7fr 1.9fr 1.1fr 0.55fr' : ''}">
       <div class="kana-thead" role="row">
@@ -141,7 +147,7 @@ export function renderKana(script: KanaScript, tab: KanaTab): string {
         <div>
           <span class="section-kicker">五十音 · Kana</span>
           <h1>五十音图与发音入门</h1>
-          <p class="page-lead">平假名与片假名各 ${visibleCount} 条：清音 46、浊音 20、半浊音 5、拗音 33。每一条都配罗马音、例词、笔顺图与音频。</p>
+          <p class="page-lead">平假名与片假名各 ${visibleCount} 条：清音 46、浊音 20、半浊音 5、拗音 33。每一条都配罗马音、逐假名标注罗马音的例词、笔顺图与音频。</p>
         </div>
         <div class="script-switch" role="group" aria-label="切换假名类型">
           <a class="script-btn ${script === 'hiragana' ? 'is-active' : ''}" href="#/kana/hiragana/${tab}">
@@ -193,7 +199,7 @@ export function mountKana(root: HTMLElement, script: KanaScript, tab: KanaTab): 
             <span class="stroke-big-kana">${esc(item.kana)}</span>
             <div>
               <p class="stroke-romaji">${esc(item.romaji)} <span class="kana-group-tag kana-group-tag--${item.group}">${KANA_GROUP_META[item.group].label}</span></p>
-              <p class="stroke-ex">例词：<strong>${esc(item.example.word)}</strong>（${esc(item.example.reading)}） ${esc(item.example.zh)}</p>
+              <p class="stroke-ex">例词：${exampleRuby(item.example)}<span class="stroke-ex-zh">${esc(item.example.zh)}</span></p>
             </div>
           </div>
           <div class="stroke-figures">

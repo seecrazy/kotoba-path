@@ -1363,14 +1363,27 @@ code {
 }
 
 .ex-word {
+  display: inline-block;
   font-family: var(--jp);
   font-size: 18px;
   font-weight: 700;
+  line-height: 1.15;
 }
 
-.ex-reading {
-  font-size: 13px;
-  color: var(--ink-2);
+.ex-ruby {
+  ruby-position: under;
+  ruby-align: center;
+}
+
+.ex-ruby rt {
+  font-family: var(--sans);
+  font-size: 0.56em;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: var(--vermilion-dark);
+  white-space: nowrap;
 }
 
 .kana-cell--example .ex-zh {
@@ -1496,7 +1509,18 @@ code {
 .stroke-ex {
   margin-top: 6px;
   font-size: 14px;
+  line-height: 1.45;
   color: var(--ink-2);
+}
+
+.stroke-ex .ex-word {
+  font-size: 21px;
+}
+
+.stroke-ex-zh {
+  margin-left: 6px;
+  font-size: 13px;
+  color: var(--ink-3);
 }
 
 .stroke-figures {

@@ -150,6 +150,62 @@ function toRomaji(reading) {
   return (out || 'n').toLowerCase().replace(/[^a-z']/g, '') || 'n';
 }
 
+/**
+ * 五十音例词假名切分，为每个读音块标注罗马音：
+ * - 拗音与外来语合字（きょ、ファ、ティ 等）按 DIGRAPHS 合并为一块；
+ * - 促音「っ」并入后一个读音块（がっこう → が / っこ / う = ga / kko / u），
+ *   若位于词尾（ギュッ）则并入前一块；
+ * - 长音符「ー」单列一块，罗马音沿用前一块的末元音（コート → ko / o / to）。
+ * 返回 [{ kana, romaji }]，所有 kana 拼接后严格等于原词。
+ */
+function splitKanaChunks(word) {
+  const chars = Array.from(word.normalize('NFKC'));
+  const units = [];
+  let i = 0;
+  while (i < chars.length) {
+    const ch = chars[i];
+    if (ch === 'ー') {
+      units.push(ch);
+      i += 1;
+      continue;
+    }
+    if (ch === 'っ' || ch === 'ッ') {
+      if (i + 1 < chars.length) {
+        const pair = katakanaToHiragana(chars[i + 1] + (chars[i + 2] || ''));
+        const len = DIGRAPHS[pair] ? 2 : 1;
+        units.push(chars.slice(i, i + 1 + len).join(''));
+        i += 1 + len;
+      } else {
+        if (units.length === 0) throw new Error(`促音不能作为例词开头：${word}`);
+        units[units.length - 1] += ch;
+        i += 1;
+      }
+      continue;
+    }
+    const pair = katakanaToHiragana(ch + (chars[i + 1] || ''));
+    const len = DIGRAPHS[pair] ? 2 : 1;
+    units.push(chars.slice(i, i + len).join(''));
+    i += len;
+  }
+  let prevVowel = '';
+  return units.map((kana, idx) => {
+    let romaji;
+    if (kana === 'ー') {
+      if (!prevVowel) throw new Error(`长音符 ー 前缺少可延长的元音：${word}`);
+      romaji = prevVowel;
+    } else if (katakanaToHiragana(kana) === 'ん') {
+      const nextUnit = units[idx + 1] || '';
+      const nextFirst = nextUnit ? katakanaToHiragana(Array.from(nextUnit)[0]) : '';
+      romaji = /[あいうえおやゆよ]/.test(nextFirst) ? "n'" : 'n';
+    } else {
+      romaji = toRomaji(kana);
+    }
+    const vowel = romaji.match(/[aeiou](?=[^aeiou]*$)/);
+    if (vowel) prevVowel = vowel[0];
+    return { kana, romaji };
+  });
+}
+
 function mulberry32(seed) {
   let a = seed >>> 0;
   return () => {
@@ -220,6 +276,8 @@ function buildKana() {
         const index = outScripts[si].items.length + 1;
         const id = `${sc.prefix}-${pad(index, 3)}`;
         const codepoints = Array.from(kana, (ch) => ch.codePointAt(0).toString(16).padStart(5, '0'));
+        const exampleChunks = splitKanaChunks(ex.word);
+        const exampleRomaji = exampleChunks.map((c) => c.romaji).join('');
         outScripts[si].items.push({
           id,
           script: sc.id,
@@ -227,7 +285,7 @@ function buildKana() {
           row: unit.row,
           kana,
           romaji: unit.romaji,
-          example: { word: ex.word, reading: ex.reading, zh: ex.zh },
+          example: { word: ex.word, reading: ex.reading, romaji: exampleRomaji, zh: ex.zh, chunks: exampleChunks },
           audio: `/audio/kana/${id}.mp3`,
           stroke: { codepoints, note: kanaStrokeNote(unit, sc.id, kana) },
         });

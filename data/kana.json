@@ -15,7 +15,18 @@
           "example": {
             "word": "あめ",
             "reading": "あめ",
-            "zh": "雨"
+            "romaji": "ame",
+            "zh": "雨",
+            "chunks": [
+              {
+                "kana": "あ",
+                "romaji": "a"
+              },
+              {
+                "kana": "め",
+                "romaji": "me"
+              }
+            ]
           },
           "audio": "/audio/kana/h-001.mp3",
           "stroke": {
@@ -35,7 +46,18 @@
           "example": {
             "word": "いぬ",
             "reading": "いぬ",
-            "zh": "狗"
+            "romaji": "inu",
+            "zh": "狗",
+            "chunks": [
+              {
+                "kana": "い",
+                "romaji": "i"
+              },
+              {
+                "kana": "ぬ",
+                "romaji": "nu"
+              }
+            ]
           },
           "audio": "/audio/kana/h-002.mp3",
           "stroke": {
@@ -55,7 +77,18 @@
           "example": {
             "word": "うみ",
             "reading": "うみ",
-            "zh": "海"
+            "romaji": "umi",
+            "zh": "海",
+            "chunks": [
+              {
+                "kana": "う",
+                "romaji": "u"
+              },
+              {
+                "kana": "み",
+                "romaji": "mi"
+              }
+            ]
           },
           "audio": "/audio/kana/h-003.mp3",
           "stroke": {
@@ -75,7 +108,18 @@
           "example": {
             "word": "えき",
             "reading": "えき",
-            "zh": "车站"
+            "romaji": "eki",
+            "zh": "车站",
+            "chunks": [
+              {
+                "kana": "え",
+                "romaji": "e"
+              },
+              {
+                "kana": "き",
+                "romaji": "ki"
+              }
+            ]
           },
           "audio": "/audio/kana/h-004.mp3",
           "stroke": {
@@ -95,7 +139,22 @@
           "example": {
             "word": "おかし",
             "reading": "おかし",
-            "zh": "点心"
+            "romaji": "okashi",
+            "zh": "点心",
+            "chunks": [
+              {
+                "kana": "お",
+                "romaji": "o"
+              },
+              {
+                "kana": "か",
+                "romaji": "ka"
+              },
+              {
+                "kana": "し",
+                "romaji": "shi"
+              }
+            ]
           },
           "audio": "/audio/kana/h-005.mp3",
           "stroke": {
@@ -115,7 +174,18 @@
           "example": {
             "word": "かさ",
             "reading": "かさ",
-            "zh": "伞"
+            "romaji": "kasa",
+            "zh": "伞",
+            "chunks": [
+              {
+                "kana": "か",
+                "romaji": "ka"
+              },
+              {
+                "kana": "さ",
+                "romaji": "sa"
+              }
+            ]
           },
           "audio": "/audio/kana/h-006.mp3",
           "stroke": {
@@ -135,7 +205,22 @@
           "example": {
             "word": "きのこ",
             "reading": "きのこ",
-            "zh": "蘑菇"
+            "romaji": "kinoko",
+            "zh": "蘑菇",
+            "chunks": [
+              {
+                "kana": "き",
+                "romaji": "ki"
+              },
+              {
+                "kana": "の",
+                "romaji": "no"
+              },
+              {
+                "kana": "こ",
+                "romaji": "ko"
+              }
+            ]
           },
           "audio": "/audio/kana/h-007.mp3",
           "stroke": {
@@ -155,7 +240,22 @@
           "example": {
             "word": "くるま",
             "reading": "くるま",
-            "zh": "汽车"
+            "romaji": "kuruma",
+            "zh": "汽车",
+            "chunks": [
+              {
+                "kana": "く",
+                "romaji": "ku"
+              },
+              {
+                "kana": "る",
+                "romaji": "ru"
+              },
+              {
+                "kana": "ま",
+                "romaji": "ma"
+              }
+            ]
           },
           "audio": "/audio/kana/h-008.mp3",
           "stroke": {
@@ -175,7 +275,22 @@
           "example": {
             "word": "けしき",
             "reading": "けしき",
-            "zh": "景色"
+            "romaji": "keshiki",
+            "zh": "景色",
+            "chunks": [
+              {
+                "kana": "け",
+                "romaji": "ke"
+              },
+              {
+                "kana": "し",
+                "romaji": "shi"
+              },
+              {
+                "kana": "き",
+                "romaji": "ki"
+              }
+            ]
           },
           "audio": "/audio/kana/h-009.mp3",
           "stroke": {
@@ -195,7 +310,22 @@
           "example": {
             "word": "こども",
             "reading": "こども",
-            "zh": "孩子"
+            "romaji": "kodomo",
+            "zh": "孩子",
+            "chunks": [
+              {
+                "kana": "こ",
+                "romaji": "ko"
+              },
+              {
+                "kana": "ど",
+                "romaji": "do"
+              },
+              {
+                "kana": "も",
+                "romaji": "mo"
+              }
+            ]
           },
           "audio": "/audio/kana/h-010.mp3",
           "stroke": {
@@ -215,7 +345,22 @@
           "example": {
             "word": "さかな",
             "reading": "さかな",
-            "zh": "鱼"
+            "romaji": "sakana",
+            "zh": "鱼",
+            "chunks": [
+              {
+                "kana": "さ",
+                "romaji": "sa"
+              },
+              {
+                "kana": "か",
+                "romaji": "ka"
+              },
+              {
+                "kana": "な",
+                "romaji": "na"
+              }
+            ]
           },
           "audio": "/audio/kana/h-011.mp3",
           "stroke": {
@@ -235,7 +380,22 @@
           "example": {
             "word": "しごと",
             "reading": "しごと",
-            "zh": "工作"
+            "romaji": "shigoto",
+            "zh": "工作",
+            "chunks": [
+              {
+                "kana": "し",
+                "romaji": "shi"
+              },
+              {
+                "kana": "ご",
+                "romaji": "go"
+              },
+              {
+                "kana": "と",
+                "romaji": "to"
+              }
+            ]
           },
           "audio": "/audio/kana/h-012.mp3",
           "stroke": {
@@ -255,7 +415,22 @@
           "example": {
             "word": "すいか",
             "reading": "すいか",
-            "zh": "西瓜"
+            "romaji": "suika",
+            "zh": "西瓜",
+            "chunks": [
+              {
+                "kana": "す",
+                "romaji": "su"
+              },
+              {
+                "kana": "い",
+                "romaji": "i"
+              },
+              {
+                "kana": "か",
+                "romaji": "ka"
+              }
+            ]
           },
           "audio": "/audio/kana/h-013.mp3",
           "stroke": {
@@ -275,7 +450,26 @@
           "example": {
             "word": "せんせい",
             "reading": "せんせい",
-            "zh": "老师"
+            "romaji": "sensei",
+            "zh": "老师",
+            "chunks": [
+              {
+                "kana": "せ",
+                "romaji": "se"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "せ",
+                "romaji": "se"
+              },
+              {
+                "kana": "い",
+                "romaji": "i"
+              }
+            ]
           },
           "audio": "/audio/kana/h-014.mp3",
           "stroke": {
@@ -295,7 +489,18 @@
           "example": {
             "word": "そら",
             "reading": "そら",
-            "zh": "天空"
+            "romaji": "sora",
+            "zh": "天空",
+            "chunks": [
+              {
+                "kana": "そ",
+                "romaji": "so"
+              },
+              {
+                "kana": "ら",
+                "romaji": "ra"
+              }
+            ]
           },
           "audio": "/audio/kana/h-015.mp3",
           "stroke": {
@@ -315,7 +520,22 @@
           "example": {
             "word": "たまご",
             "reading": "たまご",
-            "zh": "鸡蛋"
+            "romaji": "tamago",
+            "zh": "鸡蛋",
+            "chunks": [
+              {
+                "kana": "た",
+                "romaji": "ta"
+              },
+              {
+                "kana": "ま",
+                "romaji": "ma"
+              },
+              {
+                "kana": "ご",
+                "romaji": "go"
+              }
+            ]
           },
           "audio": "/audio/kana/h-016.mp3",
           "stroke": {
@@ -335,7 +555,18 @@
           "example": {
             "word": "ちず",
             "reading": "ちず",
-            "zh": "地图"
+            "romaji": "chizu",
+            "zh": "地图",
+            "chunks": [
+              {
+                "kana": "ち",
+                "romaji": "chi"
+              },
+              {
+                "kana": "ず",
+                "romaji": "zu"
+              }
+            ]
           },
           "audio": "/audio/kana/h-017.mp3",
           "stroke": {
@@ -355,7 +586,22 @@
           "example": {
             "word": "つくえ",
             "reading": "つくえ",
-            "zh": "书桌"
+            "romaji": "tsukue",
+            "zh": "书桌",
+            "chunks": [
+              {
+                "kana": "つ",
+                "romaji": "tsu"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              },
+              {
+                "kana": "え",
+                "romaji": "e"
+              }
+            ]
           },
           "audio": "/audio/kana/h-018.mp3",
           "stroke": {
@@ -375,7 +621,22 @@
           "example": {
             "word": "てがみ",
             "reading": "てがみ",
-            "zh": "信"
+            "romaji": "tegami",
+            "zh": "信",
+            "chunks": [
+              {
+                "kana": "て",
+                "romaji": "te"
+              },
+              {
+                "kana": "が",
+                "romaji": "ga"
+              },
+              {
+                "kana": "み",
+                "romaji": "mi"
+              }
+            ]
           },
           "audio": "/audio/kana/h-019.mp3",
           "stroke": {
@@ -395,7 +656,22 @@
           "example": {
             "word": "とけい",
             "reading": "とけい",
-            "zh": "钟表"
+            "romaji": "tokei",
+            "zh": "钟表",
+            "chunks": [
+              {
+                "kana": "と",
+                "romaji": "to"
+              },
+              {
+                "kana": "け",
+                "romaji": "ke"
+              },
+              {
+                "kana": "い",
+                "romaji": "i"
+              }
+            ]
           },
           "audio": "/audio/kana/h-020.mp3",
           "stroke": {
@@ -415,7 +691,18 @@
           "example": {
             "word": "なつ",
             "reading": "なつ",
-            "zh": "夏天"
+            "romaji": "natsu",
+            "zh": "夏天",
+            "chunks": [
+              {
+                "kana": "な",
+                "romaji": "na"
+              },
+              {
+                "kana": "つ",
+                "romaji": "tsu"
+              }
+            ]
           },
           "audio": "/audio/kana/h-021.mp3",
           "stroke": {
@@ -435,7 +722,18 @@
           "example": {
             "word": "にく",
             "reading": "にく",
-            "zh": "肉"
+            "romaji": "niku",
+            "zh": "肉",
+            "chunks": [
+              {
+                "kana": "に",
+                "romaji": "ni"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-022.mp3",
           "stroke": {
@@ -455,7 +753,30 @@
           "example": {
             "word": "ぬいぐるみ",
             "reading": "ぬいぐるみ",
-            "zh": "毛绒玩具"
+            "romaji": "nuigurumi",
+            "zh": "毛绒玩具",
+            "chunks": [
+              {
+                "kana": "ぬ",
+                "romaji": "nu"
+              },
+              {
+                "kana": "い",
+                "romaji": "i"
+              },
+              {
+                "kana": "ぐ",
+                "romaji": "gu"
+              },
+              {
+                "kana": "る",
+                "romaji": "ru"
+              },
+              {
+                "kana": "み",
+                "romaji": "mi"
+              }
+            ]
           },
           "audio": "/audio/kana/h-023.mp3",
           "stroke": {
@@ -475,7 +796,18 @@
           "example": {
             "word": "ねこ",
             "reading": "ねこ",
-            "zh": "猫"
+            "romaji": "neko",
+            "zh": "猫",
+            "chunks": [
+              {
+                "kana": "ね",
+                "romaji": "ne"
+              },
+              {
+                "kana": "こ",
+                "romaji": "ko"
+              }
+            ]
           },
           "audio": "/audio/kana/h-024.mp3",
           "stroke": {
@@ -495,7 +827,26 @@
           "example": {
             "word": "のみもの",
             "reading": "のみもの",
-            "zh": "饮料"
+            "romaji": "nomimono",
+            "zh": "饮料",
+            "chunks": [
+              {
+                "kana": "の",
+                "romaji": "no"
+              },
+              {
+                "kana": "み",
+                "romaji": "mi"
+              },
+              {
+                "kana": "も",
+                "romaji": "mo"
+              },
+              {
+                "kana": "の",
+                "romaji": "no"
+              }
+            ]
           },
           "audio": "/audio/kana/h-025.mp3",
           "stroke": {
@@ -515,7 +866,18 @@
           "example": {
             "word": "はな",
             "reading": "はな",
-            "zh": "花"
+            "romaji": "hana",
+            "zh": "花",
+            "chunks": [
+              {
+                "kana": "は",
+                "romaji": "ha"
+              },
+              {
+                "kana": "な",
+                "romaji": "na"
+              }
+            ]
           },
           "audio": "/audio/kana/h-026.mp3",
           "stroke": {
@@ -535,7 +897,26 @@
           "example": {
             "word": "ひこうき",
             "reading": "ひこうき",
-            "zh": "飞机"
+            "romaji": "hikouki",
+            "zh": "飞机",
+            "chunks": [
+              {
+                "kana": "ひ",
+                "romaji": "hi"
+              },
+              {
+                "kana": "こ",
+                "romaji": "ko"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              },
+              {
+                "kana": "き",
+                "romaji": "ki"
+              }
+            ]
           },
           "audio": "/audio/kana/h-027.mp3",
           "stroke": {
@@ -555,7 +936,18 @@
           "example": {
             "word": "ふゆ",
             "reading": "ふゆ",
-            "zh": "冬天"
+            "romaji": "fuyu",
+            "zh": "冬天",
+            "chunks": [
+              {
+                "kana": "ふ",
+                "romaji": "fu"
+              },
+              {
+                "kana": "ゆ",
+                "romaji": "yu"
+              }
+            ]
           },
           "audio": "/audio/kana/h-028.mp3",
           "stroke": {
@@ -575,7 +967,18 @@
           "example": {
             "word": "へび",
             "reading": "へび",
-            "zh": "蛇"
+            "romaji": "hebi",
+            "zh": "蛇",
+            "chunks": [
+              {
+                "kana": "へ",
+                "romaji": "he"
+              },
+              {
+                "kana": "び",
+                "romaji": "bi"
+              }
+            ]
           },
           "audio": "/audio/kana/h-029.mp3",
           "stroke": {
@@ -595,7 +998,18 @@
           "example": {
             "word": "ほん",
             "reading": "ほん",
-            "zh": "书"
+            "romaji": "hon",
+            "zh": "书",
+            "chunks": [
+              {
+                "kana": "ほ",
+                "romaji": "ho"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-030.mp3",
           "stroke": {
@@ -615,7 +1029,18 @@
           "example": {
             "word": "まど",
             "reading": "まど",
-            "zh": "窗户"
+            "romaji": "mado",
+            "zh": "窗户",
+            "chunks": [
+              {
+                "kana": "ま",
+                "romaji": "ma"
+              },
+              {
+                "kana": "ど",
+                "romaji": "do"
+              }
+            ]
           },
           "audio": "/audio/kana/h-031.mp3",
           "stroke": {
@@ -635,7 +1060,18 @@
           "example": {
             "word": "みず",
             "reading": "みず",
-            "zh": "水"
+            "romaji": "mizu",
+            "zh": "水",
+            "chunks": [
+              {
+                "kana": "み",
+                "romaji": "mi"
+              },
+              {
+                "kana": "ず",
+                "romaji": "zu"
+              }
+            ]
           },
           "audio": "/audio/kana/h-032.mp3",
           "stroke": {
@@ -655,7 +1091,18 @@
           "example": {
             "word": "むし",
             "reading": "むし",
-            "zh": "虫子"
+            "romaji": "mushi",
+            "zh": "虫子",
+            "chunks": [
+              {
+                "kana": "む",
+                "romaji": "mu"
+              },
+              {
+                "kana": "し",
+                "romaji": "shi"
+              }
+            ]
           },
           "audio": "/audio/kana/h-033.mp3",
           "stroke": {
@@ -675,7 +1122,22 @@
           "example": {
             "word": "めがね",
             "reading": "めがね",
-            "zh": "眼镜"
+            "romaji": "megane",
+            "zh": "眼镜",
+            "chunks": [
+              {
+                "kana": "め",
+                "romaji": "me"
+              },
+              {
+                "kana": "が",
+                "romaji": "ga"
+              },
+              {
+                "kana": "ね",
+                "romaji": "ne"
+              }
+            ]
           },
           "audio": "/audio/kana/h-034.mp3",
           "stroke": {
@@ -695,7 +1157,18 @@
           "example": {
             "word": "もり",
             "reading": "もり",
-            "zh": "森林"
+            "romaji": "mori",
+            "zh": "森林",
+            "chunks": [
+              {
+                "kana": "も",
+                "romaji": "mo"
+              },
+              {
+                "kana": "り",
+                "romaji": "ri"
+              }
+            ]
           },
           "audio": "/audio/kana/h-035.mp3",
           "stroke": {
@@ -715,7 +1188,18 @@
           "example": {
             "word": "やま",
             "reading": "やま",
-            "zh": "山"
+            "romaji": "yama",
+            "zh": "山",
+            "chunks": [
+              {
+                "kana": "や",
+                "romaji": "ya"
+              },
+              {
+                "kana": "ま",
+                "romaji": "ma"
+              }
+            ]
           },
           "audio": "/audio/kana/h-036.mp3",
           "stroke": {
@@ -735,7 +1219,18 @@
           "example": {
             "word": "ゆき",
             "reading": "ゆき",
-            "zh": "雪"
+            "romaji": "yuki",
+            "zh": "雪",
+            "chunks": [
+              {
+                "kana": "ゆ",
+                "romaji": "yu"
+              },
+              {
+                "kana": "き",
+                "romaji": "ki"
+              }
+            ]
           },
           "audio": "/audio/kana/h-037.mp3",
           "stroke": {
@@ -755,7 +1250,18 @@
           "example": {
             "word": "よる",
             "reading": "よる",
-            "zh": "夜晚"
+            "romaji": "yoru",
+            "zh": "夜晚",
+            "chunks": [
+              {
+                "kana": "よ",
+                "romaji": "yo"
+              },
+              {
+                "kana": "る",
+                "romaji": "ru"
+              }
+            ]
           },
           "audio": "/audio/kana/h-038.mp3",
           "stroke": {
@@ -775,7 +1281,26 @@
           "example": {
             "word": "らいねん",
             "reading": "らいねん",
-            "zh": "明年"
+            "romaji": "rainen",
+            "zh": "明年",
+            "chunks": [
+              {
+                "kana": "ら",
+                "romaji": "ra"
+              },
+              {
+                "kana": "い",
+                "romaji": "i"
+              },
+              {
+                "kana": "ね",
+                "romaji": "ne"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-039.mp3",
           "stroke": {
@@ -795,7 +1320,22 @@
           "example": {
             "word": "りんご",
             "reading": "りんご",
-            "zh": "苹果"
+            "romaji": "ringo",
+            "zh": "苹果",
+            "chunks": [
+              {
+                "kana": "り",
+                "romaji": "ri"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "ご",
+                "romaji": "go"
+              }
+            ]
           },
           "audio": "/audio/kana/h-040.mp3",
           "stroke": {
@@ -815,7 +1355,18 @@
           "example": {
             "word": "るす",
             "reading": "るす",
-            "zh": "不在家"
+            "romaji": "rusu",
+            "zh": "不在家",
+            "chunks": [
+              {
+                "kana": "る",
+                "romaji": "ru"
+              },
+              {
+                "kana": "す",
+                "romaji": "su"
+              }
+            ]
           },
           "audio": "/audio/kana/h-041.mp3",
           "stroke": {
@@ -835,7 +1386,30 @@
           "example": {
             "word": "れいぞうこ",
             "reading": "れいぞうこ",
-            "zh": "冰箱"
+            "romaji": "reizouko",
+            "zh": "冰箱",
+            "chunks": [
+              {
+                "kana": "れ",
+                "romaji": "re"
+              },
+              {
+                "kana": "い",
+                "romaji": "i"
+              },
+              {
+                "kana": "ぞ",
+                "romaji": "zo"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              },
+              {
+                "kana": "こ",
+                "romaji": "ko"
+              }
+            ]
           },
           "audio": "/audio/kana/h-042.mp3",
           "stroke": {
@@ -855,7 +1429,18 @@
           "example": {
             "word": "ろく",
             "reading": "ろく",
-            "zh": "六"
+            "romaji": "roku",
+            "zh": "六",
+            "chunks": [
+              {
+                "kana": "ろ",
+                "romaji": "ro"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-043.mp3",
           "stroke": {
@@ -875,7 +1460,18 @@
           "example": {
             "word": "わに",
             "reading": "わに",
-            "zh": "鳄鱼"
+            "romaji": "wani",
+            "zh": "鳄鱼",
+            "chunks": [
+              {
+                "kana": "わ",
+                "romaji": "wa"
+              },
+              {
+                "kana": "に",
+                "romaji": "ni"
+              }
+            ]
           },
           "audio": "/audio/kana/h-044.mp3",
           "stroke": {
@@ -895,7 +1491,30 @@
           "example": {
             "word": "ほんをよむ",
             "reading": "ほんをよむ",
-            "zh": "读书（「を」作助词）"
+            "romaji": "honoyomu",
+            "zh": "读书（「を」作助词）",
+            "chunks": [
+              {
+                "kana": "ほ",
+                "romaji": "ho"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "を",
+                "romaji": "o"
+              },
+              {
+                "kana": "よ",
+                "romaji": "yo"
+              },
+              {
+                "kana": "む",
+                "romaji": "mu"
+              }
+            ]
           },
           "audio": "/audio/kana/h-045.mp3",
           "stroke": {
@@ -915,7 +1534,18 @@
           "example": {
             "word": "ほん",
             "reading": "ほん",
-            "zh": "书（词尾拨音）"
+            "romaji": "hon",
+            "zh": "书（词尾拨音）",
+            "chunks": [
+              {
+                "kana": "ほ",
+                "romaji": "ho"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-046.mp3",
           "stroke": {
@@ -935,7 +1565,22 @@
           "example": {
             "word": "がっこう",
             "reading": "がっこう",
-            "zh": "学校"
+            "romaji": "gakkou",
+            "zh": "学校",
+            "chunks": [
+              {
+                "kana": "が",
+                "romaji": "ga"
+              },
+              {
+                "kana": "っこ",
+                "romaji": "kko"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/h-047.mp3",
           "stroke": {
@@ -955,7 +1600,26 @@
           "example": {
             "word": "ぎんこう",
             "reading": "ぎんこう",
-            "zh": "银行"
+            "romaji": "ginkou",
+            "zh": "银行",
+            "chunks": [
+              {
+                "kana": "ぎ",
+                "romaji": "gi"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "こ",
+                "romaji": "ko"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/h-048.mp3",
           "stroke": {
@@ -975,7 +1639,26 @@
           "example": {
             "word": "ぐんぐん",
             "reading": "ぐんぐん",
-            "zh": "飞快地"
+            "romaji": "gungun",
+            "zh": "飞快地",
+            "chunks": [
+              {
+                "kana": "ぐ",
+                "romaji": "gu"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "ぐ",
+                "romaji": "gu"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-049.mp3",
           "stroke": {
@@ -995,7 +1678,22 @@
           "example": {
             "word": "げんき",
             "reading": "げんき",
-            "zh": "精神"
+            "romaji": "genki",
+            "zh": "精神",
+            "chunks": [
+              {
+                "kana": "げ",
+                "romaji": "ge"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "き",
+                "romaji": "ki"
+              }
+            ]
           },
           "audio": "/audio/kana/h-050.mp3",
           "stroke": {
@@ -1015,7 +1713,22 @@
           "example": {
             "word": "ごはん",
             "reading": "ごはん",
-            "zh": "米饭"
+            "romaji": "gohan",
+            "zh": "米饭",
+            "chunks": [
+              {
+                "kana": "ご",
+                "romaji": "go"
+              },
+              {
+                "kana": "は",
+                "romaji": "ha"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-051.mp3",
           "stroke": {
@@ -1035,7 +1748,18 @@
           "example": {
             "word": "ざっし",
             "reading": "ざっし",
-            "zh": "杂志"
+            "romaji": "zasshi",
+            "zh": "杂志",
+            "chunks": [
+              {
+                "kana": "ざ",
+                "romaji": "za"
+              },
+              {
+                "kana": "っし",
+                "romaji": "sshi"
+              }
+            ]
           },
           "audio": "/audio/kana/h-052.mp3",
           "stroke": {
@@ -1055,7 +1779,22 @@
           "example": {
             "word": "じかん",
             "reading": "じかん",
-            "zh": "时间"
+            "romaji": "jikan",
+            "zh": "时间",
+            "chunks": [
+              {
+                "kana": "じ",
+                "romaji": "ji"
+              },
+              {
+                "kana": "か",
+                "romaji": "ka"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-053.mp3",
           "stroke": {
@@ -1075,7 +1814,18 @@
           "example": {
             "word": "ずっと",
             "reading": "ずっと",
-            "zh": "一直"
+            "romaji": "zutto",
+            "zh": "一直",
+            "chunks": [
+              {
+                "kana": "ず",
+                "romaji": "zu"
+              },
+              {
+                "kana": "っと",
+                "romaji": "tto"
+              }
+            ]
           },
           "audio": "/audio/kana/h-054.mp3",
           "stroke": {
@@ -1095,7 +1845,22 @@
           "example": {
             "word": "ぜんぶ",
             "reading": "ぜんぶ",
-            "zh": "全部"
+            "romaji": "zenbu",
+            "zh": "全部",
+            "chunks": [
+              {
+                "kana": "ぜ",
+                "romaji": "ze"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "ぶ",
+                "romaji": "bu"
+              }
+            ]
           },
           "audio": "/audio/kana/h-055.mp3",
           "stroke": {
@@ -1115,7 +1880,18 @@
           "example": {
             "word": "ぞう",
             "reading": "ぞう",
-            "zh": "大象"
+            "romaji": "zou",
+            "zh": "大象",
+            "chunks": [
+              {
+                "kana": "ぞ",
+                "romaji": "zo"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/h-056.mp3",
           "stroke": {
@@ -1135,7 +1911,26 @@
           "example": {
             "word": "だいがく",
             "reading": "だいがく",
-            "zh": "大学"
+            "romaji": "daigaku",
+            "zh": "大学",
+            "chunks": [
+              {
+                "kana": "だ",
+                "romaji": "da"
+              },
+              {
+                "kana": "い",
+                "romaji": "i"
+              },
+              {
+                "kana": "が",
+                "romaji": "ga"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-057.mp3",
           "stroke": {
@@ -1155,7 +1950,22 @@
           "example": {
             "word": "はなぢ",
             "reading": "はなぢ",
-            "zh": "鼻血"
+            "romaji": "hanaji",
+            "zh": "鼻血",
+            "chunks": [
+              {
+                "kana": "は",
+                "romaji": "ha"
+              },
+              {
+                "kana": "な",
+                "romaji": "na"
+              },
+              {
+                "kana": "ぢ",
+                "romaji": "ji"
+              }
+            ]
           },
           "audio": "/audio/kana/h-058.mp3",
           "stroke": {
@@ -1175,7 +1985,22 @@
           "example": {
             "word": "つづく",
             "reading": "つづく",
-            "zh": "继续"
+            "romaji": "tsuzuku",
+            "zh": "继续",
+            "chunks": [
+              {
+                "kana": "つ",
+                "romaji": "tsu"
+              },
+              {
+                "kana": "づ",
+                "romaji": "zu"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-059.mp3",
           "stroke": {
@@ -1195,7 +2020,22 @@
           "example": {
             "word": "でんしゃ",
             "reading": "でんしゃ",
-            "zh": "电车"
+            "romaji": "densha",
+            "zh": "电车",
+            "chunks": [
+              {
+                "kana": "で",
+                "romaji": "de"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "しゃ",
+                "romaji": "sha"
+              }
+            ]
           },
           "audio": "/audio/kana/h-060.mp3",
           "stroke": {
@@ -1215,7 +2055,26 @@
           "example": {
             "word": "どきどき",
             "reading": "どきどき",
-            "zh": "心怦怦跳"
+            "romaji": "dokidoki",
+            "zh": "心怦怦跳",
+            "chunks": [
+              {
+                "kana": "ど",
+                "romaji": "do"
+              },
+              {
+                "kana": "き",
+                "romaji": "ki"
+              },
+              {
+                "kana": "ど",
+                "romaji": "do"
+              },
+              {
+                "kana": "き",
+                "romaji": "ki"
+              }
+            ]
           },
           "audio": "/audio/kana/h-061.mp3",
           "stroke": {
@@ -1235,7 +2094,18 @@
           "example": {
             "word": "ばら",
             "reading": "ばら",
-            "zh": "玫瑰"
+            "romaji": "bara",
+            "zh": "玫瑰",
+            "chunks": [
+              {
+                "kana": "ば",
+                "romaji": "ba"
+              },
+              {
+                "kana": "ら",
+                "romaji": "ra"
+              }
+            ]
           },
           "audio": "/audio/kana/h-062.mp3",
           "stroke": {
@@ -1255,7 +2125,26 @@
           "example": {
             "word": "びょういん",
             "reading": "びょういん",
-            "zh": "医院"
+            "romaji": "byouin",
+            "zh": "医院",
+            "chunks": [
+              {
+                "kana": "びょ",
+                "romaji": "byo"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              },
+              {
+                "kana": "い",
+                "romaji": "i"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-063.mp3",
           "stroke": {
@@ -1275,7 +2164,18 @@
           "example": {
             "word": "ぶた",
             "reading": "ぶた",
-            "zh": "猪"
+            "romaji": "buta",
+            "zh": "猪",
+            "chunks": [
+              {
+                "kana": "ぶ",
+                "romaji": "bu"
+              },
+              {
+                "kana": "た",
+                "romaji": "ta"
+              }
+            ]
           },
           "audio": "/audio/kana/h-064.mp3",
           "stroke": {
@@ -1295,7 +2195,26 @@
           "example": {
             "word": "べんとう",
             "reading": "べんとう",
-            "zh": "便当"
+            "romaji": "bentou",
+            "zh": "便当",
+            "chunks": [
+              {
+                "kana": "べ",
+                "romaji": "be"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "と",
+                "romaji": "to"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/h-065.mp3",
           "stroke": {
@@ -1315,7 +2234,22 @@
           "example": {
             "word": "ぼうし",
             "reading": "ぼうし",
-            "zh": "帽子"
+            "romaji": "boushi",
+            "zh": "帽子",
+            "chunks": [
+              {
+                "kana": "ぼ",
+                "romaji": "bo"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              },
+              {
+                "kana": "し",
+                "romaji": "shi"
+              }
+            ]
           },
           "audio": "/audio/kana/h-066.mp3",
           "stroke": {
@@ -1335,7 +2269,22 @@
           "example": {
             "word": "ぱんだ",
             "reading": "ぱんだ",
-            "zh": "熊猫"
+            "romaji": "panda",
+            "zh": "熊猫",
+            "chunks": [
+              {
+                "kana": "ぱ",
+                "romaji": "pa"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "だ",
+                "romaji": "da"
+              }
+            ]
           },
           "audio": "/audio/kana/h-067.mp3",
           "stroke": {
@@ -1355,7 +2304,26 @@
           "example": {
             "word": "ぴかぴか",
             "reading": "ぴかぴか",
-            "zh": "闪闪发光"
+            "romaji": "pikapika",
+            "zh": "闪闪发光",
+            "chunks": [
+              {
+                "kana": "ぴ",
+                "romaji": "pi"
+              },
+              {
+                "kana": "か",
+                "romaji": "ka"
+              },
+              {
+                "kana": "ぴ",
+                "romaji": "pi"
+              },
+              {
+                "kana": "か",
+                "romaji": "ka"
+              }
+            ]
           },
           "audio": "/audio/kana/h-068.mp3",
           "stroke": {
@@ -1375,7 +2343,22 @@
           "example": {
             "word": "ぷりん",
             "reading": "ぷりん",
-            "zh": "布丁"
+            "romaji": "purin",
+            "zh": "布丁",
+            "chunks": [
+              {
+                "kana": "ぷ",
+                "romaji": "pu"
+              },
+              {
+                "kana": "り",
+                "romaji": "ri"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-069.mp3",
           "stroke": {
@@ -1395,7 +2378,26 @@
           "example": {
             "word": "ぺらぺら",
             "reading": "ぺらぺら",
-            "zh": "流利"
+            "romaji": "perapera",
+            "zh": "流利",
+            "chunks": [
+              {
+                "kana": "ぺ",
+                "romaji": "pe"
+              },
+              {
+                "kana": "ら",
+                "romaji": "ra"
+              },
+              {
+                "kana": "ぺ",
+                "romaji": "pe"
+              },
+              {
+                "kana": "ら",
+                "romaji": "ra"
+              }
+            ]
           },
           "audio": "/audio/kana/h-070.mp3",
           "stroke": {
@@ -1415,7 +2417,26 @@
           "example": {
             "word": "ぽかぽか",
             "reading": "ぽかぽか",
-            "zh": "暖洋洋"
+            "romaji": "pokapoka",
+            "zh": "暖洋洋",
+            "chunks": [
+              {
+                "kana": "ぽ",
+                "romaji": "po"
+              },
+              {
+                "kana": "か",
+                "romaji": "ka"
+              },
+              {
+                "kana": "ぽ",
+                "romaji": "po"
+              },
+              {
+                "kana": "か",
+                "romaji": "ka"
+              }
+            ]
           },
           "audio": "/audio/kana/h-071.mp3",
           "stroke": {
@@ -1435,7 +2456,18 @@
           "example": {
             "word": "きゃく",
             "reading": "きゃく",
-            "zh": "客人"
+            "romaji": "kyaku",
+            "zh": "客人",
+            "chunks": [
+              {
+                "kana": "きゃ",
+                "romaji": "kya"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-072.mp3",
           "stroke": {
@@ -1456,7 +2488,18 @@
           "example": {
             "word": "きゅう",
             "reading": "きゅう",
-            "zh": "九"
+            "romaji": "kyuu",
+            "zh": "九",
+            "chunks": [
+              {
+                "kana": "きゅ",
+                "romaji": "kyu"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/h-073.mp3",
           "stroke": {
@@ -1477,7 +2520,18 @@
           "example": {
             "word": "きょう",
             "reading": "きょう",
-            "zh": "今天"
+            "romaji": "kyou",
+            "zh": "今天",
+            "chunks": [
+              {
+                "kana": "きょ",
+                "romaji": "kyo"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/h-074.mp3",
           "stroke": {
@@ -1498,7 +2552,22 @@
           "example": {
             "word": "しゃしん",
             "reading": "しゃしん",
-            "zh": "照片"
+            "romaji": "shashin",
+            "zh": "照片",
+            "chunks": [
+              {
+                "kana": "しゃ",
+                "romaji": "sha"
+              },
+              {
+                "kana": "し",
+                "romaji": "shi"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-075.mp3",
           "stroke": {
@@ -1519,7 +2588,26 @@
           "example": {
             "word": "しゅくだい",
             "reading": "しゅくだい",
-            "zh": "作业"
+            "romaji": "shukudai",
+            "zh": "作业",
+            "chunks": [
+              {
+                "kana": "しゅ",
+                "romaji": "shu"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              },
+              {
+                "kana": "だ",
+                "romaji": "da"
+              },
+              {
+                "kana": "い",
+                "romaji": "i"
+              }
+            ]
           },
           "audio": "/audio/kana/h-076.mp3",
           "stroke": {
@@ -1540,7 +2628,22 @@
           "example": {
             "word": "しょくじ",
             "reading": "しょくじ",
-            "zh": "用餐"
+            "romaji": "shokuji",
+            "zh": "用餐",
+            "chunks": [
+              {
+                "kana": "しょ",
+                "romaji": "sho"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              },
+              {
+                "kana": "じ",
+                "romaji": "ji"
+              }
+            ]
           },
           "audio": "/audio/kana/h-077.mp3",
           "stroke": {
@@ -1561,7 +2664,18 @@
           "example": {
             "word": "おちゃ",
             "reading": "おちゃ",
-            "zh": "茶"
+            "romaji": "ocha",
+            "zh": "茶",
+            "chunks": [
+              {
+                "kana": "お",
+                "romaji": "o"
+              },
+              {
+                "kana": "ちゃ",
+                "romaji": "cha"
+              }
+            ]
           },
           "audio": "/audio/kana/h-078.mp3",
           "stroke": {
@@ -1582,7 +2696,26 @@
           "example": {
             "word": "ちゅうごく",
             "reading": "ちゅうごく",
-            "zh": "中国"
+            "romaji": "chuugoku",
+            "zh": "中国",
+            "chunks": [
+              {
+                "kana": "ちゅ",
+                "romaji": "chu"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              },
+              {
+                "kana": "ご",
+                "romaji": "go"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-079.mp3",
           "stroke": {
@@ -1603,7 +2736,22 @@
           "example": {
             "word": "ちょきん",
             "reading": "ちょきん",
-            "zh": "储蓄"
+            "romaji": "chokin",
+            "zh": "储蓄",
+            "chunks": [
+              {
+                "kana": "ちょ",
+                "romaji": "cho"
+              },
+              {
+                "kana": "き",
+                "romaji": "ki"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-080.mp3",
           "stroke": {
@@ -1624,7 +2772,22 @@
           "example": {
             "word": "にゃんこ",
             "reading": "にゃんこ",
-            "zh": "猫咪（口语）"
+            "romaji": "nyanko",
+            "zh": "猫咪（口语）",
+            "chunks": [
+              {
+                "kana": "にゃ",
+                "romaji": "nya"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "こ",
+                "romaji": "ko"
+              }
+            ]
           },
           "audio": "/audio/kana/h-081.mp3",
           "stroke": {
@@ -1645,7 +2808,26 @@
           "example": {
             "word": "にゅうがく",
             "reading": "にゅうがく",
-            "zh": "入学"
+            "romaji": "nyuugaku",
+            "zh": "入学",
+            "chunks": [
+              {
+                "kana": "にゅ",
+                "romaji": "nyu"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              },
+              {
+                "kana": "が",
+                "romaji": "ga"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-082.mp3",
           "stroke": {
@@ -1666,7 +2848,26 @@
           "example": {
             "word": "にょろにょろ",
             "reading": "にょろにょろ",
-            "zh": "蜿蜒地"
+            "romaji": "nyoronyoro",
+            "zh": "蜿蜒地",
+            "chunks": [
+              {
+                "kana": "にょ",
+                "romaji": "nyo"
+              },
+              {
+                "kana": "ろ",
+                "romaji": "ro"
+              },
+              {
+                "kana": "にょ",
+                "romaji": "nyo"
+              },
+              {
+                "kana": "ろ",
+                "romaji": "ro"
+              }
+            ]
           },
           "audio": "/audio/kana/h-083.mp3",
           "stroke": {
@@ -1687,7 +2888,18 @@
           "example": {
             "word": "ひゃく",
             "reading": "ひゃく",
-            "zh": "百"
+            "romaji": "hyaku",
+            "zh": "百",
+            "chunks": [
+              {
+                "kana": "ひゃ",
+                "romaji": "hya"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-084.mp3",
           "stroke": {
@@ -1708,7 +2920,26 @@
           "example": {
             "word": "ひゅうひゅう",
             "reading": "ひゅうひゅう",
-            "zh": "呼呼的风声"
+            "romaji": "hyuuhyuu",
+            "zh": "呼呼的风声",
+            "chunks": [
+              {
+                "kana": "ひゅ",
+                "romaji": "hyu"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              },
+              {
+                "kana": "ひゅ",
+                "romaji": "hyu"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/h-085.mp3",
           "stroke": {
@@ -1729,7 +2960,22 @@
           "example": {
             "word": "ひょうし",
             "reading": "ひょうし",
-            "zh": "节拍"
+            "romaji": "hyoushi",
+            "zh": "节拍",
+            "chunks": [
+              {
+                "kana": "ひょ",
+                "romaji": "hyo"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              },
+              {
+                "kana": "し",
+                "romaji": "shi"
+              }
+            ]
           },
           "audio": "/audio/kana/h-086.mp3",
           "stroke": {
@@ -1750,7 +2996,18 @@
           "example": {
             "word": "みゃく",
             "reading": "みゃく",
-            "zh": "脉搏"
+            "romaji": "myaku",
+            "zh": "脉搏",
+            "chunks": [
+              {
+                "kana": "みゃ",
+                "romaji": "mya"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-087.mp3",
           "stroke": {
@@ -1771,7 +3028,26 @@
           "example": {
             "word": "みゅーじっく",
             "reading": "みゅーじっく",
-            "zh": "音乐（借词）"
+            "romaji": "myuujikku",
+            "zh": "音乐（借词）",
+            "chunks": [
+              {
+                "kana": "みゅ",
+                "romaji": "myu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "じ",
+                "romaji": "ji"
+              },
+              {
+                "kana": "っく",
+                "romaji": "kku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-088.mp3",
           "stroke": {
@@ -1792,7 +3068,22 @@
           "example": {
             "word": "みょうじ",
             "reading": "みょうじ",
-            "zh": "姓氏"
+            "romaji": "myouji",
+            "zh": "姓氏",
+            "chunks": [
+              {
+                "kana": "みょ",
+                "romaji": "myo"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              },
+              {
+                "kana": "じ",
+                "romaji": "ji"
+              }
+            ]
           },
           "audio": "/audio/kana/h-089.mp3",
           "stroke": {
@@ -1813,7 +3104,18 @@
           "example": {
             "word": "りゃく",
             "reading": "りゃく",
-            "zh": "简略"
+            "romaji": "ryaku",
+            "zh": "简略",
+            "chunks": [
+              {
+                "kana": "りゃ",
+                "romaji": "rya"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-090.mp3",
           "stroke": {
@@ -1834,7 +3136,18 @@
           "example": {
             "word": "りゅう",
             "reading": "りゅう",
-            "zh": "龙"
+            "romaji": "ryuu",
+            "zh": "龙",
+            "chunks": [
+              {
+                "kana": "りゅ",
+                "romaji": "ryu"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/h-091.mp3",
           "stroke": {
@@ -1855,7 +3168,22 @@
           "example": {
             "word": "りょこう",
             "reading": "りょこう",
-            "zh": "旅行"
+            "romaji": "ryokou",
+            "zh": "旅行",
+            "chunks": [
+              {
+                "kana": "りょ",
+                "romaji": "ryo"
+              },
+              {
+                "kana": "こ",
+                "romaji": "ko"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/h-092.mp3",
           "stroke": {
@@ -1876,7 +3204,18 @@
           "example": {
             "word": "ぎゃく",
             "reading": "ぎゃく",
-            "zh": "相反"
+            "romaji": "gyaku",
+            "zh": "相反",
+            "chunks": [
+              {
+                "kana": "ぎゃ",
+                "romaji": "gya"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-093.mp3",
           "stroke": {
@@ -1897,7 +3236,26 @@
           "example": {
             "word": "ぎゅうにゅう",
             "reading": "ぎゅうにゅう",
-            "zh": "牛奶"
+            "romaji": "gyuunyuu",
+            "zh": "牛奶",
+            "chunks": [
+              {
+                "kana": "ぎゅ",
+                "romaji": "gyu"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              },
+              {
+                "kana": "にゅ",
+                "romaji": "nyu"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/h-094.mp3",
           "stroke": {
@@ -1918,7 +3276,22 @@
           "example": {
             "word": "ぎょせん",
             "reading": "ぎょせん",
-            "zh": "渔船"
+            "romaji": "gyosen",
+            "zh": "渔船",
+            "chunks": [
+              {
+                "kana": "ぎょ",
+                "romaji": "gyo"
+              },
+              {
+                "kana": "せ",
+                "romaji": "se"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-095.mp3",
           "stroke": {
@@ -1939,7 +3312,18 @@
           "example": {
             "word": "じゃま",
             "reading": "じゃま",
-            "zh": "妨碍"
+            "romaji": "jama",
+            "zh": "妨碍",
+            "chunks": [
+              {
+                "kana": "じゃ",
+                "romaji": "ja"
+              },
+              {
+                "kana": "ま",
+                "romaji": "ma"
+              }
+            ]
           },
           "audio": "/audio/kana/h-096.mp3",
           "stroke": {
@@ -1960,7 +3344,22 @@
           "example": {
             "word": "じゅぎょう",
             "reading": "じゅぎょう",
-            "zh": "上课"
+            "romaji": "jugyou",
+            "zh": "上课",
+            "chunks": [
+              {
+                "kana": "じゅ",
+                "romaji": "ju"
+              },
+              {
+                "kana": "ぎょ",
+                "romaji": "gyo"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/h-097.mp3",
           "stroke": {
@@ -1981,7 +3380,22 @@
           "example": {
             "word": "じょせい",
             "reading": "じょせい",
-            "zh": "女性"
+            "romaji": "josei",
+            "zh": "女性",
+            "chunks": [
+              {
+                "kana": "じょ",
+                "romaji": "jo"
+              },
+              {
+                "kana": "せ",
+                "romaji": "se"
+              },
+              {
+                "kana": "い",
+                "romaji": "i"
+              }
+            ]
           },
           "audio": "/audio/kana/h-098.mp3",
           "stroke": {
@@ -2002,7 +3416,26 @@
           "example": {
             "word": "さんびゃく",
             "reading": "さんびゃく",
-            "zh": "三百"
+            "romaji": "sanbyaku",
+            "zh": "三百",
+            "chunks": [
+              {
+                "kana": "さ",
+                "romaji": "sa"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "びゃ",
+                "romaji": "bya"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-099.mp3",
           "stroke": {
@@ -2023,7 +3456,18 @@
           "example": {
             "word": "びゅっふぇ",
             "reading": "びゅっふぇ",
-            "zh": "自助餐（借词）"
+            "romaji": "byuffe",
+            "zh": "自助餐（借词）",
+            "chunks": [
+              {
+                "kana": "びゅ",
+                "romaji": "byu"
+              },
+              {
+                "kana": "っふぇ",
+                "romaji": "ffe"
+              }
+            ]
           },
           "audio": "/audio/kana/h-100.mp3",
           "stroke": {
@@ -2044,7 +3488,26 @@
           "example": {
             "word": "びょういん",
             "reading": "びょういん",
-            "zh": "医院"
+            "romaji": "byouin",
+            "zh": "医院",
+            "chunks": [
+              {
+                "kana": "びょ",
+                "romaji": "byo"
+              },
+              {
+                "kana": "う",
+                "romaji": "u"
+              },
+              {
+                "kana": "い",
+                "romaji": "i"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-101.mp3",
           "stroke": {
@@ -2065,7 +3528,26 @@
           "example": {
             "word": "さんぴゃく",
             "reading": "さんぴゃく",
-            "zh": "三百（强调表记）"
+            "romaji": "sanpyaku",
+            "zh": "三百（强调表记）",
+            "chunks": [
+              {
+                "kana": "さ",
+                "romaji": "sa"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "ぴゃ",
+                "romaji": "pya"
+              },
+              {
+                "kana": "く",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/h-102.mp3",
           "stroke": {
@@ -2086,7 +3568,18 @@
           "example": {
             "word": "ぴゅあ",
             "reading": "ぴゅあ",
-            "zh": "纯净（借词）"
+            "romaji": "pyua",
+            "zh": "纯净（借词）",
+            "chunks": [
+              {
+                "kana": "ぴゅ",
+                "romaji": "pyu"
+              },
+              {
+                "kana": "あ",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/h-103.mp3",
           "stroke": {
@@ -2107,7 +3600,26 @@
           "example": {
             "word": "ぴょんぴょん",
             "reading": "ぴょんぴょん",
-            "zh": "蹦蹦跳跳"
+            "romaji": "pyonpyon",
+            "zh": "蹦蹦跳跳",
+            "chunks": [
+              {
+                "kana": "ぴょ",
+                "romaji": "pyo"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              },
+              {
+                "kana": "ぴょ",
+                "romaji": "pyo"
+              },
+              {
+                "kana": "ん",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/h-104.mp3",
           "stroke": {
@@ -2134,7 +3646,22 @@
           "example": {
             "word": "アイス",
             "reading": "アイス",
-            "zh": "冰淇淋"
+            "romaji": "aisu",
+            "zh": "冰淇淋",
+            "chunks": [
+              {
+                "kana": "ア",
+                "romaji": "a"
+              },
+              {
+                "kana": "イ",
+                "romaji": "i"
+              },
+              {
+                "kana": "ス",
+                "romaji": "su"
+              }
+            ]
           },
           "audio": "/audio/kana/k-001.mp3",
           "stroke": {
@@ -2154,7 +3681,26 @@
           "example": {
             "word": "イタリア",
             "reading": "イタリア",
-            "zh": "意大利"
+            "romaji": "itaria",
+            "zh": "意大利",
+            "chunks": [
+              {
+                "kana": "イ",
+                "romaji": "i"
+              },
+              {
+                "kana": "タ",
+                "romaji": "ta"
+              },
+              {
+                "kana": "リ",
+                "romaji": "ri"
+              },
+              {
+                "kana": "ア",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-002.mp3",
           "stroke": {
@@ -2174,7 +3720,22 @@
           "example": {
             "word": "ウール",
             "reading": "ウール",
-            "zh": "羊毛"
+            "romaji": "uuru",
+            "zh": "羊毛",
+            "chunks": [
+              {
+                "kana": "ウ",
+                "romaji": "u"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              }
+            ]
           },
           "audio": "/audio/kana/k-003.mp3",
           "stroke": {
@@ -2194,7 +3755,34 @@
           "example": {
             "word": "エレベーター",
             "reading": "エレベーター",
-            "zh": "电梯"
+            "romaji": "erebeetaa",
+            "zh": "电梯",
+            "chunks": [
+              {
+                "kana": "エ",
+                "romaji": "e"
+              },
+              {
+                "kana": "レ",
+                "romaji": "re"
+              },
+              {
+                "kana": "ベ",
+                "romaji": "be"
+              },
+              {
+                "kana": "ー",
+                "romaji": "e"
+              },
+              {
+                "kana": "タ",
+                "romaji": "ta"
+              },
+              {
+                "kana": "ー",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-004.mp3",
           "stroke": {
@@ -2214,7 +3802,26 @@
           "example": {
             "word": "オレンジ",
             "reading": "オレンジ",
-            "zh": "橙子"
+            "romaji": "orenji",
+            "zh": "橙子",
+            "chunks": [
+              {
+                "kana": "オ",
+                "romaji": "o"
+              },
+              {
+                "kana": "レ",
+                "romaji": "re"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              },
+              {
+                "kana": "ジ",
+                "romaji": "ji"
+              }
+            ]
           },
           "audio": "/audio/kana/k-005.mp3",
           "stroke": {
@@ -2234,7 +3841,22 @@
           "example": {
             "word": "カメラ",
             "reading": "カメラ",
-            "zh": "相机"
+            "romaji": "kamera",
+            "zh": "相机",
+            "chunks": [
+              {
+                "kana": "カ",
+                "romaji": "ka"
+              },
+              {
+                "kana": "メ",
+                "romaji": "me"
+              },
+              {
+                "kana": "ラ",
+                "romaji": "ra"
+              }
+            ]
           },
           "audio": "/audio/kana/k-006.mp3",
           "stroke": {
@@ -2254,7 +3876,18 @@
           "example": {
             "word": "キロ",
             "reading": "キロ",
-            "zh": "公里"
+            "romaji": "kiro",
+            "zh": "公里",
+            "chunks": [
+              {
+                "kana": "キ",
+                "romaji": "ki"
+              },
+              {
+                "kana": "ロ",
+                "romaji": "ro"
+              }
+            ]
           },
           "audio": "/audio/kana/k-007.mp3",
           "stroke": {
@@ -2274,7 +3907,22 @@
           "example": {
             "word": "クラス",
             "reading": "クラス",
-            "zh": "班级"
+            "romaji": "kurasu",
+            "zh": "班级",
+            "chunks": [
+              {
+                "kana": "ク",
+                "romaji": "ku"
+              },
+              {
+                "kana": "ラ",
+                "romaji": "ra"
+              },
+              {
+                "kana": "ス",
+                "romaji": "su"
+              }
+            ]
           },
           "audio": "/audio/kana/k-008.mp3",
           "stroke": {
@@ -2294,7 +3942,22 @@
           "example": {
             "word": "ケーキ",
             "reading": "ケーキ",
-            "zh": "蛋糕"
+            "romaji": "keeki",
+            "zh": "蛋糕",
+            "chunks": [
+              {
+                "kana": "ケ",
+                "romaji": "ke"
+              },
+              {
+                "kana": "ー",
+                "romaji": "e"
+              },
+              {
+                "kana": "キ",
+                "romaji": "ki"
+              }
+            ]
           },
           "audio": "/audio/kana/k-009.mp3",
           "stroke": {
@@ -2314,7 +3977,22 @@
           "example": {
             "word": "コート",
             "reading": "コート",
-            "zh": "大衣"
+            "romaji": "kooto",
+            "zh": "大衣",
+            "chunks": [
+              {
+                "kana": "コ",
+                "romaji": "ko"
+              },
+              {
+                "kana": "ー",
+                "romaji": "o"
+              },
+              {
+                "kana": "ト",
+                "romaji": "to"
+              }
+            ]
           },
           "audio": "/audio/kana/k-010.mp3",
           "stroke": {
@@ -2334,7 +4012,22 @@
           "example": {
             "word": "サラダ",
             "reading": "サラダ",
-            "zh": "沙拉"
+            "romaji": "sarada",
+            "zh": "沙拉",
+            "chunks": [
+              {
+                "kana": "サ",
+                "romaji": "sa"
+              },
+              {
+                "kana": "ラ",
+                "romaji": "ra"
+              },
+              {
+                "kana": "ダ",
+                "romaji": "da"
+              }
+            ]
           },
           "audio": "/audio/kana/k-011.mp3",
           "stroke": {
@@ -2354,7 +4047,18 @@
           "example": {
             "word": "シャツ",
             "reading": "シャツ",
-            "zh": "衬衫"
+            "romaji": "shatsu",
+            "zh": "衬衫",
+            "chunks": [
+              {
+                "kana": "シャ",
+                "romaji": "sha"
+              },
+              {
+                "kana": "ツ",
+                "romaji": "tsu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-012.mp3",
           "stroke": {
@@ -2374,7 +4078,22 @@
           "example": {
             "word": "スープ",
             "reading": "スープ",
-            "zh": "汤"
+            "romaji": "suupu",
+            "zh": "汤",
+            "chunks": [
+              {
+                "kana": "ス",
+                "romaji": "su"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "プ",
+                "romaji": "pu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-013.mp3",
           "stroke": {
@@ -2394,7 +4113,26 @@
           "example": {
             "word": "セーター",
             "reading": "セーター",
-            "zh": "毛衣"
+            "romaji": "seetaa",
+            "zh": "毛衣",
+            "chunks": [
+              {
+                "kana": "セ",
+                "romaji": "se"
+              },
+              {
+                "kana": "ー",
+                "romaji": "e"
+              },
+              {
+                "kana": "タ",
+                "romaji": "ta"
+              },
+              {
+                "kana": "ー",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-014.mp3",
           "stroke": {
@@ -2414,7 +4152,18 @@
           "example": {
             "word": "ソファ",
             "reading": "ソファ",
-            "zh": "沙发"
+            "romaji": "sofa",
+            "zh": "沙发",
+            "chunks": [
+              {
+                "kana": "ソ",
+                "romaji": "so"
+              },
+              {
+                "kana": "ファ",
+                "romaji": "fa"
+              }
+            ]
           },
           "audio": "/audio/kana/k-015.mp3",
           "stroke": {
@@ -2434,7 +4183,26 @@
           "example": {
             "word": "タクシー",
             "reading": "タクシー",
-            "zh": "出租车"
+            "romaji": "takushii",
+            "zh": "出租车",
+            "chunks": [
+              {
+                "kana": "タ",
+                "romaji": "ta"
+              },
+              {
+                "kana": "ク",
+                "romaji": "ku"
+              },
+              {
+                "kana": "シ",
+                "romaji": "shi"
+              },
+              {
+                "kana": "ー",
+                "romaji": "i"
+              }
+            ]
           },
           "audio": "/audio/kana/k-016.mp3",
           "stroke": {
@@ -2454,7 +4222,22 @@
           "example": {
             "word": "チーム",
             "reading": "チーム",
-            "zh": "团队"
+            "romaji": "chiimu",
+            "zh": "团队",
+            "chunks": [
+              {
+                "kana": "チ",
+                "romaji": "chi"
+              },
+              {
+                "kana": "ー",
+                "romaji": "i"
+              },
+              {
+                "kana": "ム",
+                "romaji": "mu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-017.mp3",
           "stroke": {
@@ -2474,7 +4257,22 @@
           "example": {
             "word": "ツアー",
             "reading": "ツアー",
-            "zh": "旅行团"
+            "romaji": "tsuaa",
+            "zh": "旅行团",
+            "chunks": [
+              {
+                "kana": "ツ",
+                "romaji": "tsu"
+              },
+              {
+                "kana": "ア",
+                "romaji": "a"
+              },
+              {
+                "kana": "ー",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-018.mp3",
           "stroke": {
@@ -2494,7 +4292,22 @@
           "example": {
             "word": "テレビ",
             "reading": "テレビ",
-            "zh": "电视"
+            "romaji": "terebi",
+            "zh": "电视",
+            "chunks": [
+              {
+                "kana": "テ",
+                "romaji": "te"
+              },
+              {
+                "kana": "レ",
+                "romaji": "re"
+              },
+              {
+                "kana": "ビ",
+                "romaji": "bi"
+              }
+            ]
           },
           "audio": "/audio/kana/k-019.mp3",
           "stroke": {
@@ -2514,7 +4327,22 @@
           "example": {
             "word": "トイレ",
             "reading": "トイレ",
-            "zh": "厕所"
+            "romaji": "toire",
+            "zh": "厕所",
+            "chunks": [
+              {
+                "kana": "ト",
+                "romaji": "to"
+              },
+              {
+                "kana": "イ",
+                "romaji": "i"
+              },
+              {
+                "kana": "レ",
+                "romaji": "re"
+              }
+            ]
           },
           "audio": "/audio/kana/k-020.mp3",
           "stroke": {
@@ -2534,7 +4362,22 @@
           "example": {
             "word": "ナイフ",
             "reading": "ナイフ",
-            "zh": "刀"
+            "romaji": "naifu",
+            "zh": "刀",
+            "chunks": [
+              {
+                "kana": "ナ",
+                "romaji": "na"
+              },
+              {
+                "kana": "イ",
+                "romaji": "i"
+              },
+              {
+                "kana": "フ",
+                "romaji": "fu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-021.mp3",
           "stroke": {
@@ -2554,7 +4397,22 @@
           "example": {
             "word": "ニュース",
             "reading": "ニュース",
-            "zh": "新闻"
+            "romaji": "nyuusu",
+            "zh": "新闻",
+            "chunks": [
+              {
+                "kana": "ニュ",
+                "romaji": "nyu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "ス",
+                "romaji": "su"
+              }
+            ]
           },
           "audio": "/audio/kana/k-022.mp3",
           "stroke": {
@@ -2574,7 +4432,26 @@
           "example": {
             "word": "ヌードル",
             "reading": "ヌードル",
-            "zh": "面条"
+            "romaji": "nuudoru",
+            "zh": "面条",
+            "chunks": [
+              {
+                "kana": "ヌ",
+                "romaji": "nu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "ド",
+                "romaji": "do"
+              },
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              }
+            ]
           },
           "audio": "/audio/kana/k-023.mp3",
           "stroke": {
@@ -2594,7 +4471,26 @@
           "example": {
             "word": "ネクタイ",
             "reading": "ネクタイ",
-            "zh": "领带"
+            "romaji": "nekutai",
+            "zh": "领带",
+            "chunks": [
+              {
+                "kana": "ネ",
+                "romaji": "ne"
+              },
+              {
+                "kana": "ク",
+                "romaji": "ku"
+              },
+              {
+                "kana": "タ",
+                "romaji": "ta"
+              },
+              {
+                "kana": "イ",
+                "romaji": "i"
+              }
+            ]
           },
           "audio": "/audio/kana/k-024.mp3",
           "stroke": {
@@ -2614,7 +4510,22 @@
           "example": {
             "word": "ノート",
             "reading": "ノート",
-            "zh": "笔记本"
+            "romaji": "nooto",
+            "zh": "笔记本",
+            "chunks": [
+              {
+                "kana": "ノ",
+                "romaji": "no"
+              },
+              {
+                "kana": "ー",
+                "romaji": "o"
+              },
+              {
+                "kana": "ト",
+                "romaji": "to"
+              }
+            ]
           },
           "audio": "/audio/kana/k-025.mp3",
           "stroke": {
@@ -2634,7 +4545,34 @@
           "example": {
             "word": "ハンバーガー",
             "reading": "ハンバーガー",
-            "zh": "汉堡包"
+            "romaji": "hanbaagaa",
+            "zh": "汉堡包",
+            "chunks": [
+              {
+                "kana": "ハ",
+                "romaji": "ha"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              },
+              {
+                "kana": "バ",
+                "romaji": "ba"
+              },
+              {
+                "kana": "ー",
+                "romaji": "a"
+              },
+              {
+                "kana": "ガ",
+                "romaji": "ga"
+              },
+              {
+                "kana": "ー",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-026.mp3",
           "stroke": {
@@ -2654,7 +4592,26 @@
           "example": {
             "word": "ヒーター",
             "reading": "ヒーター",
-            "zh": "暖气"
+            "romaji": "hiitaa",
+            "zh": "暖气",
+            "chunks": [
+              {
+                "kana": "ヒ",
+                "romaji": "hi"
+              },
+              {
+                "kana": "ー",
+                "romaji": "i"
+              },
+              {
+                "kana": "タ",
+                "romaji": "ta"
+              },
+              {
+                "kana": "ー",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-027.mp3",
           "stroke": {
@@ -2674,7 +4631,22 @@
           "example": {
             "word": "フォーク",
             "reading": "フォーク",
-            "zh": "叉子"
+            "romaji": "fooku",
+            "zh": "叉子",
+            "chunks": [
+              {
+                "kana": "フォ",
+                "romaji": "fo"
+              },
+              {
+                "kana": "ー",
+                "romaji": "o"
+              },
+              {
+                "kana": "ク",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/k-028.mp3",
           "stroke": {
@@ -2694,7 +4666,34 @@
           "example": {
             "word": "ヘリコプター",
             "reading": "ヘリコプター",
-            "zh": "直升机"
+            "romaji": "herikoputaa",
+            "zh": "直升机",
+            "chunks": [
+              {
+                "kana": "ヘ",
+                "romaji": "he"
+              },
+              {
+                "kana": "リ",
+                "romaji": "ri"
+              },
+              {
+                "kana": "コ",
+                "romaji": "ko"
+              },
+              {
+                "kana": "プ",
+                "romaji": "pu"
+              },
+              {
+                "kana": "タ",
+                "romaji": "ta"
+              },
+              {
+                "kana": "ー",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-029.mp3",
           "stroke": {
@@ -2714,7 +4713,22 @@
           "example": {
             "word": "ホテル",
             "reading": "ホテル",
-            "zh": "酒店"
+            "romaji": "hoteru",
+            "zh": "酒店",
+            "chunks": [
+              {
+                "kana": "ホ",
+                "romaji": "ho"
+              },
+              {
+                "kana": "テ",
+                "romaji": "te"
+              },
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              }
+            ]
           },
           "audio": "/audio/kana/k-030.mp3",
           "stroke": {
@@ -2734,7 +4748,26 @@
           "example": {
             "word": "マンション",
             "reading": "マンション",
-            "zh": "公寓"
+            "romaji": "manshon",
+            "zh": "公寓",
+            "chunks": [
+              {
+                "kana": "マ",
+                "romaji": "ma"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              },
+              {
+                "kana": "ショ",
+                "romaji": "sho"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/k-031.mp3",
           "stroke": {
@@ -2754,7 +4787,22 @@
           "example": {
             "word": "ミルク",
             "reading": "ミルク",
-            "zh": "牛奶"
+            "romaji": "miruku",
+            "zh": "牛奶",
+            "chunks": [
+              {
+                "kana": "ミ",
+                "romaji": "mi"
+              },
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              },
+              {
+                "kana": "ク",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/k-032.mp3",
           "stroke": {
@@ -2774,7 +4822,26 @@
           "example": {
             "word": "ムービー",
             "reading": "ムービー",
-            "zh": "电影"
+            "romaji": "muubii",
+            "zh": "电影",
+            "chunks": [
+              {
+                "kana": "ム",
+                "romaji": "mu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "ビ",
+                "romaji": "bi"
+              },
+              {
+                "kana": "ー",
+                "romaji": "i"
+              }
+            ]
           },
           "audio": "/audio/kana/k-033.mp3",
           "stroke": {
@@ -2794,7 +4861,22 @@
           "example": {
             "word": "メニュー",
             "reading": "メニュー",
-            "zh": "菜单"
+            "romaji": "menyuu",
+            "zh": "菜单",
+            "chunks": [
+              {
+                "kana": "メ",
+                "romaji": "me"
+              },
+              {
+                "kana": "ニュ",
+                "romaji": "nyu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/k-034.mp3",
           "stroke": {
@@ -2814,7 +4896,22 @@
           "example": {
             "word": "モデル",
             "reading": "モデル",
-            "zh": "模特"
+            "romaji": "moderu",
+            "zh": "模特",
+            "chunks": [
+              {
+                "kana": "モ",
+                "romaji": "mo"
+              },
+              {
+                "kana": "デ",
+                "romaji": "de"
+              },
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              }
+            ]
           },
           "audio": "/audio/kana/k-035.mp3",
           "stroke": {
@@ -2834,7 +4931,22 @@
           "example": {
             "word": "ヤード",
             "reading": "ヤード",
-            "zh": "码"
+            "romaji": "yaado",
+            "zh": "码",
+            "chunks": [
+              {
+                "kana": "ヤ",
+                "romaji": "ya"
+              },
+              {
+                "kana": "ー",
+                "romaji": "a"
+              },
+              {
+                "kana": "ド",
+                "romaji": "do"
+              }
+            ]
           },
           "audio": "/audio/kana/k-036.mp3",
           "stroke": {
@@ -2854,7 +4966,26 @@
           "example": {
             "word": "ユーモア",
             "reading": "ユーモア",
-            "zh": "幽默"
+            "romaji": "yuumoa",
+            "zh": "幽默",
+            "chunks": [
+              {
+                "kana": "ユ",
+                "romaji": "yu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "モ",
+                "romaji": "mo"
+              },
+              {
+                "kana": "ア",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-037.mp3",
           "stroke": {
@@ -2874,7 +5005,30 @@
           "example": {
             "word": "ヨーグルト",
             "reading": "ヨーグルト",
-            "zh": "酸奶"
+            "romaji": "yooguruto",
+            "zh": "酸奶",
+            "chunks": [
+              {
+                "kana": "ヨ",
+                "romaji": "yo"
+              },
+              {
+                "kana": "ー",
+                "romaji": "o"
+              },
+              {
+                "kana": "グ",
+                "romaji": "gu"
+              },
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              },
+              {
+                "kana": "ト",
+                "romaji": "to"
+              }
+            ]
           },
           "audio": "/audio/kana/k-038.mp3",
           "stroke": {
@@ -2894,7 +5048,22 @@
           "example": {
             "word": "ラジオ",
             "reading": "ラジオ",
-            "zh": "收音机"
+            "romaji": "rajio",
+            "zh": "收音机",
+            "chunks": [
+              {
+                "kana": "ラ",
+                "romaji": "ra"
+              },
+              {
+                "kana": "ジ",
+                "romaji": "ji"
+              },
+              {
+                "kana": "オ",
+                "romaji": "o"
+              }
+            ]
           },
           "audio": "/audio/kana/k-039.mp3",
           "stroke": {
@@ -2914,7 +5083,22 @@
           "example": {
             "word": "リスト",
             "reading": "リスト",
-            "zh": "名单"
+            "romaji": "risuto",
+            "zh": "名单",
+            "chunks": [
+              {
+                "kana": "リ",
+                "romaji": "ri"
+              },
+              {
+                "kana": "ス",
+                "romaji": "su"
+              },
+              {
+                "kana": "ト",
+                "romaji": "to"
+              }
+            ]
           },
           "audio": "/audio/kana/k-040.mp3",
           "stroke": {
@@ -2934,7 +5118,22 @@
           "example": {
             "word": "ルール",
             "reading": "ルール",
-            "zh": "规则"
+            "romaji": "ruuru",
+            "zh": "规则",
+            "chunks": [
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              }
+            ]
           },
           "audio": "/audio/kana/k-041.mp3",
           "stroke": {
@@ -2954,7 +5153,30 @@
           "example": {
             "word": "レストラン",
             "reading": "レストラン",
-            "zh": "餐厅"
+            "romaji": "resutoran",
+            "zh": "餐厅",
+            "chunks": [
+              {
+                "kana": "レ",
+                "romaji": "re"
+              },
+              {
+                "kana": "ス",
+                "romaji": "su"
+              },
+              {
+                "kana": "ト",
+                "romaji": "to"
+              },
+              {
+                "kana": "ラ",
+                "romaji": "ra"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/k-042.mp3",
           "stroke": {
@@ -2974,7 +5196,22 @@
           "example": {
             "word": "ロボット",
             "reading": "ロボット",
-            "zh": "机器人"
+            "romaji": "robotto",
+            "zh": "机器人",
+            "chunks": [
+              {
+                "kana": "ロ",
+                "romaji": "ro"
+              },
+              {
+                "kana": "ボ",
+                "romaji": "bo"
+              },
+              {
+                "kana": "ット",
+                "romaji": "tto"
+              }
+            ]
           },
           "audio": "/audio/kana/k-043.mp3",
           "stroke": {
@@ -2994,7 +5231,22 @@
           "example": {
             "word": "ワイン",
             "reading": "ワイン",
-            "zh": "葡萄酒"
+            "romaji": "wain",
+            "zh": "葡萄酒",
+            "chunks": [
+              {
+                "kana": "ワ",
+                "romaji": "wa"
+              },
+              {
+                "kana": "イ",
+                "romaji": "i"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/k-044.mp3",
           "stroke": {
@@ -3014,7 +5266,22 @@
           "example": {
             "word": "ヲタク",
             "reading": "おたく",
-            "zh": "御宅族（「ヲ」的罕见表记）"
+            "romaji": "otaku",
+            "zh": "御宅族（「ヲ」的罕见表记）",
+            "chunks": [
+              {
+                "kana": "ヲ",
+                "romaji": "o"
+              },
+              {
+                "kana": "タ",
+                "romaji": "ta"
+              },
+              {
+                "kana": "ク",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/k-045.mp3",
           "stroke": {
@@ -3034,7 +5301,18 @@
           "example": {
             "word": "パン",
             "reading": "パン",
-            "zh": "面包（词尾拨音）"
+            "romaji": "pan",
+            "zh": "面包（词尾拨音）",
+            "chunks": [
+              {
+                "kana": "パ",
+                "romaji": "pa"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/k-046.mp3",
           "stroke": {
@@ -3054,7 +5332,18 @@
           "example": {
             "word": "ガス",
             "reading": "ガス",
-            "zh": "燃气"
+            "romaji": "gasu",
+            "zh": "燃气",
+            "chunks": [
+              {
+                "kana": "ガ",
+                "romaji": "ga"
+              },
+              {
+                "kana": "ス",
+                "romaji": "su"
+              }
+            ]
           },
           "audio": "/audio/kana/k-047.mp3",
           "stroke": {
@@ -3074,7 +5363,22 @@
           "example": {
             "word": "ギター",
             "reading": "ギター",
-            "zh": "吉他"
+            "romaji": "gitaa",
+            "zh": "吉他",
+            "chunks": [
+              {
+                "kana": "ギ",
+                "romaji": "gi"
+              },
+              {
+                "kana": "タ",
+                "romaji": "ta"
+              },
+              {
+                "kana": "ー",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-048.mp3",
           "stroke": {
@@ -3094,7 +5398,18 @@
           "example": {
             "word": "グッズ",
             "reading": "グッズ",
-            "zh": "周边商品"
+            "romaji": "guzzu",
+            "zh": "周边商品",
+            "chunks": [
+              {
+                "kana": "グ",
+                "romaji": "gu"
+              },
+              {
+                "kana": "ッズ",
+                "romaji": "zzu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-049.mp3",
           "stroke": {
@@ -3114,7 +5429,22 @@
           "example": {
             "word": "ゲーム",
             "reading": "ゲーム",
-            "zh": "游戏"
+            "romaji": "geemu",
+            "zh": "游戏",
+            "chunks": [
+              {
+                "kana": "ゲ",
+                "romaji": "ge"
+              },
+              {
+                "kana": "ー",
+                "romaji": "e"
+              },
+              {
+                "kana": "ム",
+                "romaji": "mu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-050.mp3",
           "stroke": {
@@ -3134,7 +5464,22 @@
           "example": {
             "word": "ゴール",
             "reading": "ゴール",
-            "zh": "终点"
+            "romaji": "gooru",
+            "zh": "终点",
+            "chunks": [
+              {
+                "kana": "ゴ",
+                "romaji": "go"
+              },
+              {
+                "kana": "ー",
+                "romaji": "o"
+              },
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              }
+            ]
           },
           "audio": "/audio/kana/k-051.mp3",
           "stroke": {
@@ -3154,7 +5499,18 @@
           "example": {
             "word": "ザック",
             "reading": "ザック",
-            "zh": "背包"
+            "romaji": "zakku",
+            "zh": "背包",
+            "chunks": [
+              {
+                "kana": "ザ",
+                "romaji": "za"
+              },
+              {
+                "kana": "ック",
+                "romaji": "kku"
+              }
+            ]
           },
           "audio": "/audio/kana/k-052.mp3",
           "stroke": {
@@ -3174,7 +5530,18 @@
           "example": {
             "word": "ジム",
             "reading": "ジム",
-            "zh": "健身房"
+            "romaji": "jimu",
+            "zh": "健身房",
+            "chunks": [
+              {
+                "kana": "ジ",
+                "romaji": "ji"
+              },
+              {
+                "kana": "ム",
+                "romaji": "mu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-053.mp3",
           "stroke": {
@@ -3194,7 +5561,22 @@
           "example": {
             "word": "ズボン",
             "reading": "ズボン",
-            "zh": "裤子"
+            "romaji": "zubon",
+            "zh": "裤子",
+            "chunks": [
+              {
+                "kana": "ズ",
+                "romaji": "zu"
+              },
+              {
+                "kana": "ボ",
+                "romaji": "bo"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/k-054.mp3",
           "stroke": {
@@ -3214,7 +5596,18 @@
           "example": {
             "word": "ゼロ",
             "reading": "ゼロ",
-            "zh": "零"
+            "romaji": "zero",
+            "zh": "零",
+            "chunks": [
+              {
+                "kana": "ゼ",
+                "romaji": "ze"
+              },
+              {
+                "kana": "ロ",
+                "romaji": "ro"
+              }
+            ]
           },
           "audio": "/audio/kana/k-055.mp3",
           "stroke": {
@@ -3234,7 +5627,22 @@
           "example": {
             "word": "ゾーン",
             "reading": "ゾーン",
-            "zh": "区域"
+            "romaji": "zoon",
+            "zh": "区域",
+            "chunks": [
+              {
+                "kana": "ゾ",
+                "romaji": "zo"
+              },
+              {
+                "kana": "ー",
+                "romaji": "o"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/k-056.mp3",
           "stroke": {
@@ -3254,7 +5662,22 @@
           "example": {
             "word": "ダンス",
             "reading": "ダンス",
-            "zh": "舞蹈"
+            "romaji": "dansu",
+            "zh": "舞蹈",
+            "chunks": [
+              {
+                "kana": "ダ",
+                "romaji": "da"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              },
+              {
+                "kana": "ス",
+                "romaji": "su"
+              }
+            ]
           },
           "audio": "/audio/kana/k-057.mp3",
           "stroke": {
@@ -3274,7 +5697,22 @@
           "example": {
             "word": "ハナヂ",
             "reading": "はなぢ",
-            "zh": "鼻血（「ヂ」的表记例）"
+            "romaji": "hanaji",
+            "zh": "鼻血（「ヂ」的表记例）",
+            "chunks": [
+              {
+                "kana": "ハ",
+                "romaji": "ha"
+              },
+              {
+                "kana": "ナ",
+                "romaji": "na"
+              },
+              {
+                "kana": "ヂ",
+                "romaji": "ji"
+              }
+            ]
           },
           "audio": "/audio/kana/k-058.mp3",
           "stroke": {
@@ -3294,7 +5732,22 @@
           "example": {
             "word": "ツヅク",
             "reading": "つづく",
-            "zh": "继续（「ヅ」的表记例）"
+            "romaji": "tsuzuku",
+            "zh": "继续（「ヅ」的表记例）",
+            "chunks": [
+              {
+                "kana": "ツ",
+                "romaji": "tsu"
+              },
+              {
+                "kana": "ヅ",
+                "romaji": "zu"
+              },
+              {
+                "kana": "ク",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/k-059.mp3",
           "stroke": {
@@ -3314,7 +5767,26 @@
           "example": {
             "word": "デザイン",
             "reading": "デザイン",
-            "zh": "设计"
+            "romaji": "dezain",
+            "zh": "设计",
+            "chunks": [
+              {
+                "kana": "デ",
+                "romaji": "de"
+              },
+              {
+                "kana": "ザ",
+                "romaji": "za"
+              },
+              {
+                "kana": "イ",
+                "romaji": "i"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/k-060.mp3",
           "stroke": {
@@ -3334,7 +5806,18 @@
           "example": {
             "word": "ドア",
             "reading": "ドア",
-            "zh": "门"
+            "romaji": "doa",
+            "zh": "门",
+            "chunks": [
+              {
+                "kana": "ド",
+                "romaji": "do"
+              },
+              {
+                "kana": "ア",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-061.mp3",
           "stroke": {
@@ -3354,7 +5837,18 @@
           "example": {
             "word": "バス",
             "reading": "バス",
-            "zh": "公交车"
+            "romaji": "basu",
+            "zh": "公交车",
+            "chunks": [
+              {
+                "kana": "バ",
+                "romaji": "ba"
+              },
+              {
+                "kana": "ス",
+                "romaji": "su"
+              }
+            ]
           },
           "audio": "/audio/kana/k-062.mp3",
           "stroke": {
@@ -3374,7 +5868,18 @@
           "example": {
             "word": "ビル",
             "reading": "ビル",
-            "zh": "大楼"
+            "romaji": "biru",
+            "zh": "大楼",
+            "chunks": [
+              {
+                "kana": "ビ",
+                "romaji": "bi"
+              },
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              }
+            ]
           },
           "audio": "/audio/kana/k-063.mp3",
           "stroke": {
@@ -3394,7 +5899,18 @@
           "example": {
             "word": "ブック",
             "reading": "ブック",
-            "zh": "书"
+            "romaji": "bukku",
+            "zh": "书",
+            "chunks": [
+              {
+                "kana": "ブ",
+                "romaji": "bu"
+              },
+              {
+                "kana": "ック",
+                "romaji": "kku"
+              }
+            ]
           },
           "audio": "/audio/kana/k-064.mp3",
           "stroke": {
@@ -3414,7 +5930,18 @@
           "example": {
             "word": "ベル",
             "reading": "ベル",
-            "zh": "铃"
+            "romaji": "beru",
+            "zh": "铃",
+            "chunks": [
+              {
+                "kana": "ベ",
+                "romaji": "be"
+              },
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              }
+            ]
           },
           "audio": "/audio/kana/k-065.mp3",
           "stroke": {
@@ -3434,7 +5961,22 @@
           "example": {
             "word": "ボール",
             "reading": "ボール",
-            "zh": "球"
+            "romaji": "booru",
+            "zh": "球",
+            "chunks": [
+              {
+                "kana": "ボ",
+                "romaji": "bo"
+              },
+              {
+                "kana": "ー",
+                "romaji": "o"
+              },
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              }
+            ]
           },
           "audio": "/audio/kana/k-066.mp3",
           "stroke": {
@@ -3454,7 +5996,18 @@
           "example": {
             "word": "パン",
             "reading": "パン",
-            "zh": "面包"
+            "romaji": "pan",
+            "zh": "面包",
+            "chunks": [
+              {
+                "kana": "パ",
+                "romaji": "pa"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/k-067.mp3",
           "stroke": {
@@ -3474,7 +6027,22 @@
           "example": {
             "word": "ピアノ",
             "reading": "ピアノ",
-            "zh": "钢琴"
+            "romaji": "piano",
+            "zh": "钢琴",
+            "chunks": [
+              {
+                "kana": "ピ",
+                "romaji": "pi"
+              },
+              {
+                "kana": "ア",
+                "romaji": "a"
+              },
+              {
+                "kana": "ノ",
+                "romaji": "no"
+              }
+            ]
           },
           "audio": "/audio/kana/k-068.mp3",
           "stroke": {
@@ -3494,7 +6062,22 @@
           "example": {
             "word": "プール",
             "reading": "プール",
-            "zh": "游泳池"
+            "romaji": "puuru",
+            "zh": "游泳池",
+            "chunks": [
+              {
+                "kana": "プ",
+                "romaji": "pu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "ル",
+                "romaji": "ru"
+              }
+            ]
           },
           "audio": "/audio/kana/k-069.mp3",
           "stroke": {
@@ -3514,7 +6097,18 @@
           "example": {
             "word": "ペン",
             "reading": "ペン",
-            "zh": "笔"
+            "romaji": "pen",
+            "zh": "笔",
+            "chunks": [
+              {
+                "kana": "ペ",
+                "romaji": "pe"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/k-070.mp3",
           "stroke": {
@@ -3534,7 +6128,22 @@
           "example": {
             "word": "ポスト",
             "reading": "ポスト",
-            "zh": "邮筒"
+            "romaji": "posuto",
+            "zh": "邮筒",
+            "chunks": [
+              {
+                "kana": "ポ",
+                "romaji": "po"
+              },
+              {
+                "kana": "ス",
+                "romaji": "su"
+              },
+              {
+                "kana": "ト",
+                "romaji": "to"
+              }
+            ]
           },
           "audio": "/audio/kana/k-071.mp3",
           "stroke": {
@@ -3554,7 +6163,22 @@
           "example": {
             "word": "キャンプ",
             "reading": "キャンプ",
-            "zh": "露营"
+            "romaji": "kyanpu",
+            "zh": "露营",
+            "chunks": [
+              {
+                "kana": "キャ",
+                "romaji": "kya"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              },
+              {
+                "kana": "プ",
+                "romaji": "pu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-072.mp3",
           "stroke": {
@@ -3575,7 +6199,22 @@
           "example": {
             "word": "キュート",
             "reading": "キュート",
-            "zh": "可爱"
+            "romaji": "kyuuto",
+            "zh": "可爱",
+            "chunks": [
+              {
+                "kana": "キュ",
+                "romaji": "kyu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "ト",
+                "romaji": "to"
+              }
+            ]
           },
           "audio": "/audio/kana/k-073.mp3",
           "stroke": {
@@ -3596,7 +6235,26 @@
           "example": {
             "word": "キョロキョロ",
             "reading": "きょろきょろ",
-            "zh": "东张西望"
+            "romaji": "kyorokyoro",
+            "zh": "东张西望",
+            "chunks": [
+              {
+                "kana": "キョ",
+                "romaji": "kyo"
+              },
+              {
+                "kana": "ロ",
+                "romaji": "ro"
+              },
+              {
+                "kana": "キョ",
+                "romaji": "kyo"
+              },
+              {
+                "kana": "ロ",
+                "romaji": "ro"
+              }
+            ]
           },
           "audio": "/audio/kana/k-074.mp3",
           "stroke": {
@@ -3617,7 +6275,18 @@
           "example": {
             "word": "シャツ",
             "reading": "シャツ",
-            "zh": "衬衫"
+            "romaji": "shatsu",
+            "zh": "衬衫",
+            "chunks": [
+              {
+                "kana": "シャ",
+                "romaji": "sha"
+              },
+              {
+                "kana": "ツ",
+                "romaji": "tsu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-075.mp3",
           "stroke": {
@@ -3638,7 +6307,34 @@
           "example": {
             "word": "シュークリーム",
             "reading": "シュークリーム",
-            "zh": "泡芙"
+            "romaji": "shuukuriimu",
+            "zh": "泡芙",
+            "chunks": [
+              {
+                "kana": "シュ",
+                "romaji": "shu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "ク",
+                "romaji": "ku"
+              },
+              {
+                "kana": "リ",
+                "romaji": "ri"
+              },
+              {
+                "kana": "ー",
+                "romaji": "i"
+              },
+              {
+                "kana": "ム",
+                "romaji": "mu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-076.mp3",
           "stroke": {
@@ -3659,7 +6355,22 @@
           "example": {
             "word": "ショート",
             "reading": "ショート",
-            "zh": "短路；短裤"
+            "romaji": "shooto",
+            "zh": "短路；短裤",
+            "chunks": [
+              {
+                "kana": "ショ",
+                "romaji": "sho"
+              },
+              {
+                "kana": "ー",
+                "romaji": "o"
+              },
+              {
+                "kana": "ト",
+                "romaji": "to"
+              }
+            ]
           },
           "audio": "/audio/kana/k-077.mp3",
           "stroke": {
@@ -3680,7 +6391,22 @@
           "example": {
             "word": "チャンス",
             "reading": "チャンス",
-            "zh": "机会"
+            "romaji": "chansu",
+            "zh": "机会",
+            "chunks": [
+              {
+                "kana": "チャ",
+                "romaji": "cha"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              },
+              {
+                "kana": "ス",
+                "romaji": "su"
+              }
+            ]
           },
           "audio": "/audio/kana/k-078.mp3",
           "stroke": {
@@ -3701,7 +6427,22 @@
           "example": {
             "word": "チューブ",
             "reading": "チューブ",
-            "zh": "软管"
+            "romaji": "chuubu",
+            "zh": "软管",
+            "chunks": [
+              {
+                "kana": "チュ",
+                "romaji": "chu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "ブ",
+                "romaji": "bu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-079.mp3",
           "stroke": {
@@ -3722,7 +6463,30 @@
           "example": {
             "word": "チョコレート",
             "reading": "チョコレート",
-            "zh": "巧克力"
+            "romaji": "chokoreeto",
+            "zh": "巧克力",
+            "chunks": [
+              {
+                "kana": "チョ",
+                "romaji": "cho"
+              },
+              {
+                "kana": "コ",
+                "romaji": "ko"
+              },
+              {
+                "kana": "レ",
+                "romaji": "re"
+              },
+              {
+                "kana": "ー",
+                "romaji": "e"
+              },
+              {
+                "kana": "ト",
+                "romaji": "to"
+              }
+            ]
           },
           "audio": "/audio/kana/k-080.mp3",
           "stroke": {
@@ -3743,7 +6507,18 @@
           "example": {
             "word": "ニャー",
             "reading": "ニャー",
-            "zh": "喵（猫叫）"
+            "romaji": "nyaa",
+            "zh": "喵（猫叫）",
+            "chunks": [
+              {
+                "kana": "ニャ",
+                "romaji": "nya"
+              },
+              {
+                "kana": "ー",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-081.mp3",
           "stroke": {
@@ -3764,7 +6539,22 @@
           "example": {
             "word": "ニュース",
             "reading": "ニュース",
-            "zh": "新闻"
+            "romaji": "nyuusu",
+            "zh": "新闻",
+            "chunks": [
+              {
+                "kana": "ニュ",
+                "romaji": "nyu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "ス",
+                "romaji": "su"
+              }
+            ]
           },
           "audio": "/audio/kana/k-082.mp3",
           "stroke": {
@@ -3785,7 +6575,26 @@
           "example": {
             "word": "ニョロニョロ",
             "reading": "ニョロニョロ",
-            "zh": "蜿蜒蠕动"
+            "romaji": "nyoronyoro",
+            "zh": "蜿蜒蠕动",
+            "chunks": [
+              {
+                "kana": "ニョ",
+                "romaji": "nyo"
+              },
+              {
+                "kana": "ロ",
+                "romaji": "ro"
+              },
+              {
+                "kana": "ニョ",
+                "romaji": "nyo"
+              },
+              {
+                "kana": "ロ",
+                "romaji": "ro"
+              }
+            ]
           },
           "audio": "/audio/kana/k-083.mp3",
           "stroke": {
@@ -3806,7 +6615,18 @@
           "example": {
             "word": "ヒャク",
             "reading": "ひゃく",
-            "zh": "百（片假名表记）"
+            "romaji": "hyaku",
+            "zh": "百（片假名表记）",
+            "chunks": [
+              {
+                "kana": "ヒャ",
+                "romaji": "hya"
+              },
+              {
+                "kana": "ク",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/k-084.mp3",
           "stroke": {
@@ -3827,7 +6647,26 @@
           "example": {
             "word": "ヒューマン",
             "reading": "ヒューマン",
-            "zh": "人性化的"
+            "romaji": "hyuuman",
+            "zh": "人性化的",
+            "chunks": [
+              {
+                "kana": "ヒュ",
+                "romaji": "hyu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "マ",
+                "romaji": "ma"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/k-085.mp3",
           "stroke": {
@@ -3848,7 +6687,18 @@
           "example": {
             "word": "ヒョウ",
             "reading": "ひょう",
-            "zh": "豹"
+            "romaji": "hyou",
+            "zh": "豹",
+            "chunks": [
+              {
+                "kana": "ヒョ",
+                "romaji": "hyo"
+              },
+              {
+                "kana": "ウ",
+                "romaji": "u"
+              }
+            ]
           },
           "audio": "/audio/kana/k-086.mp3",
           "stroke": {
@@ -3869,7 +6719,26 @@
           "example": {
             "word": "ミャンマー",
             "reading": "ミャンマー",
-            "zh": "缅甸"
+            "romaji": "myanmaa",
+            "zh": "缅甸",
+            "chunks": [
+              {
+                "kana": "ミャ",
+                "romaji": "mya"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              },
+              {
+                "kana": "マ",
+                "romaji": "ma"
+              },
+              {
+                "kana": "ー",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-087.mp3",
           "stroke": {
@@ -3890,7 +6759,26 @@
           "example": {
             "word": "ミュージック",
             "reading": "ミュージック",
-            "zh": "音乐"
+            "romaji": "myuujikku",
+            "zh": "音乐",
+            "chunks": [
+              {
+                "kana": "ミュ",
+                "romaji": "myu"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "ジ",
+                "romaji": "ji"
+              },
+              {
+                "kana": "ック",
+                "romaji": "kku"
+              }
+            ]
           },
           "audio": "/audio/kana/k-088.mp3",
           "stroke": {
@@ -3911,7 +6799,22 @@
           "example": {
             "word": "ミョウガ",
             "reading": "みょうが",
-            "zh": "茗荷"
+            "romaji": "myouga",
+            "zh": "茗荷",
+            "chunks": [
+              {
+                "kana": "ミョ",
+                "romaji": "myo"
+              },
+              {
+                "kana": "ウ",
+                "romaji": "u"
+              },
+              {
+                "kana": "ガ",
+                "romaji": "ga"
+              }
+            ]
           },
           "audio": "/audio/kana/k-089.mp3",
           "stroke": {
@@ -3932,7 +6835,18 @@
           "example": {
             "word": "リャマ",
             "reading": "リャマ",
-            "zh": "羊驼"
+            "romaji": "ryama",
+            "zh": "羊驼",
+            "chunks": [
+              {
+                "kana": "リャ",
+                "romaji": "rya"
+              },
+              {
+                "kana": "マ",
+                "romaji": "ma"
+              }
+            ]
           },
           "audio": "/audio/kana/k-090.mp3",
           "stroke": {
@@ -3953,7 +6867,18 @@
           "example": {
             "word": "リュック",
             "reading": "リュック",
-            "zh": "双肩包"
+            "romaji": "ryukku",
+            "zh": "双肩包",
+            "chunks": [
+              {
+                "kana": "リュ",
+                "romaji": "ryu"
+              },
+              {
+                "kana": "ック",
+                "romaji": "kku"
+              }
+            ]
           },
           "audio": "/audio/kana/k-091.mp3",
           "stroke": {
@@ -3974,7 +6899,22 @@
           "example": {
             "word": "リョウリ",
             "reading": "りょうり",
-            "zh": "料理（片假名表记）"
+            "romaji": "ryouri",
+            "zh": "料理（片假名表记）",
+            "chunks": [
+              {
+                "kana": "リョ",
+                "romaji": "ryo"
+              },
+              {
+                "kana": "ウ",
+                "romaji": "u"
+              },
+              {
+                "kana": "リ",
+                "romaji": "ri"
+              }
+            ]
           },
           "audio": "/audio/kana/k-092.mp3",
           "stroke": {
@@ -3995,7 +6935,26 @@
           "example": {
             "word": "ギャラリー",
             "reading": "ギャラリー",
-            "zh": "画廊"
+            "romaji": "gyararii",
+            "zh": "画廊",
+            "chunks": [
+              {
+                "kana": "ギャ",
+                "romaji": "gya"
+              },
+              {
+                "kana": "ラ",
+                "romaji": "ra"
+              },
+              {
+                "kana": "リ",
+                "romaji": "ri"
+              },
+              {
+                "kana": "ー",
+                "romaji": "i"
+              }
+            ]
           },
           "audio": "/audio/kana/k-093.mp3",
           "stroke": {
@@ -4016,7 +6975,14 @@
           "example": {
             "word": "ギュッ",
             "reading": "ギュッ",
-            "zh": "紧紧地"
+            "romaji": "gyu",
+            "zh": "紧紧地",
+            "chunks": [
+              {
+                "kana": "ギュッ",
+                "romaji": "gyu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-094.mp3",
           "stroke": {
@@ -4037,7 +7003,22 @@
           "example": {
             "word": "ギョーザ",
             "reading": "ギョーザ",
-            "zh": "饺子"
+            "romaji": "gyooza",
+            "zh": "饺子",
+            "chunks": [
+              {
+                "kana": "ギョ",
+                "romaji": "gyo"
+              },
+              {
+                "kana": "ー",
+                "romaji": "o"
+              },
+              {
+                "kana": "ザ",
+                "romaji": "za"
+              }
+            ]
           },
           "audio": "/audio/kana/k-095.mp3",
           "stroke": {
@@ -4058,7 +7039,18 @@
           "example": {
             "word": "ジャズ",
             "reading": "ジャズ",
-            "zh": "爵士乐"
+            "romaji": "jazu",
+            "zh": "爵士乐",
+            "chunks": [
+              {
+                "kana": "ジャ",
+                "romaji": "ja"
+              },
+              {
+                "kana": "ズ",
+                "romaji": "zu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-096.mp3",
           "stroke": {
@@ -4079,7 +7071,22 @@
           "example": {
             "word": "ジュース",
             "reading": "ジュース",
-            "zh": "果汁"
+            "romaji": "juusu",
+            "zh": "果汁",
+            "chunks": [
+              {
+                "kana": "ジュ",
+                "romaji": "ju"
+              },
+              {
+                "kana": "ー",
+                "romaji": "u"
+              },
+              {
+                "kana": "ス",
+                "romaji": "su"
+              }
+            ]
           },
           "audio": "/audio/kana/k-097.mp3",
           "stroke": {
@@ -4100,7 +7107,26 @@
           "example": {
             "word": "ジョギング",
             "reading": "ジョギング",
-            "zh": "慢跑"
+            "romaji": "jogingu",
+            "zh": "慢跑",
+            "chunks": [
+              {
+                "kana": "ジョ",
+                "romaji": "jo"
+              },
+              {
+                "kana": "ギ",
+                "romaji": "gi"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              },
+              {
+                "kana": "グ",
+                "romaji": "gu"
+              }
+            ]
           },
           "audio": "/audio/kana/k-098.mp3",
           "stroke": {
@@ -4119,9 +7145,24 @@
           "kana": "ビャ",
           "romaji": "bya",
           "example": {
-            "word": "ビャク",
-            "reading": "ひゃく",
-            "zh": "百（片假名表记）"
+            "word": "ビャクヤ",
+            "reading": "びゃくや",
+            "romaji": "byakuya",
+            "zh": "白夜",
+            "chunks": [
+              {
+                "kana": "ビャ",
+                "romaji": "bya"
+              },
+              {
+                "kana": "ク",
+                "romaji": "ku"
+              },
+              {
+                "kana": "ヤ",
+                "romaji": "ya"
+              }
+            ]
           },
           "audio": "/audio/kana/k-099.mp3",
           "stroke": {
@@ -4142,7 +7183,18 @@
           "example": {
             "word": "ビュッフェ",
             "reading": "ビュッフェ",
-            "zh": "自助餐"
+            "romaji": "byuffe",
+            "zh": "自助餐",
+            "chunks": [
+              {
+                "kana": "ビュ",
+                "romaji": "byu"
+              },
+              {
+                "kana": "ッフェ",
+                "romaji": "ffe"
+              }
+            ]
           },
           "audio": "/audio/kana/k-100.mp3",
           "stroke": {
@@ -4163,7 +7215,22 @@
           "example": {
             "word": "ビョーキ",
             "reading": "びょうき",
-            "zh": "生病（口语表记）"
+            "romaji": "byooki",
+            "zh": "生病（口语表记）",
+            "chunks": [
+              {
+                "kana": "ビョ",
+                "romaji": "byo"
+              },
+              {
+                "kana": "ー",
+                "romaji": "o"
+              },
+              {
+                "kana": "キ",
+                "romaji": "ki"
+              }
+            ]
           },
           "audio": "/audio/kana/k-101.mp3",
           "stroke": {
@@ -4182,9 +7249,24 @@
           "kana": "ピャ",
           "romaji": "pya",
           "example": {
-            "word": "ピャク",
-            "reading": "ひゃく",
-            "zh": "百（片假名表记）"
+            "word": "ハッピャク",
+            "reading": "はっぴゃく",
+            "romaji": "happyaku",
+            "zh": "八百",
+            "chunks": [
+              {
+                "kana": "ハ",
+                "romaji": "ha"
+              },
+              {
+                "kana": "ッピャ",
+                "romaji": "ppya"
+              },
+              {
+                "kana": "ク",
+                "romaji": "ku"
+              }
+            ]
           },
           "audio": "/audio/kana/k-102.mp3",
           "stroke": {
@@ -4205,7 +7287,18 @@
           "example": {
             "word": "ピュア",
             "reading": "ピュア",
-            "zh": "纯净的"
+            "romaji": "pyua",
+            "zh": "纯净的",
+            "chunks": [
+              {
+                "kana": "ピュ",
+                "romaji": "pyu"
+              },
+              {
+                "kana": "ア",
+                "romaji": "a"
+              }
+            ]
           },
           "audio": "/audio/kana/k-103.mp3",
           "stroke": {
@@ -4226,7 +7319,26 @@
           "example": {
             "word": "ピョンピョン",
             "reading": "ぴょんぴょん",
-            "zh": "蹦蹦跳跳"
+            "romaji": "pyonpyon",
+            "zh": "蹦蹦跳跳",
+            "chunks": [
+              {
+                "kana": "ピョ",
+                "romaji": "pyo"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              },
+              {
+                "kana": "ピョ",
+                "romaji": "pyo"
+              },
+              {
+                "kana": "ン",
+                "romaji": "n"
+              }
+            ]
           },
           "audio": "/audio/kana/k-104.mp3",
           "stroke": {
@@ -4603,7 +7715,7 @@
         "pya"
       ],
       "answer": 3,
-      "explanation": "「ピャ」读作 pya。例词：ピャク（百（片假名表记））。"
+      "explanation": "「ピャ」读作 pya。例词：ハッピャク（八百）。"
     },
     {
       "id": "kq-027",
